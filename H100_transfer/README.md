@@ -1,6 +1,6 @@
 # 3FLOOR 실험 결과 이전 자료
 
-π0.5의 원본 분석, GR00T N1.6과 Xiaomi-Robotics-1에 적용한 M40 실험의 측정 데이터, 기본 denoising 스텝에서 얻은 코사인 파일럿을 모았다. 새 H100 계산 결과는 별도 경로에 기록한다. [M40 전체 플롯](../M40_results/) · [H100 실행 환경과 부트스트랩](../Threshold_based/H100/bootstrap/) · [진행 중인 RTX 5090 임계값 실험](../Threshold_based/5090/)
+π0.5의 원본 분석, GR00T N1.6과 Xiaomi-Robotics-1에 적용한 M40 실험의 측정 데이터, 기본 denoising 스텝에서 얻은 코사인 파일럿을 모았다. 새 H100 계산 결과는 별도 경로에 기록한다. [M40 전체 플롯](../M40_results/) · [H100 실행 환경과 부트스트랩](../Threshold_based/H100/bootstrap/) · [완료된 RTX 5090 임계값 실험](../Threshold_based/5090/)
 
 | 모델·벤치마크 | 완료한 폐루프 평가 | 재사용 맵·보정 | 지연시간 |
 | --- | --- | --- | --- |
