@@ -1,0 +1,4 @@
+condition,episodes,success,success_pct,gained,lost,initial_observation_hash_mismatches,timed_calls,median_ms,p90_ms,speedup_vs_dense,reuse_cells,gpu
+dense,130,125,96.15384615384616,0,0,0,130,83.883741,85.7264827,1.0,0,NVIDIA GeForce RTX 5090
+th0.92,130,127,97.6923076923077,5,3,0,130,67.26683750000001,69.04186,1.247029652612998,119,NVIDIA GeForce RTX 5090
+th0.90,130,130,100.0,5,0,0,130,65.5231425,67.5791992,1.2802154750132748,130,NVIDIA GeForce RTX 5090

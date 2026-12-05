@@ -4,6 +4,8 @@
 
 [모델별 CoCo 플롯 및 지표](figures/README.md) · [압축 원자료](ARCHIVES.md) · [파일 목록과 SHA-256](artifact_manifest.json)
 
+[Th 0.92·0.90 추가 평가 및 전체 임계값 비교](additional_th092_th090/README.md)
+
 ## 폐루프 성공률과 추론 지연시간
 
 | 모델 | 조건 | 재사용 칸 | Spatial | LIBERO-10 | 전체 성공 | E2E p50 | E2E p90 | 배속 |

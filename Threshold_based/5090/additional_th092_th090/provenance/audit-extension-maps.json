@@ -1,0 +1,85 @@
+{
+  "schema": 1,
+  "status": "pass",
+  "phase": "maps",
+  "pairs": {
+    "pi-libero": {
+      "profile_episodes": 26,
+      "raw_calls": 418,
+      "raw_rows": 677160,
+      "invalid_q10_pairs": 0,
+      "reuse_cells": {
+        "th0.92": 247,
+        "th0.90": 256
+      },
+      "map_sha256": {
+        "dense": null,
+        "th0.92": "48b6067bccd3a7b074f1e9286f4724b3cd586e05b82a59de241386e28c5c5334",
+        "th0.90": "c02f61fb990c8c86e2b4f340eb70b38881509eab280b55e3519d34032d53499f"
+      },
+      "original_th0.98_sha256": "0dda6385e644e17be700ee16277377e419a10221e9610bc48bc73f5a0dba5241",
+      "profile_manifest_sha256": "922c2578f36d9d404ab53e57157d23e3f9215c1dd0d9a05288f5ee475289d490",
+      "threshold_maps": {
+        "th0.92": {
+          "all_cells": 360,
+          "reuse_cells": 247,
+          "by_branch": {
+            "attn": 125,
+            "mlp": 122
+          },
+          "max_consecutive": 9,
+          "map_sha256": "48b6067bccd3a7b074f1e9286f4724b3cd586e05b82a59de241386e28c5c5334"
+        },
+        "th0.90": {
+          "all_cells": 360,
+          "reuse_cells": 256,
+          "by_branch": {
+            "attn": 131,
+            "mlp": 125
+          },
+          "max_consecutive": 9,
+          "map_sha256": "c02f61fb990c8c86e2b4f340eb70b38881509eab280b55e3519d34032d53499f"
+        }
+      }
+    },
+    "gr00t-libero": {
+      "profile_episodes": 26,
+      "raw_calls": 438,
+      "raw_rows": 168192,
+      "invalid_q10_pairs": 0,
+      "reuse_cells": {
+        "th0.92": 119,
+        "th0.90": 130
+      },
+      "map_sha256": {
+        "dense": null,
+        "th0.92": "f1fbeb53654e065b1f4a1a1198a36fda35fd9644e4dfbe194c7787de8d75307b",
+        "th0.90": "366069e0cc60be6c43cab4dd7493af76facbcf494f4f017909b29ab502db656e"
+      },
+      "original_th0.98_sha256": "cda79fe8c484729833cd2e74dd5b1c3be3eb0d1c31ba0ce58ce27f007290aabb",
+      "profile_manifest_sha256": "ba235fa080134cea2db9dba31de7b46bae9a8303881bfedcd82dd9d138c761a4",
+      "threshold_maps": {
+        "th0.92": {
+          "all_cells": 256,
+          "reuse_cells": 119,
+          "by_branch": {
+            "attn": 42,
+            "mlp": 77
+          },
+          "max_consecutive": 3,
+          "map_sha256": "f1fbeb53654e065b1f4a1a1198a36fda35fd9644e4dfbe194c7787de8d75307b"
+        },
+        "th0.90": {
+          "all_cells": 256,
+          "reuse_cells": 130,
+          "by_branch": {
+            "attn": 49,
+            "mlp": 81
+          },
+          "max_consecutive": 3,
+          "map_sha256": "366069e0cc60be6c43cab4dd7493af76facbcf494f4f017909b29ab502db656e"
+        }
+      }
+    }
+  }
+}
