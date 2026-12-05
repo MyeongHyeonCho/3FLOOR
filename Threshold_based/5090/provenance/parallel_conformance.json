@@ -1,0 +1,441 @@
+{
+  "test": "serial vs overlapping workers",
+  "passed": true,
+  "checks": [
+    {
+      "pair": "pi-libero",
+      "condition": "dense",
+      "episode": "libero_spatial_t00_i00",
+      "parallel_run": "parallel-a",
+      "differences": [],
+      "compared_fields": [
+        "steps",
+        "steps_env",
+        "calls",
+        "success",
+        "initial_state",
+        "instruction",
+        "initial_observation",
+        "action_trace_sha256",
+        "map_sha256"
+      ]
+    },
+    {
+      "pair": "pi-libero",
+      "condition": "dense",
+      "episode": "libero_10_t00_i00",
+      "parallel_run": "parallel-a",
+      "differences": [],
+      "compared_fields": [
+        "steps",
+        "steps_env",
+        "calls",
+        "success",
+        "initial_state",
+        "instruction",
+        "initial_observation",
+        "action_trace_sha256",
+        "map_sha256"
+      ]
+    },
+    {
+      "pair": "pi-libero",
+      "condition": "th0.98",
+      "episode": "libero_spatial_t00_i00",
+      "parallel_run": "parallel-a",
+      "differences": [],
+      "compared_fields": [
+        "steps",
+        "steps_env",
+        "calls",
+        "success",
+        "initial_state",
+        "instruction",
+        "initial_observation",
+        "action_trace_sha256",
+        "map_sha256"
+      ]
+    },
+    {
+      "pair": "pi-libero",
+      "condition": "th0.98",
+      "episode": "libero_10_t00_i00",
+      "parallel_run": "parallel-a",
+      "differences": [],
+      "compared_fields": [
+        "steps",
+        "steps_env",
+        "calls",
+        "success",
+        "initial_state",
+        "instruction",
+        "initial_observation",
+        "action_trace_sha256",
+        "map_sha256"
+      ]
+    },
+    {
+      "pair": "pi-libero",
+      "condition": "th0.96",
+      "episode": "libero_spatial_t00_i00",
+      "parallel_run": "parallel-a",
+      "differences": [],
+      "compared_fields": [
+        "steps",
+        "steps_env",
+        "calls",
+        "success",
+        "initial_state",
+        "instruction",
+        "initial_observation",
+        "action_trace_sha256",
+        "map_sha256"
+      ]
+    },
+    {
+      "pair": "pi-libero",
+      "condition": "th0.96",
+      "episode": "libero_10_t00_i00",
+      "parallel_run": "parallel-a",
+      "differences": [],
+      "compared_fields": [
+        "steps",
+        "steps_env",
+        "calls",
+        "success",
+        "initial_state",
+        "instruction",
+        "initial_observation",
+        "action_trace_sha256",
+        "map_sha256"
+      ]
+    },
+    {
+      "pair": "pi-libero",
+      "condition": "th0.94",
+      "episode": "libero_spatial_t00_i00",
+      "parallel_run": "parallel-a",
+      "differences": [],
+      "compared_fields": [
+        "steps",
+        "steps_env",
+        "calls",
+        "success",
+        "initial_state",
+        "instruction",
+        "initial_observation",
+        "action_trace_sha256",
+        "map_sha256"
+      ]
+    },
+    {
+      "pair": "pi-libero",
+      "condition": "th0.94",
+      "episode": "libero_10_t00_i00",
+      "parallel_run": "parallel-a",
+      "differences": [],
+      "compared_fields": [
+        "steps",
+        "steps_env",
+        "calls",
+        "success",
+        "initial_state",
+        "instruction",
+        "initial_observation",
+        "action_trace_sha256",
+        "map_sha256"
+      ]
+    },
+    {
+      "pair": "gr00t-libero",
+      "condition": "dense",
+      "episode": "libero_spatial_t00_i00",
+      "parallel_run": "parallel-a",
+      "differences": [],
+      "compared_fields": [
+        "steps",
+        "steps_env",
+        "calls",
+        "success",
+        "initial_state",
+        "instruction",
+        "initial_observation",
+        "action_trace_sha256",
+        "map_sha256"
+      ]
+    },
+    {
+      "pair": "gr00t-libero",
+      "condition": "dense",
+      "episode": "libero_10_t00_i00",
+      "parallel_run": "parallel-a",
+      "differences": [],
+      "compared_fields": [
+        "steps",
+        "steps_env",
+        "calls",
+        "success",
+        "initial_state",
+        "instruction",
+        "initial_observation",
+        "action_trace_sha256",
+        "map_sha256"
+      ]
+    },
+    {
+      "pair": "gr00t-libero",
+      "condition": "th0.98",
+      "episode": "libero_spatial_t00_i00",
+      "parallel_run": "parallel-a",
+      "differences": [],
+      "compared_fields": [
+        "steps",
+        "steps_env",
+        "calls",
+        "success",
+        "initial_state",
+        "instruction",
+        "initial_observation",
+        "action_trace_sha256",
+        "map_sha256"
+      ]
+    },
+    {
+      "pair": "gr00t-libero",
+      "condition": "th0.98",
+      "episode": "libero_10_t00_i00",
+      "parallel_run": "parallel-a",
+      "differences": [],
+      "compared_fields": [
+        "steps",
+        "steps_env",
+        "calls",
+        "success",
+        "initial_state",
+        "instruction",
+        "initial_observation",
+        "action_trace_sha256",
+        "map_sha256"
+      ]
+    },
+    {
+      "pair": "gr00t-libero",
+      "condition": "th0.96",
+      "episode": "libero_spatial_t00_i00",
+      "parallel_run": "parallel-a",
+      "differences": [],
+      "compared_fields": [
+        "steps",
+        "steps_env",
+        "calls",
+        "success",
+        "initial_state",
+        "instruction",
+        "initial_observation",
+        "action_trace_sha256",
+        "map_sha256"
+      ]
+    },
+    {
+      "pair": "gr00t-libero",
+      "condition": "th0.96",
+      "episode": "libero_10_t00_i00",
+      "parallel_run": "parallel-a",
+      "differences": [],
+      "compared_fields": [
+        "steps",
+        "steps_env",
+        "calls",
+        "success",
+        "initial_state",
+        "instruction",
+        "initial_observation",
+        "action_trace_sha256",
+        "map_sha256"
+      ]
+    },
+    {
+      "pair": "gr00t-libero",
+      "condition": "th0.94",
+      "episode": "libero_spatial_t00_i00",
+      "parallel_run": "parallel-a",
+      "differences": [],
+      "compared_fields": [
+        "steps",
+        "steps_env",
+        "calls",
+        "success",
+        "initial_state",
+        "instruction",
+        "initial_observation",
+        "action_trace_sha256",
+        "map_sha256"
+      ]
+    },
+    {
+      "pair": "gr00t-libero",
+      "condition": "th0.94",
+      "episode": "libero_10_t00_i00",
+      "parallel_run": "parallel-a",
+      "differences": [],
+      "compared_fields": [
+        "steps",
+        "steps_env",
+        "calls",
+        "success",
+        "initial_state",
+        "instruction",
+        "initial_observation",
+        "action_trace_sha256",
+        "map_sha256"
+      ]
+    },
+    {
+      "pair": "pi-libero",
+      "condition": "dense",
+      "episode": "libero_spatial_t00_i00",
+      "parallel_run": "parallel-b",
+      "differences": [],
+      "compared_fields": [
+        "steps",
+        "steps_env",
+        "calls",
+        "success",
+        "initial_state",
+        "instruction",
+        "initial_observation",
+        "action_trace_sha256",
+        "map_sha256"
+      ]
+    },
+    {
+      "pair": "pi-libero",
+      "condition": "dense",
+      "episode": "libero_10_t00_i00",
+      "parallel_run": "parallel-b",
+      "differences": [],
+      "compared_fields": [
+        "steps",
+        "steps_env",
+        "calls",
+        "success",
+        "initial_state",
+        "instruction",
+        "initial_observation",
+        "action_trace_sha256",
+        "map_sha256"
+      ]
+    },
+    {
+      "pair": "pi-libero",
+      "condition": "th0.98",
+      "episode": "libero_spatial_t00_i00",
+      "parallel_run": "parallel-b",
+      "differences": [],
+      "compared_fields": [
+        "steps",
+        "steps_env",
+        "calls",
+        "success",
+        "initial_state",
+        "instruction",
+        "initial_observation",
+        "action_trace_sha256",
+        "map_sha256"
+      ]
+    },
+    {
+      "pair": "pi-libero",
+      "condition": "th0.98",
+      "episode": "libero_10_t00_i00",
+      "parallel_run": "parallel-b",
+      "differences": [],
+      "compared_fields": [
+        "steps",
+        "steps_env",
+        "calls",
+        "success",
+        "initial_state",
+        "instruction",
+        "initial_observation",
+        "action_trace_sha256",
+        "map_sha256"
+      ]
+    },
+    {
+      "pair": "pi-libero",
+      "condition": "th0.96",
+      "episode": "libero_spatial_t00_i00",
+      "parallel_run": "parallel-b",
+      "differences": [],
+      "compared_fields": [
+        "steps",
+        "steps_env",
+        "calls",
+        "success",
+        "initial_state",
+        "instruction",
+        "initial_observation",
+        "action_trace_sha256",
+        "map_sha256"
+      ]
+    },
+    {
+      "pair": "pi-libero",
+      "condition": "th0.96",
+      "episode": "libero_10_t00_i00",
+      "parallel_run": "parallel-b",
+      "differences": [],
+      "compared_fields": [
+        "steps",
+        "steps_env",
+        "calls",
+        "success",
+        "initial_state",
+        "instruction",
+        "initial_observation",
+        "action_trace_sha256",
+        "map_sha256"
+      ]
+    },
+    {
+      "pair": "pi-libero",
+      "condition": "th0.94",
+      "episode": "libero_spatial_t00_i00",
+      "parallel_run": "parallel-b",
+      "differences": [],
+      "compared_fields": [
+        "steps",
+        "steps_env",
+        "calls",
+        "success",
+        "initial_state",
+        "instruction",
+        "initial_observation",
+        "action_trace_sha256",
+        "map_sha256"
+      ]
+    },
+    {
+      "pair": "pi-libero",
+      "condition": "th0.94",
+      "episode": "libero_10_t00_i00",
+      "parallel_run": "parallel-b",
+      "differences": [],
+      "compared_fields": [
+        "steps",
+        "steps_env",
+        "calls",
+        "success",
+        "initial_state",
+        "instruction",
+        "initial_observation",
+        "action_trace_sha256",
+        "map_sha256"
+      ]
+    }
+  ],
+  "official_rollouts_exclude_conformance": true,
+  "worker_limit": 3,
+  "peak_memory_mib": 25619
+}

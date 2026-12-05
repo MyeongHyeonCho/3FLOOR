@@ -1,0 +1,11 @@
+{
+  "scope": "RTX 5090, pi-libero and gr00t-libero",
+  "attachment_sha256": "bd7ae0fa88e5af38936ee0414b8545145b5c05fea4c31aedcca5c0ed9aae5104",
+  "original_runner_sha256": "818765d9f172aacb0a63e6cf73c79f901e8e444bc8d75aee23f1492522cd5f14",
+  "executed_runner_sha256": "f38b3f5dbc8d7add0d822ebe584105f8de0fac02c04c937d565bdf39ad6f209e",
+  "isolated_timing_runner_sha256": "d2155247810722e12a3c9a371b5b48ebf3839d27125b259a9b0b94c0e8a20b85",
+  "closed_loop": "Four conditions per model, 130 paired initializations per condition. Episode jobs can run concurrently. All individual successes, seeds, initial observation hashes and wall times are preserved.",
+  "reported_latency": "One independently timed complete policy call on the first dense observation of each of the 130 held-out episodes, per model and condition. Every mode uses identical observations and CPU noise seeds, batch size 1, three excluded warm-up calls and isolated GPU execution. Each timing JSON records the exact timing boundary and input and action SHA-256 values.",
+  "raw_episode_latency": "Per-call timings in the closed-loop episode JSON include concurrent workloads. They are diagnostic; published performance uses the 130 isolated calls per model and condition.",
+  "capture": "The per-job seed, instruction, raw observation content digest and action digest identify each timing input/output. RGB arrays from the local latency_inputs directory are omitted."
+}

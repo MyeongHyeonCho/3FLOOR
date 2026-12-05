@@ -1,0 +1,70 @@
+{
+  "pair": "pi-libero",
+  "profile_episodes": 26,
+  "raw_calls": 418,
+  "raw_rows": 677160,
+  "invalid_q10_pairs": 0,
+  "reuse_cells": {
+    "th0.98": 157,
+    "th0.96": 212,
+    "th0.94": 231
+  },
+  "map_sha256": {
+    "dense": null,
+    "th0.98": "0dda6385e644e17be700ee16277377e419a10221e9610bc48bc73f5a0dba5241",
+    "th0.96": "252ee2fbcc7ac9afd918248fae30be0807b76cc6b4182d395a51f448d13a69a4",
+    "th0.94": "7d1ce615b2ecfbb5d8b129c09292cc962cfcecb9c3193a407f65ee7e9cce33f0"
+  },
+  "eval_records": {
+    "dense": 130,
+    "th0.98": 130,
+    "th0.96": 130,
+    "th0.94": 130
+  },
+  "excluded_initial_timings": {
+    "dense": 9,
+    "th0.98": 9,
+    "th0.96": 9,
+    "th0.94": 9
+  },
+  "observation_hash_mismatches": {
+    "th0.98": 0,
+    "th0.96": 0,
+    "th0.94": 0
+  }
+}
+{
+  "pair": "gr00t-libero",
+  "profile_episodes": 26,
+  "raw_calls": 438,
+  "raw_rows": 168192,
+  "invalid_q10_pairs": 0,
+  "reuse_cells": {
+    "th0.98": 47,
+    "th0.96": 81,
+    "th0.94": 105
+  },
+  "map_sha256": {
+    "dense": null,
+    "th0.98": "cda79fe8c484729833cd2e74dd5b1c3be3eb0d1c31ba0ce58ce27f007290aabb",
+    "th0.96": "391d91615b81c0817685f94cf48efe6efa4df5793dfdbda0607e6b12c342f332",
+    "th0.94": "63b432bd2a787323f94dda5735fb3bc124b8fc8988ea27295c00656ff6b541ee"
+  },
+  "eval_records": {
+    "dense": 130,
+    "th0.98": 130,
+    "th0.96": 130,
+    "th0.94": 130
+  },
+  "excluded_initial_timings": {
+    "dense": 9,
+    "th0.98": 9,
+    "th0.96": 9,
+    "th0.94": 9
+  },
+  "observation_hash_mismatches": {
+    "th0.98": 0,
+    "th0.96": 0,
+    "th0.94": 0
+  }
+}
