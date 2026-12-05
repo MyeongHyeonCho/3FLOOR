@@ -1,0 +1,242 @@
+[
+ {
+  "condition": "dense",
+  "episode": [
+   "libero_10",
+   8,
+   0
+  ],
+  "serial_dir": "conf_g0",
+  "serial_gpu": "NVIDIA RTX PRO 6000 Blackwell Max-Q Workstation Edition",
+  "parallel_gpu": "NVIDIA RTX PRO 6000 Blackwell Max-Q Workstation Edition",
+  "same_gpu": true,
+  "initial_observation_equal": true,
+  "success_equal": true,
+  "action_trace_equal": true
+ },
+ {
+  "condition": "dense",
+  "episode": [
+   "libero_10",
+   9,
+   5
+  ],
+  "serial_dir": "conf_g0",
+  "serial_gpu": "NVIDIA RTX PRO 6000 Blackwell Max-Q Workstation Edition",
+  "parallel_gpu": "NVIDIA RTX PRO 6000 Blackwell Max-Q Workstation Edition",
+  "same_gpu": true,
+  "initial_observation_equal": true,
+  "success_equal": true,
+  "action_trace_equal": true
+ },
+ {
+  "condition": "dense",
+  "episode": [
+   "libero_spatial",
+   0,
+   0
+  ],
+  "serial_dir": "conf_g0",
+  "serial_gpu": "NVIDIA RTX PRO 6000 Blackwell Max-Q Workstation Edition",
+  "parallel_gpu": "NVIDIA RTX PRO 6000 Blackwell Max-Q Workstation Edition",
+  "same_gpu": true,
+  "initial_observation_equal": true,
+  "success_equal": true,
+  "action_trace_equal": true
+ },
+ {
+  "condition": "dense",
+  "episode": [
+   "libero_spatial",
+   5,
+   3
+  ],
+  "serial_dir": "conf_g0",
+  "serial_gpu": "NVIDIA RTX PRO 6000 Blackwell Max-Q Workstation Edition",
+  "parallel_gpu": "NVIDIA RTX PRO 6000 Blackwell Max-Q Workstation Edition",
+  "same_gpu": true,
+  "initial_observation_equal": true,
+  "success_equal": true,
+  "action_trace_equal": true
+ },
+ {
+  "condition": "ditpa_d40",
+  "episode": [
+   "libero_10",
+   8,
+   0
+  ],
+  "serial_dir": "conf_g0",
+  "serial_gpu": "NVIDIA RTX PRO 6000 Blackwell Max-Q Workstation Edition",
+  "parallel_gpu": "NVIDIA RTX PRO 6000 Blackwell Max-Q Workstation Edition",
+  "same_gpu": true,
+  "initial_observation_equal": true,
+  "success_equal": true,
+  "action_trace_equal": true
+ },
+ {
+  "condition": "ditpa_d40",
+  "episode": [
+   "libero_10",
+   9,
+   5
+  ],
+  "serial_dir": "conf_g0",
+  "serial_gpu": "NVIDIA RTX PRO 6000 Blackwell Max-Q Workstation Edition",
+  "parallel_gpu": "NVIDIA RTX PRO 6000 Blackwell Max-Q Workstation Edition",
+  "same_gpu": true,
+  "initial_observation_equal": true,
+  "success_equal": true,
+  "action_trace_equal": false
+ },
+ {
+  "condition": "ditpa_d40",
+  "episode": [
+   "libero_spatial",
+   0,
+   0
+  ],
+  "serial_dir": "conf_g0",
+  "serial_gpu": "NVIDIA RTX PRO 6000 Blackwell Max-Q Workstation Edition",
+  "parallel_gpu": "NVIDIA RTX PRO 6000 Blackwell Max-Q Workstation Edition",
+  "same_gpu": true,
+  "initial_observation_equal": true,
+  "success_equal": true,
+  "action_trace_equal": true
+ },
+ {
+  "condition": "ditpa_d40",
+  "episode": [
+   "libero_spatial",
+   5,
+   3
+  ],
+  "serial_dir": "conf_g0",
+  "serial_gpu": "NVIDIA RTX PRO 6000 Blackwell Max-Q Workstation Edition",
+  "parallel_gpu": "NVIDIA RTX PRO 6000 Blackwell Max-Q Workstation Edition",
+  "same_gpu": true,
+  "initial_observation_equal": true,
+  "success_equal": true,
+  "action_trace_equal": true
+ },
+ {
+  "condition": "dense",
+  "episode": [
+   "libero_10",
+   8,
+   0
+  ],
+  "serial_dir": "conf_g1",
+  "serial_gpu": "NVIDIA RTX PRO 5000 Blackwell",
+  "parallel_gpu": "NVIDIA RTX PRO 6000 Blackwell Max-Q Workstation Edition",
+  "same_gpu": false,
+  "initial_observation_equal": true,
+  "success_equal": false,
+  "action_trace_equal": false
+ },
+ {
+  "condition": "dense",
+  "episode": [
+   "libero_10",
+   9,
+   5
+  ],
+  "serial_dir": "conf_g1",
+  "serial_gpu": "NVIDIA RTX PRO 5000 Blackwell",
+  "parallel_gpu": "NVIDIA RTX PRO 6000 Blackwell Max-Q Workstation Edition",
+  "same_gpu": false,
+  "initial_observation_equal": true,
+  "success_equal": true,
+  "action_trace_equal": false
+ },
+ {
+  "condition": "dense",
+  "episode": [
+   "libero_spatial",
+   0,
+   0
+  ],
+  "serial_dir": "conf_g1",
+  "serial_gpu": "NVIDIA RTX PRO 5000 Blackwell",
+  "parallel_gpu": "NVIDIA RTX PRO 6000 Blackwell Max-Q Workstation Edition",
+  "same_gpu": false,
+  "initial_observation_equal": true,
+  "success_equal": true,
+  "action_trace_equal": false
+ },
+ {
+  "condition": "dense",
+  "episode": [
+   "libero_spatial",
+   5,
+   3
+  ],
+  "serial_dir": "conf_g1",
+  "serial_gpu": "NVIDIA RTX PRO 5000 Blackwell",
+  "parallel_gpu": "NVIDIA RTX PRO 6000 Blackwell Max-Q Workstation Edition",
+  "same_gpu": false,
+  "initial_observation_equal": true,
+  "success_equal": false,
+  "action_trace_equal": false
+ },
+ {
+  "condition": "ditpa_d40",
+  "episode": [
+   "libero_10",
+   8,
+   0
+  ],
+  "serial_dir": "conf_g1",
+  "serial_gpu": "NVIDIA RTX PRO 5000 Blackwell",
+  "parallel_gpu": "NVIDIA RTX PRO 6000 Blackwell Max-Q Workstation Edition",
+  "same_gpu": false,
+  "initial_observation_equal": true,
+  "success_equal": true,
+  "action_trace_equal": false
+ },
+ {
+  "condition": "ditpa_d40",
+  "episode": [
+   "libero_10",
+   9,
+   5
+  ],
+  "serial_dir": "conf_g1",
+  "serial_gpu": "NVIDIA RTX PRO 5000 Blackwell",
+  "parallel_gpu": "NVIDIA RTX PRO 6000 Blackwell Max-Q Workstation Edition",
+  "same_gpu": false,
+  "initial_observation_equal": true,
+  "success_equal": true,
+  "action_trace_equal": false
+ },
+ {
+  "condition": "ditpa_d40",
+  "episode": [
+   "libero_spatial",
+   0,
+   0
+  ],
+  "serial_dir": "conf_g1",
+  "serial_gpu": "NVIDIA RTX PRO 5000 Blackwell",
+  "parallel_gpu": "NVIDIA RTX PRO 6000 Blackwell Max-Q Workstation Edition",
+  "same_gpu": false,
+  "initial_observation_equal": true,
+  "success_equal": true,
+  "action_trace_equal": false
+ },
+ {
+  "condition": "ditpa_d40",
+  "episode": [
+   "libero_spatial",
+   5,
+   3
+  ],
+  "serial_dir": "conf_g1",
+  "serial_gpu": "NVIDIA RTX PRO 5000 Blackwell",
+  "parallel_gpu": "NVIDIA RTX PRO 6000 Blackwell Max-Q Workstation Edition",
+  "same_gpu": false,
+  "initial_observation_equal": true,
+  "success_equal": true,
+  "action_trace_equal": false
+ }
+]

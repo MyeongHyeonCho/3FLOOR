@@ -1,0 +1,62 @@
+{
+ "episode": "libero_10_t09_i05",
+ "runs": {
+  "dense": {
+   "serial_conf_g0_cap14": {
+    "success": true,
+    "env_steps": 298,
+    "calls": 30,
+    "first_action_sha256": "5db15e635217a5c057e5163596d23a1b1a60c80260e4af8c0645a976f02c269d",
+    "action_trace_sha256": "c73eaf47bc099a77051d32aa4d051ae12d0375d9d460b4395c1650ff3aa2dffe",
+    "initial_observation": "488c88efe1bb0b57fb8bcbe565055696ab83d1eaf8b1b9fd0afb2336ff8e07ee",
+    "gpu_uuid": "1c515752-8589-3687-8fee-b2b36884cc45",
+    "mem_cap_gib": "14",
+    "pid": 2997962
+   },
+   "parallel_eval_cap12": {
+    "success": true,
+    "env_steps": 298,
+    "calls": 30,
+    "first_action_sha256": "5db15e635217a5c057e5163596d23a1b1a60c80260e4af8c0645a976f02c269d",
+    "action_trace_sha256": "c73eaf47bc099a77051d32aa4d051ae12d0375d9d460b4395c1650ff3aa2dffe",
+    "initial_observation": "488c88efe1bb0b57fb8bcbe565055696ab83d1eaf8b1b9fd0afb2336ff8e07ee",
+    "gpu_uuid": "1c515752-8589-3687-8fee-b2b36884cc45",
+    "mem_cap_gib": "12.0",
+    "pid": 3037969
+   }
+  },
+  "ditpa_d40": {
+   "serial_conf_g0_cap14": {
+    "success": true,
+    "env_steps": 262,
+    "calls": 27,
+    "first_action_sha256": "30d69880372a7f498298c01dce0e127e78de920d1cfd66e6b6920094bccbe7f5",
+    "action_trace_sha256": "8a1194bebfc65d2489697313dd337dcee2fdf7ee0f26c018a99c60e041ee719a",
+    "initial_observation": "488c88efe1bb0b57fb8bcbe565055696ab83d1eaf8b1b9fd0afb2336ff8e07ee",
+    "gpu_uuid": "1c515752-8589-3687-8fee-b2b36884cc45",
+    "mem_cap_gib": "14",
+    "pid": 2997962
+   },
+   "parallel_eval_cap12": {
+    "success": true,
+    "env_steps": 262,
+    "calls": 27,
+    "first_action_sha256": "30d69880372a7f498298c01dce0e127e78de920d1cfd66e6b6920094bccbe7f5",
+    "action_trace_sha256": "9513ebab5ed0117e6f10b8cd9a8c4b8ae6144dc72ed47eb1264c07354edb6d41",
+    "initial_observation": "488c88efe1bb0b57fb8bcbe565055696ab83d1eaf8b1b9fd0afb2336ff8e07ee",
+    "gpu_uuid": "1c515752-8589-3687-8fee-b2b36884cc45",
+    "mem_cap_gib": "12.0",
+    "pid": 3037969
+   }
+  }
+ },
+ "ditpa_d40_trace_groups": {
+  "8a1194bebfc6": [
+   "serial_conf_g0_cap14"
+  ],
+  "9513ebab5ed0": [
+   "parallel_eval_cap12"
+  ]
+ },
+ "summary": "재실행 진행 중: serial_rep_cap14, serial_rep_cap12 남음"
+}
