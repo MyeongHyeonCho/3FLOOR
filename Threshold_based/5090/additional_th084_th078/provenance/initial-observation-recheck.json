@@ -1,0 +1,97 @@
+{
+  "pair": "gr00t-libero",
+  "condition": "th0.80",
+  "episode": "libero_spatial_t00_i05",
+  "selection_rule": "Use the single isolated rerun if its initial observation and first action match the fixed-input reference; ignore the success flag when selecting the record.",
+  "reference_observation_sha256": "014b89d33c02a131f768c7a78687b335506e5764ec71e17b636b58680b79c2a5",
+  "reference_mapped_action_sha256": "de3fab05c50027666a23f6690d7e1009decfaa1c623bb58b6883d923d216f65f",
+  "accepted_replay": true,
+  "original_record_sha256": "125e944092efef04690ac6ea8790db70daf3d8cf4226462ac5807ab68af3955a",
+  "replay_record_sha256": "99ab7bbdd75dc580e4dbc5e7250cf5ec73560e830fb4fc9cee47c66ff7241281",
+  "original_record": {
+    "success": true,
+    "steps": 4,
+    "calls": 8,
+    "action_trace_sha256": "defbd9d8bf5b3b0fe3723793b3ca5af4077e41396eae667cf7a8867509a6a557",
+    "first_action_sha256": "c690852f7e1c0f34daad19633cc24167d33946f2dfcd609b9ad162e6591a8c0b",
+    "initial_state": "0181613428c0f907717568ba5fe9eb4fa3a2badb4a87dec747371df0d112aa73",
+    "initial_observation": "207d036d776cd1edc345730ed3c514a6a4d12be8116d5c5c244ab0b8cc545d42",
+    "instruction": "pick up the black bowl between the plate and the ramekin and place it on the plate",
+    "job": {
+      "id": "libero_spatial_t00_i05",
+      "suite": "libero_spatial",
+      "task": 0,
+      "init": 5,
+      "seed": 1005,
+      "cap": 280
+    },
+    "condition": "th0.80",
+    "steps_native": 4,
+    "steps_env": 76,
+    "map_sha256": "8401099da93c87744923dc8c44b946be723ac936220d43fbbcbe4446beac5979",
+    "gpu": "NVIDIA GeForce RTX 5090",
+    "gpu_uuid": "53019d24-0c34-d72f-07d9-7c55c4f0e100",
+    "hostname": "coco-rtx-5090-0",
+    "run_shard": [
+      2,
+      3
+    ],
+    "torch_version": "2.9.0+cu128",
+    "cuda_version": "12.8",
+    "latency_ms": [
+      83.02313403692096,
+      77.51023897435516,
+      65.3924000216648,
+      66.19074998889118,
+      65.14940992929041,
+      61.39815703500062,
+      61.357066966593266,
+      63.17393796052784
+    ],
+    "latency_context": "rollout diagnostic; renderer and other policy workers may overlap",
+    "latency_include_from": 0
+  },
+  "replay_record": {
+    "success": true,
+    "steps": 4,
+    "calls": 8,
+    "action_trace_sha256": "8cbf5ec0b38d03d195bb18a4dde6ea7afed026b552a69e7ca6a84eaaa138247a",
+    "first_action_sha256": "de3fab05c50027666a23f6690d7e1009decfaa1c623bb58b6883d923d216f65f",
+    "initial_state": "0181613428c0f907717568ba5fe9eb4fa3a2badb4a87dec747371df0d112aa73",
+    "initial_observation": "014b89d33c02a131f768c7a78687b335506e5764ec71e17b636b58680b79c2a5",
+    "instruction": "pick up the black bowl between the plate and the ramekin and place it on the plate",
+    "job": {
+      "id": "libero_spatial_t00_i05",
+      "suite": "libero_spatial",
+      "task": 0,
+      "init": 5,
+      "seed": 1005,
+      "cap": 280
+    },
+    "condition": "th0.80",
+    "steps_native": 4,
+    "steps_env": 75,
+    "map_sha256": "8401099da93c87744923dc8c44b946be723ac936220d43fbbcbe4446beac5979",
+    "gpu": "NVIDIA GeForce RTX 5090",
+    "gpu_uuid": "53019d24-0c34-d72f-07d9-7c55c4f0e100",
+    "hostname": "coco-rtx-5090-0",
+    "run_shard": [
+      0,
+      1
+    ],
+    "torch_version": "2.9.0+cu128",
+    "cuda_version": "12.8",
+    "latency_ms": [
+      334.18293693102896,
+      60.55177003145218,
+      60.49047107808292,
+      59.98091003857553,
+      58.58644703403115,
+      60.806232038885355,
+      60.58807100635022,
+      59.391978895291686
+    ],
+    "latency_context": "rollout diagnostic; renderer and other policy workers may overlap",
+    "latency_include_from": 3
+  }
+}

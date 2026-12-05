@@ -8,6 +8,8 @@
 
 [Th 0.88·0.86 추가 평가 및 전체 임계값 비교](additional_th088_th086/README.md)
 
+[Th 0.84·0.82·0.80·0.78 추가 평가 및 전체 임계값 비교](additional_th084_th078/README.md)
+
 ## 폐루프 성공률과 추론 지연시간
 
 | 모델 | 조건 | 재사용 칸 | Spatial | LIBERO-10 | 전체 성공 | E2E p50 | E2E p90 | 배속 |

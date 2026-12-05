@@ -1,0 +1,263 @@
+{
+  "schema": 1,
+  "status": "pass",
+  "phase": "full",
+  "pairs": {
+    "pi-libero": {
+      "profile_episodes": 26,
+      "raw_calls": 418,
+      "raw_rows": 677160,
+      "invalid_q10_pairs": 0,
+      "reuse_cells": {
+        "th0.84": 277,
+        "th0.82": 278,
+        "th0.80": 283,
+        "th0.78": 288
+      },
+      "map_sha256": {
+        "dense": null,
+        "th0.84": "3a9d4a27e6a09df7a8be5fa6f4ecf94c878e59e37faf239832e3e848c0684525",
+        "th0.82": "e79e2c04549cc848d3f1e4af1d1a5aa94b3e9471ef5c565e7c2fa101daeb8a4e",
+        "th0.80": "cd809cdecd054d8c1a3d65a9aa95469c4b22bdad1fd9781217f45c57eb1faf2c",
+        "th0.78": "ce5093c289ff082bc78b95b75f680b367dba5ecb20695e4d3505893504e36790"
+      },
+      "original_th0.98_sha256": "0dda6385e644e17be700ee16277377e419a10221e9610bc48bc73f5a0dba5241",
+      "profile_manifest_sha256": "922c2578f36d9d404ab53e57157d23e3f9215c1dd0d9a05288f5ee475289d490",
+      "threshold_maps": {
+        "th0.84": {
+          "all_cells": 360,
+          "reuse_cells": 277,
+          "by_branch": {
+            "attn": 140,
+            "mlp": 137
+          },
+          "max_consecutive": 9,
+          "map_sha256": "3a9d4a27e6a09df7a8be5fa6f4ecf94c878e59e37faf239832e3e848c0684525"
+        },
+        "th0.82": {
+          "all_cells": 360,
+          "reuse_cells": 278,
+          "by_branch": {
+            "attn": 141,
+            "mlp": 137
+          },
+          "max_consecutive": 9,
+          "map_sha256": "e79e2c04549cc848d3f1e4af1d1a5aa94b3e9471ef5c565e7c2fa101daeb8a4e"
+        },
+        "th0.80": {
+          "all_cells": 360,
+          "reuse_cells": 283,
+          "by_branch": {
+            "attn": 144,
+            "mlp": 139
+          },
+          "max_consecutive": 9,
+          "map_sha256": "cd809cdecd054d8c1a3d65a9aa95469c4b22bdad1fd9781217f45c57eb1faf2c"
+        },
+        "th0.78": {
+          "all_cells": 360,
+          "reuse_cells": 288,
+          "by_branch": {
+            "attn": 145,
+            "mlp": 143
+          },
+          "max_consecutive": 9,
+          "map_sha256": "ce5093c289ff082bc78b95b75f680b367dba5ecb20695e4d3505893504e36790"
+        }
+      },
+      "evaluation": {
+        "input_manifest_sha256": "8a7931b24d2021c8367449cbf8b11a9e9c91b9b57b3428f012dad28b8d635a5f",
+        "per_arm": {
+          "dense": {
+            "episodes": 130,
+            "success": 125,
+            "gained": 0,
+            "lost": 0,
+            "paired_reset_states": 130,
+            "identical_initial_observations": 130,
+            "first_action_replay_matches_on_identical_inputs": 130,
+            "timing_samples": 130,
+            "median_ms": 158.51973900000002,
+            "p90_ms": 160.567105
+          },
+          "th0.84": {
+            "episodes": 130,
+            "success": 124,
+            "gained": 3,
+            "lost": 4,
+            "paired_reset_states": 130,
+            "identical_initial_observations": 130,
+            "first_action_replay_matches_on_identical_inputs": 130,
+            "timing_samples": 130,
+            "median_ms": 115.0294655,
+            "p90_ms": 117.4586651
+          },
+          "th0.82": {
+            "episodes": 130,
+            "success": 126,
+            "gained": 2,
+            "lost": 1,
+            "paired_reset_states": 130,
+            "identical_initial_observations": 130,
+            "first_action_replay_matches_on_identical_inputs": 130,
+            "timing_samples": 130,
+            "median_ms": 114.905418,
+            "p90_ms": 117.665372
+          },
+          "th0.80": {
+            "episodes": 130,
+            "success": 126,
+            "gained": 3,
+            "lost": 2,
+            "paired_reset_states": 130,
+            "identical_initial_observations": 130,
+            "first_action_replay_matches_on_identical_inputs": 130,
+            "timing_samples": 130,
+            "median_ms": 114.691134,
+            "p90_ms": 117.63011800000001
+          },
+          "th0.78": {
+            "episodes": 130,
+            "success": 124,
+            "gained": 3,
+            "lost": 4,
+            "paired_reset_states": 130,
+            "identical_initial_observations": 130,
+            "first_action_replay_matches_on_identical_inputs": 130,
+            "timing_samples": 130,
+            "median_ms": 114.095309,
+            "p90_ms": 116.355346
+          }
+        }
+      }
+    },
+    "gr00t-libero": {
+      "profile_episodes": 26,
+      "raw_calls": 438,
+      "raw_rows": 168192,
+      "invalid_q10_pairs": 0,
+      "reuse_cells": {
+        "th0.84": 147,
+        "th0.82": 158,
+        "th0.80": 164,
+        "th0.78": 169
+      },
+      "map_sha256": {
+        "dense": null,
+        "th0.84": "199e9b54e4d803cb90c7a0630a949cf0ca81cbb7cb2980b30c18ca33f9820cca",
+        "th0.82": "7883b7540bb4af84c74f72d6d7d1a8218627b2de807e2de0bfccd5bdbc46f57a",
+        "th0.80": "8401099da93c87744923dc8c44b946be723ac936220d43fbbcbe4446beac5979",
+        "th0.78": "00d369b1f842d4fc05f4fa294de1b486c57ff836ca8c3f87c890dc9b61156207"
+      },
+      "original_th0.98_sha256": "cda79fe8c484729833cd2e74dd5b1c3be3eb0d1c31ba0ce58ce27f007290aabb",
+      "profile_manifest_sha256": "ba235fa080134cea2db9dba31de7b46bae9a8303881bfedcd82dd9d138c761a4",
+      "threshold_maps": {
+        "th0.84": {
+          "all_cells": 256,
+          "reuse_cells": 147,
+          "by_branch": {
+            "attn": 62,
+            "mlp": 85
+          },
+          "max_consecutive": 3,
+          "map_sha256": "199e9b54e4d803cb90c7a0630a949cf0ca81cbb7cb2980b30c18ca33f9820cca"
+        },
+        "th0.82": {
+          "all_cells": 256,
+          "reuse_cells": 158,
+          "by_branch": {
+            "attn": 68,
+            "mlp": 90
+          },
+          "max_consecutive": 3,
+          "map_sha256": "7883b7540bb4af84c74f72d6d7d1a8218627b2de807e2de0bfccd5bdbc46f57a"
+        },
+        "th0.80": {
+          "all_cells": 256,
+          "reuse_cells": 164,
+          "by_branch": {
+            "attn": 73,
+            "mlp": 91
+          },
+          "max_consecutive": 3,
+          "map_sha256": "8401099da93c87744923dc8c44b946be723ac936220d43fbbcbe4446beac5979"
+        },
+        "th0.78": {
+          "all_cells": 256,
+          "reuse_cells": 169,
+          "by_branch": {
+            "attn": 75,
+            "mlp": 94
+          },
+          "max_consecutive": 3,
+          "map_sha256": "00d369b1f842d4fc05f4fa294de1b486c57ff836ca8c3f87c890dc9b61156207"
+        }
+      },
+      "evaluation": {
+        "input_manifest_sha256": "8a7931b24d2021c8367449cbf8b11a9e9c91b9b57b3428f012dad28b8d635a5f",
+        "per_arm": {
+          "dense": {
+            "episodes": 130,
+            "success": 125,
+            "gained": 0,
+            "lost": 0,
+            "paired_reset_states": 130,
+            "identical_initial_observations": 130,
+            "first_action_replay_matches_on_identical_inputs": 130,
+            "timing_samples": 130,
+            "median_ms": 83.883741,
+            "p90_ms": 85.7264827
+          },
+          "th0.84": {
+            "episodes": 130,
+            "success": 130,
+            "gained": 5,
+            "lost": 0,
+            "paired_reset_states": 130,
+            "identical_initial_observations": 130,
+            "first_action_replay_matches_on_identical_inputs": 130,
+            "timing_samples": 130,
+            "median_ms": 62.4060865,
+            "p90_ms": 63.9846179
+          },
+          "th0.82": {
+            "episodes": 130,
+            "success": 130,
+            "gained": 5,
+            "lost": 0,
+            "paired_reset_states": 130,
+            "identical_initial_observations": 130,
+            "first_action_replay_matches_on_identical_inputs": 130,
+            "timing_samples": 130,
+            "median_ms": 60.587638999999996,
+            "p90_ms": 63.148306000000005
+          },
+          "th0.80": {
+            "episodes": 130,
+            "success": 127,
+            "gained": 5,
+            "lost": 3,
+            "paired_reset_states": 130,
+            "identical_initial_observations": 130,
+            "first_action_replay_matches_on_identical_inputs": 130,
+            "timing_samples": 130,
+            "median_ms": 59.280978000000005,
+            "p90_ms": 61.253495
+          },
+          "th0.78": {
+            "episodes": 130,
+            "success": 129,
+            "gained": 5,
+            "lost": 1,
+            "paired_reset_states": 130,
+            "identical_initial_observations": 130,
+            "first_action_replay_matches_on_identical_inputs": 130,
+            "timing_samples": 130,
+            "median_ms": 58.493631500000006,
+            "p90_ms": 60.290459
+          }
+        }
+      }
+    }
+  }
+}

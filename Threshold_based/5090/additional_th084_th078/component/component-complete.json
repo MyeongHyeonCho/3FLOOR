@@ -1,0 +1,80 @@
+{
+  "schema": 1,
+  "status": "complete",
+  "conditions": [
+    "dense",
+    "th0.98",
+    "th0.96",
+    "th0.94",
+    "th0.92",
+    "th0.90",
+    "th0.88",
+    "th0.86",
+    "th0.84",
+    "th0.82",
+    "th0.80",
+    "th0.78"
+  ],
+  "historical_conditions": [
+    "dense",
+    "th0.98",
+    "th0.96",
+    "th0.94",
+    "th0.92",
+    "th0.90",
+    "th0.88",
+    "th0.86"
+  ],
+  "new_conditions": [
+    "th0.84",
+    "th0.82",
+    "th0.80",
+    "th0.78"
+  ],
+  "pairs": [
+    "gr00t-libero",
+    "pi-libero"
+  ],
+  "samples_per_condition": 130,
+  "measured_calls": 3120,
+  "fresh_measured_calls": 1040,
+  "summary_rows": 24,
+  "by_step_rows": 168,
+  "raw_sha256": {
+    "gr00t-libero/dense.json": "6e64fd5caeb0e4bff9747a33951b7f8dbe6c3f6e7a86d9fea8364ca49e786287",
+    "gr00t-libero/th0.98.json": "978cccd60263ef6cc4b5283103b1ecc2d4997e50b0112128cb33c7119f664bf1",
+    "gr00t-libero/th0.96.json": "4646ce8b81aa1e17c964adf1477be2500f2aca236f4cfa970037ebc153c3f70b",
+    "gr00t-libero/th0.94.json": "879daba0ce069941f1cdb461102c9d95aafd296abea466e650712fb78545ce78",
+    "gr00t-libero/th0.92.json": "7dba95b590876927c7ecb78ff82c29a6404775119be7aa9479c976a19b48fb0b",
+    "gr00t-libero/th0.90.json": "cd2019263693ba88a44f900a65d00194107bd29fd9493ad27c07ddd5bda714d2",
+    "gr00t-libero/th0.88.json": "7e04951776cf810edca982251cb2e0d70cdca138687d92e197def9593cec724f",
+    "gr00t-libero/th0.86.json": "11ddd696757e82cff115c2ccd890f4d88269b068604d4764eedb71820569acb2",
+    "gr00t-libero/th0.84.json": "d83ec96675119ef2ebc1878ba56bfc4a8efe089c39e05fbd93947175a756b5d6",
+    "gr00t-libero/th0.82.json": "17361a743a2522340473991564ede3aec38b69c3bfbf52cfe75fb2db1fe4b3bf",
+    "gr00t-libero/th0.80.json": "94f1b29615658f807444ed7387a58e6da5b91ceef43e33f83e993be9cba57061",
+    "gr00t-libero/th0.78.json": "5bf58a21bb746326f7fccde62327d5c50002da880cc614f49cdd792b1d3695af",
+    "pi-libero/dense.json": "0e423f30b649b6bee8e35d99ca1e8ed9c90fa7e760d955aea5209ba4bc531859",
+    "pi-libero/th0.98.json": "3422014e4334a10472201b4b10353e5b29c2b5d658dda567720ae355cad35d1a",
+    "pi-libero/th0.96.json": "dea6c4b52f37f4318f39e88df0bd4d9ce8040785576fe005e0f1e45ce63bf215",
+    "pi-libero/th0.94.json": "c9c73e44fb8cd86b075dfeb1bdca14873a64b5c8e3470a720ee8e6404e271152",
+    "pi-libero/th0.92.json": "b1eb9dfd78d053c122ceffd5b3fc540fbe95dcd03f9f3eb5f4180185478002e0",
+    "pi-libero/th0.90.json": "a73779532768faf45f1cfc2f82276e95123b02ee801066813784e6e1df1e4faa",
+    "pi-libero/th0.88.json": "3990727936d950a73c965de59fb34fd3085b9b06848e522ba6b5d8864c0c6211",
+    "pi-libero/th0.86.json": "e5d6679dbf55aefdd3f236bcb257581e7118b0f7d0ab4e1ce16e7623c44b4965",
+    "pi-libero/th0.84.json": "bbd00299f4b1c80a986334ac827f617dcc1964c99f1a1ffd65d0d57d0d2d8930",
+    "pi-libero/th0.82.json": "07af3c6fb08b8a7ce10d5762aa959f7644bdcc49d50ce98cc0e1e55f8d7abdba",
+    "pi-libero/th0.80.json": "8b9028394a0fcf8f255f816188ccf9dfd2ecede98a221ceae6b0ea1757485e35",
+    "pi-libero/th0.78.json": "819ca4cd7b605bdc690d2f90ba5bbd4a291bb72532548a1766917b363b32da4e"
+  },
+  "artifacts_sha256": {
+    "by_step.csv": "b95da25e9ed61c6207954389ca14cc32abe14ee5f176855d9f52882533c2ee52",
+    "figures/gr00t-libero.pdf": "65455cab9fe744d4e0a664a04c0d5784d71a82158fc1cea7e6de94df0deb766c",
+    "figures/gr00t-libero.png": "35adb547c38ca51367e87b696fd0238ab0f7db8482915b6ff95bbc128e29c876",
+    "figures/pi-libero.pdf": "446637715c56edf424bcf8a7da70e658f307fa8c56df92c477dac5be1c31daa5",
+    "figures/pi-libero.png": "3fc6e90721ef937b92e172ab65fff49dac778a659add4f08a7f3df4df0970648",
+    "gr00t-action-dit.csv": "e49c63f2e21d0feff26808abb1f30b38d577b55d2eda5f6440f8fa9fb192e831",
+    "pi-action-expert.csv": "57eebbcc3136a33c0ee0c26dca295da8002584c6f4561b72f3dfa8fc8ef5fddb",
+    "report.ko.md": "e9582c2b692ba67b7b11800978eb0f27068fcaab3de6ad925464242e26927e08",
+    "summary.csv": "2c6b99feca24b0204e1a2befa8b4bd056afd2207b3197b68b25fbdd97647d472"
+  }
+}
