@@ -1,0 +1,446 @@
+{
+  "style": "CoCo Style Figure v1.6, \u00a76.6 heatmap",
+  "canvas_cm": [
+    37.41,
+    12.42
+  ],
+  "font_pt": 24,
+  "font": "Liberation Sans",
+  "plot_and_colorbar_spine_pt": 1.2,
+  "png_dpi": 300,
+  "color_scale": {
+    "range": [
+      -1,
+      1
+    ],
+    "colormap": "black to white",
+    "interpolation": "piecewise linear",
+    "value_knots": [
+      -1,
+      0,
+      0.5,
+      0.8,
+      0.9,
+      1
+    ],
+    "grayscale_knots": [
+      0,
+      0.13,
+      0.27,
+      0.42,
+      0.6,
+      1
+    ]
+  },
+  "categorical_axis": "Zero-based denoising indices at cell centers. Row 0 at bottom.",
+  "undefined": "NaN in CSV/NPZ, hatched cell in plot.",
+  "annotations": "Two or three decimals at 24 pt when they fit. CSV has full precision.",
+  "validated": [
+    "cosine reconstruction",
+    "matrix symmetry",
+    "unit diagonals",
+    "renderer text bounds",
+    "renderer text overlaps"
+  ],
+  "figures": [
+    {
+      "stem": "overall/attention_and_mlp",
+      "caption": "All layers \u00b7 attention and MLP",
+      "cell_annotation_decimals": null,
+      "off_diagonal_min": 0.7135439981636034,
+      "off_diagonal_max": 0.9990487344682529
+    },
+    {
+      "stem": "by_component/attention",
+      "caption": "All layers \u00b7 Attention",
+      "cell_annotation_decimals": null,
+      "off_diagonal_min": 0.8534320313198878,
+      "off_diagonal_max": 0.9993955505076854
+    },
+    {
+      "stem": "by_component/mlp",
+      "caption": "All layers \u00b7 MLP",
+      "cell_annotation_decimals": null,
+      "off_diagonal_min": 0.7033489290316576,
+      "off_diagonal_max": 0.999295146944568
+    },
+    {
+      "stem": "by_layer/layer_00/attention_and_mlp",
+      "caption": "Layer 0 \u00b7 attention and MLP",
+      "cell_annotation_decimals": null,
+      "off_diagonal_min": 0.5420612092043077,
+      "off_diagonal_max": 0.9994878687853067
+    },
+    {
+      "stem": "by_layer/layer_00/attention",
+      "caption": "Layer 0 \u00b7 Attention",
+      "cell_annotation_decimals": null,
+      "off_diagonal_min": 0.9907368399403976,
+      "off_diagonal_max": 0.9999030323645213
+    },
+    {
+      "stem": "by_layer/layer_00/mlp",
+      "caption": "Layer 0 \u00b7 MLP",
+      "cell_annotation_decimals": null,
+      "off_diagonal_min": 0.5440433657712573,
+      "off_diagonal_max": 0.999525447372611
+    },
+    {
+      "stem": "by_layer/layer_01/attention_and_mlp",
+      "caption": "Layer 1 \u00b7 attention and MLP",
+      "cell_annotation_decimals": null,
+      "off_diagonal_min": 0.6292875655314124,
+      "off_diagonal_max": 0.999481217311727
+    },
+    {
+      "stem": "by_layer/layer_01/attention",
+      "caption": "Layer 1 \u00b7 Attention",
+      "cell_annotation_decimals": null,
+      "off_diagonal_min": 0.2604870391379325,
+      "off_diagonal_max": 0.9928306893829875
+    },
+    {
+      "stem": "by_layer/layer_01/mlp",
+      "caption": "Layer 1 \u00b7 MLP",
+      "cell_annotation_decimals": null,
+      "off_diagonal_min": 0.6342272551161897,
+      "off_diagonal_max": 0.9994830716078663
+    },
+    {
+      "stem": "by_layer/layer_02/attention_and_mlp",
+      "caption": "Layer 2 \u00b7 attention and MLP",
+      "cell_annotation_decimals": null,
+      "off_diagonal_min": 0.48687520702306114,
+      "off_diagonal_max": 0.9978476136366904
+    },
+    {
+      "stem": "by_layer/layer_02/attention",
+      "caption": "Layer 2 \u00b7 Attention",
+      "cell_annotation_decimals": null,
+      "off_diagonal_min": 0.5258875645261836,
+      "off_diagonal_max": 0.9906818715375608
+    },
+    {
+      "stem": "by_layer/layer_02/mlp",
+      "caption": "Layer 2 \u00b7 MLP",
+      "cell_annotation_decimals": null,
+      "off_diagonal_min": 0.5776668200130596,
+      "off_diagonal_max": 0.9981486254228863
+    },
+    {
+      "stem": "by_layer/layer_03/attention_and_mlp",
+      "caption": "Layer 3 \u00b7 attention and MLP",
+      "cell_annotation_decimals": null,
+      "off_diagonal_min": 0.6118410479103684,
+      "off_diagonal_max": 0.9984379403058806
+    },
+    {
+      "stem": "by_layer/layer_03/attention",
+      "caption": "Layer 3 \u00b7 Attention",
+      "cell_annotation_decimals": null,
+      "off_diagonal_min": 0.5601345580287737,
+      "off_diagonal_max": 0.999431467201693
+    },
+    {
+      "stem": "by_layer/layer_03/mlp",
+      "caption": "Layer 3 \u00b7 MLP",
+      "cell_annotation_decimals": null,
+      "off_diagonal_min": 0.6803240235783137,
+      "off_diagonal_max": 0.9981676419775586
+    },
+    {
+      "stem": "by_layer/layer_04/attention_and_mlp",
+      "caption": "Layer 4 \u00b7 attention and MLP",
+      "cell_annotation_decimals": null,
+      "off_diagonal_min": 0.40552077782079154,
+      "off_diagonal_max": 0.9928322912095333
+    },
+    {
+      "stem": "by_layer/layer_04/attention",
+      "caption": "Layer 4 \u00b7 Attention",
+      "cell_annotation_decimals": null,
+      "off_diagonal_min": 0.34224463024481305,
+      "off_diagonal_max": 0.9916224738084558
+    },
+    {
+      "stem": "by_layer/layer_04/mlp",
+      "caption": "Layer 4 \u00b7 MLP",
+      "cell_annotation_decimals": null,
+      "off_diagonal_min": 0.6541148977572246,
+      "off_diagonal_max": 0.9955892059452525
+    },
+    {
+      "stem": "by_layer/layer_05/attention_and_mlp",
+      "caption": "Layer 5 \u00b7 attention and MLP",
+      "cell_annotation_decimals": null,
+      "off_diagonal_min": 0.5306954017663243,
+      "off_diagonal_max": 0.996320255073606
+    },
+    {
+      "stem": "by_layer/layer_05/attention",
+      "caption": "Layer 5 \u00b7 Attention",
+      "cell_annotation_decimals": null,
+      "off_diagonal_min": 0.9611934347824272,
+      "off_diagonal_max": 0.9997931940580357
+    },
+    {
+      "stem": "by_layer/layer_05/mlp",
+      "caption": "Layer 5 \u00b7 MLP",
+      "cell_annotation_decimals": null,
+      "off_diagonal_min": 0.29953315070490805,
+      "off_diagonal_max": 0.9952000043975108
+    },
+    {
+      "stem": "by_layer/layer_06/attention_and_mlp",
+      "caption": "Layer 6 \u00b7 attention and MLP",
+      "cell_annotation_decimals": null,
+      "off_diagonal_min": 0.7305386763034908,
+      "off_diagonal_max": 0.9975742356378207
+    },
+    {
+      "stem": "by_layer/layer_06/attention",
+      "caption": "Layer 6 \u00b7 Attention",
+      "cell_annotation_decimals": null,
+      "off_diagonal_min": 0.7746697912398033,
+      "off_diagonal_max": 0.9979614835940176
+    },
+    {
+      "stem": "by_layer/layer_06/mlp",
+      "caption": "Layer 6 \u00b7 MLP",
+      "cell_annotation_decimals": null,
+      "off_diagonal_min": 0.5692141194313283,
+      "off_diagonal_max": 0.9968366730728304
+    },
+    {
+      "stem": "by_layer/layer_07/attention_and_mlp",
+      "caption": "Layer 7 \u00b7 attention and MLP",
+      "cell_annotation_decimals": null,
+      "off_diagonal_min": 0.4048143573337066,
+      "off_diagonal_max": 0.9904059196937548
+    },
+    {
+      "stem": "by_layer/layer_07/attention",
+      "caption": "Layer 7 \u00b7 Attention",
+      "cell_annotation_decimals": null,
+      "off_diagonal_min": 0.38996879778249355,
+      "off_diagonal_max": 0.9908745305920745
+    },
+    {
+      "stem": "by_layer/layer_07/mlp",
+      "caption": "Layer 7 \u00b7 MLP",
+      "cell_annotation_decimals": null,
+      "off_diagonal_min": 0.49116508279212784,
+      "off_diagonal_max": 0.9933539917192278
+    },
+    {
+      "stem": "by_layer/layer_08/attention_and_mlp",
+      "caption": "Layer 8 \u00b7 attention and MLP",
+      "cell_annotation_decimals": null,
+      "off_diagonal_min": 0.6963710671845046,
+      "off_diagonal_max": 0.9967260870538671
+    },
+    {
+      "stem": "by_layer/layer_08/attention",
+      "caption": "Layer 8 \u00b7 Attention",
+      "cell_annotation_decimals": null,
+      "off_diagonal_min": 0.7148261045282472,
+      "off_diagonal_max": 0.9967946186040103
+    },
+    {
+      "stem": "by_layer/layer_08/mlp",
+      "caption": "Layer 8 \u00b7 MLP",
+      "cell_annotation_decimals": null,
+      "off_diagonal_min": 0.6074313452451883,
+      "off_diagonal_max": 0.9972159910366711
+    },
+    {
+      "stem": "by_layer/layer_09/attention_and_mlp",
+      "caption": "Layer 9 \u00b7 attention and MLP",
+      "cell_annotation_decimals": null,
+      "off_diagonal_min": 0.8555877236662568,
+      "off_diagonal_max": 0.9991028690991729
+    },
+    {
+      "stem": "by_layer/layer_09/attention",
+      "caption": "Layer 9 \u00b7 Attention",
+      "cell_annotation_decimals": null,
+      "off_diagonal_min": 0.8650012911436326,
+      "off_diagonal_max": 0.9992706075753777
+    },
+    {
+      "stem": "by_layer/layer_09/mlp",
+      "caption": "Layer 9 \u00b7 MLP",
+      "cell_annotation_decimals": null,
+      "off_diagonal_min": 0.7396621225179966,
+      "off_diagonal_max": 0.9973064318712898
+    },
+    {
+      "stem": "by_layer/layer_10/attention_and_mlp",
+      "caption": "Layer 10 \u00b7 attention and MLP",
+      "cell_annotation_decimals": null,
+      "off_diagonal_min": 0.8752711433430831,
+      "off_diagonal_max": 0.9993736984876886
+    },
+    {
+      "stem": "by_layer/layer_10/attention",
+      "caption": "Layer 10 \u00b7 Attention",
+      "cell_annotation_decimals": null,
+      "off_diagonal_min": 0.9039935755094108,
+      "off_diagonal_max": 0.9997208566302421
+    },
+    {
+      "stem": "by_layer/layer_10/mlp",
+      "caption": "Layer 10 \u00b7 MLP",
+      "cell_annotation_decimals": null,
+      "off_diagonal_min": 0.8025777846357958,
+      "off_diagonal_max": 0.9986504173995215
+    },
+    {
+      "stem": "by_layer/layer_11/attention_and_mlp",
+      "caption": "Layer 11 \u00b7 attention and MLP",
+      "cell_annotation_decimals": null,
+      "off_diagonal_min": 0.499808149973751,
+      "off_diagonal_max": 0.996739325246253
+    },
+    {
+      "stem": "by_layer/layer_11/attention",
+      "caption": "Layer 11 \u00b7 Attention",
+      "cell_annotation_decimals": null,
+      "off_diagonal_min": 0.5361299164013917,
+      "off_diagonal_max": 0.9974887007591418
+    },
+    {
+      "stem": "by_layer/layer_11/mlp",
+      "caption": "Layer 11 \u00b7 MLP",
+      "cell_annotation_decimals": null,
+      "off_diagonal_min": 0.6377028127571195,
+      "off_diagonal_max": 0.9973933114350385
+    },
+    {
+      "stem": "by_layer/layer_12/attention_and_mlp",
+      "caption": "Layer 12 \u00b7 attention and MLP",
+      "cell_annotation_decimals": null,
+      "off_diagonal_min": 0.9555235194699766,
+      "off_diagonal_max": 0.9995004547416655
+    },
+    {
+      "stem": "by_layer/layer_12/attention",
+      "caption": "Layer 12 \u00b7 Attention",
+      "cell_annotation_decimals": null,
+      "off_diagonal_min": 0.9715772984473466,
+      "off_diagonal_max": 0.9996165550531544
+    },
+    {
+      "stem": "by_layer/layer_12/mlp",
+      "caption": "Layer 12 \u00b7 MLP",
+      "cell_annotation_decimals": null,
+      "off_diagonal_min": 0.9045241488989847,
+      "off_diagonal_max": 0.9991167015714655
+    },
+    {
+      "stem": "by_layer/layer_13/attention_and_mlp",
+      "caption": "Layer 13 \u00b7 attention and MLP",
+      "cell_annotation_decimals": null,
+      "off_diagonal_min": 0.8720429926736863,
+      "off_diagonal_max": 0.9994699631337951
+    },
+    {
+      "stem": "by_layer/layer_13/attention",
+      "caption": "Layer 13 \u00b7 Attention",
+      "cell_annotation_decimals": null,
+      "off_diagonal_min": 0.8974425911671589,
+      "off_diagonal_max": 0.99963409700295
+    },
+    {
+      "stem": "by_layer/layer_13/mlp",
+      "caption": "Layer 13 \u00b7 MLP",
+      "cell_annotation_decimals": null,
+      "off_diagonal_min": 0.839515071322393,
+      "off_diagonal_max": 0.9991117325539619
+    },
+    {
+      "stem": "by_layer/layer_14/attention_and_mlp",
+      "caption": "Layer 14 \u00b7 attention and MLP",
+      "cell_annotation_decimals": null,
+      "off_diagonal_min": 0.9859302831576273,
+      "off_diagonal_max": 0.999823988886073
+    },
+    {
+      "stem": "by_layer/layer_14/attention",
+      "caption": "Layer 14 \u00b7 Attention",
+      "cell_annotation_decimals": null,
+      "off_diagonal_min": 0.9886948900817149,
+      "off_diagonal_max": 0.999869574324492
+    },
+    {
+      "stem": "by_layer/layer_14/mlp",
+      "caption": "Layer 14 \u00b7 MLP",
+      "cell_annotation_decimals": null,
+      "off_diagonal_min": 0.8978582951246307,
+      "off_diagonal_max": 0.9988112431374598
+    },
+    {
+      "stem": "by_layer/layer_15/attention_and_mlp",
+      "caption": "Layer 15 \u00b7 attention and MLP",
+      "cell_annotation_decimals": null,
+      "off_diagonal_min": 0.7983334675858831,
+      "off_diagonal_max": 0.999368014682422
+    },
+    {
+      "stem": "by_layer/layer_15/attention",
+      "caption": "Layer 15 \u00b7 Attention",
+      "cell_annotation_decimals": null,
+      "off_diagonal_min": 0.7946192216071819,
+      "off_diagonal_max": 0.9995041866262544
+    },
+    {
+      "stem": "by_layer/layer_15/mlp",
+      "caption": "Layer 15 \u00b7 MLP",
+      "cell_annotation_decimals": null,
+      "off_diagonal_min": 0.8369299945806316,
+      "off_diagonal_max": 0.9984740689809184
+    },
+    {
+      "stem": "by_layer/layer_16/attention_and_mlp",
+      "caption": "Layer 16 \u00b7 attention and MLP",
+      "cell_annotation_decimals": null,
+      "off_diagonal_min": 0.9232036600056323,
+      "off_diagonal_max": 0.999700226749286
+    },
+    {
+      "stem": "by_layer/layer_16/attention",
+      "caption": "Layer 16 \u00b7 Attention",
+      "cell_annotation_decimals": null,
+      "off_diagonal_min": 0.9356424026057835,
+      "off_diagonal_max": 0.9997593259970567
+    },
+    {
+      "stem": "by_layer/layer_16/mlp",
+      "caption": "Layer 16 \u00b7 MLP",
+      "cell_annotation_decimals": null,
+      "off_diagonal_min": 0.8214639793472268,
+      "off_diagonal_max": 0.9990329869550215
+    },
+    {
+      "stem": "by_layer/layer_17/attention_and_mlp",
+      "caption": "Layer 17 \u00b7 attention and MLP",
+      "cell_annotation_decimals": null,
+      "off_diagonal_min": 0.7574383114729365,
+      "off_diagonal_max": 0.999305704189544
+    },
+    {
+      "stem": "by_layer/layer_17/attention",
+      "caption": "Layer 17 \u00b7 Attention",
+      "cell_annotation_decimals": null,
+      "off_diagonal_min": 0.8077670158872413,
+      "off_diagonal_max": 0.9992932286912672
+    },
+    {
+      "stem": "by_layer/layer_17/mlp",
+      "caption": "Layer 17 \u00b7 MLP",
+      "cell_annotation_decimals": null,
+      "off_diagonal_min": 0.8813515726582343,
+      "off_diagonal_max": 0.9996832670975986
+    }
+  ]
+}

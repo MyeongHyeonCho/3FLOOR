@@ -1,0 +1,571 @@
+{
+  "schema_version": 1,
+  "metadata": {
+    "model_id": "pi05",
+    "model": "π0.5 LIBERO",
+    "benchmark": "LIBERO Spatial",
+    "suite": "libero_spatial",
+    "task_id": 4,
+    "task": "pick up the black bowl in the top drawer of the wooden cabinet and place it on the plate",
+    "inference_index": 0,
+    "environment_step": 0,
+    "observation": {
+      "c": 0,
+      "input_sha256": "9af27e5219332ca6e11284fff4c1b111ca9005f5e6bf20955fa6b25a53b6bb14",
+      "source_run": "libero_spatial_t04_e000_seed7_prototype_v1",
+      "prompt": "pick up the black bowl in the top drawer of the wooden cabinet and place it on the plate",
+      "input_shapes": {
+        "observation/image": [
+          224,
+          224,
+          3
+        ],
+        "observation/wrist_image": [
+          224,
+          224,
+          3
+        ],
+        "observation/state": [
+          8
+        ]
+      },
+      "input_dtypes": {
+        "observation/image": "uint8",
+        "observation/wrist_image": "uint8",
+        "observation/state": "float64"
+      }
+    },
+    "source_run": "libero_spatial_t04_e000_seed7_prototype_v1",
+    "source_trajectory_success": true,
+    "source_execution": "Saved benchmark observation replay",
+    "seed": 7,
+    "rng_replayed_previous_inferences": 0,
+    "original_planned_actions_bitwise_equal": true,
+    "planned_actions_sha256": "8b64c93119e401e4eac030dc87ee1cc9fcaa8dce0fa124335d430d4b9f608681",
+    "checkpoint_sha256": "1cc222b3a29b27caaf724c0057513dab0d11ec332fd45c9f02ee5faeb1fc135d",
+    "source_checkpoint": "gs://openpi-assets/checkpoints/pi05_libero",
+    "config": "pi05_libero",
+    "openpi_revision": "15a9616a00943ada6c20a0f158e3adb39df2ccac",
+    "torch_version": "2.7.1+cu128",
+    "transformers_version": "4.53.2",
+    "cuda_version": "12.8",
+    "gpu": "NVIDIA GeForce RTX 5090",
+    "gpu_peak_allocated_bytes": 7644988416,
+    "batch_size": 1,
+    "action_horizon": 10,
+    "expected_steps": 10,
+    "expected_layers": 18,
+    "flow_timesteps": [
+      1.0,
+      0.8999999761581421,
+      0.7999999523162842,
+      0.6999999284744263,
+      0.5999999046325684,
+      0.49999991059303284,
+      0.3999999165534973,
+      0.2999999225139618,
+      0.19999992847442627,
+      0.09999992698431015
+    ],
+    "capture_scope": "All Gemma action-expert blocks; prefix K/V enters the action attention computation",
+    "attention_output": "Output of self_attn.o_proj, before the attention gated residual",
+    "mlp_output": "Output of GemmaMLP after down_proj, before the MLP gated residual",
+    "attention_and_mlp_output_shape": [
+      1,
+      10,
+      1024
+    ],
+    "compile_enabled": false
+  },
+  "step_indices": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+  ],
+  "model_timesteps": [
+    1.0,
+    0.8999999761581421,
+    0.7999999523162842,
+    0.6999999284744263,
+    0.5999999046325684,
+    0.49999991059303284,
+    0.3999999165534973,
+    0.2999999225139618,
+    0.19999992847442627,
+    0.09999992698431015
+  ],
+  "layer_indices": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17
+  ],
+  "component_order": [
+    "attention",
+    "mlp"
+  ],
+  "activation_segments": [
+    {
+      "layer": 0,
+      "component": "attention",
+      "source": "model.paligemma_with_expert.gemma_expert.model.layers.0.self_attn.o_proj",
+      "shape": [
+        1,
+        10,
+        1024
+      ],
+      "dtype": "torch.bfloat16",
+      "vector_length": 10240
+    },
+    {
+      "layer": 0,
+      "component": "mlp",
+      "source": "model.paligemma_with_expert.gemma_expert.model.layers.0.mlp",
+      "shape": [
+        1,
+        10,
+        1024
+      ],
+      "dtype": "torch.bfloat16",
+      "vector_length": 10240
+    },
+    {
+      "layer": 1,
+      "component": "attention",
+      "source": "model.paligemma_with_expert.gemma_expert.model.layers.1.self_attn.o_proj",
+      "shape": [
+        1,
+        10,
+        1024
+      ],
+      "dtype": "torch.bfloat16",
+      "vector_length": 10240
+    },
+    {
+      "layer": 1,
+      "component": "mlp",
+      "source": "model.paligemma_with_expert.gemma_expert.model.layers.1.mlp",
+      "shape": [
+        1,
+        10,
+        1024
+      ],
+      "dtype": "torch.bfloat16",
+      "vector_length": 10240
+    },
+    {
+      "layer": 2,
+      "component": "attention",
+      "source": "model.paligemma_with_expert.gemma_expert.model.layers.2.self_attn.o_proj",
+      "shape": [
+        1,
+        10,
+        1024
+      ],
+      "dtype": "torch.bfloat16",
+      "vector_length": 10240
+    },
+    {
+      "layer": 2,
+      "component": "mlp",
+      "source": "model.paligemma_with_expert.gemma_expert.model.layers.2.mlp",
+      "shape": [
+        1,
+        10,
+        1024
+      ],
+      "dtype": "torch.bfloat16",
+      "vector_length": 10240
+    },
+    {
+      "layer": 3,
+      "component": "attention",
+      "source": "model.paligemma_with_expert.gemma_expert.model.layers.3.self_attn.o_proj",
+      "shape": [
+        1,
+        10,
+        1024
+      ],
+      "dtype": "torch.bfloat16",
+      "vector_length": 10240
+    },
+    {
+      "layer": 3,
+      "component": "mlp",
+      "source": "model.paligemma_with_expert.gemma_expert.model.layers.3.mlp",
+      "shape": [
+        1,
+        10,
+        1024
+      ],
+      "dtype": "torch.bfloat16",
+      "vector_length": 10240
+    },
+    {
+      "layer": 4,
+      "component": "attention",
+      "source": "model.paligemma_with_expert.gemma_expert.model.layers.4.self_attn.o_proj",
+      "shape": [
+        1,
+        10,
+        1024
+      ],
+      "dtype": "torch.bfloat16",
+      "vector_length": 10240
+    },
+    {
+      "layer": 4,
+      "component": "mlp",
+      "source": "model.paligemma_with_expert.gemma_expert.model.layers.4.mlp",
+      "shape": [
+        1,
+        10,
+        1024
+      ],
+      "dtype": "torch.bfloat16",
+      "vector_length": 10240
+    },
+    {
+      "layer": 5,
+      "component": "attention",
+      "source": "model.paligemma_with_expert.gemma_expert.model.layers.5.self_attn.o_proj",
+      "shape": [
+        1,
+        10,
+        1024
+      ],
+      "dtype": "torch.bfloat16",
+      "vector_length": 10240
+    },
+    {
+      "layer": 5,
+      "component": "mlp",
+      "source": "model.paligemma_with_expert.gemma_expert.model.layers.5.mlp",
+      "shape": [
+        1,
+        10,
+        1024
+      ],
+      "dtype": "torch.bfloat16",
+      "vector_length": 10240
+    },
+    {
+      "layer": 6,
+      "component": "attention",
+      "source": "model.paligemma_with_expert.gemma_expert.model.layers.6.self_attn.o_proj",
+      "shape": [
+        1,
+        10,
+        1024
+      ],
+      "dtype": "torch.bfloat16",
+      "vector_length": 10240
+    },
+    {
+      "layer": 6,
+      "component": "mlp",
+      "source": "model.paligemma_with_expert.gemma_expert.model.layers.6.mlp",
+      "shape": [
+        1,
+        10,
+        1024
+      ],
+      "dtype": "torch.bfloat16",
+      "vector_length": 10240
+    },
+    {
+      "layer": 7,
+      "component": "attention",
+      "source": "model.paligemma_with_expert.gemma_expert.model.layers.7.self_attn.o_proj",
+      "shape": [
+        1,
+        10,
+        1024
+      ],
+      "dtype": "torch.bfloat16",
+      "vector_length": 10240
+    },
+    {
+      "layer": 7,
+      "component": "mlp",
+      "source": "model.paligemma_with_expert.gemma_expert.model.layers.7.mlp",
+      "shape": [
+        1,
+        10,
+        1024
+      ],
+      "dtype": "torch.bfloat16",
+      "vector_length": 10240
+    },
+    {
+      "layer": 8,
+      "component": "attention",
+      "source": "model.paligemma_with_expert.gemma_expert.model.layers.8.self_attn.o_proj",
+      "shape": [
+        1,
+        10,
+        1024
+      ],
+      "dtype": "torch.bfloat16",
+      "vector_length": 10240
+    },
+    {
+      "layer": 8,
+      "component": "mlp",
+      "source": "model.paligemma_with_expert.gemma_expert.model.layers.8.mlp",
+      "shape": [
+        1,
+        10,
+        1024
+      ],
+      "dtype": "torch.bfloat16",
+      "vector_length": 10240
+    },
+    {
+      "layer": 9,
+      "component": "attention",
+      "source": "model.paligemma_with_expert.gemma_expert.model.layers.9.self_attn.o_proj",
+      "shape": [
+        1,
+        10,
+        1024
+      ],
+      "dtype": "torch.bfloat16",
+      "vector_length": 10240
+    },
+    {
+      "layer": 9,
+      "component": "mlp",
+      "source": "model.paligemma_with_expert.gemma_expert.model.layers.9.mlp",
+      "shape": [
+        1,
+        10,
+        1024
+      ],
+      "dtype": "torch.bfloat16",
+      "vector_length": 10240
+    },
+    {
+      "layer": 10,
+      "component": "attention",
+      "source": "model.paligemma_with_expert.gemma_expert.model.layers.10.self_attn.o_proj",
+      "shape": [
+        1,
+        10,
+        1024
+      ],
+      "dtype": "torch.bfloat16",
+      "vector_length": 10240
+    },
+    {
+      "layer": 10,
+      "component": "mlp",
+      "source": "model.paligemma_with_expert.gemma_expert.model.layers.10.mlp",
+      "shape": [
+        1,
+        10,
+        1024
+      ],
+      "dtype": "torch.bfloat16",
+      "vector_length": 10240
+    },
+    {
+      "layer": 11,
+      "component": "attention",
+      "source": "model.paligemma_with_expert.gemma_expert.model.layers.11.self_attn.o_proj",
+      "shape": [
+        1,
+        10,
+        1024
+      ],
+      "dtype": "torch.bfloat16",
+      "vector_length": 10240
+    },
+    {
+      "layer": 11,
+      "component": "mlp",
+      "source": "model.paligemma_with_expert.gemma_expert.model.layers.11.mlp",
+      "shape": [
+        1,
+        10,
+        1024
+      ],
+      "dtype": "torch.bfloat16",
+      "vector_length": 10240
+    },
+    {
+      "layer": 12,
+      "component": "attention",
+      "source": "model.paligemma_with_expert.gemma_expert.model.layers.12.self_attn.o_proj",
+      "shape": [
+        1,
+        10,
+        1024
+      ],
+      "dtype": "torch.bfloat16",
+      "vector_length": 10240
+    },
+    {
+      "layer": 12,
+      "component": "mlp",
+      "source": "model.paligemma_with_expert.gemma_expert.model.layers.12.mlp",
+      "shape": [
+        1,
+        10,
+        1024
+      ],
+      "dtype": "torch.bfloat16",
+      "vector_length": 10240
+    },
+    {
+      "layer": 13,
+      "component": "attention",
+      "source": "model.paligemma_with_expert.gemma_expert.model.layers.13.self_attn.o_proj",
+      "shape": [
+        1,
+        10,
+        1024
+      ],
+      "dtype": "torch.bfloat16",
+      "vector_length": 10240
+    },
+    {
+      "layer": 13,
+      "component": "mlp",
+      "source": "model.paligemma_with_expert.gemma_expert.model.layers.13.mlp",
+      "shape": [
+        1,
+        10,
+        1024
+      ],
+      "dtype": "torch.bfloat16",
+      "vector_length": 10240
+    },
+    {
+      "layer": 14,
+      "component": "attention",
+      "source": "model.paligemma_with_expert.gemma_expert.model.layers.14.self_attn.o_proj",
+      "shape": [
+        1,
+        10,
+        1024
+      ],
+      "dtype": "torch.bfloat16",
+      "vector_length": 10240
+    },
+    {
+      "layer": 14,
+      "component": "mlp",
+      "source": "model.paligemma_with_expert.gemma_expert.model.layers.14.mlp",
+      "shape": [
+        1,
+        10,
+        1024
+      ],
+      "dtype": "torch.bfloat16",
+      "vector_length": 10240
+    },
+    {
+      "layer": 15,
+      "component": "attention",
+      "source": "model.paligemma_with_expert.gemma_expert.model.layers.15.self_attn.o_proj",
+      "shape": [
+        1,
+        10,
+        1024
+      ],
+      "dtype": "torch.bfloat16",
+      "vector_length": 10240
+    },
+    {
+      "layer": 15,
+      "component": "mlp",
+      "source": "model.paligemma_with_expert.gemma_expert.model.layers.15.mlp",
+      "shape": [
+        1,
+        10,
+        1024
+      ],
+      "dtype": "torch.bfloat16",
+      "vector_length": 10240
+    },
+    {
+      "layer": 16,
+      "component": "attention",
+      "source": "model.paligemma_with_expert.gemma_expert.model.layers.16.self_attn.o_proj",
+      "shape": [
+        1,
+        10,
+        1024
+      ],
+      "dtype": "torch.bfloat16",
+      "vector_length": 10240
+    },
+    {
+      "layer": 16,
+      "component": "mlp",
+      "source": "model.paligemma_with_expert.gemma_expert.model.layers.16.mlp",
+      "shape": [
+        1,
+        10,
+        1024
+      ],
+      "dtype": "torch.bfloat16",
+      "vector_length": 10240
+    },
+    {
+      "layer": 17,
+      "component": "attention",
+      "source": "model.paligemma_with_expert.gemma_expert.model.layers.17.self_attn.o_proj",
+      "shape": [
+        1,
+        10,
+        1024
+      ],
+      "dtype": "torch.bfloat16",
+      "vector_length": 10240
+    },
+    {
+      "layer": 17,
+      "component": "mlp",
+      "source": "model.paligemma_with_expert.gemma_expert.model.layers.17.mlp",
+      "shape": [
+        1,
+        10,
+        1024
+      ],
+      "dtype": "torch.bfloat16",
+      "vector_length": 10240
+    }
+  ],
+  "concatenated_vector_length": 368640,
+  "cosine": "Flatten each tensor in logical row-major order. Concatenate attention then MLP within each layer, then concatenate layers by increasing index. Compute Gram matrices in float64 and divide by the norm of each full selected vector. A zero norm produces an undefined (NaN) cosine value.",
+  "undefined_entries": {
+    "all": 0,
+    "attention": 0,
+    "mlp": 0,
+    "by_layer": 0,
+    "by_layer_component": 0
+  }
+}

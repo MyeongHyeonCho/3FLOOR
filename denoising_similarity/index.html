@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="ko">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Denoising step cosine heatmaps</title>
+<style>
+  body { max-width: 74rem; margin: 2.5rem auto; padding: 0 1.2rem; font: 16px/1.6 system-ui, sans-serif; color: #000; background: #fff; }
+  h1 { font-size: 1.8rem; margin-bottom: .3rem; }
+  h2 { font-size: 1.2rem; margin: 0; }
+  a { color: #000; text-decoration-thickness: 1px; text-underline-offset: .2em; }
+  article { margin: 1.6rem 0; border: 1px solid #000; padding: .9rem 1rem; }
+  article p { margin: .25rem 0 .65rem; }
+  .figure { display: block; }
+  img { display: block; max-width: 100%; height: auto; }
+  .values { font-variant-numeric: tabular-nums; }
+</style>
+<h1>Denoising step cosine heatmaps</h1>
+<p>모델별 성공 에피소드의 관측 한 건을 재실행했습니다. 각 스텝의 attention·MLP 출력 전체를 레이어 순서대로 연결해 cosine similarity를 구했습니다. 모델 이름을 열면 전체, 연산별, 레이어별 그림과 CSV를 볼 수 있습니다.</p>
+<p><a href="README.md">계산 방법과 재현 명령</a></p>
+
+<article>
+  <h2><a href="results/pi05/libero_spatial_task04_init0/c000/index.html">π0.5 LIBERO</a></h2>
+  <p>LIBERO Spatial task 4 · C0 · GPU BF16 · 10스텝 × 18레이어 · 그림 57개</p>
+  <p class="values">Step 1 ↔ 3 전체 cosine 0.995880</p>
+  <a class="figure" href="results/pi05/libero_spatial_task04_init0/c000/overall/attention_and_mlp.pdf"><img alt="π0.5 전체 레이어 cosine heatmap" src="results/pi05/libero_spatial_task04_init0/c000/overall/attention_and_mlp.png"></a>
+</article>
+<article>
+  <h2><a href="results/gr00t_n16/libero_spatial_task04_init0/c006/index.html">GR00T N1.6 LIBERO</a></h2>
+  <p>LIBERO Spatial task 4 · C6 · GPU BF16 · 4스텝 × 32레이어 · 그림 99개</p>
+  <p class="values">Step 1 ↔ 3 전체 cosine 0.927413 · 성공 원본 K=10, 체크포인트 기본 K=4로 재실행</p>
+  <a class="figure" href="results/gr00t_n16/libero_spatial_task04_init0/c006/overall/attention_and_mlp.pdf"><img alt="GR00T N1.6 전체 레이어 cosine heatmap" src="results/gr00t_n16/libero_spatial_task04_init0/c006/overall/attention_and_mlp.png"></a>
+</article>
+<article>
+  <h2><a href="results/xiaomi_robotics_1/robocasa24_open_single_door_init0/c000/index.html">Xiaomi-Robotics-1</a></h2>
+  <p>RoboCasa Kitchen 24-task · OpenSingleDoor · C0 · CPU BF16 · 5스텝 × 36레이어 · 그림 111개</p>
+  <p class="values">Step 1 ↔ 3 전체 cosine 0.959921</p>
+  <a class="figure" href="results/xiaomi_robotics_1/robocasa24_open_single_door_init0/c000/overall/attention_and_mlp.pdf"><img alt="Xiaomi-Robotics-1 전체 레이어 cosine heatmap" src="results/xiaomi_robotics_1/robocasa24_open_single_door_init0/c000/overall/attention_and_mlp.png"></a>
+</article>
+</html>

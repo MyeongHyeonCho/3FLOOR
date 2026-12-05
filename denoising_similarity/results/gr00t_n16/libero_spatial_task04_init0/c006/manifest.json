@@ -1,0 +1,969 @@
+{
+  "schema_version": 1,
+  "metadata": {
+    "model_id": "gr00t_n16",
+    "model_label": "GR00T N1.6",
+    "benchmark": "LIBERO",
+    "suite": "libero_spatial",
+    "task_id": 4,
+    "task_description": "pick up the black bowl in the top drawer of the wooden cabinet and place it on the plate",
+    "episode_index": 0,
+    "episode_seed": 1400,
+    "inference_index": 6,
+    "env_step": 60,
+    "source_episode_steps": 124,
+    "source_episode_calls": 13,
+    "source_episode_success": true,
+    "source_episode_denoising_steps": 10,
+    "capture_kind": "Single saved-observation replay at checkpoint-default K=4 from a successful same-checkpoint K=10 LIBERO rollout.",
+    "observation_sha256": "8790b0c02d87969636c5879ff098cb343c85a6c01805118ef684f74341a119fa",
+    "source_episode_manifest_sha256": "4c3a4994c68b3e8f8036754d3fc62335c986f19e93666a801ee46c54a5ddbefb",
+    "noise_seed": 1400006,
+    "noise_generation": {
+      "latent_shape": [
+        1,
+        50,
+        128
+      ],
+      "device": "cpu",
+      "generator_dtype": "float32",
+      "cast_dtype": "bfloat16"
+    },
+    "checkpoint": "0xAnkitSingh/GR00T-N1.6-LIBERO",
+    "checkpoint_revision": "d690a226ad06e81736786f56cf879d2ed1dd3f0f",
+    "checkpoint_url": "https://huggingface.co/0xAnkitSingh/GR00T-N1.6-LIBERO/tree/d690a226ad06e81736786f56cf879d2ed1dd3f0f",
+    "checkpoint_sha256_verified": {
+      "model-00001-of-00002.safetensors": {
+        "bytes": 4990126416,
+        "sha256": "9485595f1d670a7f1993c33b2c56b8b0a198aa3f36bf97b97f80ee3841c8f92b"
+      },
+      "model-00002-of-00002.safetensors": {
+        "bytes": 4823190320,
+        "sha256": "0b4bb656e342e4a4906482c353a3f735ebb41be2c4257ce58d0a169df05b7d0e"
+      }
+    },
+    "model_action_horizon": 50,
+    "latent_action_dim": 128,
+    "policy_output_shapes": {
+      "x": [
+        1,
+        16,
+        1
+      ],
+      "y": [
+        1,
+        16,
+        1
+      ],
+      "z": [
+        1,
+        16,
+        1
+      ],
+      "roll": [
+        1,
+        16,
+        1
+      ],
+      "pitch": [
+        1,
+        16,
+        1
+      ],
+      "yaw": [
+        1,
+        16,
+        1
+      ],
+      "gripper": [
+        1,
+        16,
+        1
+      ]
+    },
+    "source_revision": "ead52833afbbf4243f8cd5e7664f48a94de03b19",
+    "source_repository": "https://github.com/NVIDIA/Isaac-GR00T",
+    "source_patch_note": "Source archive patch selects the saved per-call CPU Gaussian initial noise.",
+    "source_diff_sha256": "f5b0142e1f777593bb1f972e4f53f1f347cd73d91682366f5320901df9d31a7b",
+    "denoiser_module": "action_head.model",
+    "branch_boundaries": "attn1 output after attention output projection, ff output after FFN output projection. Both precede residual addition.",
+    "attention_types": [
+      "cross_non_image",
+      "self",
+      "cross_image",
+      "self",
+      "cross_non_image",
+      "self",
+      "cross_image",
+      "self",
+      "cross_non_image",
+      "self",
+      "cross_image",
+      "self",
+      "cross_non_image",
+      "self",
+      "cross_image",
+      "self",
+      "cross_non_image",
+      "self",
+      "cross_image",
+      "self",
+      "cross_non_image",
+      "self",
+      "cross_image",
+      "self",
+      "cross_non_image",
+      "self",
+      "cross_image",
+      "self",
+      "cross_non_image",
+      "self",
+      "cross_image",
+      "self"
+    ],
+    "timestep_semantics": "Integer model noise bucket at each DiT invocation, in execution order.",
+    "capture_action_parity": "Bitwise equal with and without hooks for the same observation and noise seed.",
+    "backbone_device": "cuda:0",
+    "action_device": "cuda:0",
+    "backbone_attention": "native Eagle FlashAttention2",
+    "denoiser_attention": "PyTorch SDPA via checkpoint Diffusers Attention processor",
+    "model_dtype": "torch.bfloat16",
+    "batch_size": 1,
+    "gpu": "NVIDIA GeForce RTX 5090",
+    "gpu_peak_allocated_bytes": 6831134720,
+    "gpu_peak_reserved_bytes": 7021264896,
+    "gpu_allocator_cap_bytes": 8589934592,
+    "torch_version": "2.9.0+cu128",
+    "transformers_version": "4.51.3",
+    "diffusers_version": "0.35.1"
+  },
+  "step_indices": [
+    0,
+    1,
+    2,
+    3
+  ],
+  "model_timesteps": [
+    0.0,
+    250.0,
+    500.0,
+    750.0
+  ],
+  "layer_indices": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27,
+    28,
+    29,
+    30,
+    31
+  ],
+  "component_order": [
+    "attention",
+    "mlp"
+  ],
+  "activation_segments": [
+    {
+      "layer": 0,
+      "component": "attention",
+      "source": "action_head.model.transformer_blocks.0.attn1",
+      "shape": [
+        1,
+        51,
+        1536
+      ],
+      "dtype": "torch.bfloat16",
+      "vector_length": 78336
+    },
+    {
+      "layer": 0,
+      "component": "mlp",
+      "source": "action_head.model.transformer_blocks.0.ff",
+      "shape": [
+        1,
+        51,
+        1536
+      ],
+      "dtype": "torch.bfloat16",
+      "vector_length": 78336
+    },
+    {
+      "layer": 1,
+      "component": "attention",
+      "source": "action_head.model.transformer_blocks.1.attn1",
+      "shape": [
+        1,
+        51,
+        1536
+      ],
+      "dtype": "torch.bfloat16",
+      "vector_length": 78336
+    },
+    {
+      "layer": 1,
+      "component": "mlp",
+      "source": "action_head.model.transformer_blocks.1.ff",
+      "shape": [
+        1,
+        51,
+        1536
+      ],
+      "dtype": "torch.bfloat16",
+      "vector_length": 78336
+    },
+    {
+      "layer": 2,
+      "component": "attention",
+      "source": "action_head.model.transformer_blocks.2.attn1",
+      "shape": [
+        1,
+        51,
+        1536
+      ],
+      "dtype": "torch.bfloat16",
+      "vector_length": 78336
+    },
+    {
+      "layer": 2,
+      "component": "mlp",
+      "source": "action_head.model.transformer_blocks.2.ff",
+      "shape": [
+        1,
+        51,
+        1536
+      ],
+      "dtype": "torch.bfloat16",
+      "vector_length": 78336
+    },
+    {
+      "layer": 3,
+      "component": "attention",
+      "source": "action_head.model.transformer_blocks.3.attn1",
+      "shape": [
+        1,
+        51,
+        1536
+      ],
+      "dtype": "torch.bfloat16",
+      "vector_length": 78336
+    },
+    {
+      "layer": 3,
+      "component": "mlp",
+      "source": "action_head.model.transformer_blocks.3.ff",
+      "shape": [
+        1,
+        51,
+        1536
+      ],
+      "dtype": "torch.bfloat16",
+      "vector_length": 78336
+    },
+    {
+      "layer": 4,
+      "component": "attention",
+      "source": "action_head.model.transformer_blocks.4.attn1",
+      "shape": [
+        1,
+        51,
+        1536
+      ],
+      "dtype": "torch.bfloat16",
+      "vector_length": 78336
+    },
+    {
+      "layer": 4,
+      "component": "mlp",
+      "source": "action_head.model.transformer_blocks.4.ff",
+      "shape": [
+        1,
+        51,
+        1536
+      ],
+      "dtype": "torch.bfloat16",
+      "vector_length": 78336
+    },
+    {
+      "layer": 5,
+      "component": "attention",
+      "source": "action_head.model.transformer_blocks.5.attn1",
+      "shape": [
+        1,
+        51,
+        1536
+      ],
+      "dtype": "torch.bfloat16",
+      "vector_length": 78336
+    },
+    {
+      "layer": 5,
+      "component": "mlp",
+      "source": "action_head.model.transformer_blocks.5.ff",
+      "shape": [
+        1,
+        51,
+        1536
+      ],
+      "dtype": "torch.bfloat16",
+      "vector_length": 78336
+    },
+    {
+      "layer": 6,
+      "component": "attention",
+      "source": "action_head.model.transformer_blocks.6.attn1",
+      "shape": [
+        1,
+        51,
+        1536
+      ],
+      "dtype": "torch.bfloat16",
+      "vector_length": 78336
+    },
+    {
+      "layer": 6,
+      "component": "mlp",
+      "source": "action_head.model.transformer_blocks.6.ff",
+      "shape": [
+        1,
+        51,
+        1536
+      ],
+      "dtype": "torch.bfloat16",
+      "vector_length": 78336
+    },
+    {
+      "layer": 7,
+      "component": "attention",
+      "source": "action_head.model.transformer_blocks.7.attn1",
+      "shape": [
+        1,
+        51,
+        1536
+      ],
+      "dtype": "torch.bfloat16",
+      "vector_length": 78336
+    },
+    {
+      "layer": 7,
+      "component": "mlp",
+      "source": "action_head.model.transformer_blocks.7.ff",
+      "shape": [
+        1,
+        51,
+        1536
+      ],
+      "dtype": "torch.bfloat16",
+      "vector_length": 78336
+    },
+    {
+      "layer": 8,
+      "component": "attention",
+      "source": "action_head.model.transformer_blocks.8.attn1",
+      "shape": [
+        1,
+        51,
+        1536
+      ],
+      "dtype": "torch.bfloat16",
+      "vector_length": 78336
+    },
+    {
+      "layer": 8,
+      "component": "mlp",
+      "source": "action_head.model.transformer_blocks.8.ff",
+      "shape": [
+        1,
+        51,
+        1536
+      ],
+      "dtype": "torch.bfloat16",
+      "vector_length": 78336
+    },
+    {
+      "layer": 9,
+      "component": "attention",
+      "source": "action_head.model.transformer_blocks.9.attn1",
+      "shape": [
+        1,
+        51,
+        1536
+      ],
+      "dtype": "torch.bfloat16",
+      "vector_length": 78336
+    },
+    {
+      "layer": 9,
+      "component": "mlp",
+      "source": "action_head.model.transformer_blocks.9.ff",
+      "shape": [
+        1,
+        51,
+        1536
+      ],
+      "dtype": "torch.bfloat16",
+      "vector_length": 78336
+    },
+    {
+      "layer": 10,
+      "component": "attention",
+      "source": "action_head.model.transformer_blocks.10.attn1",
+      "shape": [
+        1,
+        51,
+        1536
+      ],
+      "dtype": "torch.bfloat16",
+      "vector_length": 78336
+    },
+    {
+      "layer": 10,
+      "component": "mlp",
+      "source": "action_head.model.transformer_blocks.10.ff",
+      "shape": [
+        1,
+        51,
+        1536
+      ],
+      "dtype": "torch.bfloat16",
+      "vector_length": 78336
+    },
+    {
+      "layer": 11,
+      "component": "attention",
+      "source": "action_head.model.transformer_blocks.11.attn1",
+      "shape": [
+        1,
+        51,
+        1536
+      ],
+      "dtype": "torch.bfloat16",
+      "vector_length": 78336
+    },
+    {
+      "layer": 11,
+      "component": "mlp",
+      "source": "action_head.model.transformer_blocks.11.ff",
+      "shape": [
+        1,
+        51,
+        1536
+      ],
+      "dtype": "torch.bfloat16",
+      "vector_length": 78336
+    },
+    {
+      "layer": 12,
+      "component": "attention",
+      "source": "action_head.model.transformer_blocks.12.attn1",
+      "shape": [
+        1,
+        51,
+        1536
+      ],
+      "dtype": "torch.bfloat16",
+      "vector_length": 78336
+    },
+    {
+      "layer": 12,
+      "component": "mlp",
+      "source": "action_head.model.transformer_blocks.12.ff",
+      "shape": [
+        1,
+        51,
+        1536
+      ],
+      "dtype": "torch.bfloat16",
+      "vector_length": 78336
+    },
+    {
+      "layer": 13,
+      "component": "attention",
+      "source": "action_head.model.transformer_blocks.13.attn1",
+      "shape": [
+        1,
+        51,
+        1536
+      ],
+      "dtype": "torch.bfloat16",
+      "vector_length": 78336
+    },
+    {
+      "layer": 13,
+      "component": "mlp",
+      "source": "action_head.model.transformer_blocks.13.ff",
+      "shape": [
+        1,
+        51,
+        1536
+      ],
+      "dtype": "torch.bfloat16",
+      "vector_length": 78336
+    },
+    {
+      "layer": 14,
+      "component": "attention",
+      "source": "action_head.model.transformer_blocks.14.attn1",
+      "shape": [
+        1,
+        51,
+        1536
+      ],
+      "dtype": "torch.bfloat16",
+      "vector_length": 78336
+    },
+    {
+      "layer": 14,
+      "component": "mlp",
+      "source": "action_head.model.transformer_blocks.14.ff",
+      "shape": [
+        1,
+        51,
+        1536
+      ],
+      "dtype": "torch.bfloat16",
+      "vector_length": 78336
+    },
+    {
+      "layer": 15,
+      "component": "attention",
+      "source": "action_head.model.transformer_blocks.15.attn1",
+      "shape": [
+        1,
+        51,
+        1536
+      ],
+      "dtype": "torch.bfloat16",
+      "vector_length": 78336
+    },
+    {
+      "layer": 15,
+      "component": "mlp",
+      "source": "action_head.model.transformer_blocks.15.ff",
+      "shape": [
+        1,
+        51,
+        1536
+      ],
+      "dtype": "torch.bfloat16",
+      "vector_length": 78336
+    },
+    {
+      "layer": 16,
+      "component": "attention",
+      "source": "action_head.model.transformer_blocks.16.attn1",
+      "shape": [
+        1,
+        51,
+        1536
+      ],
+      "dtype": "torch.bfloat16",
+      "vector_length": 78336
+    },
+    {
+      "layer": 16,
+      "component": "mlp",
+      "source": "action_head.model.transformer_blocks.16.ff",
+      "shape": [
+        1,
+        51,
+        1536
+      ],
+      "dtype": "torch.bfloat16",
+      "vector_length": 78336
+    },
+    {
+      "layer": 17,
+      "component": "attention",
+      "source": "action_head.model.transformer_blocks.17.attn1",
+      "shape": [
+        1,
+        51,
+        1536
+      ],
+      "dtype": "torch.bfloat16",
+      "vector_length": 78336
+    },
+    {
+      "layer": 17,
+      "component": "mlp",
+      "source": "action_head.model.transformer_blocks.17.ff",
+      "shape": [
+        1,
+        51,
+        1536
+      ],
+      "dtype": "torch.bfloat16",
+      "vector_length": 78336
+    },
+    {
+      "layer": 18,
+      "component": "attention",
+      "source": "action_head.model.transformer_blocks.18.attn1",
+      "shape": [
+        1,
+        51,
+        1536
+      ],
+      "dtype": "torch.bfloat16",
+      "vector_length": 78336
+    },
+    {
+      "layer": 18,
+      "component": "mlp",
+      "source": "action_head.model.transformer_blocks.18.ff",
+      "shape": [
+        1,
+        51,
+        1536
+      ],
+      "dtype": "torch.bfloat16",
+      "vector_length": 78336
+    },
+    {
+      "layer": 19,
+      "component": "attention",
+      "source": "action_head.model.transformer_blocks.19.attn1",
+      "shape": [
+        1,
+        51,
+        1536
+      ],
+      "dtype": "torch.bfloat16",
+      "vector_length": 78336
+    },
+    {
+      "layer": 19,
+      "component": "mlp",
+      "source": "action_head.model.transformer_blocks.19.ff",
+      "shape": [
+        1,
+        51,
+        1536
+      ],
+      "dtype": "torch.bfloat16",
+      "vector_length": 78336
+    },
+    {
+      "layer": 20,
+      "component": "attention",
+      "source": "action_head.model.transformer_blocks.20.attn1",
+      "shape": [
+        1,
+        51,
+        1536
+      ],
+      "dtype": "torch.bfloat16",
+      "vector_length": 78336
+    },
+    {
+      "layer": 20,
+      "component": "mlp",
+      "source": "action_head.model.transformer_blocks.20.ff",
+      "shape": [
+        1,
+        51,
+        1536
+      ],
+      "dtype": "torch.bfloat16",
+      "vector_length": 78336
+    },
+    {
+      "layer": 21,
+      "component": "attention",
+      "source": "action_head.model.transformer_blocks.21.attn1",
+      "shape": [
+        1,
+        51,
+        1536
+      ],
+      "dtype": "torch.bfloat16",
+      "vector_length": 78336
+    },
+    {
+      "layer": 21,
+      "component": "mlp",
+      "source": "action_head.model.transformer_blocks.21.ff",
+      "shape": [
+        1,
+        51,
+        1536
+      ],
+      "dtype": "torch.bfloat16",
+      "vector_length": 78336
+    },
+    {
+      "layer": 22,
+      "component": "attention",
+      "source": "action_head.model.transformer_blocks.22.attn1",
+      "shape": [
+        1,
+        51,
+        1536
+      ],
+      "dtype": "torch.bfloat16",
+      "vector_length": 78336
+    },
+    {
+      "layer": 22,
+      "component": "mlp",
+      "source": "action_head.model.transformer_blocks.22.ff",
+      "shape": [
+        1,
+        51,
+        1536
+      ],
+      "dtype": "torch.bfloat16",
+      "vector_length": 78336
+    },
+    {
+      "layer": 23,
+      "component": "attention",
+      "source": "action_head.model.transformer_blocks.23.attn1",
+      "shape": [
+        1,
+        51,
+        1536
+      ],
+      "dtype": "torch.bfloat16",
+      "vector_length": 78336
+    },
+    {
+      "layer": 23,
+      "component": "mlp",
+      "source": "action_head.model.transformer_blocks.23.ff",
+      "shape": [
+        1,
+        51,
+        1536
+      ],
+      "dtype": "torch.bfloat16",
+      "vector_length": 78336
+    },
+    {
+      "layer": 24,
+      "component": "attention",
+      "source": "action_head.model.transformer_blocks.24.attn1",
+      "shape": [
+        1,
+        51,
+        1536
+      ],
+      "dtype": "torch.bfloat16",
+      "vector_length": 78336
+    },
+    {
+      "layer": 24,
+      "component": "mlp",
+      "source": "action_head.model.transformer_blocks.24.ff",
+      "shape": [
+        1,
+        51,
+        1536
+      ],
+      "dtype": "torch.bfloat16",
+      "vector_length": 78336
+    },
+    {
+      "layer": 25,
+      "component": "attention",
+      "source": "action_head.model.transformer_blocks.25.attn1",
+      "shape": [
+        1,
+        51,
+        1536
+      ],
+      "dtype": "torch.bfloat16",
+      "vector_length": 78336
+    },
+    {
+      "layer": 25,
+      "component": "mlp",
+      "source": "action_head.model.transformer_blocks.25.ff",
+      "shape": [
+        1,
+        51,
+        1536
+      ],
+      "dtype": "torch.bfloat16",
+      "vector_length": 78336
+    },
+    {
+      "layer": 26,
+      "component": "attention",
+      "source": "action_head.model.transformer_blocks.26.attn1",
+      "shape": [
+        1,
+        51,
+        1536
+      ],
+      "dtype": "torch.bfloat16",
+      "vector_length": 78336
+    },
+    {
+      "layer": 26,
+      "component": "mlp",
+      "source": "action_head.model.transformer_blocks.26.ff",
+      "shape": [
+        1,
+        51,
+        1536
+      ],
+      "dtype": "torch.bfloat16",
+      "vector_length": 78336
+    },
+    {
+      "layer": 27,
+      "component": "attention",
+      "source": "action_head.model.transformer_blocks.27.attn1",
+      "shape": [
+        1,
+        51,
+        1536
+      ],
+      "dtype": "torch.bfloat16",
+      "vector_length": 78336
+    },
+    {
+      "layer": 27,
+      "component": "mlp",
+      "source": "action_head.model.transformer_blocks.27.ff",
+      "shape": [
+        1,
+        51,
+        1536
+      ],
+      "dtype": "torch.bfloat16",
+      "vector_length": 78336
+    },
+    {
+      "layer": 28,
+      "component": "attention",
+      "source": "action_head.model.transformer_blocks.28.attn1",
+      "shape": [
+        1,
+        51,
+        1536
+      ],
+      "dtype": "torch.bfloat16",
+      "vector_length": 78336
+    },
+    {
+      "layer": 28,
+      "component": "mlp",
+      "source": "action_head.model.transformer_blocks.28.ff",
+      "shape": [
+        1,
+        51,
+        1536
+      ],
+      "dtype": "torch.bfloat16",
+      "vector_length": 78336
+    },
+    {
+      "layer": 29,
+      "component": "attention",
+      "source": "action_head.model.transformer_blocks.29.attn1",
+      "shape": [
+        1,
+        51,
+        1536
+      ],
+      "dtype": "torch.bfloat16",
+      "vector_length": 78336
+    },
+    {
+      "layer": 29,
+      "component": "mlp",
+      "source": "action_head.model.transformer_blocks.29.ff",
+      "shape": [
+        1,
+        51,
+        1536
+      ],
+      "dtype": "torch.bfloat16",
+      "vector_length": 78336
+    },
+    {
+      "layer": 30,
+      "component": "attention",
+      "source": "action_head.model.transformer_blocks.30.attn1",
+      "shape": [
+        1,
+        51,
+        1536
+      ],
+      "dtype": "torch.bfloat16",
+      "vector_length": 78336
+    },
+    {
+      "layer": 30,
+      "component": "mlp",
+      "source": "action_head.model.transformer_blocks.30.ff",
+      "shape": [
+        1,
+        51,
+        1536
+      ],
+      "dtype": "torch.bfloat16",
+      "vector_length": 78336
+    },
+    {
+      "layer": 31,
+      "component": "attention",
+      "source": "action_head.model.transformer_blocks.31.attn1",
+      "shape": [
+        1,
+        51,
+        1536
+      ],
+      "dtype": "torch.bfloat16",
+      "vector_length": 78336
+    },
+    {
+      "layer": 31,
+      "component": "mlp",
+      "source": "action_head.model.transformer_blocks.31.ff",
+      "shape": [
+        1,
+        51,
+        1536
+      ],
+      "dtype": "torch.bfloat16",
+      "vector_length": 78336
+    }
+  ],
+  "concatenated_vector_length": 5013504,
+  "cosine": "Flatten each tensor in logical row-major order. Concatenate attention then MLP within each layer, then concatenate layers by increasing index. Compute Gram matrices in float64 and divide by the norm of each full selected vector. A zero norm produces an undefined (NaN) cosine value.",
+  "undefined_entries": {
+    "all": 0,
+    "attention": 0,
+    "mlp": 0,
+    "by_layer": 0,
+    "by_layer_component": 0
+  }
+}
