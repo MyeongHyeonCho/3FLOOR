@@ -1,0 +1,68 @@
+{
+  "weights": "nvidia/GR00T-N1.6-3B@d0814e7ecb19202e7c8468b46098b0b7ef3a6d61",
+  "world": "RoboCasa Kitchen PandaOmron",
+  "conditions": {
+    "base10": {
+      "completed": 24,
+      "success": 14,
+      "calls": 1195
+    },
+    "M_40": {
+      "completed": 24,
+      "success": 13,
+      "calls": 1264
+    },
+    "S6": {
+      "completed": 24,
+      "success": 16,
+      "calls": 1105
+    },
+    "native4": {
+      "completed": 24,
+      "success": 15,
+      "calls": 1204
+    },
+    "S2": {
+      "completed": 24,
+      "success": 16,
+      "calls": 1130
+    },
+    "N4_native_M_40": {
+      "completed": 24,
+      "success": 15,
+      "calls": 1189
+    }
+  },
+  "physical_state_hash_mismatches": 0,
+  "instruction_mismatches": 0,
+  "rgb_mismatch_tasks_vs_denoising_baseline": {
+    "base10": [],
+    "M_40": [
+      "PnPMicrowaveToCounter",
+      "PnPCounterToMicrowave",
+      "CloseSingleDoor",
+      "TurnOffSinkFaucet"
+    ],
+    "S6": [
+      "PnPCounterToCab",
+      "PnPCabToCounter",
+      "PnPCounterToMicrowave",
+      "PnPMicrowaveToCounter",
+      "CloseSingleDoor",
+      "TurnOffSinkFaucet"
+    ],
+    "native4": [],
+    "S2": [
+      "PnPCounterToCab",
+      "PnPCabToCounter",
+      "CloseSingleDoor",
+      "TurnOffSinkFaucet"
+    ],
+    "N4_native_M_40": [
+      "PnPMicrowaveToCounter",
+      "CloseSingleDoor",
+      "TurnOffSinkFaucet"
+    ]
+  },
+  "validated": "scheduled task/seed keys, step count, actions-per-query, max horizons, branch count per policy call, finite timings, physical state hash and instructions across conditions"
+}

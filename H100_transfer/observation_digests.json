@@ -1,0 +1,4055 @@
+{
+  "algorithm": "SHA-256 of on-disk file bytes",
+  "files": {
+    "groot/n16/observations/libero_10_t0_i0/c000.npz": {
+      "sha256": "5d88a256ef85784b442c0a27d3a07c1ad78a72f9a2c35900a81d3bfccd94e66c",
+      "bytes": 395266,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_10_t0_i0/c001.npz": {
+      "sha256": "97255a6d4ddd3204add8e685cbc4eaf9716714b5773cd079b12d76a350770ece",
+      "bytes": 395266,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_10_t0_i0/c002.npz": {
+      "sha256": "d40ebced80666d7a8329a64e951f503d4a8ea9b091afa56cc6b2cf74a901d0b9",
+      "bytes": 395266,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_10_t0_i0/c003.npz": {
+      "sha256": "39a50d59f00c32b99ae5c457e74707a779f2241a3f2b99137e61e6d3935c9c44",
+      "bytes": 395266,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_10_t0_i0/c004.npz": {
+      "sha256": "20b91f56e4f3f978343202baa4e3cfd6f57102f9643d2fe0f7c1c518883a3693",
+      "bytes": 395266,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_10_t0_i0/c005.npz": {
+      "sha256": "37fdab6e9baad33f98bb51efa3aee3f43025ca98cd0c42ef52135089443fd702",
+      "bytes": 395266,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_10_t0_i0/c006.npz": {
+      "sha256": "7794def69f94ba70af6d60910a916d7ed42c547c118c00367fb9f62e2c41f893",
+      "bytes": 395266,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_10_t0_i0/c007.npz": {
+      "sha256": "e4d70a08f584e602be73ad17c7c1d2835f7d4bb4e49f3dafbd3cd70432f1a8ab",
+      "bytes": 395266,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_10_t0_i0/c008.npz": {
+      "sha256": "50b916c8bc90f6bafef4595beab91122f5696c89880d244c9cfb89b6bf6f58d6",
+      "bytes": 395266,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_10_t0_i0/c009.npz": {
+      "sha256": "0de1c2e824085b0dcfd1e9fa594245ab5e8391031adb759316319f15fcfcbe0a",
+      "bytes": 395266,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_10_t0_i0/c010.npz": {
+      "sha256": "6cbc81393a383d1292f409cb314417289d52bf42eaeca8f0ae9c41876216eede",
+      "bytes": 395266,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_10_t0_i0/c011.npz": {
+      "sha256": "b511bbc014016ae341d1f0965aedfd630fb12297d9f411bf47d9d36fb08461f4",
+      "bytes": 395266,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_10_t0_i0/c012.npz": {
+      "sha256": "7193b1d786f3d3ac07871d2c6096f41a436aaef23b9a36cd416f0e76ca08f8f0",
+      "bytes": 395266,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_10_t0_i0/c013.npz": {
+      "sha256": "5ab9bf54c072fd277504203edc0a42e4b59116f7e663a59d287a2b9df40f65d5",
+      "bytes": 395266,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_10_t0_i0/c014.npz": {
+      "sha256": "2672d2dd9fdba90b7a85a687a5d7f40ea60ad9a6ec94b1c3aeec95978d60d71d",
+      "bytes": 395266,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_10_t0_i0/c015.npz": {
+      "sha256": "1338c7fd12f18b5ae653b2e29496756de6dc6739a6e763aebe1b3fdcf4ced472",
+      "bytes": 395266,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_10_t0_i0/c016.npz": {
+      "sha256": "80d76e80fc78e0a02c8f82f8f1dabd8c37e41767e1d43b1f216a5413eeade2b8",
+      "bytes": 395266,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_10_t0_i0/c017.npz": {
+      "sha256": "da4b466fdce0340177642dff00ac5bed1accbd523001f3cf4eb31f9b65334ee2",
+      "bytes": 395266,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_10_t0_i0/c018.npz": {
+      "sha256": "3937c887275e359582d08c43251b92a7e6a1f3683a7a58957db7c050926f91e9",
+      "bytes": 395266,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_10_t0_i0/c019.npz": {
+      "sha256": "c818989dc77b3c6a4b4bc5d4045a8c0db3cda651cb8ff068da121b6483d34c63",
+      "bytes": 395266,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_10_t0_i0/c020.npz": {
+      "sha256": "ef353cad8bac3f3590f589f9ca5a8cadca0d45dd298b8ddf6d1053d5feb0333f",
+      "bytes": 395266,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_10_t0_i0/c021.npz": {
+      "sha256": "c300ed571bcac1485015b4da86f2be0ad84ca3c1e64ea399c7a1b50a04d0c74c",
+      "bytes": 395266,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_10_t0_i0/c022.npz": {
+      "sha256": "6eae601f1ba49849be1319cebaf86a010dd7286a98ec4e8bcc6661c9ff88a20f",
+      "bytes": 395266,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_10_t0_i0/c023.npz": {
+      "sha256": "48515e628bf0019933663b5ba4aa7c67bf4258dbf5d1fdecd8898bb5b0b90ce9",
+      "bytes": 395266,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_10_t0_i0/c024.npz": {
+      "sha256": "278fcb7590d08a9c4708519969ffb09c9e17bd4b1b4372452310c5e8c3c17b21",
+      "bytes": 395266,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_10_t0_i1/c000.npz": {
+      "sha256": "d18713f72607f62c2596e960c11844dbc0fe0bafcaacd6793d764103621176c7",
+      "bytes": 395266,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_10_t0_i1/c001.npz": {
+      "sha256": "de8b68db94a2430298437e1427049800511f7a024e148080ee32e037b0fd9e89",
+      "bytes": 395266,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_10_t0_i1/c002.npz": {
+      "sha256": "1a23511917336aae1f025826fbd6aca4154ef8b885e56bd0e0bc477e3bd2b0eb",
+      "bytes": 395266,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_10_t0_i1/c003.npz": {
+      "sha256": "301eb9a4566c831eda5556ed20e5f77eaa9f06dcda1b822b024bb2d19e5b22ca",
+      "bytes": 395266,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_10_t0_i1/c004.npz": {
+      "sha256": "68a3cfed84158e757f355ef599d82467d2b587181e2feb18a2476991fd97661c",
+      "bytes": 395266,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_10_t0_i1/c005.npz": {
+      "sha256": "c63efd013a86a6cd9d1bbe0ecb0efde1605fd1b93ba6f59e63697539a942bd00",
+      "bytes": 395266,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_10_t0_i1/c006.npz": {
+      "sha256": "154781a2c9095e046ffe6f0c608d421a679d1945b425dd4b10d0bf51d013c913",
+      "bytes": 395266,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_10_t0_i1/c007.npz": {
+      "sha256": "91f904d2ffd31aa15b28f408e0275cefe496cfe212496d30974c68ff83b31d63",
+      "bytes": 395266,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_10_t0_i1/c008.npz": {
+      "sha256": "36413ee14f0e95b88748e263c61be68c8b2f6c07313c2df3a4e983bacbf701c6",
+      "bytes": 395266,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_10_t0_i1/c009.npz": {
+      "sha256": "e852e5a4db9f17a6a52186ecef6a9b98d36f695ce2f6a3a126ad1804e8f22c73",
+      "bytes": 395266,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_10_t0_i1/c010.npz": {
+      "sha256": "cfc3fce9c09fa4f2ef2d33f9263413c423bcf8b0e88078be59b2b7b6a7373e13",
+      "bytes": 395266,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_10_t0_i1/c011.npz": {
+      "sha256": "2b9be4495dc805b5ca6b4dff20c6425597918354aa329727b628c73a93fc494b",
+      "bytes": 395266,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_10_t0_i1/c012.npz": {
+      "sha256": "8c1cca3f97a09120724f0df5540f337a3414026fb4648c5a4016a9bdad260b0c",
+      "bytes": 395266,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_10_t0_i1/c013.npz": {
+      "sha256": "62aed5e1539b7029b8807e5557229de1054f15824b851d14b6a578e41c3a61c1",
+      "bytes": 395266,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_10_t0_i1/c014.npz": {
+      "sha256": "56b4a1332d34eb2a67511fcf6deec1b2996b9e7ef8df60fa2659a676a9f4cd39",
+      "bytes": 395266,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_10_t0_i1/c015.npz": {
+      "sha256": "7b88f3593de9921fc2665ffa14dcfc39b2f032d75e3921b460096eaa41c0f2e7",
+      "bytes": 395266,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_10_t0_i1/c016.npz": {
+      "sha256": "1c9bd6ea2f070b3c6362de7a0715aa46ace546f2b370037b305880d7431a69eb",
+      "bytes": 395266,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_10_t0_i1/c017.npz": {
+      "sha256": "a516bb82d3e07935d270a3fb0f8d9637a236915cb9e9a57351a6a6ea82dcf024",
+      "bytes": 395266,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_10_t0_i1/c018.npz": {
+      "sha256": "f04863ca573b75222719e5fbf763bbe443773f4e1d6ea43ce3e528f99c2f25fa",
+      "bytes": 395266,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_10_t0_i1/c019.npz": {
+      "sha256": "6d34c999a04b6782974d150302273eae56eb4e746b7c492a2506d0605b3db230",
+      "bytes": 395266,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_10_t0_i1/c020.npz": {
+      "sha256": "16c5058f58376cd00d10c28a9637c7f53927d70338d02f2c86ce2ea7367525f8",
+      "bytes": 395266,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_10_t0_i1/c021.npz": {
+      "sha256": "9890a0b8bc21bdc932a38d0b3c4ee396538ea9f5badefb786c80fe2d9826deac",
+      "bytes": 395266,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_10_t0_i1/c022.npz": {
+      "sha256": "c8e77aa79143679ac7238794c5b28de0582297a163e53947e43261d478def03c",
+      "bytes": 395266,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_10_t0_i1/c023.npz": {
+      "sha256": "43d0cd48edde38b07fe744ab6b9b4efe89f0d8925c1ad11ec09bd70546a5492c",
+      "bytes": 395266,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_10_t0_i1/c024.npz": {
+      "sha256": "3307de3a8d6f9651a99bf0dbafe0b8a218ad39585054045c542a00662d3259ae",
+      "bytes": 395266,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_10_t0_i1/c025.npz": {
+      "sha256": "46c15c34539770edb264997ed1c4fd00e2dac0722a887aceb6a4412749ad9298",
+      "bytes": 395266,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_10_t0_i1/c026.npz": {
+      "sha256": "362288cfb08723dc72563b071a0b8812dacb83e7630a329801861373a4d753c7",
+      "bytes": 395266,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_10_t0_i1/c027.npz": {
+      "sha256": "ffb1ebcb2c13862ce4f3890a706704f6568dfd564cbfcdc5644594e0b8e37dd7",
+      "bytes": 395266,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_10_t0_i1/c028.npz": {
+      "sha256": "59f7f695db4b9028293da217aff9c46f4f200d591dd438f8f030ce95ac071130",
+      "bytes": 395266,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_10_t0_i1/c029.npz": {
+      "sha256": "1ecf2711f1db334a3de15e55aae62ed0ce6c5b372de85553bf23b5e393d55bca",
+      "bytes": 395266,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_10_t0_i1/c030.npz": {
+      "sha256": "62d5ea5df8ee412258f8b1405d1b89b08b20124e3f0ba4c7134dd855dd279bde",
+      "bytes": 395266,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_10_t0_i1/c031.npz": {
+      "sha256": "9ec4935f323a5d0a37f6ab7dfd54e1d4a1274c15bb740fa2f6438a7036db840a",
+      "bytes": 395266,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_10_t0_i1/c032.npz": {
+      "sha256": "ca9ab791bc5c860bb7d602ada97f35961cdf03e80f1fae71a4bb8a10b7d7f98e",
+      "bytes": 395266,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_10_t0_i1/c033.npz": {
+      "sha256": "186ee2778e665881c17c00600fc255675fda6a77c0973ec89ad742b8adb26e26",
+      "bytes": 395266,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_10_t0_i1/c034.npz": {
+      "sha256": "88e9dac7bd3dcd8bf007db72f3f12a00f5275aaad76b471879dfc6b3e3754a1d",
+      "bytes": 395266,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_10_t0_i1/c035.npz": {
+      "sha256": "d332eef5b9e964197a7b013f3fd169453f7bdd0373d80267f8aa898f13faec95",
+      "bytes": 395266,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_10_t0_i1/c036.npz": {
+      "sha256": "46e3bcc08dc59fa6f95c416f46a017693d0ca2aa4a490a742580b103d6b60e4d",
+      "bytes": 395266,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_10_t0_i1/c037.npz": {
+      "sha256": "de3837439214625902ab6ad32ab32397ab039e9305e1128941efd5c324d63c90",
+      "bytes": 395266,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_10_t0_i1/c038.npz": {
+      "sha256": "d9b7092fed5d54273543dcf55beefa359e16ca7a9bab4338536e1ea5812ddcd6",
+      "bytes": 395266,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_10_t0_i1/c039.npz": {
+      "sha256": "fbdbdf54011d363b39c24dc57aa20dbbbb5f8d52d680aebcb29c8fa11643f964",
+      "bytes": 395266,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_10_t0_i2/c000.npz": {
+      "sha256": "e4a26882de47b9de77f590ce18878909400e0a0009541762a4faf3d9969af89e",
+      "bytes": 395266,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_10_t0_i2/c001.npz": {
+      "sha256": "81cda3a305dac79c946bf23fdad8861feae688f6da6dc4cc97e1f9a19be49ee6",
+      "bytes": 395266,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_10_t0_i2/c002.npz": {
+      "sha256": "46b26fdaa9eaa865ac75563fa51277b54ef0031950af2e313a244273f1f0c003",
+      "bytes": 395266,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_10_t0_i2/c003.npz": {
+      "sha256": "f829f50327358149dbaf88e78ba6808ffd9c7526b28eb190d3578164042a636b",
+      "bytes": 395266,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_10_t0_i2/c004.npz": {
+      "sha256": "86d796eb61ccee3359e30f14dae0f4b1218a15804947e91960c9eb215739b1fb",
+      "bytes": 395266,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_10_t0_i2/c005.npz": {
+      "sha256": "1e0645a6f68231bc639e310f43e40c3c28bd557b5b9b2bb8aecc19e9015d1c6f",
+      "bytes": 395266,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_10_t0_i2/c006.npz": {
+      "sha256": "ba081dede196532a798ae5125a15c26013f9a62bf1251f2842e814a1d684c558",
+      "bytes": 395266,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_10_t0_i2/c007.npz": {
+      "sha256": "88645825564f4292a63c922e2a593fef3a96b78b6aec1555a098abd701706cc5",
+      "bytes": 395266,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_10_t0_i2/c008.npz": {
+      "sha256": "f0397cac80e1578ee4536593da1ec281b73dde570cb55cf8c3aee136445b6e2e",
+      "bytes": 395266,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_10_t0_i2/c009.npz": {
+      "sha256": "310f6248a14892b49bd0ce3ba06fe6168d5ac0d9d3000b3ec6081c6b69eb01f2",
+      "bytes": 395266,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_10_t0_i2/c010.npz": {
+      "sha256": "449581285ce26e26f4c806c757877036d1a363a53bb28141ed7a28cd0118c57e",
+      "bytes": 395266,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_10_t0_i2/c011.npz": {
+      "sha256": "4573888812b38a01f56fcc6af8cb55c51b44ae5dfcf6297e08c2314b6cfa5502",
+      "bytes": 395266,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_10_t0_i2/c012.npz": {
+      "sha256": "36e2f5e49fc3b227d14132e2a262d4f983d2ad800584355058eddda5a1804e7f",
+      "bytes": 395266,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_10_t0_i2/c013.npz": {
+      "sha256": "586f57792563d476d6a4942352c6c69e6324ee352c26b6e3042bd930e0bcdf6e",
+      "bytes": 395266,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_10_t0_i2/c014.npz": {
+      "sha256": "6b359ebd2484454e1ad42954ea336a1ac4a29614d29ea5c315fb30b8806aa62d",
+      "bytes": 395266,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_10_t0_i2/c015.npz": {
+      "sha256": "fc323236761cf3c095395841929d92b1cd0cb6a1f0945ba72c77545353bdb5bc",
+      "bytes": 395266,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_10_t0_i2/c016.npz": {
+      "sha256": "9ac70fc611e985f5fabad56ccce6767e2fdc29bc4ea1735e6192811230c7145e",
+      "bytes": 395266,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_10_t0_i2/c017.npz": {
+      "sha256": "8e71da38ad1e66de0c7043f5a0753e98147e653fe6678dc2a0ba28660d374a0e",
+      "bytes": 395266,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_10_t0_i2/c018.npz": {
+      "sha256": "ed135e312f0d3393bf9e6a0c8a2d194c39ca476e663fc02dd94871126578dffa",
+      "bytes": 395266,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_10_t0_i2/c019.npz": {
+      "sha256": "2c58a1183bf0048e18c8c225613301dced6cda4d0fc9c2570f1163ff30712b7c",
+      "bytes": 395266,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_10_t0_i2/c020.npz": {
+      "sha256": "fa05d93b9215b9db23a0a1230c71ec50a506ff6bb5755ddb559040c70780f3b1",
+      "bytes": 395266,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_10_t0_i2/c021.npz": {
+      "sha256": "d5aefcdfad2071b1780fade5f0db10562914e420ea33b43fff1f75bddbdb2155",
+      "bytes": 395266,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_10_t0_i2/c022.npz": {
+      "sha256": "76c647f49d402eb460897d3dfd67afea9ac2c4596717b4415a75b7f3c6fda5d0",
+      "bytes": 395266,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_10_t0_i2/c023.npz": {
+      "sha256": "a55ce2062d76c506e678296215ba82f0487bcc4dda8a203a58f78b8255ead7d6",
+      "bytes": 395266,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_10_t0_i2/c024.npz": {
+      "sha256": "f997ff4854b8c8cb2dddce0f6569cc8f6665a8d285e5ebf64bf0a1b2d43f6949",
+      "bytes": 395266,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_10_t0_i2/c025.npz": {
+      "sha256": "b900dd1a5bf9e2f878fdc44a9235376359e64a6b6ff748dcaf298b4c42dc65cd",
+      "bytes": 395266,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_10_t0_i2/c026.npz": {
+      "sha256": "98ca8263ca116190b4738e9a9bb457e99447ed7a058b936f11dd67f2b22be66c",
+      "bytes": 395266,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_10_t0_i3/c000.npz": {
+      "sha256": "a3aabbb878505fb535d299d1dac4ddea9a4e9153a7b9bf151d013b52fdd8e7b9",
+      "bytes": 395266,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_10_t0_i3/c001.npz": {
+      "sha256": "693ae05db7ec7f64de9f7f8133705d9205c26d8814daf36752264cf2d8cbd5b3",
+      "bytes": 395266,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_10_t0_i3/c002.npz": {
+      "sha256": "9c732a00287c8fbc3d7c81b50c3860a3baa35902c74afeb76eca354207227f51",
+      "bytes": 395266,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_10_t0_i3/c003.npz": {
+      "sha256": "3a1945e1e1fbba65f654a8e0ff47c665936ba2525fccb9c7266b914a3501b8fd",
+      "bytes": 395266,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_10_t0_i3/c004.npz": {
+      "sha256": "a1e204f1073c2bc1dce9f8c797bda564f27cfbd8a074c76a63777ad0bc3db92c",
+      "bytes": 395266,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_10_t0_i3/c005.npz": {
+      "sha256": "d86a2668ea10865978078d26826a40bdae3ea77bb28fcd9de877b198bfb2219f",
+      "bytes": 395266,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_10_t0_i3/c006.npz": {
+      "sha256": "b3ab8e6a8c974bf156e3138f33739738d386f29d606a5e7440b70e72a260e699",
+      "bytes": 395266,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_10_t0_i3/c007.npz": {
+      "sha256": "34566af26c49df50369981f95f132d79cf21cf791cd6a59ffb0a4dae8feff4bb",
+      "bytes": 395266,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_10_t0_i3/c008.npz": {
+      "sha256": "47d6f2403f726a545fed0ae4b664194812a69d5f36998ba039f019c38e75bd87",
+      "bytes": 395266,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_10_t0_i3/c009.npz": {
+      "sha256": "edcb62398d5b85190deac9305de3e084331225f3c575b82143a6e247a8136179",
+      "bytes": 395266,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_10_t0_i3/c010.npz": {
+      "sha256": "1cd69f2918aaac8cb1c3db975a74c8c639bc3a4d00ede42c07560fbcc953ba63",
+      "bytes": 395266,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_10_t0_i3/c011.npz": {
+      "sha256": "69b896bec5686ac68b3f59745f0afedefa6cb77fc1683c1a74ea8e928e2b0e35",
+      "bytes": 395266,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_10_t0_i3/c012.npz": {
+      "sha256": "10bc3dcb30a8445c3c21723361c10c2438dc80c3e4fc85dca9f1edebef4006d6",
+      "bytes": 395266,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_10_t0_i3/c013.npz": {
+      "sha256": "95ff81dfd70c76554db65c48a6191c8dfc89891814c72494cf79ad6e951f35cf",
+      "bytes": 395266,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_10_t0_i3/c014.npz": {
+      "sha256": "c784521cf894f273dba9ec0011704e3e18bbaadc7947d30cfd316af62fc5c678",
+      "bytes": 395266,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_10_t0_i3/c015.npz": {
+      "sha256": "36136bbac0269c38671aeaae1eaf17e4c359b46eb2e940fb3aba1b543c2af846",
+      "bytes": 395266,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_10_t0_i3/c016.npz": {
+      "sha256": "c3925206c8bc791e09905b529ebf16a48520a0ae5f0dcaacdd649dac3d7cb02e",
+      "bytes": 395266,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_10_t0_i3/c017.npz": {
+      "sha256": "f84ff464dfb24293eebd2d7e75d432ce75224c5c8a4550f1171ef17a4c7eb7d7",
+      "bytes": 395266,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_10_t0_i3/c018.npz": {
+      "sha256": "0e36f0f5da85fd4e061fe90c042b3991958616aca3d39f5c99b04a574f137670",
+      "bytes": 395266,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_10_t0_i3/c019.npz": {
+      "sha256": "eee6d011462c54134f81454280c3277f5271b75d0d628af03955d05ed77ae1b3",
+      "bytes": 395266,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_10_t0_i3/c020.npz": {
+      "sha256": "4cd79e05974e4b0112b7e167dba98537ff7eea5b0dea900bdb89e93c24d52087",
+      "bytes": 395266,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_10_t0_i3/c021.npz": {
+      "sha256": "dc2e9bdd12d61c9e9bcb2316fae9c5a56e0464d8a5ed4b807a977767d012d093",
+      "bytes": 395266,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_10_t0_i3/c022.npz": {
+      "sha256": "4e8d6b58a1bd6390e59d3ce5a8345bde19d71e0bf4ea095a24ddc7bfc4a737b0",
+      "bytes": 395266,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_10_t0_i3/c023.npz": {
+      "sha256": "8281a6eec2348d67009b6c43faf9ba3e33ac6cf59a0c045727a4a5f9d25fbf61",
+      "bytes": 395266,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_10_t0_i3/c024.npz": {
+      "sha256": "c556a59064450c5800d4ec07e14e35ca943226b0c90e892a8d5e7615ab47eee0",
+      "bytes": 395266,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_10_t0_i3/c025.npz": {
+      "sha256": "6f3cdc55e71ecd17e2e7a68d1ffc1f96b2382460a6396e6f78037ff63dec8ff5",
+      "bytes": 395266,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_10_t0_i3/c026.npz": {
+      "sha256": "2a53629cdaa4c8cd23a78f796818794514aff1aaeeb7512cf3e0ca8e74711146",
+      "bytes": 395266,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_10_t0_i4/c000.npz": {
+      "sha256": "ed164276defefffbe9d454ff899958005b84f8957f50196adb0c27c1f13f60b5",
+      "bytes": 395266,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_10_t0_i4/c001.npz": {
+      "sha256": "a72a87852f56bb6a4b94e96831388acc73a72042177e157a26329f64d776c414",
+      "bytes": 395266,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_10_t0_i4/c002.npz": {
+      "sha256": "c72737bb19adea62a16a0203db06e1c134b7bbc97aed661aa036037b27b927ed",
+      "bytes": 395266,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_10_t0_i4/c003.npz": {
+      "sha256": "b3562bbfa599cadd1aafa131fea2d3227ac3e5afa1a1d13a7c713ab9ff91aa52",
+      "bytes": 395266,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_10_t0_i4/c004.npz": {
+      "sha256": "1f4a9b90c0535f7e197da2cb0fee056f202eb31aebea14ee93297b7072d9e0c7",
+      "bytes": 395266,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_10_t0_i4/c005.npz": {
+      "sha256": "5baf31d0cfbbaa9ef6cece0af15dcf287ae1d0c55fb0a8c5c2a712e5e5c6e649",
+      "bytes": 395266,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_10_t0_i4/c006.npz": {
+      "sha256": "d59564300b96a14c37a8b1fa97ccd0e484c0e52ad666108db1b7010c741608d7",
+      "bytes": 395266,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_10_t0_i4/c007.npz": {
+      "sha256": "fd7f84063e7e6050c35af7931967f96fc52bf6201671388c0ecbf5a115a2ea94",
+      "bytes": 395266,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_10_t0_i4/c008.npz": {
+      "sha256": "a316f21c4353b7abf77a5528760721dda44dccdec1aaeb5b0058db911324a7fc",
+      "bytes": 395266,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_10_t0_i4/c009.npz": {
+      "sha256": "af4d5a67570c0f4c9d74b28948cad69ca5f6deeb6b899058c238fb082f0aff20",
+      "bytes": 395266,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_10_t0_i4/c010.npz": {
+      "sha256": "acc0e766b800151d19b1f52eb6bede0b05c34b5cac4ab08a06831bf54e6ce0c0",
+      "bytes": 395266,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_10_t0_i4/c011.npz": {
+      "sha256": "cbd58bc71e3ac481b6de86379027400109128f128eabe2f13a3c77383f2336a0",
+      "bytes": 395266,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_10_t0_i4/c012.npz": {
+      "sha256": "33522ab4293e3bf4a254837548e2fd7ce1dbb81f7f9c172bc5a21fcca4fb724f",
+      "bytes": 395266,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_10_t0_i4/c013.npz": {
+      "sha256": "7d69e405a78ae12ca017f15de9a5d60935b567aedd261e3df4d62e0b9034c97e",
+      "bytes": 395266,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_10_t0_i4/c014.npz": {
+      "sha256": "eadf891c430dfac8d42d111ef6567c808dd16555fa342d9fa5eb22b33829c8ac",
+      "bytes": 395266,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_10_t0_i4/c015.npz": {
+      "sha256": "abbda9c550756d859d7a6d0f03b75fe6d3c4cc4fdbf3d501199b1f0c5fb7ebc8",
+      "bytes": 395266,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_10_t0_i4/c016.npz": {
+      "sha256": "e84197530ad11ce2d5b04b176255b421c3a66d0048766945f192d80ae6cbfe78",
+      "bytes": 395266,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_10_t0_i4/c017.npz": {
+      "sha256": "ef210d59c9474e1705ea46a6bc50597274217494f62a64e693ba64099702cc73",
+      "bytes": 395266,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_10_t0_i4/c018.npz": {
+      "sha256": "b31d7916f79300ad53b33fe2436b50afc5bd8ef3c7676305153ce08fa2d1c2e0",
+      "bytes": 395266,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_10_t0_i4/c019.npz": {
+      "sha256": "eafbf7038cd572479e493ffa625e7f5c9fcfdbd548837c43e6628ae4460a6419",
+      "bytes": 395266,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_10_t0_i4/c020.npz": {
+      "sha256": "31ed038c0da0cd455bd9e1960e5de75fce068fbc0c09a3a3e50eb863e0298d6f",
+      "bytes": 395266,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_10_t0_i4/c021.npz": {
+      "sha256": "95ec8e99979ef18a997e1bf768d796f9c5f6406b05d2cb97e7bc1b65aadbca07",
+      "bytes": 395266,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_10_t0_i4/c022.npz": {
+      "sha256": "bfac83be2eea68cfb6dcd65a47c878feab77fae81f42519200943cb667ee9979",
+      "bytes": 395266,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_10_t0_i4/c023.npz": {
+      "sha256": "6799bb9378cb9ef3b69f82f0a591783e62cb4fe9ffd5c071790a394a989bb67c",
+      "bytes": 395266,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_10_t0_i4/c024.npz": {
+      "sha256": "392379823f2ebba96cf551ca2904fa133b2d7d14aaa48af61f8ac545670f894d",
+      "bytes": 395266,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_10_t0_i4/c025.npz": {
+      "sha256": "de180c5c94a194b2134580683cc4e3c09427bdc808df3b649841eeb30f63dcee",
+      "bytes": 395266,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_10_t0_i4/c026.npz": {
+      "sha256": "59fea7b41e92000194e98bf8a3552a1112564f41924126af4e235903d1b3bc29",
+      "bytes": 395266,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_10_t0_i4/c027.npz": {
+      "sha256": "addd56d61f7fd58a5bc529ea84d9c75dd31af4c89b1119de020600d434483a76",
+      "bytes": 395266,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_10_t0_i4/c028.npz": {
+      "sha256": "f37ddc11acb2c96732021d15243d05d8eca461ef32e2d8751a2429800ae37b68",
+      "bytes": 395266,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_10_t0_i4/c029.npz": {
+      "sha256": "4e71ec8c66ebe6a4d0d2eda74b2a310afb2da28ff51e041b99486447433d945c",
+      "bytes": 395266,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_10_t0_i4/c030.npz": {
+      "sha256": "19c46592862297e3e6a3f54d4f94ff98aeb58f4e194d8466d617e4bc4daac159",
+      "bytes": 395266,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_10_t8_i0/c000.npz": {
+      "sha256": "984a0d21352bf1a347899779c09a0324f1dcbad3d17b76b26911148954e2a153",
+      "bytes": 395146,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_10_t8_i0/c001.npz": {
+      "sha256": "7d7d199c74009dac5c67c16b28b75e699efe276e1364ca4e8fafae1d73c57455",
+      "bytes": 395146,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_10_t8_i0/c002.npz": {
+      "sha256": "3d7dba89bd093bee25ce4c203c409f4e55c80789b9abd9e364878f7b2712509b",
+      "bytes": 395146,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_10_t8_i0/c003.npz": {
+      "sha256": "1f17b1fffd960199fea3cef4831b62cbaf8de170c6a64e1aa43d7d6483178440",
+      "bytes": 395146,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_10_t8_i0/c004.npz": {
+      "sha256": "0601f55b3cf06eccc77bde5207888b9fe30efe7236def27c2411bb8e37546462",
+      "bytes": 395146,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_10_t8_i0/c005.npz": {
+      "sha256": "684d8aacdf5685972915eae3b27e82fc634260c870302560a3b1b532a39af428",
+      "bytes": 395146,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_10_t8_i0/c006.npz": {
+      "sha256": "0e8f2a895d6ce7a1b31e9b44e2e5bbe93484318cce1e6d2bbbe0bcbaa0a8a35d",
+      "bytes": 395146,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_10_t8_i0/c007.npz": {
+      "sha256": "97d5c08f95f121144109dc74acfe723497d877fc273127a850405045ea3bb429",
+      "bytes": 395146,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_10_t8_i0/c008.npz": {
+      "sha256": "a2e9d2de2632aa670921402d225b2d45cdbc7f10907d69a923c099db52ebd07c",
+      "bytes": 395146,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_10_t8_i0/c009.npz": {
+      "sha256": "bf8e02874a795ccec03c0b38a633e774fa91001e5ded8d6964560b6e2fda311e",
+      "bytes": 395146,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_10_t8_i0/c010.npz": {
+      "sha256": "609e63411460ad5443143ffffc32abe00898ad281a88891e02cc6c4e130c8e11",
+      "bytes": 395146,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_10_t8_i0/c011.npz": {
+      "sha256": "1fd8cb9ff077e83dda095b47b3e5922c09c78737743d292afc6566d1dcb85edb",
+      "bytes": 395146,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_10_t8_i0/c012.npz": {
+      "sha256": "bd8185d7461080522f6feab666c079d339dc3c450c9a14112290b3116fbebe34",
+      "bytes": 395146,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_10_t8_i0/c013.npz": {
+      "sha256": "2a003cf78d4ac3169c92113191e74cdb1c92197724e0e8965e4333afef67833d",
+      "bytes": 395146,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_10_t8_i0/c014.npz": {
+      "sha256": "2ab2b61531bc1212ad6c5ddbd056ea80e3b6d843ffda380f514fc583f69240b3",
+      "bytes": 395146,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_10_t8_i0/c015.npz": {
+      "sha256": "3175e87c74d5f94623931c6f046ca8d97331c20642602df627a5a29099debcf0",
+      "bytes": 395146,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_10_t8_i0/c016.npz": {
+      "sha256": "2b835f81adae4cdfe323585890fae0b4094b8a581bf414f749916f8378a4d88c",
+      "bytes": 395146,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_10_t8_i0/c017.npz": {
+      "sha256": "cc4e6386880d56204581bd12f517f3c54712459e1ea204ae6a4454bcf50e0212",
+      "bytes": 395146,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_10_t8_i0/c018.npz": {
+      "sha256": "129f759a3639f7108ad3900a5674047146b0a427cf5b0f40913e3c3c528952e9",
+      "bytes": 395146,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_10_t8_i0/c019.npz": {
+      "sha256": "9f1a962ebf4bee90329826aa854e2a39e7f811a9a0d22ed32c063d831928e4b8",
+      "bytes": 395146,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_10_t8_i0/c020.npz": {
+      "sha256": "e6bb33aa48173da9ecda3ebadfb3693a3929b6a1d8f44f2d65bf3229a25dac4f",
+      "bytes": 395146,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_10_t8_i0/c021.npz": {
+      "sha256": "cafbec8f50cb4bcffcf7c39004ddd9347290f0d10442ee18e2d060b658023281",
+      "bytes": 395146,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_10_t8_i0/c022.npz": {
+      "sha256": "11d3ec5e3b0deefaf0d4a2574484a59278819c10a3a5f5b127ee49feef321568",
+      "bytes": 395146,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_10_t8_i0/c023.npz": {
+      "sha256": "44322735e6956d5e1dad43a99dc481ab8c82171525c59b7563aa93b9194d7351",
+      "bytes": 395146,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_10_t8_i0/c024.npz": {
+      "sha256": "35507bfa3d3292ba9fdff0550b7cd6c67b3ff6b1b02f77e8d931866587578f8a",
+      "bytes": 395146,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_10_t8_i0/c025.npz": {
+      "sha256": "b53e670319006a175fb441e656b48364685b901c28c1fa01d423ad284b78824f",
+      "bytes": 395146,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_10_t8_i0/c026.npz": {
+      "sha256": "9f77024f61cd61218f0291352160b0e85590af3dd304b6044d46bffeec249a06",
+      "bytes": 395146,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_10_t8_i0/c027.npz": {
+      "sha256": "b4786ce19cfb66023f0268bcf5eb17ab8e891fc5ac8648f32ff4ef1226f50323",
+      "bytes": 395146,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_10_t8_i0/c028.npz": {
+      "sha256": "b48a41ccb6c5507025fee629648864d04f021d08b447891875e084efc447928d",
+      "bytes": 395146,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_10_t8_i0/c029.npz": {
+      "sha256": "7069ca024c0f175379afe770f269668171b6ba7c977f6fa67f86b82e56dea4ee",
+      "bytes": 395146,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_10_t8_i0/c030.npz": {
+      "sha256": "d116d0280bd73c872aa74d089e7a81f061c83e06d235b6968ddee28dd6e46fe7",
+      "bytes": 395146,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_10_t8_i0/c031.npz": {
+      "sha256": "f6469b9803134a68ecf2e7458b1d27486254026d3a9ba6124e2064bd44885941",
+      "bytes": 395146,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_10_t8_i0/c032.npz": {
+      "sha256": "b94e71739a01722b7986331bc773fc745119c3b67406a14d300701157f49ad6a",
+      "bytes": 395146,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_10_t8_i0/c033.npz": {
+      "sha256": "d3b11e03febccc35cd730c10eb1c4114477bb565c651e0bf99daaa543d05a938",
+      "bytes": 395146,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_10_t8_i0/c034.npz": {
+      "sha256": "2eba44303e1ee3021b5d0e8792d346eef38565aff530753979d3551f40aa0830",
+      "bytes": 395146,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_10_t8_i0/c035.npz": {
+      "sha256": "26898545ab972e58e677915a9eb00fbfa8c7002b24328ee6dde42a261f597a13",
+      "bytes": 395146,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_10_t8_i0/c036.npz": {
+      "sha256": "35c3008d46bf335cab93c7a80940cb1cb5c2e09251d32d984a9007dbbdfb93ba",
+      "bytes": 395146,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_10_t8_i0/c037.npz": {
+      "sha256": "d71bbc19726de8972dd86a66ed467d81923b17e4f752b5d001222a3e050ef2b8",
+      "bytes": 395146,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_10_t8_i0/c038.npz": {
+      "sha256": "9a3fa42e8affcf0ab37681b525eb364f1d5e5fc6c59f42e44d2fd1bfe93e21a5",
+      "bytes": 395146,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_10_t8_i0/c039.npz": {
+      "sha256": "9d579ec9a41dd19e50ea4518f2ae98962084bc566bc5955c08a3eb522181c64e",
+      "bytes": 395146,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_10_t8_i0/c040.npz": {
+      "sha256": "2190a41ca68829bd769124027a8baf2d8fca668ae0d5c37f0e4d1e8d8928a995",
+      "bytes": 395146,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_10_t8_i0/c041.npz": {
+      "sha256": "92a0640b109b3bb9eb659c85aa6a98422a376c2dafe83839d0ffb397154696d4",
+      "bytes": 395146,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_10_t8_i0/c042.npz": {
+      "sha256": "b0871081f014001dea51efeedff11148af41f5cc749e64e82d458e22428a9204",
+      "bytes": 395146,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_10_t8_i0/c043.npz": {
+      "sha256": "59ab1309799ce861c9872f2d36026adc088d57b20ffbf296377829b75b676e93",
+      "bytes": 395146,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_10_t8_i0/c044.npz": {
+      "sha256": "760314371b67b67d23334d735c48939f85be32f135602cf9c9cc57c3c363b0f1",
+      "bytes": 395146,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_10_t8_i0/c045.npz": {
+      "sha256": "e880412435d6c2c8315c30712013cf81cd046adef3897ab45e2e4a87d4e4d664",
+      "bytes": 395146,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_10_t8_i0/c046.npz": {
+      "sha256": "61ee0a93e68773a141ffc8887710a859b68321a982c7b6cab4cd68568b2ba829",
+      "bytes": 395146,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_10_t8_i0/c047.npz": {
+      "sha256": "424e2a0d6c7c8fcb0c479ad2ada93c27c51adfde75a42e72a2127c0087c1af5d",
+      "bytes": 395146,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_10_t8_i0/c048.npz": {
+      "sha256": "efbdda04ccbf630b5605c29a5495df47ae7e87229dfcdbdda861101a5bd30a0f",
+      "bytes": 395146,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_10_t8_i0/c049.npz": {
+      "sha256": "d88f1cb5f354f4e28dd3d85d747425c6de72fbccd3f6dc22e71e4fb74431abe6",
+      "bytes": 395146,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_10_t8_i0/c050.npz": {
+      "sha256": "3d80d67c46ccdfa1a72925d7beee4875e5fb7677a4fecf85119144dafb80f791",
+      "bytes": 395146,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_10_t8_i0/c051.npz": {
+      "sha256": "e4478adae89368a17042c8644da6352d996f15744202c5de2e8d12dab67d2fc5",
+      "bytes": 395146,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_10_t8_i1/c000.npz": {
+      "sha256": "04789ad8747d1336d39d0559fd7a12830dbd4aa9c6c6646a1aba4da5a7d2b487",
+      "bytes": 395146,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_10_t8_i1/c001.npz": {
+      "sha256": "2dfcd5e5befb6434917511d71446172247dfa859de27292d56bf084af08c578b",
+      "bytes": 395146,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_10_t8_i1/c002.npz": {
+      "sha256": "442475a50dc42afcdddfa92b17b1b53f30c80dc6a895f474707d04b9729a76de",
+      "bytes": 395146,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_10_t8_i1/c003.npz": {
+      "sha256": "b078724f81f8087cdcf920ea853263f91bfc38a321e7d3e0e853f82cd7c9f3bb",
+      "bytes": 395146,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_10_t8_i1/c004.npz": {
+      "sha256": "be8f27eca7a8b6aaa0d9f7111226e55bbe57e29b85b3f06e60cc58d649447edb",
+      "bytes": 395146,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_10_t8_i1/c005.npz": {
+      "sha256": "353b1b3d11f52ec28c34109f8b3ebfe33aaa03cdebc5f171da8261a38c09dddf",
+      "bytes": 395146,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_10_t8_i1/c006.npz": {
+      "sha256": "637c5ba2e5dd0c84a6579afed57ee51528e94e1d3f07ca6321057d0a193d5cfc",
+      "bytes": 395146,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_10_t8_i1/c007.npz": {
+      "sha256": "97eeac41192346a91f49db80ef0a9ccdcbe8a0a754c364eb815942d3c78337f3",
+      "bytes": 395146,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_10_t8_i1/c008.npz": {
+      "sha256": "fad1d4b438780f7794b0204bcc2195dbda75181d0b5921e6047c991e14d0ab0c",
+      "bytes": 395146,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_10_t8_i1/c009.npz": {
+      "sha256": "ff5cd289ea954233a415183de68714664859c2a304b5549116f51c6856baea34",
+      "bytes": 395146,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_10_t8_i1/c010.npz": {
+      "sha256": "fa91c07ffb1ed030885ba986cc45984f73e59649d3262155d7ae300e79d10313",
+      "bytes": 395146,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_10_t8_i1/c011.npz": {
+      "sha256": "20eef69625f57d71f9fba414ea43ec3a6d57bab25fadfc81c8de96c0d8b9a4c8",
+      "bytes": 395146,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_10_t8_i1/c012.npz": {
+      "sha256": "da47c2c0d485c6d9fb812e958e32099422f7c75a7d423c25b5f6a56ba2884e8c",
+      "bytes": 395146,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_10_t8_i1/c013.npz": {
+      "sha256": "32f4b77fc2dc46ff7c6cb3ac077fd38a078f32ef5f6910ded030a2954f559964",
+      "bytes": 395146,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_10_t8_i1/c014.npz": {
+      "sha256": "b586aa64b4d19642ed059bb25e3e557f3ac6a6706de2f9c63cb4d61adfe1458c",
+      "bytes": 395146,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_10_t8_i1/c015.npz": {
+      "sha256": "0c7bb0fcfd870352e073f0be42d864cd861f1233853e6f5a54aa2f4e2d7a7d1d",
+      "bytes": 395146,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_10_t8_i1/c016.npz": {
+      "sha256": "10cb4a1c9d2a70390624d5555d3fe0b39af564792d34bfa0aa0c5603c71bdbc1",
+      "bytes": 395146,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_10_t8_i1/c017.npz": {
+      "sha256": "c0f9dcac9c324346b5571ba388b6821fdf945e9afbd244791a3064a02e9f13e9",
+      "bytes": 395146,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_10_t8_i1/c018.npz": {
+      "sha256": "4ff28086165b8c92f99769045ffc5b09a752616523e2a4228406101c23d3be46",
+      "bytes": 395146,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_10_t8_i1/c019.npz": {
+      "sha256": "5f80d64bc9453fd9c11d0a83d75ef93163c2f08363007b40cc2d54345fc575a9",
+      "bytes": 395146,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_10_t8_i1/c020.npz": {
+      "sha256": "12aacc4e651c8d97d064dd0363d397ce0fa91e409fb05330fc645aee13798d4f",
+      "bytes": 395146,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_10_t8_i1/c021.npz": {
+      "sha256": "e0a1813b3f9c8b48253462ccf42bb55c7bf81f1a870e743c9481a188d7225bfa",
+      "bytes": 395146,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_10_t8_i1/c022.npz": {
+      "sha256": "e8841b741ce3c232da63f2d3d84751df2b589a7008d785fe70210e898e0d9d2c",
+      "bytes": 395146,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_10_t8_i1/c023.npz": {
+      "sha256": "d943f7624eb086a0830ad0a015293f768d829e9f9aa0680ecf1dd65fd90a1d06",
+      "bytes": 395146,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_10_t8_i1/c024.npz": {
+      "sha256": "b316deee58ff4faf68d8e85f6b8701fad97dfb2a41b70f8a7a7e2550b5b82019",
+      "bytes": 395146,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_10_t8_i1/c025.npz": {
+      "sha256": "940d27deb894eb190d4b5ff4716fe1c72d2b0f6b12f1d5561fb489693c3cf798",
+      "bytes": 395146,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_10_t8_i1/c026.npz": {
+      "sha256": "8dcc3359bda7233ec86a4ffe747f7c84a90b7ef6d9a56d478884689f6ea67d71",
+      "bytes": 395146,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_10_t8_i1/c027.npz": {
+      "sha256": "deb314cae4d0deb1bd1c8ea0f9d505cc4d177fb57cfa14ce97513d4b7819db1a",
+      "bytes": 395146,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_10_t8_i1/c028.npz": {
+      "sha256": "db72cba53e059751ab9d2f6501b377c03ac164f63ff0b3f10c85d1a3225ae65a",
+      "bytes": 395146,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_10_t8_i1/c029.npz": {
+      "sha256": "0f7dc8f3c3a96321cd1a2b77f2ec33abd79598e771a86f5228ffd4523006b960",
+      "bytes": 395146,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_10_t8_i1/c030.npz": {
+      "sha256": "4eb6e38da06456fd2f6091173c3f278b827b01c17092cb07898172b7ab03d7d5",
+      "bytes": 395146,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_10_t8_i1/c031.npz": {
+      "sha256": "f0fd67870e5699d525ae9e2086d931c330308dacd2da3951bd44c900dce66b1f",
+      "bytes": 395146,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_10_t8_i1/c032.npz": {
+      "sha256": "5d5076ea50ec6e649ec9e2835f6c44ca232f9ab080c876911d20400ea8b0c3d9",
+      "bytes": 395146,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_10_t8_i1/c033.npz": {
+      "sha256": "2ccb0411f745b6977df49148c4b713a457befa26171327d7c8fb8e80f696add1",
+      "bytes": 395146,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_10_t8_i1/c034.npz": {
+      "sha256": "83b5d38842d921013fd349abf6245991e108313e81375eef18184126335db048",
+      "bytes": 395146,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_10_t8_i1/c035.npz": {
+      "sha256": "2f2dfe76dc545f5bd7ca6722d589953809a2ae972708562af89186b7c4cc2f0b",
+      "bytes": 395146,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_10_t8_i1/c036.npz": {
+      "sha256": "8902f14f11a60c2085bb2f55b831ea78d446799defaa6aabf04c8a5140879b34",
+      "bytes": 395146,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_10_t8_i1/c037.npz": {
+      "sha256": "172eae93fb6eaebedc6fe3cb879ca3773716182ad7ed0bd812291f70475c9361",
+      "bytes": 395146,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_10_t8_i1/c038.npz": {
+      "sha256": "ae0ef54e39dd9de75384e85338b9fab2d704e54fb5a6e65c62045215017ca4b0",
+      "bytes": 395146,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_10_t8_i2/c000.npz": {
+      "sha256": "82a55d415673f5f129bf1a0370363dde06abb1de064f7bf4164c9813c762af0b",
+      "bytes": 395146,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_10_t8_i2/c001.npz": {
+      "sha256": "2f6ce9ee96850ff9e5c647363abbcaa3225ce4f3139d2663987e78dd92bb989a",
+      "bytes": 395146,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_10_t8_i2/c002.npz": {
+      "sha256": "fd1f00bde2ff4399e43c3fd72aaa86711c9de60a99a840890c18c4823e88e06e",
+      "bytes": 395146,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_10_t8_i2/c003.npz": {
+      "sha256": "d9f8ca80ecadbc6a327a18d02e78ffbba35f7f9ed0a6da53fa2eda3e2a0082e1",
+      "bytes": 395146,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_10_t8_i2/c004.npz": {
+      "sha256": "2a3652cc91d233ee3aa5e628d6ecf9294077c8e252cea936eba27ffa47e8f430",
+      "bytes": 395146,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_10_t8_i2/c005.npz": {
+      "sha256": "afa8fd6558ff1ac2dda4278f5d7daa988526aface3698cad241950408f5a61a3",
+      "bytes": 395146,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_10_t8_i2/c006.npz": {
+      "sha256": "fab353d405a9086b5aaae1cd5df89c8a926bec6f1f0cfda9caf45fd34714fcf8",
+      "bytes": 395146,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_10_t8_i2/c007.npz": {
+      "sha256": "59ce825aa5f0add0e8ce8e58f3062aee7511b8856a882045c47278333b3a3a02",
+      "bytes": 395146,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_10_t8_i2/c008.npz": {
+      "sha256": "ee92c94741975c6f0d2b03aeee1c51b0d2a38ff0f0fb162f20cb0b6a360067bd",
+      "bytes": 395146,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_10_t8_i2/c009.npz": {
+      "sha256": "88a100ee9f0893d1716453d6e5ae32fb83b86d2296d5c3f08d1d5de2c4e0650e",
+      "bytes": 395146,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_10_t8_i2/c010.npz": {
+      "sha256": "9ab101da7af2aaaf076ef2f15364205c4463c73b5ed3824520e82610b1f958da",
+      "bytes": 395146,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_10_t8_i2/c011.npz": {
+      "sha256": "fb281cc76186c71452a985c6ffb5cd23b689ad9a40dfb1cb30b549a33602738b",
+      "bytes": 395146,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_10_t8_i2/c012.npz": {
+      "sha256": "f40c929389bd665d2f29b8877785851cacc3e3cd8ddecc53b01c3c98e527675a",
+      "bytes": 395146,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_10_t8_i2/c013.npz": {
+      "sha256": "35bb9396839c3ed0a00920063cc94239706a5b684e598d0673e8101bd3220601",
+      "bytes": 395146,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_10_t8_i2/c014.npz": {
+      "sha256": "db65886fe074ce948db5a00059d1e0ef7d3dccbef16bcda501de7748cc225666",
+      "bytes": 395146,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_10_t8_i2/c015.npz": {
+      "sha256": "599128d3240ba31bcb80db36b52c9ffe51cb3f6c4bb1d50c3b9a8a7b2293e8d1",
+      "bytes": 395146,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_10_t8_i2/c016.npz": {
+      "sha256": "f431385a291312d4f9bcd2cb4b1065c3c694c3cd702c05296b2a2e9abd30f34f",
+      "bytes": 395146,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_10_t8_i2/c017.npz": {
+      "sha256": "70fe55abb95785ed78a16ca1df72ecaca6f0ae7b04a4c3db7d46aa170748e88a",
+      "bytes": 395146,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_10_t8_i2/c018.npz": {
+      "sha256": "3b72c7c0739725eec780bc68fd155a8b5c5a392557a3c4bce352c37a678e8ff3",
+      "bytes": 395146,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_10_t8_i2/c019.npz": {
+      "sha256": "a6028f46f1654541e4d58e37e546560769201b32871e3873ab2451341dbffe1e",
+      "bytes": 395146,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_10_t8_i2/c020.npz": {
+      "sha256": "622cc78411f55709006281d6f48e077e874841682f8f313d26623f4e26b7ca08",
+      "bytes": 395146,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_10_t8_i2/c021.npz": {
+      "sha256": "59164d6312fc809da00939df5f1adcaebe2bf2195e4847609b8073ae283f63cc",
+      "bytes": 395146,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_10_t8_i2/c022.npz": {
+      "sha256": "7e87bdc6543c44fc7cb034550ec2496ad4ef16d2145987612a01bc463df3f2a1",
+      "bytes": 395146,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_10_t8_i2/c023.npz": {
+      "sha256": "a2230baf7a59c06ad4cb3074ffcd36358ecaff8f85c3d81704e86c03feb301f3",
+      "bytes": 395146,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_10_t8_i2/c024.npz": {
+      "sha256": "4aaa58043be6fc749bb52dbbbce115f1b2eb913748da246997dd24f1e5bb8611",
+      "bytes": 395146,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_10_t8_i2/c025.npz": {
+      "sha256": "b70fb61ae6636bb8c0e2d62276eab680cd600b8f2dcd308e5f685295081a4d8d",
+      "bytes": 395146,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_10_t8_i2/c026.npz": {
+      "sha256": "aeae9438af8bc8c4ef78a49ea985efedcdf0e9987f69495264e60cf5144894f5",
+      "bytes": 395146,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_10_t8_i2/c027.npz": {
+      "sha256": "c639af5881f2548a0704a73c7a07b5aba53f51f0951cbb938df19f0fa4feb560",
+      "bytes": 395146,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_10_t8_i2/c028.npz": {
+      "sha256": "d5480b9f2ccbeb806dc85e5817ba43fd8da510058968342e3e86b3901a87aa44",
+      "bytes": 395146,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_10_t8_i2/c029.npz": {
+      "sha256": "ce9a0ba0f88790be5b23f2b04874c4ad45bfdcd1bfcb51505581f869718e4cd5",
+      "bytes": 395146,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_10_t8_i2/c030.npz": {
+      "sha256": "b639d28639deb1a4508929536d70c86930769ad706ab349d5c98ea4eec4f0c94",
+      "bytes": 395146,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_10_t8_i2/c031.npz": {
+      "sha256": "a05f2eb0981140136a7b84e4c5825aa16ecd1daf3e0c80b05dbcd05fcbe9a7f3",
+      "bytes": 395146,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_10_t8_i2/c032.npz": {
+      "sha256": "799130b80fd5ef0a210c2b081e4376fb2b5f59d270582a2ac4e389a84e28c635",
+      "bytes": 395146,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_10_t8_i2/c033.npz": {
+      "sha256": "1e645192dd641e14eb0cd0efb8ca9f0ad085f03fe4abe95f1b28ebfc254bc045",
+      "bytes": 395146,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_10_t8_i2/c034.npz": {
+      "sha256": "8090cb7ed2e39466bbaa087335abb7b2c6fc17a7b85db1acdb3c13009a5b71f3",
+      "bytes": 395146,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_10_t8_i2/c035.npz": {
+      "sha256": "ce9a918486bccc5dff33ebcb74c5e6f179ee1af386db36d393aa5bb71ad55b95",
+      "bytes": 395146,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_10_t8_i3/c000.npz": {
+      "sha256": "748646f6f6ef07487fcac9ced7514567e97c159cedacf84c312dfb26c8e928e5",
+      "bytes": 395146,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_10_t8_i3/c001.npz": {
+      "sha256": "b5fab3444802bd4a79f54770061003faedb411061a6e4c209969e3e506db2952",
+      "bytes": 395146,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_10_t8_i3/c002.npz": {
+      "sha256": "54c87f7402dcd9f0be3fefeeb92a185e331da829438fe6e55f6990c554f8bd14",
+      "bytes": 395146,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_10_t8_i3/c003.npz": {
+      "sha256": "6ccdca7b32e3b541e7a8ed59a9fa41ff7d8a4c5ffdfbc5f6aaa35a442e5c1301",
+      "bytes": 395146,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_10_t8_i3/c004.npz": {
+      "sha256": "eddde6a40cf9337c1db3a07a2b277e5e7524f4e86da8e4a9aad83a8e48546bd8",
+      "bytes": 395146,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_10_t8_i3/c005.npz": {
+      "sha256": "8a7e497188d44f9fbdc08bacb26fcf4d1a6983c304fcebdc0eac95faf5175738",
+      "bytes": 395146,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_10_t8_i3/c006.npz": {
+      "sha256": "d985907eb32965c08d256f10ab0dff65527feac1ea414151a292954beda896af",
+      "bytes": 395146,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_10_t8_i3/c007.npz": {
+      "sha256": "0ff2fdbe2ca7aa0cb51d114c8b0de0563b8b49092d7e50cc27e8adfb6be61c7e",
+      "bytes": 395146,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_10_t8_i3/c008.npz": {
+      "sha256": "9b34136ae9e120c2e7b2dc2b23ce141526076373ce4eb74b75498106b49a037b",
+      "bytes": 395146,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_10_t8_i3/c009.npz": {
+      "sha256": "42281baebac23c0c7d2fd2077cd80f2a02c04c8ba1a5457a70ef5be5fb9b57c6",
+      "bytes": 395146,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_10_t8_i3/c010.npz": {
+      "sha256": "2ea5e793f2bbb6e5f835e124fab5d7252c8e3ea359c45df2167b59c4fb5767d9",
+      "bytes": 395146,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_10_t8_i3/c011.npz": {
+      "sha256": "2229594194a70e8148fba9a14d811e062fdc5253182e90e3a8e496970fdc5b01",
+      "bytes": 395146,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_10_t8_i3/c012.npz": {
+      "sha256": "abb3bb5a99cc9b38b9f5bc40d28961c355f045f030941131a34a3c1d2a2f6d86",
+      "bytes": 395146,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_10_t8_i3/c013.npz": {
+      "sha256": "a8cd7d013d137bb404ae8e63fbd71cfc9e16d1086851a9552397376992a49bc0",
+      "bytes": 395146,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_10_t8_i3/c014.npz": {
+      "sha256": "8a2e2ee946974f32a897845e9f9e37c18d7b0b58dbec72de71662c1ec398eec0",
+      "bytes": 395146,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_10_t8_i3/c015.npz": {
+      "sha256": "aa13d5e3e64db2035d2346a1434724a615957d21a25e37b95b1fdfbfe0d14dbe",
+      "bytes": 395146,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_10_t8_i3/c016.npz": {
+      "sha256": "2a3669d87f7b072b1eca61656b46c41b1c0d5c6438a528a7adbae91853b61d7f",
+      "bytes": 395146,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_10_t8_i3/c017.npz": {
+      "sha256": "f8261b664045be2dd9f80cd94e9be4cfea29dab0ddb06b8f43ec58086ba3ee89",
+      "bytes": 395146,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_10_t8_i3/c018.npz": {
+      "sha256": "29791a580344350490afaad8671352c7f3d3fefe9ee6984f16131e80ea09e72b",
+      "bytes": 395146,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_10_t8_i3/c019.npz": {
+      "sha256": "f2c741b9a2f9510b26a8078e62732bfd6e7038891df5ee2c860b4062adfd8375",
+      "bytes": 395146,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_10_t8_i3/c020.npz": {
+      "sha256": "7d7b37f8a12549286b39df748aa0c37d8f74e5a4dfa90eb4e64f2660c0a88c64",
+      "bytes": 395146,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_10_t8_i3/c021.npz": {
+      "sha256": "34649a3a8e39ff387c09dae6c370c55fca8394ea874cd718f4a2e859373ab95b",
+      "bytes": 395146,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_10_t8_i3/c022.npz": {
+      "sha256": "42e112b5da9164e1c1450fbcb808a9693c1cbd84a345807202fb17ade5a4cebc",
+      "bytes": 395146,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_10_t8_i3/c023.npz": {
+      "sha256": "a4ca1bd748d8f525ab6b0f78abf4b12fead95728baedd5ab629cbf5a02b1bf89",
+      "bytes": 395146,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_10_t8_i3/c024.npz": {
+      "sha256": "3f13289a8b37a4ab7cb71b50aa474e5be64fd7bef0477521b08ea5a464b187ec",
+      "bytes": 395146,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_10_t8_i3/c025.npz": {
+      "sha256": "7d7ed8553b6225d8f44fdc901b215bd639d4dd7be17ac74c2cf8750e3a59b92b",
+      "bytes": 395146,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_10_t8_i3/c026.npz": {
+      "sha256": "7306e4e090cd3bd7178f518270e94f1894446c4fc80cd0f14678dc3fcb37bcea",
+      "bytes": 395146,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_10_t8_i3/c027.npz": {
+      "sha256": "ab9d246e745b666e9f4f41fc6288d450743874cc56e5f6b752009a0ee7aabe6c",
+      "bytes": 395146,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_10_t8_i3/c028.npz": {
+      "sha256": "40eef3036dd4e110418686a818c2975ddb3b163440410f8e368046f4c60c4ec5",
+      "bytes": 395146,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_10_t8_i3/c029.npz": {
+      "sha256": "ac202296b7f6a1898a58cc206d1a2ff8047ea057cbf7c894cb9fd82d074034c9",
+      "bytes": 395146,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_10_t8_i3/c030.npz": {
+      "sha256": "31116dbb1aa07059b49ab48fdf6f79f93c6730243e682e52708387a0cf5b30a2",
+      "bytes": 395146,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_10_t8_i3/c031.npz": {
+      "sha256": "46f707ab2cde56275ca3a67bbe7d7c5d1664fc683e20de91623ac7783f140515",
+      "bytes": 395146,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_10_t8_i3/c032.npz": {
+      "sha256": "e9e17785ae4955bf6efc099771215edaf241c6af9b17fa4c26c3d3509af673e6",
+      "bytes": 395146,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_10_t8_i3/c033.npz": {
+      "sha256": "3789661439eb2847406f043329b6c6d12a6e3c284012f7dbda665b6c93850dab",
+      "bytes": 395146,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_10_t8_i3/c034.npz": {
+      "sha256": "5bc29f055c2bd5734efd4a0db9b02ad4b3932f8180613592ccf1809ea1441563",
+      "bytes": 395146,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_10_t8_i3/c035.npz": {
+      "sha256": "e93e282a405aa965c776f59c7a3205defee72dcb57e70196934097a640f24f92",
+      "bytes": 395146,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_10_t8_i3/c036.npz": {
+      "sha256": "0041bba1d76d83b47e332c86478685714ed57d0e97ed78519bc59eb25875f501",
+      "bytes": 395146,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_10_t8_i3/c037.npz": {
+      "sha256": "00fcce9b949a9373e396ad7bf82bbe611d85f4e9406de92decacdabc081b823c",
+      "bytes": 395146,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_10_t8_i3/c038.npz": {
+      "sha256": "4d81cc17cb42104ddef89659b4d9268c7df86b6a797f4a0782036e956fe230bc",
+      "bytes": 395146,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_10_t8_i3/c039.npz": {
+      "sha256": "f33706dc38f6b1df06cd96ec0503c10da9b6c361f18075870a336b6baed4d50e",
+      "bytes": 395146,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_10_t8_i3/c040.npz": {
+      "sha256": "a8b218b62388b0304cdd1b56aa359fce73e855f6ee09d9ad9744fcc5586fb8da",
+      "bytes": 395146,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_10_t8_i3/c041.npz": {
+      "sha256": "c22dd23e46f7c9358d92cc1a8332f90d22764f687045cf956c10b374354ab324",
+      "bytes": 395146,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_10_t8_i3/c042.npz": {
+      "sha256": "5070302791a5617dce434a18a1863207ed24979c6a47518c519f72d37287b300",
+      "bytes": 395146,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_10_t8_i3/c043.npz": {
+      "sha256": "731f3da1607467b5e66427f04e754492a613d643cffc8972ee69086dd6c34d01",
+      "bytes": 395146,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_10_t8_i3/c044.npz": {
+      "sha256": "a2278a377a3e328e4710e81e23318dadd87342e1b1946c010381530cbc54d497",
+      "bytes": 395146,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_10_t8_i3/c045.npz": {
+      "sha256": "6a1ed86e00946a5c8487e3f6ff7db811d437ef463a9e9927894129ee9c507e39",
+      "bytes": 395146,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_10_t8_i3/c046.npz": {
+      "sha256": "a781bb481682ac2ff7e8487a4805338167faa88a3649787d39bb3c5a5b78bd1c",
+      "bytes": 395146,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_10_t8_i3/c047.npz": {
+      "sha256": "8e4f730b39c23cebf63917b55acb1eb995832ba02a8957b63560be8f89bbbe2e",
+      "bytes": 395146,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_10_t8_i3/c048.npz": {
+      "sha256": "50c23b45c96fb68495f79be16a6dc2f8a6bd51e29832d2dd7882419f3236c5fe",
+      "bytes": 395146,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_10_t8_i4/c000.npz": {
+      "sha256": "e1f4192a8c7d92f1fa0b6f8161cd042b698a8132e0932419203cd464b379446a",
+      "bytes": 395146,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_10_t8_i4/c001.npz": {
+      "sha256": "351bdc81c5cddabf098336ffe34317fa9fe84ca448f675ace746c37808127652",
+      "bytes": 395146,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_10_t8_i4/c002.npz": {
+      "sha256": "58f847838db78fc0a45d486213a0b6cf0d3d094f663b9481abdb0d54e163b4cb",
+      "bytes": 395146,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_10_t8_i4/c003.npz": {
+      "sha256": "f56b1e3c2a35110773d86ad8a58977aeae5ec2e4da717e021bec312f0f6d0a33",
+      "bytes": 395146,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_10_t8_i4/c004.npz": {
+      "sha256": "4f223547e1298d1be0988844578ccb359f1b3034c50f6ea47bfed28279d60ac9",
+      "bytes": 395146,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_10_t8_i4/c005.npz": {
+      "sha256": "1f63ffb02d43c346ad6c1d342209de0823add6f3a4f8f8104beea85270f56f7d",
+      "bytes": 395146,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_10_t8_i4/c006.npz": {
+      "sha256": "d55a5ffb7af4a092492bd4f8797f9108155eaf83426b6bcd7809891e62300e14",
+      "bytes": 395146,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_10_t8_i4/c007.npz": {
+      "sha256": "fe9084d2e34160572de8ccbfe13fa923b2b5de1955de82ca29a62d0fdab9fa55",
+      "bytes": 395146,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_10_t8_i4/c008.npz": {
+      "sha256": "0c9b908c9c58b9655ba1730404510f3596af5c103ed20f992c64f4dc175c2f8c",
+      "bytes": 395146,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_10_t8_i4/c009.npz": {
+      "sha256": "dc266ab31c8c8e6c400f5af921c7ef937159911e91d213167b1dbaa6cfe85de7",
+      "bytes": 395146,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_10_t8_i4/c010.npz": {
+      "sha256": "95f314c2cf5fb041b27d1d3a0bd89a88a1060df732096b933a7805e8e121bbd4",
+      "bytes": 395146,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_10_t8_i4/c011.npz": {
+      "sha256": "28933bea138d6fdfd756bec29623116c0c6b4f61741a9781c71675b25106db96",
+      "bytes": 395146,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_10_t8_i4/c012.npz": {
+      "sha256": "31271fc4b80859a7f648ba5c872c154fdd1e7160f65ee0f27243a06de849d05b",
+      "bytes": 395146,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_10_t8_i4/c013.npz": {
+      "sha256": "98bb48275fa24e85c0a229a3b1fa970d552924fa701320a15b07f0e18e925942",
+      "bytes": 395146,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_10_t8_i4/c014.npz": {
+      "sha256": "30a6d6e52b1a23eb304b7ccda055658aac4787ac7ce9b3a1036ceb57dae465fe",
+      "bytes": 395146,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_10_t8_i4/c015.npz": {
+      "sha256": "b057744387bc45322014bb7d269845c6b644f4adbe4a9fd0095f48372c080131",
+      "bytes": 395146,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_10_t8_i4/c016.npz": {
+      "sha256": "d429c84dc55c75d4c5958d06dcc1330f79c4fc87a48c4b3700fa27b05c8c8375",
+      "bytes": 395146,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_10_t8_i4/c017.npz": {
+      "sha256": "ce9d60ff646b38540fb5e8956c36f5a44d0d60930a16d06a5c3097537e4f9953",
+      "bytes": 395146,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_10_t8_i4/c018.npz": {
+      "sha256": "4f2780e2841f88996dec972c83e5a3d3255867da7dba96e1fa5628856dbd2042",
+      "bytes": 395146,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_10_t8_i4/c019.npz": {
+      "sha256": "0da5dc9fba37efdb3c721fdd72ddae694cafcce8b0c7f43632398362d3473eb9",
+      "bytes": 395146,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_10_t8_i4/c020.npz": {
+      "sha256": "626f8dc023886945606949b12c1a4e55289761d981ee7b8c284da5cb01ce10a7",
+      "bytes": 395146,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_10_t8_i4/c021.npz": {
+      "sha256": "a1e4d913853ed15369522471e0649f776141043073f0f25d6c0c2b47aee99405",
+      "bytes": 395146,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_10_t8_i4/c022.npz": {
+      "sha256": "6572e1909adc5940bdd663a6f94247d20bb558ebe9a66f1f6204454b31bee80b",
+      "bytes": 395146,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_10_t8_i4/c023.npz": {
+      "sha256": "93b0d6cebaf253d2587c23c1ecb45d581046484def786c7f82c522c451ecfb9b",
+      "bytes": 395146,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_10_t8_i4/c024.npz": {
+      "sha256": "7ab4dedbb4d69684abfa4147e88e432e70848f99067cfb10c92dc65076aa323a",
+      "bytes": 395146,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_10_t8_i4/c025.npz": {
+      "sha256": "ae532f776456d66d61b5149e0c82340485023fec32fe33bf3a7f29d42dbb3879",
+      "bytes": 395146,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_10_t8_i4/c026.npz": {
+      "sha256": "b112fbe6669c2b3f59c21dac5d31b56614b14fde1b3e18ba4e0d5b4ebd8f9a0f",
+      "bytes": 395146,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_10_t8_i4/c027.npz": {
+      "sha256": "183c77205bc5862d4fad4dc437138a60cbbf1aa94c4b1d25f2ca73ccff0fcd02",
+      "bytes": 395146,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_10_t8_i4/c028.npz": {
+      "sha256": "9214c6874b267cf2579fe8831c2aa19dc3d5bf456c9b72a95fc42f026c78f33a",
+      "bytes": 395146,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_10_t8_i4/c029.npz": {
+      "sha256": "7f782d6f5b2c61334affdbe7839c9db206be10b6ac0632654537711b81ec1957",
+      "bytes": 395146,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_10_t8_i4/c030.npz": {
+      "sha256": "1bf58a79b408cf1a3821e5e959236b369dd44c9b0f297b5c51e99b26fb52c795",
+      "bytes": 395146,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_10_t8_i4/c031.npz": {
+      "sha256": "cd7e5db254ec1d0f20917c35bd18a45f25813ccaeb589dbf6453a8e647bebe67",
+      "bytes": 395146,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_10_t8_i4/c032.npz": {
+      "sha256": "0db80f5ade7ffadd4f379c4d43c7c4fa6444b808c5fd60a9337ade93e5fa6791",
+      "bytes": 395146,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_10_t8_i4/c033.npz": {
+      "sha256": "1cc08bcfe80cac16183b2cd4df6ff4e2150f60a8d850837d382d21028a7b8a45",
+      "bytes": 395146,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_10_t8_i4/c034.npz": {
+      "sha256": "2dcc81550bedee16678aea9d4b9cc2fc3a039b6b6a0043987effeee2b36e0069",
+      "bytes": 395146,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_10_t8_i4/c035.npz": {
+      "sha256": "f2caea923d62a3aba5301f7934a46a71e1e921bc8639cc99ff6c11a680ebd28f",
+      "bytes": 395146,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_10_t8_i4/c036.npz": {
+      "sha256": "f9027d49886c754299091ca0b71993530d8a094146b1d266be959666a14ffa05",
+      "bytes": 395146,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_10_t8_i4/c037.npz": {
+      "sha256": "bd6ee108dba8583ca456e43b7a4bcb35101c81f20506447b70c971acf7615662",
+      "bytes": 395146,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_10_t8_i4/c038.npz": {
+      "sha256": "140c2b33e97fa66d5c64347255f675a90df06371fbab3c01f974b07efec96feb",
+      "bytes": 395146,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_10_t8_i4/c039.npz": {
+      "sha256": "ddef69cafc0c087909d8b475cad4f35c2d9e3af6730fdf2289da9291b9eba165",
+      "bytes": 395146,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_10_t8_i4/c040.npz": {
+      "sha256": "9dd4c16c3ce47ebbd60e155ceeb76c94dc9a40c041c38f66855d743bb016beeb",
+      "bytes": 395146,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_10_t8_i4/c041.npz": {
+      "sha256": "2367610072a9d8c346ee9f2f417dffe81f1f832a5ea701f9401f2b0e4ecd8a66",
+      "bytes": 395146,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_10_t9_i0/c000.npz": {
+      "sha256": "ae02f947bcbc1afb23b7055609b1874b3a2d32dc52416a4bd11e03350b5f9fe1",
+      "bytes": 395254,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_10_t9_i0/c001.npz": {
+      "sha256": "f1d79804f037943e56944d32839c9b0d2d0de05f72abfdb0276195c3f42e95af",
+      "bytes": 395254,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_10_t9_i0/c002.npz": {
+      "sha256": "17fcd260da27da8810b0117eb5a2da3599d525a537aa5ab4bf3d23a9dccea392",
+      "bytes": 395254,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_10_t9_i0/c003.npz": {
+      "sha256": "2f5854c268e927b7917807d290b4ab9d3028c4e316d46ce66313d0d0e45e564e",
+      "bytes": 395254,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_10_t9_i0/c004.npz": {
+      "sha256": "6b2a5f7b0c47f0c398ffeadc08199317b5168fe84d7a558467a3e5f32316a762",
+      "bytes": 395254,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_10_t9_i0/c005.npz": {
+      "sha256": "4d40069b6eb65d591d83fedd09f3c57722a9ed023ce0e8254e5cb59d81578f49",
+      "bytes": 395254,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_10_t9_i0/c006.npz": {
+      "sha256": "855f2a1e7e16a9f3cc3750f928c1d76d74770809704679dc78e52ddafe998008",
+      "bytes": 395254,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_10_t9_i0/c007.npz": {
+      "sha256": "caa4a6cf49de65802e13726324f999a3657c751efd4a9d805684988f419d2095",
+      "bytes": 395254,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_10_t9_i0/c008.npz": {
+      "sha256": "5a1b19f2f0cc79fd3db99a7d640f0644e1419682f2d7a31c43f168b9790055d4",
+      "bytes": 395254,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_10_t9_i0/c009.npz": {
+      "sha256": "c9fef912bad8f42e0ce6c10e08b354d073c2edd6bec643bb795e1daf741edefc",
+      "bytes": 395254,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_10_t9_i0/c010.npz": {
+      "sha256": "0b59d00256c95eacad138c95c719d4cf383a3433590c73e2046651ec6591d63e",
+      "bytes": 395254,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_10_t9_i0/c011.npz": {
+      "sha256": "8e279a73790eac1637a6488729d5915e7e90fc6bf5c5b0fd9970bcd2226fac53",
+      "bytes": 395254,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_10_t9_i0/c012.npz": {
+      "sha256": "843632ecfa6bf34a32f866875adabab42a5e64226353d6a9b3b8dae0023e01fb",
+      "bytes": 395254,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_10_t9_i0/c013.npz": {
+      "sha256": "bc7736f7187b85799174d0b384d99a44faea359cba67589d698fe25cd7c49a8d",
+      "bytes": 395254,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_10_t9_i0/c014.npz": {
+      "sha256": "a00f9356fec3ccef5cd9fe115e5f85e111a6d04a93f3ac62cfce711fc1b2f718",
+      "bytes": 395254,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_10_t9_i0/c015.npz": {
+      "sha256": "4ee004f076c71e617bc12c4f6c02e3fcd11ea5c9851652882af297bbf068986b",
+      "bytes": 395254,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_10_t9_i0/c016.npz": {
+      "sha256": "1f68a88daedcd121cb9390c950240025abecc9e96a453dc4218faa0252ed58bf",
+      "bytes": 395254,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_10_t9_i0/c017.npz": {
+      "sha256": "3e774d66a6af8deadb7fa0e5183f6cff97aa1a7041b833dd5c04598c5edd65bb",
+      "bytes": 395254,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_10_t9_i0/c018.npz": {
+      "sha256": "d11822c4ebf0b047b12be5b407ec727b285f832fc4a832257dda305cca2d7d1e",
+      "bytes": 395254,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_10_t9_i0/c019.npz": {
+      "sha256": "c62f34e5db2f62f10c952fbcd6b7338ad6bc7de93c1331edfd78a06350ddb27c",
+      "bytes": 395254,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_10_t9_i0/c020.npz": {
+      "sha256": "4614916ead0be2f3be4a563ff6e2ad8ca379cc35edd27019697bd04e75eae530",
+      "bytes": 395254,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_10_t9_i0/c021.npz": {
+      "sha256": "313e68e9a7b02c223c860ddec673c54e9b61e7f4fd0f46d93bfc829285747d41",
+      "bytes": 395254,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_10_t9_i0/c022.npz": {
+      "sha256": "bd3b41e42034f4d0dc7e32b9e4cb505b29d25d934fb381ee1fc8e9b759b9392e",
+      "bytes": 395254,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_10_t9_i0/c023.npz": {
+      "sha256": "5449fc8f8a532088d634328c784b6419fd11fcfb47d8bcc838a2462671c575bb",
+      "bytes": 395254,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_10_t9_i1/c000.npz": {
+      "sha256": "37c1448201f07a74a9868533d3e3e1d12ac4472c3c335c2e1470d5464a9f68d4",
+      "bytes": 395254,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_10_t9_i1/c001.npz": {
+      "sha256": "5e8cbe56310aeb9974b3e0775461ebcac039817042d793e21dc2d3314b1a005c",
+      "bytes": 395254,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_10_t9_i1/c002.npz": {
+      "sha256": "b501e185bf9e2b4987733793c586318bba35ebf62077327c9060ef8574f2f17c",
+      "bytes": 395254,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_10_t9_i1/c003.npz": {
+      "sha256": "ef834575105b1c206e03d972592d81d26845d8fc7613f9513556b90ac9374428",
+      "bytes": 395254,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_10_t9_i1/c004.npz": {
+      "sha256": "ccecca83f39ce0d915fa5da1fbbd46b1f46c91fb120d43acd62241f5bcf8e1f0",
+      "bytes": 395254,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_10_t9_i1/c005.npz": {
+      "sha256": "b7496f27852d8622dd42e2976d8d19467e1bb3c3109fd7f74ba187ae2cb023db",
+      "bytes": 395254,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_10_t9_i1/c006.npz": {
+      "sha256": "180aa44a808710286a131f83003bb60b37a812f9044b93ddf99804bd4be296af",
+      "bytes": 395254,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_10_t9_i1/c007.npz": {
+      "sha256": "39ba39246ea22c4baccf07f65102baebf258fb19ae052d4249a203144fc58b43",
+      "bytes": 395254,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_10_t9_i1/c008.npz": {
+      "sha256": "4444422439cceea42425f068adc47dea22858e03cad825d935a07b23fe67da74",
+      "bytes": 395254,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_10_t9_i1/c009.npz": {
+      "sha256": "3b1d421c1b1a8291a7f2a08598e0aafe9f906d42d264cb3dcdb27e2caae66777",
+      "bytes": 395254,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_10_t9_i1/c010.npz": {
+      "sha256": "e0b529fc636d3c68017cd682d94a5ce0993d0624f5a6215e75705b7d8c044aa3",
+      "bytes": 395254,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_10_t9_i1/c011.npz": {
+      "sha256": "756300c6ae9bd1bc91b91ff74df4af3ad11eba102dd2c2488e8e6eee050ab6a5",
+      "bytes": 395254,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_10_t9_i1/c012.npz": {
+      "sha256": "3c59b5bcaa3e2d034dfce0d620ce0574f9eb0ef05bed82ed3e79614df7dc08c4",
+      "bytes": 395254,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_10_t9_i1/c013.npz": {
+      "sha256": "92d193ccd207eedcd442906be6563101ee44a54e8d392a267dd668775be08ba3",
+      "bytes": 395254,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_10_t9_i1/c014.npz": {
+      "sha256": "c1ba1c60b3475d8e4453db22f150719aed9be438e97efef9ebff100633926f9d",
+      "bytes": 395254,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_10_t9_i1/c015.npz": {
+      "sha256": "096571fb64d4152f3b99e48ee393af67c51090ddeb28bf6698df294941c3c8a1",
+      "bytes": 395254,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_10_t9_i1/c016.npz": {
+      "sha256": "07618420c31295095f3e239fa92dd0190e0ab37057c11888b9b6fc86ded89133",
+      "bytes": 395254,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_10_t9_i1/c017.npz": {
+      "sha256": "98ae7e9e1f78629f5bd35ca2b9cf3f637305038d75dd3304c3cb6b80d1ef341b",
+      "bytes": 395254,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_10_t9_i1/c018.npz": {
+      "sha256": "b3bb6572155d70d18c7e9717731c8f6e9ce14ff7df8b90d48af097aaa55e7b70",
+      "bytes": 395254,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_10_t9_i1/c019.npz": {
+      "sha256": "71c06db6664b3ab488b30cdb5a2bd1cc224d881a7cb364a1d2221c3e3a706638",
+      "bytes": 395254,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_10_t9_i1/c020.npz": {
+      "sha256": "cb2ce4ae918a861af5d38dfc85cf4aded2d2193da265db549465bb39253593f4",
+      "bytes": 395254,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_10_t9_i1/c021.npz": {
+      "sha256": "faed04d172a1a49a39fecfd493c5e7a5c828a9f1428a40685957eb59c4b0e62c",
+      "bytes": 395254,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_10_t9_i1/c022.npz": {
+      "sha256": "cf692630af5c2a6720056d8fa1912319be3a2e239cb2430791dade7916b2b2a9",
+      "bytes": 395254,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_10_t9_i1/c023.npz": {
+      "sha256": "0c9d7d85082a7da7ba2393515e9b0b26784005b91283035e972ce80347f93679",
+      "bytes": 395254,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_10_t9_i1/c024.npz": {
+      "sha256": "812052bba6347877679b9a5a5075ea1d01f7af1db80ad7657a1dfe1abd59cf4e",
+      "bytes": 395254,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_10_t9_i1/c025.npz": {
+      "sha256": "87ca8013fc907f8721ddb082f271a9962d2d2fb0bdf28bb1db200881277d3efa",
+      "bytes": 395254,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_10_t9_i1/c026.npz": {
+      "sha256": "915c2602915d8deaaa320ac3e60c9072af26cf9ad0ee7c7e56f2d06a75df29dd",
+      "bytes": 395254,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_10_t9_i1/c027.npz": {
+      "sha256": "321985b5af7b917ee0a7c100211427302f538c285062418295a02c9f49b60299",
+      "bytes": 395254,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_10_t9_i2/c000.npz": {
+      "sha256": "28179eafa23ce6bed63024d19f32d9d9df6b09186acf7b13001ac1aa25561cfa",
+      "bytes": 395254,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_10_t9_i2/c001.npz": {
+      "sha256": "44bd3c35d4fc96da0d481c8b52a786b7079ebefb82db8f3530d9c65f1b3d3973",
+      "bytes": 395254,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_10_t9_i2/c002.npz": {
+      "sha256": "4f9a1db09c291b245dfe06ed39e1c8f44ebe4f58549a07911668c122b0f090bf",
+      "bytes": 395254,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_10_t9_i2/c003.npz": {
+      "sha256": "154f8a0d8f8eb73afbc3ee149a657783b0f9ef874ddac2ddfa2e740ae3f94d7e",
+      "bytes": 395254,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_10_t9_i2/c004.npz": {
+      "sha256": "bc9f16dcddf56cbb167fe9c7bab0e28274d7600491c0f9a7e4f01d33386d97ee",
+      "bytes": 395254,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_10_t9_i2/c005.npz": {
+      "sha256": "a126c1c5894c7a1fb57423727437389199036b03692e6994627bc3b2b7f58d81",
+      "bytes": 395254,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_10_t9_i2/c006.npz": {
+      "sha256": "fabcc6cab659fd128a688ebf284dc81ac176ff0017e26fb59d234692ce66f132",
+      "bytes": 395254,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_10_t9_i2/c007.npz": {
+      "sha256": "3b28298552ad841b38e0a45c93f10fd49a644aeee71709293f8678b1c7dcec6d",
+      "bytes": 395254,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_10_t9_i2/c008.npz": {
+      "sha256": "bbd25b5526255892a608f0045175f61334fb2fbdd30d849712799bbb5e8eef12",
+      "bytes": 395254,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_10_t9_i2/c009.npz": {
+      "sha256": "2e684a8a6bf43200c80ec8032a35e6f03a4f033f671499b487e22d2f06f9f5cd",
+      "bytes": 395254,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_10_t9_i2/c010.npz": {
+      "sha256": "8bb6d052392a53d40a7415645fae38907372ed344bcf247c882fd297376ea7a0",
+      "bytes": 395254,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_10_t9_i2/c011.npz": {
+      "sha256": "40aa683e5b0d81d8c8349c6fc12bd7af6fc2fa67d838dcac93bf66eabe2d4b7b",
+      "bytes": 395254,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_10_t9_i2/c012.npz": {
+      "sha256": "ff273023e77778290e56dc85455e83816db442199e316863389be827b62c7d17",
+      "bytes": 395254,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_10_t9_i2/c013.npz": {
+      "sha256": "7142d03a17d404006484a836bec9b2e639f0c188e018eab90cacb1d73f733909",
+      "bytes": 395254,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_10_t9_i2/c014.npz": {
+      "sha256": "7690885f0530e301d81f340537cb0c9ff508f6355a19a3a8922d0b88578ccdf4",
+      "bytes": 395254,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_10_t9_i2/c015.npz": {
+      "sha256": "666f249dfd2e99def1c8a6b0146db82e8da8285591f796679cd80dcb7905a7f9",
+      "bytes": 395254,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_10_t9_i2/c016.npz": {
+      "sha256": "d46fbcea178abf5096c2d2fef7af465234dfd4e911247964f24b133de7314803",
+      "bytes": 395254,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_10_t9_i2/c017.npz": {
+      "sha256": "ab7ad8f6585e6d193a6435053819979d9a5168ca56358eba470d45f299f61080",
+      "bytes": 395254,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_10_t9_i2/c018.npz": {
+      "sha256": "9218b7d6e6fbdab4b79ec5d2afe4f6b5c576ef7b74f1247f7cae1a7be8f6f957",
+      "bytes": 395254,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_10_t9_i2/c019.npz": {
+      "sha256": "bbb2d19289b1d19471d8defafba66673fe4d0dc763d2ee48909f852fecd4f576",
+      "bytes": 395254,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_10_t9_i2/c020.npz": {
+      "sha256": "32ab3a059d580e6cbbe436ec88a5e4ee81c28c48c642ec2a34e3706b0ff46b1b",
+      "bytes": 395254,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_10_t9_i2/c021.npz": {
+      "sha256": "08dda11a71828dc123b5513439aab4bc41edabb41962cf8f771465bc85875958",
+      "bytes": 395254,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_10_t9_i2/c022.npz": {
+      "sha256": "31850ddea37c3a65c672c1b73d3b4d39abc6f6e6a02f86823da4c48c94edce94",
+      "bytes": 395254,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_10_t9_i2/c023.npz": {
+      "sha256": "fa926f9898fd7d226f5564330b4f5fc1e2d14bd3f9bd5521f8ff32c377973178",
+      "bytes": 395254,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_10_t9_i2/c024.npz": {
+      "sha256": "074e3c9aa563c1b6539b00d3af2680e02fd214f234735d03de013c704968a6f5",
+      "bytes": 395254,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_10_t9_i2/c025.npz": {
+      "sha256": "f0a77fcefe8672ee5c28f47b221b013fc39a7ea13524d2dd2a3bd455a2b85abd",
+      "bytes": 395254,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_10_t9_i2/c026.npz": {
+      "sha256": "8dc1658d1aa2ed5f20fad88f75578ba67d6a9bff497354b540c02375f833d35b",
+      "bytes": 395254,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_10_t9_i3/c000.npz": {
+      "sha256": "642dfe2d52470ece1a77bbf22ae3619370b1759da990663e40365728943852c1",
+      "bytes": 395254,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_10_t9_i3/c001.npz": {
+      "sha256": "9d8e16e8e9fc705b737260d2992d4cbf4e0cd9b11ab977d5df26d66b02154362",
+      "bytes": 395254,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_10_t9_i3/c002.npz": {
+      "sha256": "5a499d6dad8e528a63f57be903067e34c6cf819467ccf4403259b68884cff5a9",
+      "bytes": 395254,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_10_t9_i3/c003.npz": {
+      "sha256": "021d5392fe6b6b5fdc0a5ff786a5614b2e01496a6711e4b7cceb925e06570fb9",
+      "bytes": 395254,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_10_t9_i3/c004.npz": {
+      "sha256": "94b6fd61207c7a7e4a3eb49475eb4852e7545b2336178060f5bb87ae1d1aa3af",
+      "bytes": 395254,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_10_t9_i3/c005.npz": {
+      "sha256": "70a58418a2219a6eee4637277780a2c85567d721fd06d5bea38c80bf6f0775d1",
+      "bytes": 395254,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_10_t9_i3/c006.npz": {
+      "sha256": "22b1e5d4b687cf28e7d1db9c3f5205f395f8f9d9247c6a1822a4c5463959a10a",
+      "bytes": 395254,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_10_t9_i3/c007.npz": {
+      "sha256": "19e0893cd01493dcf0a4c7af36fb537e08b13dfa745c557a56193bb33cd5fca1",
+      "bytes": 395254,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_10_t9_i3/c008.npz": {
+      "sha256": "07c466d011a783cad27ec9c089adebc1c69ce51fc8a6ea754dc1f5e31ce53764",
+      "bytes": 395254,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_10_t9_i3/c009.npz": {
+      "sha256": "1e8ed5c4cbcff3e8eaba9c3899c96642ee7e4423b718d1d31e8c6fd32dceafb8",
+      "bytes": 395254,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_10_t9_i3/c010.npz": {
+      "sha256": "f0ff29ca57521f1b18c39a8241d25f654f16bde75ee3e9a01b2341def7fc3083",
+      "bytes": 395254,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_10_t9_i3/c011.npz": {
+      "sha256": "995562d23aad06fb247724bd72375027e17834d71eccb438211417ea917a94b5",
+      "bytes": 395254,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_10_t9_i3/c012.npz": {
+      "sha256": "4852eef4950fb4bfada2272342133c87a25afd965e1f285656e17f6d45a80733",
+      "bytes": 395254,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_10_t9_i3/c013.npz": {
+      "sha256": "4376bac7462ba5af0ff5dc6f950c32b5f49fe42d7dd0a137380b919f812954df",
+      "bytes": 395254,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_10_t9_i3/c014.npz": {
+      "sha256": "3c109047dd9fdfc740eb1c6f1e79a6594156d5d7ab10c3acd3830b6500790616",
+      "bytes": 395254,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_10_t9_i3/c015.npz": {
+      "sha256": "b717158839697de7e821d5ff5830b9cad24a1e0910f12b0aa3fef6c6f4a21594",
+      "bytes": 395254,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_10_t9_i3/c016.npz": {
+      "sha256": "170734f80aabe607a5ff00bc490d5f6e6d6f0f3ed92a40ac3a2b90b94867b47b",
+      "bytes": 395254,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_10_t9_i3/c017.npz": {
+      "sha256": "13e4f2bc57a6cefbf84532fc395643eca19fe347f08c04fba8da75cfe960168a",
+      "bytes": 395254,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_10_t9_i3/c018.npz": {
+      "sha256": "d4c56af93a8e99b1f70cf48eeb5875b8eb10a961d10f682e2249bffaa1b59b0e",
+      "bytes": 395254,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_10_t9_i3/c019.npz": {
+      "sha256": "a8c71b54652eda65046fd5b61b194f6a8f6a3cc5340703fd60fbde9b1a460ac9",
+      "bytes": 395254,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_10_t9_i3/c020.npz": {
+      "sha256": "442e555b7326a2eb0b53c19355c723b94ca95ebb9f01a7cd275121c8e7244745",
+      "bytes": 395254,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_10_t9_i3/c021.npz": {
+      "sha256": "5d0cdb1283bfad7d1b8fe69e712d06f14d7c7ad9819b6b98d7e879414aa4342c",
+      "bytes": 395254,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_10_t9_i3/c022.npz": {
+      "sha256": "8fe2a18c71cb51a93e3c37c48c92fc129b1aef0c16e8ec06433273d614674aee",
+      "bytes": 395254,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_10_t9_i3/c023.npz": {
+      "sha256": "e9459cd9d7f6ae8b0e6a2eeebe5bb3d8c4ba64a2c4aee7f6ada831d680ac902c",
+      "bytes": 395254,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_10_t9_i3/c024.npz": {
+      "sha256": "4b16e4befc231ac459a227efca01ed56b2d548a7c0d75195e4b57a85fd827be1",
+      "bytes": 395254,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_10_t9_i3/c025.npz": {
+      "sha256": "689fa548924c18550a519e18ffdace254917c1facf852a5659f24acf96d42df1",
+      "bytes": 395254,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_10_t9_i3/c026.npz": {
+      "sha256": "6e5cdd53572789f5759ce42bf81c07bb307b98381107114fbafa9fc0fc88b30d",
+      "bytes": 395254,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_10_t9_i4/c000.npz": {
+      "sha256": "8bcdeb0d73c88f549df21c01e5bfd5b07e2ddce49b26a044ab0c9e62f5ef60fe",
+      "bytes": 395254,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_10_t9_i4/c001.npz": {
+      "sha256": "8675e314bdacb847d0e517003a31c37ebf2e699c5d4cabc39fd3227b72c21323",
+      "bytes": 395254,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_10_t9_i4/c002.npz": {
+      "sha256": "670b57d6cd8d37187bf7ea35933fa5c9f9a519ea3d691fd7df1baf56c1e915cf",
+      "bytes": 395254,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_10_t9_i4/c003.npz": {
+      "sha256": "f445332e1020db20186dbbc4deaaefae2cedd4bacfb5387fda37d8f0a22fef2e",
+      "bytes": 395254,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_10_t9_i4/c004.npz": {
+      "sha256": "3c4127f1fbec429009732fe61f363b7deae19a6d5364ae277808b9fe130356cc",
+      "bytes": 395254,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_10_t9_i4/c005.npz": {
+      "sha256": "e931155470cf3ff70d4c59aa415091915e464f71fe15c5a5486bc0638443b28e",
+      "bytes": 395254,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_10_t9_i4/c006.npz": {
+      "sha256": "ba5fbf7e76395274db53660b26e2e1db545fc5ce21e288c5289b3a59aacfc63a",
+      "bytes": 395254,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_10_t9_i4/c007.npz": {
+      "sha256": "778d38ba422130ac436d9eb2394ceab09992397284d6ec8ff2b481f04190b7d4",
+      "bytes": 395254,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_10_t9_i4/c008.npz": {
+      "sha256": "78f75342dfcc616266f1caacc4d484655ca5eafcf21521a42aea05b428be377e",
+      "bytes": 395254,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_10_t9_i4/c009.npz": {
+      "sha256": "41b089b47c7cc8c998a0dbe0444a12f8865afd01c58af718be33d69d8aa42bc2",
+      "bytes": 395254,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_10_t9_i4/c010.npz": {
+      "sha256": "07dc0e2abdf4fc786b60a5e6f3dfb537c8128801d5ac0665abc27527d5da1252",
+      "bytes": 395254,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_10_t9_i4/c011.npz": {
+      "sha256": "b8f8d0e0d1d4f6e72165eab959ebaf63d746e4f9113735f6e18a9fc5fc77dc8b",
+      "bytes": 395254,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_10_t9_i4/c012.npz": {
+      "sha256": "07e9588cb48008f10476064432fb974f4b420f345c2ff21c84049d8f452e1d35",
+      "bytes": 395254,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_10_t9_i4/c013.npz": {
+      "sha256": "b8ea4863c9953474533fd243056c87cc35ab699d867847b1f43bbd05cd4c7e1f",
+      "bytes": 395254,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_10_t9_i4/c014.npz": {
+      "sha256": "3828e8be2f624c406be40832decba91875a701fce2ab0a7b2eb30f6bd08ec54b",
+      "bytes": 395254,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_10_t9_i4/c015.npz": {
+      "sha256": "cd44b6d40df17e34f81d1941e5ce42255550a6abe5066f94c0674a00051caca0",
+      "bytes": 395254,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_10_t9_i4/c016.npz": {
+      "sha256": "f6828915abbb4ce0d61c19076caabe3a376c5d6dd69c72e4c9ad50c9aebd66db",
+      "bytes": 395254,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_10_t9_i4/c017.npz": {
+      "sha256": "2e888305bfbea0dc22e896a4e8423568958ff1d97a2b8bcc0aecfcfec4d1de2e",
+      "bytes": 395254,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_10_t9_i4/c018.npz": {
+      "sha256": "ea2feb9d28b81fbab7191b8769a5cde36a865cb868e1dee1a71372f6f17661e3",
+      "bytes": 395254,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_10_t9_i4/c019.npz": {
+      "sha256": "48ee8f24cbfd38f3658aa7b71c85dc2720fdbfc91a2ffb953388b2a38580619e",
+      "bytes": 395254,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_10_t9_i4/c020.npz": {
+      "sha256": "83d991ac22957f78598facb6547754137ad5e75bf2f0373a4a7bd6accb819a15",
+      "bytes": 395254,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_10_t9_i4/c021.npz": {
+      "sha256": "e978142924f503fd2c6c3ff4008142c1a501945a878ece0ce1620b7f35536ffa",
+      "bytes": 395254,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_10_t9_i4/c022.npz": {
+      "sha256": "e1ba264388517b6fd08e7fb30f6df4d409c52a9bc2249a4020e20ef82e668a9c",
+      "bytes": 395254,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_10_t9_i4/c023.npz": {
+      "sha256": "2ba45cc92ecc0cd0809f7fdc9f67c204259cea17af132c741954adb8eb7804ba",
+      "bytes": 395254,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_10_t9_i4/c024.npz": {
+      "sha256": "5514efc466c13dcfdaf4cb599ed36c708d907649d328b06def256b249ba3c93a",
+      "bytes": 395254,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_spatial_t0_i0/c000.npz": {
+      "sha256": "a3a2489d331a67ba904af825c4cae19ad3da339ef269412a3ecb891dd6c200cb",
+      "bytes": 395350,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_spatial_t0_i0/c001.npz": {
+      "sha256": "33b27db5d3757fb42e0f3a661cadaeea7426e32ac807917f0e23486430e3193f",
+      "bytes": 395350,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_spatial_t0_i0/c002.npz": {
+      "sha256": "c64ee74044258b4d530bb418e0c68fd99e48ca07d9e63e9a990ea4e28089a479",
+      "bytes": 395350,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_spatial_t0_i0/c003.npz": {
+      "sha256": "67f5c9db8a7922b78db268e7c8618a09eedf67f34f8addb9cfb4bbf3d172da44",
+      "bytes": 395350,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_spatial_t0_i0/c004.npz": {
+      "sha256": "f7df1bf89b1a3247ac92007204c3c844a0dc4d11cdf815b949b641490d34a127",
+      "bytes": 395350,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_spatial_t0_i0/c005.npz": {
+      "sha256": "e48483d273b2ff47c2558abf8a6b50082b223dd7a5131eea3670bc7a6609e2c7",
+      "bytes": 395350,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_spatial_t0_i0/c006.npz": {
+      "sha256": "fce03543fd06f5f7c9a45c4eac3691f91f734fece6f8c287ce5663d912eb3de7",
+      "bytes": 395350,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_spatial_t0_i0/c007.npz": {
+      "sha256": "b2faa137ff96493c34b8dbffb8ded8f0652aa0dde7c55e6f07cc1e7cbc6f245a",
+      "bytes": 395350,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_spatial_t0_i1/c000.npz": {
+      "sha256": "18916394a48749cd3908bc17213ef580ce6e56f09d86f600a4e7dba4606e2c6b",
+      "bytes": 395350,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_spatial_t0_i1/c001.npz": {
+      "sha256": "59bdf3976451fe335191efc03dd14b71083a8c9a8a53227eb84e9261664a26f8",
+      "bytes": 395350,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_spatial_t0_i1/c002.npz": {
+      "sha256": "63dcc7aa59e3366252eebba428c8d751df27a1db637255791915896d9723cb3e",
+      "bytes": 395350,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_spatial_t0_i1/c003.npz": {
+      "sha256": "9efbe92989975afc2ec4e2f57a2b60e98885fc5212c4aa579a43ffb9b855e043",
+      "bytes": 395350,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_spatial_t0_i1/c004.npz": {
+      "sha256": "aff6fa07091069b8ce3c0e1c75d90f6118b693035db05d6e0669a27829d3b52d",
+      "bytes": 395350,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_spatial_t0_i1/c005.npz": {
+      "sha256": "a50b839d3826d6b930ee0c9363a5259e4e928edb74d008746dc28bc1bbab8af0",
+      "bytes": 395350,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_spatial_t0_i1/c006.npz": {
+      "sha256": "9e4d23369df69b4bb1ec3859b18af95f70e8985db03c4fbffb0c4956cec787a6",
+      "bytes": 395350,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_spatial_t0_i1/c007.npz": {
+      "sha256": "63029937f4c5a910b63b36f720a6169b9478facd00ce2dedb6539171a5eb2792",
+      "bytes": 395350,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_spatial_t1_i0/c000.npz": {
+      "sha256": "598762a417e2046e1a1df10e0886aae257d60e07c2d72e1d1d482402fdec1b48",
+      "bytes": 395294,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_spatial_t1_i0/c001.npz": {
+      "sha256": "8bcc5820041f5c69f01e1008cb5093c23721509e724dc3745e0f1da161e6eb3f",
+      "bytes": 395294,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_spatial_t1_i0/c002.npz": {
+      "sha256": "927d87ad18e6244db86951f272ea6321fcb8c5349b331206f2f762437c8310fc",
+      "bytes": 395294,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_spatial_t1_i0/c003.npz": {
+      "sha256": "54b2ed578bc911430840b3158282885c5a768b11bd42ca0a1d21a8242f2a9e0a",
+      "bytes": 395294,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_spatial_t1_i0/c004.npz": {
+      "sha256": "345f58114e93b848cc474853270073b404e0bb0b02463277948f48557f38817e",
+      "bytes": 395294,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_spatial_t1_i0/c005.npz": {
+      "sha256": "6976de1cfc0cd3da27e2919dfd5f1b50aa6ff6504a3a7793655720dd5126016e",
+      "bytes": 395294,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_spatial_t1_i0/c006.npz": {
+      "sha256": "f278e67ffc372d9d336b1db7d6d4bf14ae0457fe3de28c921b2cbdcb43c7306c",
+      "bytes": 395294,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_spatial_t1_i0/c007.npz": {
+      "sha256": "51cba00b63163b06becae3fd5b40d718c7985ba83aca8e94f1ff291649d8df81",
+      "bytes": 395294,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_spatial_t1_i0/c008.npz": {
+      "sha256": "d906e760649d64c86e9f6b09a8184753a9029dab025868c00228d9240d174296",
+      "bytes": 395294,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_spatial_t1_i0/c009.npz": {
+      "sha256": "5c0c27ce3f9dba2a2062d1e208cc70929135104bcdb1d68c18567b99f21ccec3",
+      "bytes": 395294,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_spatial_t1_i0/c010.npz": {
+      "sha256": "947dda5af4ce9dbdcd474b4407610b8292e12e1ec5f9af5bd2bbdbd87c175ed3",
+      "bytes": 395294,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_spatial_t1_i1/c000.npz": {
+      "sha256": "0aa9cb54333c70cce7774836e337248e0d8cddcfc7c077ff29a0577fef7b4d7c",
+      "bytes": 395294,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_spatial_t1_i1/c001.npz": {
+      "sha256": "35a3e25a0a793628bdc34db5fb539c12eaa5b71b27bc7b69376b3e98a881e030",
+      "bytes": 395294,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_spatial_t1_i1/c002.npz": {
+      "sha256": "4bff2391182735d2ba22aa879720b0b6cc704f23259dd37d86d044de5349eecd",
+      "bytes": 395294,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_spatial_t1_i1/c003.npz": {
+      "sha256": "d9afa64a852e871779c8f8adc6cf6c8b56299a5cb7a99b3ff08de7c3effe4eef",
+      "bytes": 395294,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_spatial_t1_i1/c004.npz": {
+      "sha256": "713b385f77de92997a656bd49949721d0ec7c5a806caf29a45cad16d8a81e1ee",
+      "bytes": 395294,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_spatial_t1_i1/c005.npz": {
+      "sha256": "67be6c998181fa6122a68ab7309207d2ab4b8110a5b19de81749b54287aaa764",
+      "bytes": 395294,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_spatial_t1_i1/c006.npz": {
+      "sha256": "5e20600c9ed8ad395c2e15c96dc5a0b9460034a5dd35e71eebca1e1fff3e344b",
+      "bytes": 395294,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_spatial_t1_i1/c007.npz": {
+      "sha256": "4accdd267e14135fe9ef71443b45bdfbb3b38b5b2cebe1282c677a494a835919",
+      "bytes": 395294,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_spatial_t1_i1/c008.npz": {
+      "sha256": "7c1d29c3e60bb6f9094a297ec6b86b59a9b5da2415f075ed4c01f5617952d365",
+      "bytes": 395294,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_spatial_t1_i1/c009.npz": {
+      "sha256": "27966993ca2851c1ccd002b43f52bcff3e45ecbc02669a7c11454c582dc26ba7",
+      "bytes": 395294,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_spatial_t1_i1/c010.npz": {
+      "sha256": "433e6497cce4de860b937592497b6b22955e8e60cb2baf7fd06e1ab8a72ce945",
+      "bytes": 395294,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_spatial_t2_i0/c000.npz": {
+      "sha256": "e9bfdb9d6af5f69b93a948024434e5f5100b4e2ca2d85295e3bbf7eb76bb9050",
+      "bytes": 395286,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_spatial_t2_i0/c001.npz": {
+      "sha256": "199dbdaf3afbf50be20a30e57bc98ac336eecb4bff8f84492957a1ff5b91cd88",
+      "bytes": 395286,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_spatial_t2_i0/c002.npz": {
+      "sha256": "589f072cf69e886b28910e65a88a1a27233fb38bced0587421bd797b9ab5c442",
+      "bytes": 395286,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_spatial_t2_i0/c003.npz": {
+      "sha256": "20bd0854b50b4565a6d29d8ab81e89904c6dfe5af42f06002a8070b1381fc541",
+      "bytes": 395286,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_spatial_t2_i0/c004.npz": {
+      "sha256": "85e124c803a8438aa61eb59ed8c6e529ed25219e200a28fc2f636f3916e9b230",
+      "bytes": 395286,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_spatial_t2_i0/c005.npz": {
+      "sha256": "bcbbb766cb14525a6ac2bc5ddb6429fc8f01ab5609f0c7b73d7bba70d4d8f99b",
+      "bytes": 395286,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_spatial_t2_i0/c006.npz": {
+      "sha256": "01cd433ac539ba27d6825c11738c7ca0802a0b0dad0765a98bdeea7608e566e4",
+      "bytes": 395286,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_spatial_t2_i0/c007.npz": {
+      "sha256": "4b6e11596f2edafff2dd4eae3f202eb9524bff947356a06007a4cc1cb7ba15ed",
+      "bytes": 395286,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_spatial_t2_i0/c008.npz": {
+      "sha256": "95a02e958dc7ae375bd987e9818358b77fcc70c7db5b8fcd19817f8faa2e2967",
+      "bytes": 395286,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_spatial_t2_i0/c009.npz": {
+      "sha256": "70ec80a6651a25875f7091a02c3afbe2ddb9c5d6650f1f2a042186003ac2ead3",
+      "bytes": 395286,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_spatial_t2_i1/c000.npz": {
+      "sha256": "42603e61022dd53a9a69640888d9e98ce56969fe0148e4d251f0b8a11412ecfc",
+      "bytes": 395286,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_spatial_t2_i1/c001.npz": {
+      "sha256": "b36b6bf12e120819a04140a5305c16cf6189cecea3dbc3939c635974c17d58b3",
+      "bytes": 395286,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_spatial_t2_i1/c002.npz": {
+      "sha256": "e8bb8d272fb56c9c8b38a96fef32ae7ddfcdb32779b7ee95512469f02ed22a05",
+      "bytes": 395286,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_spatial_t2_i1/c003.npz": {
+      "sha256": "b8123e6bd00695687de86ce994c1abeeeee4637a4b63d013dd7f33dbd78e3c37",
+      "bytes": 395286,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_spatial_t2_i1/c004.npz": {
+      "sha256": "da247e086bc297c6340ef9d00615bf4b16da48c560bccd4555750f46ff2ecfae",
+      "bytes": 395286,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_spatial_t2_i1/c005.npz": {
+      "sha256": "bb38a33ae0e1fcc0f8ff191bc53944f7432640719376f25407889affb77de1a3",
+      "bytes": 395286,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_spatial_t2_i1/c006.npz": {
+      "sha256": "7d944a4e5e95eeb4095b26d865459bcfe9af9934a2354f37bf5e0c63d925c67c",
+      "bytes": 395286,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_spatial_t2_i1/c007.npz": {
+      "sha256": "81771568ba661258be01afde6eb3789f54d7564a3e131d5278ded88512b4259c",
+      "bytes": 395286,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_spatial_t2_i1/c008.npz": {
+      "sha256": "00614fb3dd29182ab251e8f48f85d39cbcc50429ec4cf7113f05007ab68ccd19",
+      "bytes": 395286,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_spatial_t3_i0/c000.npz": {
+      "sha256": "11e0857a45348fc127ff839b6ba3d913934353fb6dc6186d9f24b76376c33a43",
+      "bytes": 395286,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_spatial_t3_i0/c001.npz": {
+      "sha256": "d99e32c2813587015964b497a1a77cc5a04b856054e79683fbd6d3db502a3819",
+      "bytes": 395286,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_spatial_t3_i0/c002.npz": {
+      "sha256": "26015cbf30320979d4b9d0c00920cebb0536434cd9cb0c0355233180d0407cdc",
+      "bytes": 395286,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_spatial_t3_i0/c003.npz": {
+      "sha256": "ae12a221784fc11d9251f68a0965eded7924367474bc53afef36d11d44b522d5",
+      "bytes": 395286,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_spatial_t3_i0/c004.npz": {
+      "sha256": "26c4a80779c6486d4af08899ecc00b607b056e95f45d2fddc741682f239eb5b7",
+      "bytes": 395286,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_spatial_t3_i0/c005.npz": {
+      "sha256": "46a8232b259ca2b705629c89fe05aa52e9e3f387bd9243d661ea9a4de257ac02",
+      "bytes": 395286,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_spatial_t3_i0/c006.npz": {
+      "sha256": "91a4533a265943dae4e200b2cee0b7a3befb4a4d8ca7ece82a4c3e2a1e4c9b2d",
+      "bytes": 395286,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_spatial_t3_i0/c007.npz": {
+      "sha256": "67c75654c89dc24b73e9aefd368cc53aa615faf9174518e71cad3ac0b825ccb0",
+      "bytes": 395286,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_spatial_t3_i1/c000.npz": {
+      "sha256": "55484f0ccdb513557c1e79739cf24cab5a69defe53997463ec5fd2d2a7d9e180",
+      "bytes": 395286,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_spatial_t3_i1/c001.npz": {
+      "sha256": "fc56f63a8b406b42fb6762424bf09e290627b4eecd62194a92ed7cc7b85b090f",
+      "bytes": 395286,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_spatial_t3_i1/c002.npz": {
+      "sha256": "f53720338e779ce4ce873025fbfa674bf8dd7afc987239eef772f257dff1b46f",
+      "bytes": 395286,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_spatial_t3_i1/c003.npz": {
+      "sha256": "043a47788c17e1d78498050bda602c72b8b58e05df6bbebdf4ecba33628c1703",
+      "bytes": 395286,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_spatial_t3_i1/c004.npz": {
+      "sha256": "d06dd646e9533e5a2a27c7abd2577e9216f816be533998a8e4452d97bf8a5155",
+      "bytes": 395286,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_spatial_t3_i1/c005.npz": {
+      "sha256": "2caf0c35b93acf51172c08c7cd093e621e86ff51b8225af69cbac08d7f11f5d1",
+      "bytes": 395286,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_spatial_t3_i1/c006.npz": {
+      "sha256": "d3a211bc7eda66788e3f22661684080f6b7adfbd126c96fff3e23b78c62fa024",
+      "bytes": 395286,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_spatial_t3_i1/c007.npz": {
+      "sha256": "1d59b0614c4fde5b6933fee9878433045b12f3b988087ae1871c63f590c31ad0",
+      "bytes": 395286,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_spatial_t3_i1/c008.npz": {
+      "sha256": "5e5559aaf9cd852cceb7f3cf4c142052cdd9e4c789351719365eda62bdbaf86a",
+      "bytes": 395286,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_spatial_t4_i0/c000.npz": {
+      "sha256": "a11d2e93cff78672f581bb69fc444dbc93058aabd89aa3572e3bb2c82329a72b",
+      "bytes": 395374,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_spatial_t4_i0/c001.npz": {
+      "sha256": "213b35a18504e32a4e3ad4cabea32ddd841c7cfdb3d79ae0179f05aacb11e9ff",
+      "bytes": 395374,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_spatial_t4_i0/c002.npz": {
+      "sha256": "f8170ebc5a990d2a1e5896564ed859bcad10e25dd488b2a138add436938a1c98",
+      "bytes": 395374,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_spatial_t4_i0/c003.npz": {
+      "sha256": "ea0e0466202b45d6719999ccdd8ae188037c1b1ccfb8929591b80ae50e72c235",
+      "bytes": 395374,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_spatial_t4_i0/c004.npz": {
+      "sha256": "fd04bd6a9242fe84e7ec944c340ddf17d1c1f9fa1a4b1d9dc50125bbf3745362",
+      "bytes": 395374,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_spatial_t4_i0/c005.npz": {
+      "sha256": "8dd90c0537c00124da63eaf3d34ed6ce815d2093d3a0d5c8f81845d1bf633f51",
+      "bytes": 395374,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_spatial_t4_i0/c006.npz": {
+      "sha256": "8790b0c02d87969636c5879ff098cb343c85a6c01805118ef684f74341a119fa",
+      "bytes": 395374,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_spatial_t4_i0/c007.npz": {
+      "sha256": "c4d964e6460bf0cb424edcd426838dec063fbc7d31439e4f3687471cee364e58",
+      "bytes": 395374,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_spatial_t4_i0/c008.npz": {
+      "sha256": "ae7f0cf532adf5894e6898db18175b2744f82a9adfc8f41c3e0ddc69bf3d3b9c",
+      "bytes": 395374,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_spatial_t4_i0/c009.npz": {
+      "sha256": "7e8c90dffbbeb45f32428c1de83205d179522413a1c685c86d55b0b3aaef0c1a",
+      "bytes": 395374,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_spatial_t4_i0/c010.npz": {
+      "sha256": "9db9d9f7f77aef59ab771ef3151a4fa23eaba8ee55672318ac27fee2955dd7a7",
+      "bytes": 395374,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_spatial_t4_i0/c011.npz": {
+      "sha256": "3ad19ea8a5b10e430f16fd5ed013e538df51d9a1758b2488fe8435bf1d7de98f",
+      "bytes": 395374,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_spatial_t4_i0/c012.npz": {
+      "sha256": "bb5ffb954523f50a22038eb980f5db95ae9e0d4afde081956e75c3259d34f816",
+      "bytes": 395374,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_spatial_t4_i1/c000.npz": {
+      "sha256": "9005d4774bdd69d3fc262b4dcbf321f60158bec58f79e32c2678bdd3ee052450",
+      "bytes": 395374,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_spatial_t4_i1/c001.npz": {
+      "sha256": "a70fe837fb4a5ea21089045f7b68f21166bf9d4abdc9a8aa5ac3b47670c89b38",
+      "bytes": 395374,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_spatial_t4_i1/c002.npz": {
+      "sha256": "e3203e8bce52b08ac7bcf6266019ca72b9137d9f00b57a8bd8d139a12c04cf22",
+      "bytes": 395374,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_spatial_t4_i1/c003.npz": {
+      "sha256": "a0fda6d7e73e6aa4dc9772512cd355b05119e19eac199056e1a5a94387501a31",
+      "bytes": 395374,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_spatial_t4_i1/c004.npz": {
+      "sha256": "9af4e869094e9f67a02a61882de99b3011c5d974721f6345cf10865b49001b2c",
+      "bytes": 395374,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_spatial_t4_i1/c005.npz": {
+      "sha256": "c8150c245cd792728572eaa73641ea94df1bd409a190be777f6a9dd748fb2f0c",
+      "bytes": 395374,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_spatial_t4_i1/c006.npz": {
+      "sha256": "ee4d8125db608eb4af38c1e0ca36a5402530e9871916762759cb57c64a813546",
+      "bytes": 395374,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_spatial_t4_i1/c007.npz": {
+      "sha256": "aad997899268def9fe216a4d96fbe2e7d52f0730fae25cf8dcaa2c094c9e0a43",
+      "bytes": 395374,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_spatial_t4_i1/c008.npz": {
+      "sha256": "13bb800d4fdd4d3c73f6574f72801458d8551a3a75aed445d500971a4c6966da",
+      "bytes": 395374,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_spatial_t4_i1/c009.npz": {
+      "sha256": "f7d27138ea80b2d080da725573cb05478d8b16ab097fbb07a5de318ee7ca0ae4",
+      "bytes": 395374,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_spatial_t4_i1/c010.npz": {
+      "sha256": "57e5965f64dd8ec045cf8c8ee401d3179192c7bfccc318390ecde1da82ddda79",
+      "bytes": 395374,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_spatial_t4_i1/c011.npz": {
+      "sha256": "2cfad48e6f7e60157debd0ac7461e405c6cb17ac7aec9fcaca53bcc2ce20d4f2",
+      "bytes": 395374,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_spatial_t4_i1/c012.npz": {
+      "sha256": "0b31fd5b53a1ea5b71ca02d098d9d8570943f6c012f6e8c8828d333a1ca1151c",
+      "bytes": 395374,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_spatial_t5_i0/c000.npz": {
+      "sha256": "3cb3b5c432ec0bd6268ceeccd6a49a5c0d9a573d5ae5e5fab2ec898875701c6e",
+      "bytes": 395274,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_spatial_t5_i0/c001.npz": {
+      "sha256": "41411c57b1e168ed5b993da402ac52afe494c7b9236c05fe27cd75c1fe052ca8",
+      "bytes": 395274,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_spatial_t5_i0/c002.npz": {
+      "sha256": "368b98c528a4f111b437c2cae64e88c2dfe8dc2b8560d2524a876a7bdf12251b",
+      "bytes": 395274,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_spatial_t5_i0/c003.npz": {
+      "sha256": "ecb371fc2eff935027b0e279a523ca09012eb2c8dc0be9893485943f28508038",
+      "bytes": 395274,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_spatial_t5_i0/c004.npz": {
+      "sha256": "2f40065a19a374747cb968888d49534e44cd8757410ad8aae2d676eb9285525f",
+      "bytes": 395274,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_spatial_t5_i0/c005.npz": {
+      "sha256": "908a9429a0b2ad561f7ebdfdcb5e9fac41efb78aec26a0d2a0ceec374fddd7a1",
+      "bytes": 395274,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_spatial_t5_i0/c006.npz": {
+      "sha256": "ee3e83d5b1e5cae5a8ffd8ba1cd18454e610217fb3bab400b53454d6a45906c9",
+      "bytes": 395274,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_spatial_t5_i0/c007.npz": {
+      "sha256": "183669833a309d31d6387612797631138a42f4cb925fd36a6915b43458a1455d",
+      "bytes": 395274,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_spatial_t5_i0/c008.npz": {
+      "sha256": "629f50460b08ee9c315b9926d799d8f5a08e531994c8e55a4da517843fe51b54",
+      "bytes": 395274,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_spatial_t5_i0/c009.npz": {
+      "sha256": "1aa5c2d34993d8d3fda1f3bf7478ef37610e856b60dc612f5bf403513835b0d2",
+      "bytes": 395274,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_spatial_t5_i1/c000.npz": {
+      "sha256": "56f533809fd746a7bf110af14ee84ced413c686d565b99161766136c3c84ec7c",
+      "bytes": 395274,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_spatial_t5_i1/c001.npz": {
+      "sha256": "df323f7428697bb50343bb3549036b87dd4afbe4645d9d099f4b927a449ec1c4",
+      "bytes": 395274,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_spatial_t5_i1/c002.npz": {
+      "sha256": "abc721dcf2e5e0f65fc265831241f994bb55e336cf4eafe669f797f0582ecd8f",
+      "bytes": 395274,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_spatial_t5_i1/c003.npz": {
+      "sha256": "356dddb575994ddaeb2ef6364c4aa80a6a2ad0eaee90f61ce77db54fba7ce64b",
+      "bytes": 395274,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_spatial_t5_i1/c004.npz": {
+      "sha256": "1598b2be52e2d80f546c2a7dee02e8563f7b558ca3efe83c5ec81f90c5828758",
+      "bytes": 395274,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_spatial_t5_i1/c005.npz": {
+      "sha256": "b1d88b4938a6725d7c028e3c8953a4b13c4e8ced0bcdf9c0e80f8e8fe12be0be",
+      "bytes": 395274,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_spatial_t5_i1/c006.npz": {
+      "sha256": "974c07c9070b6b1e50a62d3f67e51a4f2801b41531899d9bbb6cbea092fc31a2",
+      "bytes": 395274,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_spatial_t5_i1/c007.npz": {
+      "sha256": "0aeda7449dbd343e4b9ba64c1d4e0df999dc1944932ba53fffbf34b87cc73aa0",
+      "bytes": 395274,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_spatial_t5_i1/c008.npz": {
+      "sha256": "5bf3fcb4065ddc67df5f6c76ef260dad29ad41602f47a8cb25e3448d3cbf3dbb",
+      "bytes": 395274,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_spatial_t5_i1/c009.npz": {
+      "sha256": "a1b8a362987e4ded30bbf082f0ad49c0ceea282b94c2fae88c86b866e1b36099",
+      "bytes": 395274,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_spatial_t5_i1/c010.npz": {
+      "sha256": "18dc34d0e01f52117c87fa83ec56bca0248445358914fe2930ccd783fae7dd10",
+      "bytes": 395274,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_spatial_t6_i0/c000.npz": {
+      "sha256": "8e6847601f2a098c5bbb60cad1cc24a2e753213d616dba5e77a77e7bd803ce0f",
+      "bytes": 395306,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_spatial_t6_i0/c001.npz": {
+      "sha256": "f69d19ed4584cbe7b7cd3c40937ba85640625a89ad99d485da12d4a3693f9b77",
+      "bytes": 395306,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_spatial_t6_i0/c002.npz": {
+      "sha256": "d0119f6811677d48fda00d345dc7b11b071b97919f7ea29cef3fd99ee72c4c50",
+      "bytes": 395306,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_spatial_t6_i0/c003.npz": {
+      "sha256": "223d47c281d0310db5917bc59d7ea537bb639c98e1b95d236864c5f832167a40",
+      "bytes": 395306,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_spatial_t6_i0/c004.npz": {
+      "sha256": "21b9c3ea83085f6ce6450a1aa3c76dc2f7027767f142d902276935952cf6acea",
+      "bytes": 395306,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_spatial_t6_i0/c005.npz": {
+      "sha256": "dc2d0a7ff0e7f6ee6f33b0f56d71b572593f47b4bfa7d55945312488bb612913",
+      "bytes": 395306,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_spatial_t6_i0/c006.npz": {
+      "sha256": "d796372de018f78a0b2c23a7c35d0c3acaee64bcba5856088329a9f9e0ed236f",
+      "bytes": 395306,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_spatial_t6_i0/c007.npz": {
+      "sha256": "8e0d6c29b07393e08881d763a380f0412f3516ba56a7366f6fd4eacc4b9bf93d",
+      "bytes": 395306,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_spatial_t6_i0/c008.npz": {
+      "sha256": "58fa4b8c83baa6d516ba939c171de780ef343399d2729506dbfd2b1619595f98",
+      "bytes": 395306,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_spatial_t6_i0/c009.npz": {
+      "sha256": "d3840c8da7171b955f5b4ceae4879c3df002176c76af9bd3a0ce8bfbd54c89c5",
+      "bytes": 395306,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_spatial_t6_i0/c010.npz": {
+      "sha256": "18e31762f41cc2a3d3f9f7332b37296261eb6e6fb7f6b725e5cd7b2e597e1cc4",
+      "bytes": 395306,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_spatial_t6_i1/c000.npz": {
+      "sha256": "b5ebc0a05678d5c36aebe8164a144c8418ec60c6c269fec36fce27c777fdd489",
+      "bytes": 395306,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_spatial_t6_i1/c001.npz": {
+      "sha256": "46bef44b15704fe69cfe1d2137a506d21d24717d315049d838e7df48defaa2cf",
+      "bytes": 395306,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_spatial_t6_i1/c002.npz": {
+      "sha256": "31dac43b9e74c2f874f34294b5e31bec2135daca7960afb252e5ff9625c0b830",
+      "bytes": 395306,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_spatial_t6_i1/c003.npz": {
+      "sha256": "a1dd0ebdbab87cae84d9b2a05070664ba680aa44b7336d74a94c1346c6461e68",
+      "bytes": 395306,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_spatial_t6_i1/c004.npz": {
+      "sha256": "b050daec69131b34d245d77bb940facc5f7e8b210ea8ed1d8b87d39d01514326",
+      "bytes": 395306,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_spatial_t6_i1/c005.npz": {
+      "sha256": "d0f337841e5bd0488a554a1196f67fb7b311605eeb82cd9b9d725cc40ce09bbb",
+      "bytes": 395306,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_spatial_t6_i1/c006.npz": {
+      "sha256": "3598c5fd2e40f9c2090119c2dea102c349b2e9cfcc7391da4814d99dc6febe90",
+      "bytes": 395306,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_spatial_t6_i1/c007.npz": {
+      "sha256": "7280f158605a33845c8c419c8bd883bf81f6c03c5173057c858bba8e4f59ba71",
+      "bytes": 395306,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_spatial_t6_i1/c008.npz": {
+      "sha256": "1fddfe3e65cc03b78bed5adbaf7ec2f238d01c9849ff8a0fb33d77a0cad13eb2",
+      "bytes": 395306,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_spatial_t6_i1/c009.npz": {
+      "sha256": "3caf19bc84fca28015d0dce24e2a4bea3ea56a85cded3c41d8f28d7b603a5e42",
+      "bytes": 395306,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_spatial_t6_i1/c010.npz": {
+      "sha256": "1195acc033496c4e6950cb750bc15439d758db456a14ebb8f5d48e5b8f244011",
+      "bytes": 395306,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_spatial_t7_i0/c000.npz": {
+      "sha256": "c711d0c82019df15a8160cfebd50e8cdb3d6602427852a6e2354c90a4558d818",
+      "bytes": 395266,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_spatial_t7_i0/c001.npz": {
+      "sha256": "ee59805569c236bd9c51ee95ad0266397ea68b7309a2d6064dfbc3243cfb9dfa",
+      "bytes": 395266,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_spatial_t7_i0/c002.npz": {
+      "sha256": "f0fcb83ebd4a1a33cfac8ffe346b5783f7b51c102a3c687ecba9e7fd6995d050",
+      "bytes": 395266,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_spatial_t7_i0/c003.npz": {
+      "sha256": "08858aba24d903a8eb7a06f1e8e4126f31a764b062688984972949852de87b47",
+      "bytes": 395266,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_spatial_t7_i0/c004.npz": {
+      "sha256": "0f4d2628068efb403b4913b91b21a219aaacff7555339f7b69aa9f5b5572b76a",
+      "bytes": 395266,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_spatial_t7_i0/c005.npz": {
+      "sha256": "3922af692fd6e23c106182308cc454dc36016c8706b38bd5efae8f3b927c6326",
+      "bytes": 395266,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_spatial_t7_i0/c006.npz": {
+      "sha256": "0c1d2bc0c9605623f8ef69e639f6fc99c652f9bd750db8758bd18409ed0fcfcd",
+      "bytes": 395266,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_spatial_t7_i0/c007.npz": {
+      "sha256": "67c4ea865aca6575d8397afa894cbf17c67af65201fb339add4ffad4766ec6b7",
+      "bytes": 395266,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_spatial_t7_i0/c008.npz": {
+      "sha256": "3d2c489495605682bb8a22008e38e6340820863f97f03d8133b1fb98efcdef7a",
+      "bytes": 395266,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_spatial_t7_i0/c009.npz": {
+      "sha256": "92e7cfc5fa559433afa7a8d2a54a0f0a4d99aec7a7dafb24342ba8f829c40059",
+      "bytes": 395266,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_spatial_t7_i0/c010.npz": {
+      "sha256": "f790985467d899ee6fbab5bad0f97b7d9f668a2419ee0a28d46f85019f0c21af",
+      "bytes": 395266,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_spatial_t7_i0/c011.npz": {
+      "sha256": "97e30b47e57c1da98399f5c63a39591ac9cdc2d54047cd8102542773337b4f49",
+      "bytes": 395266,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_spatial_t7_i1/c000.npz": {
+      "sha256": "2616c9ca432bfd1e9a1c2a330eee7b14397728d897b5448ab78d6ff77fcab93b",
+      "bytes": 395266,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_spatial_t7_i1/c001.npz": {
+      "sha256": "745ec13e164178a4eba650267a69fc8eb19054c63b28f60f6003ffe0f8b426a3",
+      "bytes": 395266,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_spatial_t7_i1/c002.npz": {
+      "sha256": "5d0eeaff4dc9edd678be5c3f40e9ed90c1a5b44c83fcc0d66c660ac4685cd970",
+      "bytes": 395266,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_spatial_t7_i1/c003.npz": {
+      "sha256": "43307b6fc438b8dc40643c1e01fed2dafc907378603320e700c7b7084e48965f",
+      "bytes": 395266,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_spatial_t7_i1/c004.npz": {
+      "sha256": "01fdd5b4ad21df92d1348f4a454edc607cd69174a5514348b0aea84e35f3589e",
+      "bytes": 395266,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_spatial_t7_i1/c005.npz": {
+      "sha256": "3065e6a345d3919a5ad1d2597d35c114748f9a7f01b3ea00b237c187c1241cf9",
+      "bytes": 395266,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_spatial_t7_i1/c006.npz": {
+      "sha256": "26886a6daf02a883c352da71645e916a4870850ab01c048b08a4a726d081e7f5",
+      "bytes": 395266,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_spatial_t7_i1/c007.npz": {
+      "sha256": "965432425e6768eac1059310eef3aa16794d0882e1be55c28b321e3f667e5275",
+      "bytes": 395266,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_spatial_t7_i1/c008.npz": {
+      "sha256": "bb46586d6fefc5cf847718c39200d784d3c0a2840b914123f5cdf63e51834d84",
+      "bytes": 395266,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_spatial_t7_i1/c009.npz": {
+      "sha256": "1823d98ddac76c09f4122bc70a5acddefe2f2d2e95bfc41fd0fdb8562c8abcf7",
+      "bytes": 395266,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_spatial_t7_i1/c010.npz": {
+      "sha256": "1aefd94459a75efdfd3ddc1f7abfc781a192d9093ed61ac40c0f1efd3abde7ca",
+      "bytes": 395266,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_spatial_t7_i1/c011.npz": {
+      "sha256": "81e8e749937aff2dfd85fdf9f11fd28ddfb1f397546866575aaa31bfff18ef9a",
+      "bytes": 395266,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_spatial_t8_i0/c000.npz": {
+      "sha256": "de19f4cb7204e90e5fe5edd0408d278e7b4438c6e153394fad8d226b9232a7a8",
+      "bytes": 395286,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_spatial_t8_i0/c001.npz": {
+      "sha256": "ca70b118e4088996919658abc1558df32047a2b33d86a0a1f90dcd95c9fc2573",
+      "bytes": 395286,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_spatial_t8_i0/c002.npz": {
+      "sha256": "eb35b8206a22907043c35a66eacd4218a239bbef35d94b1ba4d2c7405417ec69",
+      "bytes": 395286,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_spatial_t8_i0/c003.npz": {
+      "sha256": "2e65d574daf21d9160f1488c9dd448e2f67eb54dde72ec1bf4d4a1cbe39f70b5",
+      "bytes": 395286,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_spatial_t8_i0/c004.npz": {
+      "sha256": "fb060899f14e6c19cccbce5d53eb5b97dc052fe6edd02a8620f1467fece29325",
+      "bytes": 395286,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_spatial_t8_i0/c005.npz": {
+      "sha256": "18c9a4b878c343cf95cf66aa3813ff418f8dd819e130311a8bc03b004ddbc392",
+      "bytes": 395286,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_spatial_t8_i0/c006.npz": {
+      "sha256": "13fa8674888c566ba150360c0609720748d39c873a4f2a58f5ff9bd3693474c4",
+      "bytes": 395286,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_spatial_t8_i0/c007.npz": {
+      "sha256": "7653ad5e72193f5ceac303f6f4255b55a4973d5d8c1c6c49d98fc07f987f61c4",
+      "bytes": 395286,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_spatial_t8_i0/c008.npz": {
+      "sha256": "7f91f31828e4858c6da7eae7a2f9bf334cdf861d7a960a8e1eafaba0eb47066c",
+      "bytes": 395286,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_spatial_t8_i0/c009.npz": {
+      "sha256": "c501b98fe898d6c4e253297dad587709d40ae2783202f9ec3f2e1ec229565020",
+      "bytes": 395286,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_spatial_t8_i0/c010.npz": {
+      "sha256": "450e8c157d77b5ba1ac9b2f3d27ca4d79a56e1225618071b994b1e65a89c98c0",
+      "bytes": 395286,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_spatial_t8_i1/c000.npz": {
+      "sha256": "20e17b4ab67faee29f8d847fab4cf8ba69073307e7bf7a24f972567095f16fc5",
+      "bytes": 395286,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_spatial_t8_i1/c001.npz": {
+      "sha256": "597ea7cda32b2cb1de6682f60a1a30d023066abcf844df05b51ddf36dbad61f9",
+      "bytes": 395286,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_spatial_t8_i1/c002.npz": {
+      "sha256": "548db817093c58983bef11838d2e3835f4bb220796163ae7a52f1137bb0ddc33",
+      "bytes": 395286,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_spatial_t8_i1/c003.npz": {
+      "sha256": "68e5d45d5648b6d9e463d65e59584b6d87a3df17719cab6c2be0ec7899cb6268",
+      "bytes": 395286,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_spatial_t8_i1/c004.npz": {
+      "sha256": "2cddc05d43e762e8d1f03882ce0d3c7e86629f85cd9dfc98f3822cd0516027c7",
+      "bytes": 395286,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_spatial_t8_i1/c005.npz": {
+      "sha256": "d5a47e51317ede381ade2fc3f9d794f36b17e98d7b88f8b47f06747d4dac51d7",
+      "bytes": 395286,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_spatial_t8_i1/c006.npz": {
+      "sha256": "734ee7e7ccc1d1d541309b60f2956f106a56cea0e8644df9dc8c0ca4019c9059",
+      "bytes": 395286,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_spatial_t8_i1/c007.npz": {
+      "sha256": "4c454c2b2141d08a4ed114b39eaf5c8a07ba0e9560fa6e77c99ea3f3b16c9043",
+      "bytes": 395286,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_spatial_t8_i1/c008.npz": {
+      "sha256": "6fef82d5ec42972c002a2f9bd5905bc88e17a486a8bc5cfe7e05bd13893ae44d",
+      "bytes": 395286,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_spatial_t8_i1/c009.npz": {
+      "sha256": "d8033911719827f4053a1abc5946df17422c8cc9151251aec56b8a8416cee891",
+      "bytes": 395286,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_spatial_t9_i0/c000.npz": {
+      "sha256": "21a8df6a1ae16556de49bb73f71294805c71c63dd98a2b7209a6f3f0b6d427c3",
+      "bytes": 395302,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_spatial_t9_i0/c001.npz": {
+      "sha256": "aab2aef944924531edb09f3821f10b8e8f32249ef6b178aeaed750dc733e4634",
+      "bytes": 395302,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_spatial_t9_i0/c002.npz": {
+      "sha256": "439a470224317dc3106cb2dd778aab06950183961aeae40704d911ad9ed6a4c1",
+      "bytes": 395302,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_spatial_t9_i0/c003.npz": {
+      "sha256": "75c789989bd44910c052efd76da73b4e1d09d1f182eaa06487ca93d999d73bb6",
+      "bytes": 395302,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_spatial_t9_i0/c004.npz": {
+      "sha256": "1fb967d115fab91b028a063b9df095ddbb6e2426f082730c8a7fc66e42fcf058",
+      "bytes": 395302,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_spatial_t9_i0/c005.npz": {
+      "sha256": "ae6e4d255332ab315b34a6abbd2792503567d81b4ff939bece9602b79e44ef5a",
+      "bytes": 395302,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_spatial_t9_i0/c006.npz": {
+      "sha256": "8a7f58632d2e13e314f08c63a998a7a48d25d9ebdffeb94163c8edebe607d905",
+      "bytes": 395302,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_spatial_t9_i0/c007.npz": {
+      "sha256": "154cb659dbaaa89ced8d72660cfe25a016f732adc807e6dde12bf18c37b44553",
+      "bytes": 395302,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_spatial_t9_i0/c008.npz": {
+      "sha256": "f0815388f0350fc68fcc5b76b7e874190ef62f661826318b309e6383117b38e8",
+      "bytes": 395302,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_spatial_t9_i0/c009.npz": {
+      "sha256": "6118f7136a62753ad32e555d2340581f53c3ea5ed753901b602c746ff82b4857",
+      "bytes": 395302,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_spatial_t9_i0/c010.npz": {
+      "sha256": "52d4ff56def62671d05089e2c069825c86b9a427cfe0ab99d24e5931d65280d2",
+      "bytes": 395302,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_spatial_t9_i0/c011.npz": {
+      "sha256": "74d4aa808a87dd5ea69f77a5507c32c79fbfac360bc28636bcd1bfaac3b316bb",
+      "bytes": 395302,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_spatial_t9_i1/c000.npz": {
+      "sha256": "f1e1c3683fba398c4a3c0db516bb2a5a9a68504d597a286a7e4401284215ca1d",
+      "bytes": 395302,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_spatial_t9_i1/c001.npz": {
+      "sha256": "817112ff8cce751c487516407d7c405fdc9ec15cdd1f933fcc100270b828127f",
+      "bytes": 395302,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_spatial_t9_i1/c002.npz": {
+      "sha256": "d1d6f00b40482badde771218b1c176930bb89e60aaa5626d7b729ce3605bd9a8",
+      "bytes": 395302,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_spatial_t9_i1/c003.npz": {
+      "sha256": "f531d3ae0c5ec0a4bc4b76ea2c146a990d8379e6a3b581458b59a00ee8fda112",
+      "bytes": 395302,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_spatial_t9_i1/c004.npz": {
+      "sha256": "df16eeedda08874a39ed2151262ecb76c526514f88e2eb6f5439068acc5e738c",
+      "bytes": 395302,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_spatial_t9_i1/c005.npz": {
+      "sha256": "67395d0eb98dbe11cd7d025c0036a140b2ae95bee31b06f66f777b53452915d3",
+      "bytes": 395302,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_spatial_t9_i1/c006.npz": {
+      "sha256": "3f322c71989133cfcf1a3c854b3a3d97ab4ae7aec0a1338def928d43d81a5b5a",
+      "bytes": 395302,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_spatial_t9_i1/c007.npz": {
+      "sha256": "0bb3316283ab545c67329b8d8d9a7252e1787257caf0fcb1ac23219bb0a33ef8",
+      "bytes": 395302,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_spatial_t9_i1/c008.npz": {
+      "sha256": "b8a08cc5c934192aaaa854860ffaca52e0e43b1a1f116a7f805a5d9fe58de22f",
+      "bytes": 395302,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_spatial_t9_i1/c009.npz": {
+      "sha256": "8aa769006007d2a86ddc1bffefb3893df38f5d49b2e7ec412741d6fa79d6882d",
+      "bytes": 395302,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_spatial_t9_i1/c010.npz": {
+      "sha256": "b459cd095caa78910f6313444cbe1e9377562d601d55cfca0d10534341877660",
+      "bytes": 395302,
+      "diagnostic_superseded": false
+    },
+    "groot/n16/observations/libero_spatial_t9_i1/c011.npz": {
+      "sha256": "244f438a39f477c1245d5d0afec4fd28d985274c27eec11c5a74e7725c83f7b4",
+      "bytes": 395302,
+      "diagnostic_superseded": false
+    },
+    "groot16-robocasa/observations/calibration/CloseDoubleDoor.npz": {
+      "sha256": "72c57edd838494a1d4e0c7b6ed1b00fd50fcf3ed64f9c81e426e502320cce100",
+      "bytes": 215054,
+      "diagnostic_superseded": false
+    },
+    "groot16-robocasa/observations/calibration/CloseDrawer.npz": {
+      "sha256": "080ba51b488c0ed3c5f2bcdbbeb0495688a58e7ccb64f50b878305c79be0a73a",
+      "bytes": 226468,
+      "diagnostic_superseded": false
+    },
+    "groot16-robocasa/observations/calibration/CloseSingleDoor.npz": {
+      "sha256": "2b00f59cb9fcc959fbd2f06f6f48cdeeba52b2cbc02580c68e72317aeb901873",
+      "bytes": 137196,
+      "diagnostic_superseded": false
+    },
+    "groot16-robocasa/observations/calibration/CoffeeSetupMug.npz": {
+      "sha256": "d8489695d1aaa80fe740e03b2af64122b3ffca046627d70719a78d391b828bd6",
+      "bytes": 172327,
+      "diagnostic_superseded": false
+    },
+    "groot16-robocasa/observations/calibration/OpenDoubleDoor.npz": {
+      "sha256": "07d6edc3fd4d147038c25a90223fdf395e2f590a07406d1de676c4e8fc94084d",
+      "bytes": 219286,
+      "diagnostic_superseded": false
+    },
+    "groot16-robocasa/observations/calibration/OpenDrawer.npz": {
+      "sha256": "c3e0cf14ceed981fd36fda90d5b740827c9b482a84d392b336fe1c0accd3eea0",
+      "bytes": 227066,
+      "diagnostic_superseded": false
+    },
+    "groot16-robocasa/observations/calibration/OpenSingleDoor.npz": {
+      "sha256": "9229d0050d5c93679593265180b339b115808a5ee42bc316a6586d34b1bd608d",
+      "bytes": 118825,
+      "diagnostic_superseded": false
+    },
+    "groot16-robocasa/observations/calibration/PnPCabToCounter.npz": {
+      "sha256": "42289eb21ed7a1b45b2057d1dabc39271d91f3b5ab2c97b167c1d692ca079dac",
+      "bytes": 184032,
+      "diagnostic_superseded": false
+    },
+    "groot16-robocasa/observations/calibration/PnPCounterToCab.npz": {
+      "sha256": "0cd9a75938fb302b598623ebbb39d17d4342c8da1b00548b7cad4df55f78c419",
+      "bytes": 174515,
+      "diagnostic_superseded": false
+    },
+    "groot16-robocasa/observations/calibration/PnPCounterToMicrowave.npz": {
+      "sha256": "cef49566f04c6400bea2ecced20cd9b280a5d6bdfe5f85aa94c7df0ac09f6af8",
+      "bytes": 140358,
+      "diagnostic_superseded": false
+    },
+    "groot16-robocasa/observations/calibration/PnPCounterToSink.npz": {
+      "sha256": "4232a0f590c307cfa5dfe7d864b44eb383a096be6bf708a1c183dca1e031d164",
+      "bytes": 172321,
+      "diagnostic_superseded": false
+    },
+    "groot16-robocasa/observations/calibration/PnPCounterToStove.npz": {
+      "sha256": "2229eefdbc73eef441254fa49f3d5728f3c22a33da78c8be2c0ce6cdd89d6a60",
+      "bytes": 264575,
+      "diagnostic_superseded": false
+    },
+    "groot16-robocasa/observations/calibration/PnPMicrowaveToCounter.npz": {
+      "sha256": "d8986aa9b30d54024235824797d7341304f90f0b0f5ae4b95c2d81ad5865de71",
+      "bytes": 140236,
+      "diagnostic_superseded": false
+    },
+    "groot16-robocasa/observations/calibration/PnPSinkToCounter.npz": {
+      "sha256": "8d5cc7c3f9964ebca63930cdce0f748392db2f3682b22aac57f5a3c1e48ab6eb",
+      "bytes": 173393,
+      "diagnostic_superseded": false
+    },
+    "groot16-robocasa/observations/calibration/PnPStoveToCounter.npz": {
+      "sha256": "912c9814f4af594153600825eea08687c5b12075747cb7944695dcc95b1f9b26",
+      "bytes": 273070,
+      "diagnostic_superseded": false
+    },
+    "groot16-robocasa/observations/calibration/TurnOffSinkFaucet.npz": {
+      "sha256": "bea1dce5c61df4c25345aa3e936f0f1ee1df5f79d6f944febf6f1df9f6af4c3c",
+      "bytes": 178486,
+      "diagnostic_superseded": false
+    },
+    "groot16-robocasa/observations/calibration/TurnOffStove.npz": {
+      "sha256": "a4952e7bfac10cc23db61a782119197e60cf8bbb0ed82c3e4c62b514fdd0e771",
+      "bytes": 138530,
+      "diagnostic_superseded": false
+    },
+    "groot16-robocasa/observations/calibration/TurnOnSinkFaucet.npz": {
+      "sha256": "5a41e058245f168a470999bfd630221c03190ceaeae2eabdbe2c0b8c142cde87",
+      "bytes": 204597,
+      "diagnostic_superseded": false
+    },
+    "groot16-robocasa/observations/calibration/TurnOnStove.npz": {
+      "sha256": "cd7791e1b710405e2909c7612e47dd960ff0c079d63145705d2ad9c0cc69f8b1",
+      "bytes": 258695,
+      "diagnostic_superseded": false
+    },
+    "groot16-robocasa/observations/calibration/TurnSinkSpout.npz": {
+      "sha256": "27e7171b3c18f4b48c50217d5983ab9bf3f0707e4e8cd9ec1a86dd5f9735a9d7",
+      "bytes": 176646,
+      "diagnostic_superseded": false
+    },
+    "groot16-robocasa/observations/heldout/CloseDoubleDoor.npz": {
+      "sha256": "2c8c67875747034a56b745ee6f4bc0b965ab451b098598837c3578eef01df465",
+      "bytes": 176102,
+      "diagnostic_superseded": false
+    },
+    "groot16-robocasa/observations/heldout/CloseDrawer.npz": {
+      "sha256": "24bbf71bd2157515f5c1bbc161927773ab23be28891dffd740ec47d22efd995d",
+      "bytes": 222979,
+      "diagnostic_superseded": false
+    },
+    "groot16-robocasa/observations/heldout/CloseSingleDoor.npz": {
+      "sha256": "94cd6887a4ee42ffdc9f716412e01f70252fc68201e795f8b0bab69bf00e244c",
+      "bytes": 136318,
+      "diagnostic_superseded": false
+    },
+    "groot16-robocasa/observations/heldout/CoffeePressButton.npz": {
+      "sha256": "9f4bb80058f170452ba3633619815438e3a2dad9409e5b77427d4c127b3975ae",
+      "bytes": 172724,
+      "diagnostic_superseded": false
+    },
+    "groot16-robocasa/observations/heldout/CoffeeServeMug.npz": {
+      "sha256": "275866bed003371c5f39aa4125778e860225c008488a2d361f4116719dfa6b26",
+      "bytes": 172754,
+      "diagnostic_superseded": false
+    },
+    "groot16-robocasa/observations/heldout/CoffeeSetupMug.npz": {
+      "sha256": "d99e13275a03dcfa59515f0f5795a9bd727491f611b0c94c3c786104f3af3f0b",
+      "bytes": 171799,
+      "diagnostic_superseded": false
+    },
+    "groot16-robocasa/observations/heldout/OpenDoubleDoor.npz": {
+      "sha256": "83a1912f2f492c8062aeba8b68f065fa0056cfcd82ae4bec7a99618f1dfacb11",
+      "bytes": 177378,
+      "diagnostic_superseded": false
+    },
+    "groot16-robocasa/observations/heldout/OpenDrawer.npz": {
+      "sha256": "c336e2f19b9ea498226b180b08e6fb7813eee043847e9f926e9e0e780c4be349",
+      "bytes": 222771,
+      "diagnostic_superseded": false
+    },
+    "groot16-robocasa/observations/heldout/OpenSingleDoor.npz": {
+      "sha256": "c3175926f540018a522586e8267a436a91d5d7a0f7297e635f80b68806cd69c2",
+      "bytes": 116500,
+      "diagnostic_superseded": false
+    },
+    "groot16-robocasa/observations/heldout/PnPCabToCounter.npz": {
+      "sha256": "6d62ff4215fe1dc0d1ab4a56dc3b2d7e6a8e1035ed8e5327f148e79c26e7bfd4",
+      "bytes": 173313,
+      "diagnostic_superseded": false
+    },
+    "groot16-robocasa/observations/heldout/PnPCounterToCab.npz": {
+      "sha256": "6aca7e30dffe5a242b42b8bdf27d9e12bca36ac79555b885b578caad24ad4290",
+      "bytes": 221889,
+      "diagnostic_superseded": false
+    },
+    "groot16-robocasa/observations/heldout/PnPCounterToMicrowave.npz": {
+      "sha256": "0e61071f79f5ea2e1ca105cf590aa379d5e5f54c5371b197086d6359a85e20e3",
+      "bytes": 138815,
+      "diagnostic_superseded": false
+    },
+    "groot16-robocasa/observations/heldout/PnPCounterToSink.npz": {
+      "sha256": "f3b8b44e16b7017aa02d9740276d7002177364c8a6f154678407879826bda960",
+      "bytes": 176557,
+      "diagnostic_superseded": false
+    },
+    "groot16-robocasa/observations/heldout/PnPCounterToStove.npz": {
+      "sha256": "2073efb404ab00ffc84ea012adac950e1d9766f05a740da8867c33e5b8bf0a1e",
+      "bytes": 154846,
+      "diagnostic_superseded": false
+    },
+    "groot16-robocasa/observations/heldout/PnPMicrowaveToCounter.npz": {
+      "sha256": "013b702fbd6dd9e74bde4d40eb779271df3647908f10dd89a8a6267ac8572c6b",
+      "bytes": 138714,
+      "diagnostic_superseded": false
+    },
+    "groot16-robocasa/observations/heldout/PnPSinkToCounter.npz": {
+      "sha256": "88ea4bc7f91da3c4b0e7468084418e05593a04cc9b4a0d3acc3b96165bdbb8d8",
+      "bytes": 210453,
+      "diagnostic_superseded": false
+    },
+    "groot16-robocasa/observations/heldout/PnPStoveToCounter.npz": {
+      "sha256": "07dd2cb2d64f3c12c487eb2fe89ac2a51e6921dd0ff08816b0b2e7b5357155c7",
+      "bytes": 264933,
+      "diagnostic_superseded": false
+    },
+    "groot16-robocasa/observations/heldout/TurnOffMicrowave.npz": {
+      "sha256": "a6eb0404c6dd28d762fb3cc6822ecc7edcf47a7e314e28395ae884af561f084e",
+      "bytes": 120706,
+      "diagnostic_superseded": false
+    },
+    "groot16-robocasa/observations/heldout/TurnOffSinkFaucet.npz": {
+      "sha256": "af43988bafb7d8fb7f9c241b1b748e6eb65d4f2f0c037d563430c09671a40aa7",
+      "bytes": 168075,
+      "diagnostic_superseded": false
+    },
+    "groot16-robocasa/observations/heldout/TurnOffStove.npz": {
+      "sha256": "11f86cb412cf86c165545b3c8620a3a1da7e7da27c8da52c46e1ca1b48f1d26e",
+      "bytes": 274314,
+      "diagnostic_superseded": false
+    },
+    "groot16-robocasa/observations/heldout/TurnOnMicrowave.npz": {
+      "sha256": "efb6dd32bde2aa66771dce00b2504d50e060ebe3954cd06b6eef78cfac0d8dec",
+      "bytes": 120707,
+      "diagnostic_superseded": false
+    },
+    "groot16-robocasa/observations/heldout/TurnOnSinkFaucet.npz": {
+      "sha256": "980754567ea44ae02fccfaf447fdab0434996a25941b7197b2d22558890bf571",
+      "bytes": 216291,
+      "diagnostic_superseded": false
+    },
+    "groot16-robocasa/observations/heldout/TurnOnStove.npz": {
+      "sha256": "a92c2b4b55f081c66e3d42955a5b4bb58fc0477bb89ad69f09e2db72c9bd7fce",
+      "bytes": 155930,
+      "diagnostic_superseded": false
+    },
+    "groot16-robocasa/observations/heldout/TurnSinkSpout.npz": {
+      "sha256": "204debc703e099821dc05685b49f6d518bf19465bd49d3f8aea8c9646a0a55c0",
+      "bytes": 174715,
+      "diagnostic_superseded": false
+    },
+    "xiaomi/runs/calibration_inputs/CoffeeSetupMug_100_1.pt": {
+      "sha256": "7fe8f36bc0fdedfb086a99f97f3e3b2cebbea3ceb2063eb149ad70447484ffeb",
+      "bytes": 4727217,
+      "diagnostic_superseded": false
+    },
+    "xiaomi/runs/calibration_inputs/CoffeeSetupMug_100_2.pt": {
+      "sha256": "c4570c3a4435c5699f420515fd61f2f56ea6098f985d251103f6d758353cafe8",
+      "bytes": 4727217,
+      "diagnostic_superseded": false
+    },
+    "xiaomi/runs/calibration_inputs/CoffeeSetupMug_100_3.pt": {
+      "sha256": "098741d70f1278cf419c4ec76cc37efcaf35a7dc6b1898e3fcb5cbd14c0e27fe",
+      "bytes": 4727217,
+      "diagnostic_superseded": false
+    },
+    "xiaomi/runs/calibration_inputs/CoffeeSetupMug_100_4.pt": {
+      "sha256": "7783efa1eb89c8235b80282e0b76709ae4895bd0bd089d83a79c8d0faab9c944",
+      "bytes": 4727217,
+      "diagnostic_superseded": false
+    },
+    "xiaomi/runs/calibration_inputs/CoffeeSetupMug_100_5.pt": {
+      "sha256": "a14722e7afc1fcba8776b3ef7e2a40815351215b7bffad9bf41f8c90d309990b",
+      "bytes": 4727217,
+      "diagnostic_superseded": false
+    },
+    "xiaomi/runs/calibration_inputs/OpenDoubleDoor_100_1.pt": {
+      "sha256": "6959286f75ee765c9ec1452ec04919650761975555bc8d68d65fa2ad56fe7ae1",
+      "bytes": 4727089,
+      "diagnostic_superseded": false
+    },
+    "xiaomi/runs/calibration_inputs/OpenDoubleDoor_100_2.pt": {
+      "sha256": "de35f9dd1732804004a93f3db295cfc7d28b326ba4446659f6e5cddb110eb45d",
+      "bytes": 4727089,
+      "diagnostic_superseded": false
+    },
+    "xiaomi/runs/calibration_inputs/OpenDoubleDoor_100_3.pt": {
+      "sha256": "90936b86c9bcff53aa648beaa6bdf46c330607462d64f1c6a7ee6329e51daa41",
+      "bytes": 4727089,
+      "diagnostic_superseded": false
+    },
+    "xiaomi/runs/calibration_inputs/OpenDoubleDoor_100_4.pt": {
+      "sha256": "2f6132d261a4560795d7226f92e8cb043d16e26da4ab3402e1421945647ae950",
+      "bytes": 4727089,
+      "diagnostic_superseded": false
+    },
+    "xiaomi/runs/calibration_inputs/OpenDoubleDoor_100_5.pt": {
+      "sha256": "6a212c28a4fcd52b8c15fead4ffd11bd29e3b81db7995fdaec5f3ca8ea2247ca",
+      "bytes": 4727089,
+      "diagnostic_superseded": false
+    },
+    "xiaomi/runs/calibration_inputs/PnPCounterToSink_100_1.pt": {
+      "sha256": "6765ce57788680d71649175f9d69845c6a7abb6cd1acf2831b01f151729c30f5",
+      "bytes": 4727305,
+      "diagnostic_superseded": false
+    },
+    "xiaomi/runs/calibration_inputs/PnPCounterToSink_100_2.pt": {
+      "sha256": "a5e4a929199c3f097a6cd4f5e318927b5ba73e8feede2e2a421e6eaf8ad227ed",
+      "bytes": 4727305,
+      "diagnostic_superseded": false
+    },
+    "xiaomi/runs/calibration_inputs/PnPCounterToSink_100_3.pt": {
+      "sha256": "4727c26505537e00b9ad7e3e516bfcba96249bc332b014e5ce84e4c55b0c4683",
+      "bytes": 4727305,
+      "diagnostic_superseded": false
+    },
+    "xiaomi/runs/calibration_inputs/PnPCounterToSink_100_4.pt": {
+      "sha256": "88ad2e45d1841225d893414d898f623dcfa441953f95e5d87ddc49137b1a953b",
+      "bytes": 4727305,
+      "diagnostic_superseded": false
+    },
+    "xiaomi/runs/calibration_inputs/PnPCounterToSink_100_5.pt": {
+      "sha256": "2263e76f4d2031d48a473786f2e6c8416f6c11133c938163583b0493dabdf39d",
+      "bytes": 4727305,
+      "diagnostic_superseded": false
+    },
+    "xiaomi/runs/calibration_inputs/PnPSinkToCounter_100_1.pt": {
+      "sha256": "66ae9ea0cea699a2c3567beb3ae2783f309f8f420902ae5d0b6fb3b331ede0ba",
+      "bytes": 4727305,
+      "diagnostic_superseded": false
+    },
+    "xiaomi/runs/calibration_inputs/PnPSinkToCounter_100_2.pt": {
+      "sha256": "87d20c969363e03f6ceb7f9154e804c8c5b82a67af083371f7b4cc2edbcad2c3",
+      "bytes": 4727305,
+      "diagnostic_superseded": false
+    },
+    "xiaomi/runs/calibration_inputs/PnPSinkToCounter_100_3.pt": {
+      "sha256": "9db575f08614c5e5fb9a28ebe80f35d91d49a1483fe00c19d93be284e112773b",
+      "bytes": 4727305,
+      "diagnostic_superseded": false
+    },
+    "xiaomi/runs/calibration_inputs/PnPSinkToCounter_100_4.pt": {
+      "sha256": "4f379dc3fe2d422518ec4bb1995a75becb8d8ffc6cbfd65063c95a28ed9a57ac",
+      "bytes": 4727305,
+      "diagnostic_superseded": false
+    },
+    "xiaomi/runs/calibration_inputs/PnPSinkToCounter_100_5.pt": {
+      "sha256": "10b00edf0ddce72ed3a944c390f192ca826470f698694abfd4216d6cdee35e26",
+      "bytes": 4727305,
+      "diagnostic_superseded": false
+    },
+    "xiaomi/runs/calibration_inputs/TurnOnStove_100_1.pt": {
+      "sha256": "8e11c7260672e543aa1de521b655344028de82d0806e58c4f79b6be95c059c31",
+      "bytes": 4727053,
+      "diagnostic_superseded": false
+    },
+    "xiaomi/runs/calibration_inputs/TurnOnStove_100_2.pt": {
+      "sha256": "0ae3de6e72163be9b759fdf2851b282e6e18bb203ee34b2403c5ccaefa8ef6c7",
+      "bytes": 4727053,
+      "diagnostic_superseded": false
+    },
+    "xiaomi/runs/calibration_inputs/TurnOnStove_100_3.pt": {
+      "sha256": "750f6d01de4a624f37662fab54cafe6db06d2934013e55b2f4d2873c97311363",
+      "bytes": 4727053,
+      "diagnostic_superseded": false
+    },
+    "xiaomi/runs/calibration_inputs/TurnOnStove_100_4.pt": {
+      "sha256": "b533d2636a5831e093d437e8d85af1856f3db46afd73f3ec3a33092529ff0eb0",
+      "bytes": 4727053,
+      "diagnostic_superseded": false
+    },
+    "xiaomi/runs/calibration_inputs/TurnOnStove_100_5.pt": {
+      "sha256": "ebbb0abef6c8543aa8c4aedf71372201f8d2585063b1ffd4c8a761533a1a9aa4",
+      "bytes": 4727053,
+      "diagnostic_superseded": false
+    },
+    "xiaomi/reset_audit/hash0a.npz": {
+      "sha256": "bf42fa444f46e866cb9109043949a927661e2283ad6fb7c1060be890f58e112d",
+      "bytes": 112158,
+      "diagnostic_superseded": false
+    },
+    "xiaomi/reset_audit/hash0b.npz": {
+      "sha256": "b836a7b7b921081308625245de09a06372cc054402a68b32e37a4ffa6adea4f6",
+      "bytes": 112162,
+      "diagnostic_superseded": false
+    },
+    "xiaomi/reset_audit/hash1.npz": {
+      "sha256": "b6e68fb8324310d059037077064ba02330a62322f1ee6c4325883c5fdda6c6b5",
+      "bytes": 112146,
+      "diagnostic_superseded": false
+    },
+    "xiaomi/reset_audit/hash0a.xml": {
+      "sha256": "6409fb00a28a11d3fa73b122111167d706825c0cd006ff3865feb5c479beb28a",
+      "bytes": 372453,
+      "diagnostic_superseded": false
+    },
+    "xiaomi/reset_audit/hash0b.xml": {
+      "sha256": "6409fb00a28a11d3fa73b122111167d706825c0cd006ff3865feb5c479beb28a",
+      "bytes": 372453,
+      "diagnostic_superseded": false
+    },
+    "xiaomi/reset_audit/hash1.xml": {
+      "sha256": "6409fb00a28a11d3fa73b122111167d706825c0cd006ff3865feb5c479beb28a",
+      "bytes": 372453,
+      "diagnostic_superseded": false
+    },
+    "groot/observations/libero_spatial_t0_i0/c000.npz": {
+      "sha256": "a3a2489d331a67ba904af825c4cae19ad3da339ef269412a3ecb891dd6c200cb",
+      "bytes": 395350,
+      "diagnostic_superseded": true
+    },
+    "groot/observations/libero_spatial_t0_i0/c001.npz": {
+      "sha256": "cef667071c297dd030b38f27288a8521f72709eafb00069b05b7e51cf30e9c3a",
+      "bytes": 395350,
+      "diagnostic_superseded": true
+    },
+    "groot/observations/libero_spatial_t0_i0/c002.npz": {
+      "sha256": "6bfe1562fa30fb77461aeb5ace2749245b4a480eff93dcc8f0ce68274914d0d3",
+      "bytes": 395350,
+      "diagnostic_superseded": true
+    },
+    "groot/observations/libero_spatial_t0_i0/c003.npz": {
+      "sha256": "eb607f0228b4e812f7743b029c1cfee41886242fcbdda212672b78379eb803d7",
+      "bytes": 395350,
+      "diagnostic_superseded": true
+    },
+    "groot/observations/libero_spatial_t0_i0/c004.npz": {
+      "sha256": "dc282a43d4473fdda208e3b534535613b75abe0bf5ee7b68d2977c17d0bc71c6",
+      "bytes": 395350,
+      "diagnostic_superseded": true
+    },
+    "groot/observations/libero_spatial_t0_i0/c005.npz": {
+      "sha256": "36840f9e7760d477fe4a9c5d7e015f8b2de415dd941760f936569062178b4fb1",
+      "bytes": 395350,
+      "diagnostic_superseded": true
+    },
+    "groot/observations/libero_spatial_t0_i0/c006.npz": {
+      "sha256": "5b15664b6df627cf658a00f3c614c478473e6893d069e9d564ebeab006451cef",
+      "bytes": 395350,
+      "diagnostic_superseded": true
+    },
+    "groot/observations/libero_spatial_t0_i0/c007.npz": {
+      "sha256": "492d28ea2d57241ed025eaeed8526d3ddf192244793c7d1bc04034b1341c60f3",
+      "bytes": 395350,
+      "diagnostic_superseded": true
+    },
+    "groot/observations/libero_spatial_t0_i1/c000.npz": {
+      "sha256": "18916394a48749cd3908bc17213ef580ce6e56f09d86f600a4e7dba4606e2c6b",
+      "bytes": 395350,
+      "diagnostic_superseded": true
+    },
+    "groot/observations/libero_spatial_t0_i1/c001.npz": {
+      "sha256": "3bb2be1b6f87cad8e8c50d2d509683ae0fe8258a493265baeb81f6487468edb8",
+      "bytes": 395350,
+      "diagnostic_superseded": true
+    },
+    "groot/observations/libero_spatial_t0_i1/c002.npz": {
+      "sha256": "8adec1c06fa401d5549535807ac07cf34859f9146e65afd82a9ed7a04722dd75",
+      "bytes": 395350,
+      "diagnostic_superseded": true
+    },
+    "groot/observations/libero_spatial_t0_i1/c003.npz": {
+      "sha256": "bb04d04f8f18d9c7b9d257d94eae93298735b9fde2b477dd438ded0024d368a4",
+      "bytes": 395350,
+      "diagnostic_superseded": true
+    },
+    "groot/observations/libero_spatial_t0_i1/c004.npz": {
+      "sha256": "4825f1037dd4af9c84f7756d36319286986f53c93864862e209c490031007e97",
+      "bytes": 395350,
+      "diagnostic_superseded": true
+    },
+    "groot/observations/libero_spatial_t0_i1/c005.npz": {
+      "sha256": "fca800868d9abf835141ac6015cd2378d44132b6fb0ba3050be360f7b73143d2",
+      "bytes": 395350,
+      "diagnostic_superseded": true
+    },
+    "groot/observations/libero_spatial_t0_i1/c006.npz": {
+      "sha256": "b5f31b08ec638be36dfab6723a73e756cb20f6e7a16179a4f367ccdfc566c641",
+      "bytes": 395350,
+      "diagnostic_superseded": true
+    },
+    "groot/observations/libero_spatial_t0_i1/c007.npz": {
+      "sha256": "787fe49a499dd520eb9fd895c03f0c57224cd704227f44503e50f5b6ef3d72f8",
+      "bytes": 395350,
+      "diagnostic_superseded": true
+    },
+    "groot/observations/libero_spatial_t1_i0/c000.npz": {
+      "sha256": "598762a417e2046e1a1df10e0886aae257d60e07c2d72e1d1d482402fdec1b48",
+      "bytes": 395294,
+      "diagnostic_superseded": true
+    },
+    "groot/observations/libero_spatial_t1_i0/c001.npz": {
+      "sha256": "20a714852689aeb59e2e80590be1d5cc51d095c19835ee0c975344e6acacdf04",
+      "bytes": 395294,
+      "diagnostic_superseded": true
+    },
+    "groot/observations/libero_spatial_t1_i0/c002.npz": {
+      "sha256": "44de3ee491a34b7161fcd10bb5d9ccb01096e6eabb12f62d72c4b0fc825def52",
+      "bytes": 395294,
+      "diagnostic_superseded": true
+    },
+    "groot/observations/libero_spatial_t1_i0/c003.npz": {
+      "sha256": "dfa46ce2563236a4139d291b0dd6b3c3a1caf8a911a38eceba41020daa710f22",
+      "bytes": 395294,
+      "diagnostic_superseded": true
+    },
+    "groot/observations/libero_spatial_t1_i0/c004.npz": {
+      "sha256": "3f6b5e4e35ede4a838915f27d5f64e09be8688c6e825d32f20e7fcfdd75bdf2a",
+      "bytes": 395294,
+      "diagnostic_superseded": true
+    },
+    "groot/observations/libero_spatial_t1_i0/c005.npz": {
+      "sha256": "21ece8f5446ca427170c858206d736419cf03a43c48c6693f7c0b4e6a8374295",
+      "bytes": 395294,
+      "diagnostic_superseded": true
+    },
+    "groot/observations/libero_spatial_t1_i0/c006.npz": {
+      "sha256": "76401bcb2cf28657103eb3c5791730b85c91ba96f859d3ef23817801ae0bfc2b",
+      "bytes": 395294,
+      "diagnostic_superseded": true
+    },
+    "groot/observations/libero_spatial_t1_i0/c007.npz": {
+      "sha256": "8aa238e52ad5e02bbe9995fa73f00bb41d33eed03698b952eb7b408c309ca32d",
+      "bytes": 395294,
+      "diagnostic_superseded": true
+    }
+  }
+}

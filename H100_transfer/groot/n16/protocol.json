@@ -1,0 +1,51 @@
+{
+  "model": "0xAnkitSingh/GR00T-N1.6-LIBERO",
+  "revision": "d690a226ad06e81736786f56cf879d2ed1dd3f0f",
+  "upstream_revision": "ead52833afbbf4243f8cd5e7664f48a94de03b19",
+  "source_lerobot_revision": "cbc8bfb2e618a16b7d1cb46bdc0f8ac6073c1b29",
+  "upstream_url": "https://github.com/NVIDIA/Isaac-GR00T",
+  "checkpoint_assets": {
+    "model-00001-of-00002.safetensors": {
+      "bytes": 4990126416,
+      "sha256": "9485595f1d670a7f1993c33b2c56b8b0a198aa3f36bf97b97f80ee3841c8f92b"
+    },
+    "model-00002-of-00002.safetensors": {
+      "bytes": 4823190320,
+      "sha256": "0b4bb656e342e4a4906482c353a3f735ebb41be2c4257ce58d0a169df05b7d0e"
+    }
+  },
+  "simulator": {
+    "hf_libero": "0.1.3",
+    "robosuite": "1.4.0",
+    "mujoco": "3.3.1",
+    "wrapper_sha256": "02bc214e6b011c7f64b25604c97f1f083a96e151fa239fdc137433b356e542f3",
+    "type_alias_only": true
+  },
+  "noise": {
+    "latent_shape": [
+      1,
+      50,
+      128
+    ],
+    "device": "cpu",
+    "generator_dtype": "float32",
+    "cast_dtype": "bfloat16"
+  },
+  "evaluation": {
+    "native_steps": 4,
+    "matched_reference_steps": 10,
+    "chunk": 10,
+    "suites": [
+      "libero_spatial",
+      "libero_10"
+    ],
+    "limits": [
+      280,
+      520
+    ],
+    "counts": [
+      100,
+      60
+    ]
+  }
+}

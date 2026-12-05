@@ -1,0 +1,38 @@
+{
+  "historical_M40_final_closed_loop_episodes_by_condition": {
+    "gr00t16_libero": {
+      "M_40": 160,
+      "M_60": 160,
+      "S4": 160,
+      "S6": 160,
+      "U_r4": 160,
+      "base10": 160
+    },
+    "gr00t16_kitchen": {
+      "base10": 24,
+      "S6": 24,
+      "M_40": 24,
+      "native4": 24,
+      "S2": 24,
+      "N4_native_M_40": 24
+    },
+    "xiaomi_kitchen": {
+      "S6": 24,
+      "M40_N5": 24,
+      "S10": 24,
+      "S5": 24,
+      "S3": 24,
+      "M40_N10": 24
+    }
+  },
+  "historical_M40_total_new_model_episodes": 1248,
+  "cosine_pilot_raw_rows": {
+    "pi05-libero": 14580,
+    "groot-libero": 3072,
+    "groot-kitchen": 12672,
+    "xiaomi-kitchen": 15840
+  },
+  "archived_pi05_members": 376,
+  "superseded_N17_diagnostic_episodes": 2,
+  "withheld_input_hashes": 810
+}

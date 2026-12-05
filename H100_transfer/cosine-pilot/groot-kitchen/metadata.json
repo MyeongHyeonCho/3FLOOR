@@ -1,0 +1,21 @@
+{
+  "task": "PnPCounterToCab",
+  "seed": 0,
+  "condition": "native4",
+  "steps": 4,
+  "initial_state_sha256": "db6966da138b03b9440d334cc375fc6c94b0e50e88ca0264c08a8e89dfbcc0c8",
+  "initial_rgb_sha256": "8c9c0e2d9c52dfb479da1745b3ea85e3f335704842b0202ac891aff4d880c284",
+  "instruction": "pick the sweet potato from the counter and place it in the cabinet",
+  "success": true,
+  "env_steps": 258,
+  "calls": 33,
+  "reused_cells_per_call": 0,
+  "env_horizon": 500,
+  "wall_s": 18.26024256600067,
+  "model": "GR00T N1.6",
+  "benchmark": "RoboCasa Kitchen 24",
+  "checkpoint": "nvidia/GR00T-N1.6-3B@d0814e7ecb19202e7c8468b46098b0b7ef3a6d61",
+  "layers": 32,
+  "source": "closed-loop dense native rollout",
+  "step_pairs": "all earlier steps, zero-based"
+}

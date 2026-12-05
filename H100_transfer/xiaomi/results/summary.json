@@ -1,0 +1,144 @@
+{
+  "measurements": {
+    "S5": {
+      "successes": 19,
+      "episodes": 24,
+      "mean_success": 0.7916666666666666,
+      "total_steps": 8178,
+      "total_calls": 826
+    },
+    "S3": {
+      "successes": 19,
+      "episodes": 24,
+      "mean_success": 0.7916666666666666,
+      "total_steps": 8230,
+      "total_calls": 832
+    },
+    "M40_N5": {
+      "successes": 16,
+      "episodes": 24,
+      "mean_success": 0.6666666666666666,
+      "total_steps": 8780,
+      "total_calls": 885
+    },
+    "S10": {
+      "successes": 19,
+      "episodes": 24,
+      "mean_success": 0.7916666666666666,
+      "total_steps": 8321,
+      "total_calls": 839
+    },
+    "S6": {
+      "successes": 21,
+      "episodes": 24,
+      "mean_success": 0.875,
+      "total_steps": 7829,
+      "total_calls": 792
+    },
+    "M40_N10": {
+      "successes": 17,
+      "episodes": 24,
+      "mean_success": 0.7083333333333334,
+      "total_steps": 8718,
+      "total_calls": 881
+    }
+  },
+  "paired": {
+    "S3": {
+      "base": "S5",
+      "paired_tasks": 24,
+      "mean_change": 0.0,
+      "gains": 1,
+      "losses": 1,
+      "gained_tasks": [
+        "PnPCounterToMicrowave"
+      ],
+      "lost_tasks": [
+        "CoffeeSetupMug"
+      ],
+      "initial_mismatches": [
+        [
+          "CloseSingleDoor",
+          "initial_rgb_state_sha256"
+        ],
+        [
+          "OpenSingleDoor",
+          "initial_rgb_state_sha256"
+        ],
+        [
+          "PnPCounterToSink",
+          "initial_rgb_state_sha256"
+        ]
+      ]
+    },
+    "M40_N5": {
+      "base": "S5",
+      "paired_tasks": 24,
+      "mean_change": -0.125,
+      "gains": 0,
+      "losses": 3,
+      "gained_tasks": [],
+      "lost_tasks": [
+        "CloseDoubleDoor",
+        "CoffeeSetupMug",
+        "TurnOnStove"
+      ],
+      "initial_mismatches": [
+        [
+          "CloseSingleDoor",
+          "initial_rgb_state_sha256"
+        ],
+        [
+          "OpenSingleDoor",
+          "initial_rgb_state_sha256"
+        ],
+        [
+          "TurnOffSinkFaucet",
+          "initial_rgb_state_sha256"
+        ]
+      ]
+    },
+    "S6": {
+      "base": "S10",
+      "paired_tasks": 24,
+      "mean_change": 0.08333333333333333,
+      "gains": 2,
+      "losses": 0,
+      "gained_tasks": [
+        "CoffeeSetupMug",
+        "PnPCounterToMicrowave"
+      ],
+      "lost_tasks": [],
+      "initial_mismatches": [
+        [
+          "CloseSingleDoor",
+          "initial_rgb_state_sha256"
+        ]
+      ]
+    },
+    "M40_N10": {
+      "base": "S10",
+      "paired_tasks": 24,
+      "mean_change": -0.08333333333333333,
+      "gains": 2,
+      "losses": 4,
+      "gained_tasks": [
+        "CoffeeSetupMug",
+        "PnPCounterToMicrowave"
+      ],
+      "lost_tasks": [
+        "CloseDoubleDoor",
+        "CoffeeServeMug",
+        "PnPCounterToSink",
+        "TurnOnStove"
+      ],
+      "initial_mismatches": []
+    }
+  },
+  "official": {
+    "total_tasks": 24,
+    "total_success_rollouts": 1781,
+    "total_rollouts": 2400,
+    "overall_success_rate": 0.7420833333333333
+  }
+}

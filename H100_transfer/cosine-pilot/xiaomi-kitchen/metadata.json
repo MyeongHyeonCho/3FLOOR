@@ -1,0 +1,33 @@
+{
+  "model": "Xiaomi-Robotics-1",
+  "checkpoint": "XiaomiRobotics/Xiaomi-Robotics-1-RoboCasa",
+  "checkpoint_revision": "82b7c2210c1a39fca4a87e681cffbbed134ccde0",
+  "benchmark": "RoboCasa Kitchen v0.2",
+  "task": "PnPCounterToCab",
+  "seed": 0,
+  "source": "fresh closed-loop rollout",
+  "steps": 5,
+  "denoising_steps": 5,
+  "noise_seed_per_policy_call": 42,
+  "layers": 36,
+  "branches": [
+    "attn",
+    "mlp"
+  ],
+  "calls": 22,
+  "env_steps": 211,
+  "success": true,
+  "elapsed_seconds": 14.446562513010576,
+  "elapsed_scope": "closed-loop episode including probe overhead",
+  "expected_rows": 15840,
+  "instruction": "pick the sweet potato from the counter and place it in the cabinet",
+  "initial_state_sha256": "db6966da138b03b9440d334cc375fc6c94b0e50e88ca0264c08a8e89dfbcc0c8",
+  "initial_rgb_state_sha256": "68060b5f855971873577922e30dee2732f013b6c6bd2f90bc2857283fd81d482",
+  "original_dense_run_state_hash_match": true,
+  "original_dense_run_rgb_state_hash_match": true,
+  "branch_tensors": "DiT attention o_proj or MLP down_proj, before timestep gate and residual",
+  "hardware": "NVIDIA GeForce RTX 5090",
+  "dtype": "torch.bfloat16",
+  "cosine_compute_dtype": "float32; elementwise dot products and norms over all query tokens and hidden dimensions",
+  "csv_indexing": "zero-based within the episode, layers and denoising steps; each ref_step < step"
+}

@@ -1,0 +1,35 @@
+[
+  {
+    "run": "hash0a",
+    "rgb_channels": 589824,
+    "changed": 0,
+    "per_channel_mae": 0.0,
+    "max": 0,
+    "exact_qpos": true,
+    "exact_proprio": true,
+    "scene_xml_sha256": "6409fb00a28a11d3fa73b122111167d706825c0cd006ff3865feb5c479beb28a",
+    "episode_metadata_sha256": "53d1940018da2d5b1259bb6f0c7582c7c6e6f43f196505ee68335206195bd66a"
+  },
+  {
+    "run": "hash0b",
+    "rgb_channels": 589824,
+    "changed": 3,
+    "per_channel_mae": 5.086263020833333e-06,
+    "max": 1,
+    "exact_qpos": true,
+    "exact_proprio": true,
+    "scene_xml_sha256": "6409fb00a28a11d3fa73b122111167d706825c0cd006ff3865feb5c479beb28a",
+    "episode_metadata_sha256": "53d1940018da2d5b1259bb6f0c7582c7c6e6f43f196505ee68335206195bd66a"
+  },
+  {
+    "run": "hash1",
+    "rgb_channels": 589824,
+    "changed": 105,
+    "per_channel_mae": 0.00017801920572916666,
+    "max": 1,
+    "exact_qpos": true,
+    "exact_proprio": true,
+    "scene_xml_sha256": "6409fb00a28a11d3fa73b122111167d706825c0cd006ff3865feb5c479beb28a",
+    "episode_metadata_sha256": "53d1940018da2d5b1259bb6f0c7582c7c6e6f43f196505ee68335206195bd66a"
+  }
+]

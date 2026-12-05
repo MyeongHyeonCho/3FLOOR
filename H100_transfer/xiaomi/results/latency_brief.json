@@ -1,0 +1,2427 @@
+{
+  "model": "Xiaomi-Robotics-1-RoboCasa",
+  "checkpoint_revision": "82b7c2210c1a39fca4a87e681cffbbed134ccde0",
+  "device": "NVIDIA GeForce RTX 5090",
+  "batch_size": 1,
+  "task_ids": [
+    "PnPCounterToCab",
+    "PnPCabToCounter",
+    "PnPCounterToSink",
+    "PnPSinkToCounter",
+    "PnPCounterToMicrowave",
+    "PnPMicrowaveToCounter",
+    "PnPCounterToStove",
+    "PnPStoveToCounter",
+    "OpenSingleDoor",
+    "CloseSingleDoor",
+    "OpenDoubleDoor",
+    "CloseDoubleDoor",
+    "OpenDrawer",
+    "CloseDrawer",
+    "TurnOnStove",
+    "TurnOffStove",
+    "TurnOnSinkFaucet",
+    "TurnOffSinkFaucet",
+    "TurnSinkSpout",
+    "CoffeeSetupMug",
+    "CoffeeServeMug",
+    "CoffeePressButton",
+    "TurnOnMicrowave",
+    "TurnOffMicrowave"
+  ],
+  "seed": 101,
+  "policy_noise_seed": 42,
+  "warmups_per_mode": 1,
+  "repeats_per_task_per_mode": 2,
+  "expected_policy_calls": 288,
+  "additional_rollouts": 0,
+  "inputs": "Existing seed-101 reset frames. PandaOmron side_0/side_1/wrist_0 are left/right/eye-in-hand, upright, previously resized 512\u2192256. State is seven joint positions plus first gripper joint. XR-1 applies its native 95% central crop, prompt and processor.",
+  "sample_order": "two passes of all 24 tasks; same saved observation per task and fixed noise in both passes",
+  "policy_ms": "synchronized wall time: stored RGB/proprio/language \u2192 PIL + native crop, processor, GPU transfer, model incl VLM and expert, action CPU transfer and decode. Excludes file read, simulator and socket.",
+  "expert_ms": "CUDA event interval in that same policy invocation, from first dit_forward to return of the full model after the final Euler update. Excludes VLM and pre-denoising setup.",
+  "network_ms": "CUDA event interval from GPU model entry to returned normalized actions in same call, including VLM.",
+  "conditions": {
+    "S10": {
+      "steps": 10,
+      "saved_map_cells": 0,
+      "warmups": 1,
+      "samples": [
+        {
+          "task": "PnPCounterToCab",
+          "repeat": 1,
+          "policy_ms": 178.06494999999998,
+          "expert_ms": 126.155517578125,
+          "network_ms": 170.50770568847656,
+          "action_sha256": "ae501f9bc6d3942556540d0ea521ddcf5405d026e3a85fa39ac82a100f38f10b"
+        },
+        {
+          "task": "PnPCabToCounter",
+          "repeat": 1,
+          "policy_ms": 175.849672,
+          "expert_ms": 125.93830108642578,
+          "network_ms": 169.1419219970703,
+          "action_sha256": "39eb4283b1a30ae1e7dde4c59f67ef9a9ac3c1ddc387e690ec278662d80150b3"
+        },
+        {
+          "task": "PnPCounterToSink",
+          "repeat": 1,
+          "policy_ms": 174.444088,
+          "expert_ms": 125.70755004882812,
+          "network_ms": 168.6644744873047,
+          "action_sha256": "31e98e619000cd10db781db87bebf6cd6bd258bc2e1c67f5242ad8e8698cd7a4"
+        },
+        {
+          "task": "PnPSinkToCounter",
+          "repeat": 1,
+          "policy_ms": 173.230952,
+          "expert_ms": 124.43523406982422,
+          "network_ms": 167.48696899414062,
+          "action_sha256": "0118cb50c6cffb5ecdb481bc59aa1f21c8d549d7d79a48e30e135c78973466d8"
+        },
+        {
+          "task": "PnPCounterToMicrowave",
+          "repeat": 1,
+          "policy_ms": 169.454728,
+          "expert_ms": 120.92249298095703,
+          "network_ms": 163.7769012451172,
+          "action_sha256": "8ea2b69e5f2b35ae00eddc7e6f69eb72c183b9b103ce4c1cb487c35dede49c84"
+        },
+        {
+          "task": "PnPMicrowaveToCounter",
+          "repeat": 1,
+          "policy_ms": 168.754125,
+          "expert_ms": 121.15923309326172,
+          "network_ms": 163.45274353027344,
+          "action_sha256": "7f089a93632b4daf0be026e7ba5e9a54c24c0db4ad253f5cbed4fc57efb05cec"
+        },
+        {
+          "task": "PnPCounterToStove",
+          "repeat": 1,
+          "policy_ms": 171.921158,
+          "expert_ms": 123.67151641845703,
+          "network_ms": 166.21632385253906,
+          "action_sha256": "2668d3bd6357c17c0d8ac3aff080561636a66ad3b5d7234ebb69e9139d154e4c"
+        },
+        {
+          "task": "PnPStoveToCounter",
+          "repeat": 1,
+          "policy_ms": 173.140052,
+          "expert_ms": 124.6042251586914,
+          "network_ms": 167.44627380371094,
+          "action_sha256": "f78062c229ded4af035ab7d6b9a3be3d95f0b693f264e79b9bc4989b04d60be0"
+        },
+        {
+          "task": "OpenSingleDoor",
+          "repeat": 1,
+          "policy_ms": 163.26449499999998,
+          "expert_ms": 121.53065490722656,
+          "network_ms": 157.4613494873047,
+          "action_sha256": "bb09a13cc7218442dfcdc9e7bca49b027d1461f910807747248f6190d2d687b3"
+        },
+        {
+          "task": "CloseSingleDoor",
+          "repeat": 1,
+          "policy_ms": 166.857039,
+          "expert_ms": 125.52700805664062,
+          "network_ms": 161.00128173828125,
+          "action_sha256": "cd94d9d1ea97e22cd05d2bab5431ed5365b41112382fd8e621f596dee07315a7"
+        },
+        {
+          "task": "OpenDoubleDoor",
+          "repeat": 1,
+          "policy_ms": 166.253206,
+          "expert_ms": 124.78582763671875,
+          "network_ms": 160.38243103027344,
+          "action_sha256": "6ebf96a9fc02966c9c051a7803b61e846fa0a75cfaecac8f5248801ec523431c"
+        },
+        {
+          "task": "CloseDoubleDoor",
+          "repeat": 1,
+          "policy_ms": 168.210773,
+          "expert_ms": 127.21580505371094,
+          "network_ms": 162.6498565673828,
+          "action_sha256": "000c6bea09b951a951bac8a814431c7877195e37bb7d682d6a15f9d5d6a61c06"
+        },
+        {
+          "task": "OpenDrawer",
+          "repeat": 1,
+          "policy_ms": 168.022812,
+          "expert_ms": 126.43186950683594,
+          "network_ms": 162.0753631591797,
+          "action_sha256": "26e621ef9f45000073fca751c683479ee7160b95eb6c15b7cd2c80afc51921a1"
+        },
+        {
+          "task": "CloseDrawer",
+          "repeat": 1,
+          "policy_ms": 168.99185599999998,
+          "expert_ms": 127.4585952758789,
+          "network_ms": 163.18885803222656,
+          "action_sha256": "aee0acadfd6bd6d67c1106922f0d00bee5ff9b71d29ed542bccb4c8fd8a0913c"
+        },
+        {
+          "task": "TurnOnStove",
+          "repeat": 1,
+          "policy_ms": 167.16039899999998,
+          "expert_ms": 125.3524169921875,
+          "network_ms": 161.36927795410156,
+          "action_sha256": "332d8d3a9637cba6ca86b1f28decf11ee37aaf65a8ff9b47066cc7b9cd756b44"
+        },
+        {
+          "task": "TurnOffStove",
+          "repeat": 1,
+          "policy_ms": 163.601746,
+          "expert_ms": 122.71347045898438,
+          "network_ms": 158.0668487548828,
+          "action_sha256": "e3907352a02c667aeb77746d5e5a3e928e143ca3d716d4b953687a05bcafba07"
+        },
+        {
+          "task": "TurnOnSinkFaucet",
+          "repeat": 1,
+          "policy_ms": 164.11793699999998,
+          "expert_ms": 123.01139068603516,
+          "network_ms": 158.48448181152344,
+          "action_sha256": "2b0108cf78b024f77c94df5681b821e3af4fd32e2de2b69bb07bc4ab20c31dfa"
+        },
+        {
+          "task": "TurnOffSinkFaucet",
+          "repeat": 1,
+          "policy_ms": 164.024967,
+          "expert_ms": 123.39603424072266,
+          "network_ms": 158.4606475830078,
+          "action_sha256": "46198356647fd503b1f91a7e43f4f56c81cc536e43b2ce2acde4951109fe95f8"
+        },
+        {
+          "task": "TurnSinkSpout",
+          "repeat": 1,
+          "policy_ms": 164.959861,
+          "expert_ms": 123.39469146728516,
+          "network_ms": 159.1071319580078,
+          "action_sha256": "bcca36c74ea8901d5c93ccd4d7b10ed67eb361326d20fd7ef8dabe8a7947ca2e"
+        },
+        {
+          "task": "CoffeeSetupMug",
+          "repeat": 1,
+          "policy_ms": 170.81013199999998,
+          "expert_ms": 121.89299011230469,
+          "network_ms": 164.86288452148438,
+          "action_sha256": "608aa6dab74fa5b97eb8576a055b7395ab61fc16319a050fe5ffb47db28f2ba0"
+        },
+        {
+          "task": "CoffeeServeMug",
+          "repeat": 1,
+          "policy_ms": 166.491527,
+          "expert_ms": 118.13932800292969,
+          "network_ms": 160.6525115966797,
+          "action_sha256": "1fc106e966a705454fd8584755770da31a12d879cd00e49038361803bbaea835"
+        },
+        {
+          "task": "CoffeePressButton",
+          "repeat": 1,
+          "policy_ms": 167.70295099999998,
+          "expert_ms": 126.19087982177734,
+          "network_ms": 161.7244110107422,
+          "action_sha256": "0fba156efd961edda25cfc73a029cc2116a82bbdaa771b9da253738f14ba6cd0"
+        },
+        {
+          "task": "TurnOnMicrowave",
+          "repeat": 1,
+          "policy_ms": 168.134382,
+          "expert_ms": 126.3722915649414,
+          "network_ms": 162.35574340820312,
+          "action_sha256": "96f55e82227e65922d03af7a73c336ea42c26a445002b5bff964e93d25485629"
+        },
+        {
+          "task": "TurnOffMicrowave",
+          "repeat": 1,
+          "policy_ms": 164.73023999999998,
+          "expert_ms": 124.11917114257812,
+          "network_ms": 159.1405487060547,
+          "action_sha256": "0f043fbd17364521ee79eb0c896b19744b5c0c351935409ed747588ff59b11ce"
+        },
+        {
+          "task": "PnPCounterToCab",
+          "repeat": 2,
+          "policy_ms": 175.423089,
+          "expert_ms": 124.70547485351562,
+          "network_ms": 169.54595947265625,
+          "action_sha256": "ae501f9bc6d3942556540d0ea521ddcf5405d026e3a85fa39ac82a100f38f10b"
+        },
+        {
+          "task": "PnPCabToCounter",
+          "repeat": 2,
+          "policy_ms": 172.683729,
+          "expert_ms": 123.73596954345703,
+          "network_ms": 166.7332763671875,
+          "action_sha256": "39eb4283b1a30ae1e7dde4c59f67ef9a9ac3c1ddc387e690ec278662d80150b3"
+        },
+        {
+          "task": "PnPCounterToSink",
+          "repeat": 2,
+          "policy_ms": 176.086932,
+          "expert_ms": 126.82041931152344,
+          "network_ms": 169.82957458496094,
+          "action_sha256": "31e98e619000cd10db781db87bebf6cd6bd258bc2e1c67f5242ad8e8698cd7a4"
+        },
+        {
+          "task": "PnPSinkToCounter",
+          "repeat": 2,
+          "policy_ms": 173.90246199999999,
+          "expert_ms": 124.48057556152344,
+          "network_ms": 167.57688903808594,
+          "action_sha256": "0118cb50c6cffb5ecdb481bc59aa1f21c8d549d7d79a48e30e135c78973466d8"
+        },
+        {
+          "task": "PnPCounterToMicrowave",
+          "repeat": 2,
+          "policy_ms": 173.970393,
+          "expert_ms": 125.20108795166016,
+          "network_ms": 168.1233673095703,
+          "action_sha256": "8ea2b69e5f2b35ae00eddc7e6f69eb72c183b9b103ce4c1cb487c35dede49c84"
+        },
+        {
+          "task": "PnPMicrowaveToCounter",
+          "repeat": 2,
+          "policy_ms": 170.986822,
+          "expert_ms": 121.96399688720703,
+          "network_ms": 165.05430603027344,
+          "action_sha256": "7f089a93632b4daf0be026e7ba5e9a54c24c0db4ad253f5cbed4fc57efb05cec"
+        },
+        {
+          "task": "PnPCounterToStove",
+          "repeat": 2,
+          "policy_ms": 172.848288,
+          "expert_ms": 124.52665710449219,
+          "network_ms": 167.18861389160156,
+          "action_sha256": "2668d3bd6357c17c0d8ac3aff080561636a66ad3b5d7234ebb69e9139d154e4c"
+        },
+        {
+          "task": "PnPStoveToCounter",
+          "repeat": 2,
+          "policy_ms": 169.73684699999998,
+          "expert_ms": 121.90751647949219,
+          "network_ms": 163.935302734375,
+          "action_sha256": "f78062c229ded4af035ab7d6b9a3be3d95f0b693f264e79b9bc4989b04d60be0"
+        },
+        {
+          "task": "OpenSingleDoor",
+          "repeat": 2,
+          "policy_ms": 167.83652999999998,
+          "expert_ms": 126.40972900390625,
+          "network_ms": 161.85154724121094,
+          "action_sha256": "bb09a13cc7218442dfcdc9e7bca49b027d1461f910807747248f6190d2d687b3"
+        },
+        {
+          "task": "CloseSingleDoor",
+          "repeat": 2,
+          "policy_ms": 168.367552,
+          "expert_ms": 125.58528137207031,
+          "network_ms": 161.75424194335938,
+          "action_sha256": "cd94d9d1ea97e22cd05d2bab5431ed5365b41112382fd8e621f596dee07315a7"
+        },
+        {
+          "task": "OpenDoubleDoor",
+          "repeat": 2,
+          "policy_ms": 166.47116499999998,
+          "expert_ms": 125.41324615478516,
+          "network_ms": 160.7790069580078,
+          "action_sha256": "6ebf96a9fc02966c9c051a7803b61e846fa0a75cfaecac8f5248801ec523431c"
+        },
+        {
+          "task": "CloseDoubleDoor",
+          "repeat": 2,
+          "policy_ms": 166.56294499999998,
+          "expert_ms": 125.57046508789062,
+          "network_ms": 160.97605895996094,
+          "action_sha256": "000c6bea09b951a951bac8a814431c7877195e37bb7d682d6a15f9d5d6a61c06"
+        },
+        {
+          "task": "OpenDrawer",
+          "repeat": 2,
+          "policy_ms": 168.800794,
+          "expert_ms": 127.57209777832031,
+          "network_ms": 163.22569274902344,
+          "action_sha256": "26e621ef9f45000073fca751c683479ee7160b95eb6c15b7cd2c80afc51921a1"
+        },
+        {
+          "task": "CloseDrawer",
+          "repeat": 2,
+          "policy_ms": 165.035609,
+          "expert_ms": 124.57254028320312,
+          "network_ms": 159.5941162109375,
+          "action_sha256": "aee0acadfd6bd6d67c1106922f0d00bee5ff9b71d29ed542bccb4c8fd8a0913c"
+        },
+        {
+          "task": "TurnOnStove",
+          "repeat": 2,
+          "policy_ms": 166.205613,
+          "expert_ms": 124.5387191772461,
+          "network_ms": 160.2863311767578,
+          "action_sha256": "332d8d3a9637cba6ca86b1f28decf11ee37aaf65a8ff9b47066cc7b9cd756b44"
+        },
+        {
+          "task": "TurnOffStove",
+          "repeat": 2,
+          "policy_ms": 166.604495,
+          "expert_ms": 125.19245147705078,
+          "network_ms": 160.7478790283203,
+          "action_sha256": "e3907352a02c667aeb77746d5e5a3e928e143ca3d716d4b953687a05bcafba07"
+        },
+        {
+          "task": "TurnOnSinkFaucet",
+          "repeat": 2,
+          "policy_ms": 165.20878,
+          "expert_ms": 123.90380859375,
+          "network_ms": 159.5400390625,
+          "action_sha256": "2b0108cf78b024f77c94df5681b821e3af4fd32e2de2b69bb07bc4ab20c31dfa"
+        },
+        {
+          "task": "TurnOffSinkFaucet",
+          "repeat": 2,
+          "policy_ms": 162.220339,
+          "expert_ms": 121.47212982177734,
+          "network_ms": 156.66854858398438,
+          "action_sha256": "46198356647fd503b1f91a7e43f4f56c81cc536e43b2ce2acde4951109fe95f8"
+        },
+        {
+          "task": "TurnSinkSpout",
+          "repeat": 2,
+          "policy_ms": 165.691152,
+          "expert_ms": 124.79964447021484,
+          "network_ms": 160.082275390625,
+          "action_sha256": "bcca36c74ea8901d5c93ccd4d7b10ed67eb361326d20fd7ef8dabe8a7947ca2e"
+        },
+        {
+          "task": "CoffeeSetupMug",
+          "repeat": 2,
+          "policy_ms": 172.01260499999998,
+          "expert_ms": 123.47590637207031,
+          "network_ms": 166.29737854003906,
+          "action_sha256": "608aa6dab74fa5b97eb8576a055b7395ab61fc16319a050fe5ffb47db28f2ba0"
+        },
+        {
+          "task": "CoffeeServeMug",
+          "repeat": 2,
+          "policy_ms": 169.975687,
+          "expert_ms": 121.76780700683594,
+          "network_ms": 164.37120056152344,
+          "action_sha256": "1fc106e966a705454fd8584755770da31a12d879cd00e49038361803bbaea835"
+        },
+        {
+          "task": "CoffeePressButton",
+          "repeat": 2,
+          "policy_ms": 162.62069,
+          "expert_ms": 121.25516510009766,
+          "network_ms": 156.77247619628906,
+          "action_sha256": "0fba156efd961edda25cfc73a029cc2116a82bbdaa771b9da253738f14ba6cd0"
+        },
+        {
+          "task": "TurnOnMicrowave",
+          "repeat": 2,
+          "policy_ms": 163.679523,
+          "expert_ms": 122.81318664550781,
+          "network_ms": 157.8751983642578,
+          "action_sha256": "96f55e82227e65922d03af7a73c336ea42c26a445002b5bff964e93d25485629"
+        },
+        {
+          "task": "TurnOffMicrowave",
+          "repeat": 2,
+          "policy_ms": 162.010057,
+          "expert_ms": 120.64527893066406,
+          "network_ms": 156.10691833496094,
+          "action_sha256": "0f043fbd17364521ee79eb0c896b19744b5c0c351935409ed747588ff59b11ce"
+        }
+      ],
+      "identical_repeat_actions": 24,
+      "median_ms": {
+        "policy_ms": 168.078597,
+        "expert_ms": 124.53268814086914,
+        "network_ms": 161.9634552001953
+      }
+    },
+    "S6": {
+      "steps": 6,
+      "saved_map_cells": 0,
+      "warmups": 1,
+      "samples": [
+        {
+          "task": "PnPCounterToCab",
+          "repeat": 1,
+          "policy_ms": 125.76841399999999,
+          "expert_ms": 75.3371810913086,
+          "network_ms": 119.57469177246094,
+          "action_sha256": "900abb212ec2dea6def6412ee8d16d6a243f4087a491494f60a7ef891391353b"
+        },
+        {
+          "task": "PnPCabToCounter",
+          "repeat": 1,
+          "policy_ms": 122.98442399999999,
+          "expert_ms": 74.56495666503906,
+          "network_ms": 117.0831069946289,
+          "action_sha256": "9a15088cbfac5a05fe336aedb1c77b93c34646eccb775bebd5a309c616607707"
+        },
+        {
+          "task": "PnPCounterToSink",
+          "repeat": 1,
+          "policy_ms": 122.774833,
+          "expert_ms": 74.23334503173828,
+          "network_ms": 117.02534484863281,
+          "action_sha256": "9d035cc13c64ef7e48f80cec47604960c57b84b4f1d15b5c3cd29b558dff584a"
+        },
+        {
+          "task": "PnPSinkToCounter",
+          "repeat": 1,
+          "policy_ms": 123.14429399999999,
+          "expert_ms": 75.1665267944336,
+          "network_ms": 117.64701080322266,
+          "action_sha256": "ad0f671732ef8692806cfbd57bdc108a0a20b27991b5f0687a6861c71b80abb8"
+        },
+        {
+          "task": "PnPCounterToMicrowave",
+          "repeat": 1,
+          "policy_ms": 123.224634,
+          "expert_ms": 74.84668731689453,
+          "network_ms": 117.55709075927734,
+          "action_sha256": "e38ba5af7219000bdcdc2041eab8ff4bab20ea193dd32e8b1b89a01b4f2a376a"
+        },
+        {
+          "task": "PnPMicrowaveToCounter",
+          "repeat": 1,
+          "policy_ms": 121.55493799999999,
+          "expert_ms": 72.78717041015625,
+          "network_ms": 115.75698852539062,
+          "action_sha256": "41d35a293b4b71b7322c306c2fab2cbf05e7cc61c18bfc4065701c6732b4d56e"
+        },
+        {
+          "task": "PnPCounterToStove",
+          "repeat": 1,
+          "policy_ms": 123.30714499999999,
+          "expert_ms": 74.96470642089844,
+          "network_ms": 117.64137268066406,
+          "action_sha256": "3bd4f3db16420c592034a69eb4890b2cc2d3e34eac54fa6a0ef017a691be29d3"
+        },
+        {
+          "task": "PnPStoveToCounter",
+          "repeat": 1,
+          "policy_ms": 123.384165,
+          "expert_ms": 74.96240234375,
+          "network_ms": 117.65408325195312,
+          "action_sha256": "39ca754e5ed3732498f18a4bf01f90a9662ba2a1e46547a02a9e4006da19d504"
+        },
+        {
+          "task": "OpenSingleDoor",
+          "repeat": 1,
+          "policy_ms": 117.698624,
+          "expert_ms": 76.5823974609375,
+          "network_ms": 111.83081817626953,
+          "action_sha256": "a92258457805f2e9fed9f384d012a195977be8d0155a484b0f503291498b2c15"
+        },
+        {
+          "task": "CloseSingleDoor",
+          "repeat": 1,
+          "policy_ms": 117.320543,
+          "expert_ms": 76.24883270263672,
+          "network_ms": 111.73971557617188,
+          "action_sha256": "be36241612d31522813b3fa0e3db52ee965248401bf96d6f49a8b34208a4e49f"
+        },
+        {
+          "task": "OpenDoubleDoor",
+          "repeat": 1,
+          "policy_ms": 113.52851799999999,
+          "expert_ms": 72.29821014404297,
+          "network_ms": 107.86873626708984,
+          "action_sha256": "011387b6ab7ebba9b5112b96e41010105ff42bbfec6db383eea69ea622d422e6"
+        },
+        {
+          "task": "CloseDoubleDoor",
+          "repeat": 1,
+          "policy_ms": 115.467576,
+          "expert_ms": 75.39395141601562,
+          "network_ms": 110.17692565917969,
+          "action_sha256": "b53337ffdfd8ab0557c8b03e6bba52d0dddf12f619bb021fe53f142cd743842b"
+        },
+        {
+          "task": "OpenDrawer",
+          "repeat": 1,
+          "policy_ms": 116.40876899999999,
+          "expert_ms": 75.32742309570312,
+          "network_ms": 110.6869125366211,
+          "action_sha256": "b0c3621dff5e549b647fe5bfc171e588bd9d606489528e2a9cd92dcea3a55a02"
+        },
+        {
+          "task": "CloseDrawer",
+          "repeat": 1,
+          "policy_ms": 116.250238,
+          "expert_ms": 75.2774429321289,
+          "network_ms": 110.60736083984375,
+          "action_sha256": "f25736df47d20ce9cf20ee60fcd7987d9a019058d071aa11a35b71f3cc5aced3"
+        },
+        {
+          "task": "TurnOnStove",
+          "repeat": 1,
+          "policy_ms": 116.19578899999999,
+          "expert_ms": 75.08108520507812,
+          "network_ms": 110.51229095458984,
+          "action_sha256": "9d102e2b47ba70a411b767ee77631de97087a2beb41d4d559963c92ac04f3f9d"
+        },
+        {
+          "task": "TurnOffStove",
+          "repeat": 1,
+          "policy_ms": 116.096757,
+          "expert_ms": 74.98009490966797,
+          "network_ms": 110.4969253540039,
+          "action_sha256": "5d26046e4cbe55f17ddc7093b84e01fbfbe73a023f4e45388186f8af172d3ca7"
+        },
+        {
+          "task": "TurnOnSinkFaucet",
+          "repeat": 1,
+          "policy_ms": 114.257021,
+          "expert_ms": 72.09724426269531,
+          "network_ms": 108.59555053710938,
+          "action_sha256": "5358a0ef4d2dc9cd66975e31e8cfa5c447d51d6ccd7d04e6feb99af3e0af3b31"
+        },
+        {
+          "task": "TurnOffSinkFaucet",
+          "repeat": 1,
+          "policy_ms": 113.92456899999999,
+          "expert_ms": 73.3469467163086,
+          "network_ms": 108.4675521850586,
+          "action_sha256": "1a86c154a56828c8d3c1f1a2fb0b4ae1b7103b416685529f4f4b1b7a8e0a478a"
+        },
+        {
+          "task": "TurnSinkSpout",
+          "repeat": 1,
+          "policy_ms": 114.622502,
+          "expert_ms": 73.31715393066406,
+          "network_ms": 108.95075225830078,
+          "action_sha256": "d79f92f1d3a2d05acefbe01925a3469416c91b151927da9b193359880fab450c"
+        },
+        {
+          "task": "CoffeeSetupMug",
+          "repeat": 1,
+          "policy_ms": 123.25434399999999,
+          "expert_ms": 74.87798309326172,
+          "network_ms": 117.5865249633789,
+          "action_sha256": "43b733aae5ee4409080fe9b1bf1d15f530bab072265e4245149275f8b9780d5a"
+        },
+        {
+          "task": "CoffeeServeMug",
+          "repeat": 1,
+          "policy_ms": 122.101019,
+          "expert_ms": 73.17424011230469,
+          "network_ms": 116.2525405883789,
+          "action_sha256": "9d6a602d47eb2f13ded36571ce3967577b710e60b82b956771c9af0e0c592911"
+        },
+        {
+          "task": "CoffeePressButton",
+          "repeat": 1,
+          "policy_ms": 116.61497899999999,
+          "expert_ms": 75.22486114501953,
+          "network_ms": 110.8802261352539,
+          "action_sha256": "f60ccd608aea7bb3da8cd4f16c23297c51e8cf9567ba5a352d8e252c96edbf35"
+        },
+        {
+          "task": "TurnOnMicrowave",
+          "repeat": 1,
+          "policy_ms": 114.917563,
+          "expert_ms": 73.91024017333984,
+          "network_ms": 109.15923309326172,
+          "action_sha256": "09de2c822df10f62a927200ec263a4fd55a6470ee26ff696f8770620e75b46d1"
+        },
+        {
+          "task": "TurnOffMicrowave",
+          "repeat": 1,
+          "policy_ms": 116.87069,
+          "expert_ms": 75.58739471435547,
+          "network_ms": 111.05276489257812,
+          "action_sha256": "783fc4b0bbe8460cb170cc1b5c9415629feeeb0f72b27dcdb7a3b2ca15acbd6f"
+        },
+        {
+          "task": "PnPCounterToCab",
+          "repeat": 2,
+          "policy_ms": 123.46105399999999,
+          "expert_ms": 74.16761779785156,
+          "network_ms": 117.64364624023438,
+          "action_sha256": "900abb212ec2dea6def6412ee8d16d6a243f4087a491494f60a7ef891391353b"
+        },
+        {
+          "task": "PnPCabToCounter",
+          "repeat": 2,
+          "policy_ms": 123.42976399999999,
+          "expert_ms": 74.19391632080078,
+          "network_ms": 117.20230102539062,
+          "action_sha256": "9a15088cbfac5a05fe336aedb1c77b93c34646eccb775bebd5a309c616607707"
+        },
+        {
+          "task": "PnPCounterToSink",
+          "repeat": 2,
+          "policy_ms": 121.57243799999999,
+          "expert_ms": 73.44249725341797,
+          "network_ms": 116.06784057617188,
+          "action_sha256": "9d035cc13c64ef7e48f80cec47604960c57b84b4f1d15b5c3cd29b558dff584a"
+        },
+        {
+          "task": "PnPSinkToCounter",
+          "repeat": 2,
+          "policy_ms": 123.650245,
+          "expert_ms": 74.76972961425781,
+          "network_ms": 117.77977752685547,
+          "action_sha256": "ad0f671732ef8692806cfbd57bdc108a0a20b27991b5f0687a6861c71b80abb8"
+        },
+        {
+          "task": "PnPCounterToMicrowave",
+          "repeat": 2,
+          "policy_ms": 121.896969,
+          "expert_ms": 73.69990539550781,
+          "network_ms": 116.30361938476562,
+          "action_sha256": "e38ba5af7219000bdcdc2041eab8ff4bab20ea193dd32e8b1b89a01b4f2a376a"
+        },
+        {
+          "task": "PnPMicrowaveToCounter",
+          "repeat": 2,
+          "policy_ms": 119.68419,
+          "expert_ms": 71.85379028320312,
+          "network_ms": 114.23321533203125,
+          "action_sha256": "41d35a293b4b71b7322c306c2fab2cbf05e7cc61c18bfc4065701c6732b4d56e"
+        },
+        {
+          "task": "PnPCounterToStove",
+          "repeat": 2,
+          "policy_ms": 123.01333299999999,
+          "expert_ms": 74.50230407714844,
+          "network_ms": 117.19004821777344,
+          "action_sha256": "3bd4f3db16420c592034a69eb4890b2cc2d3e34eac54fa6a0ef017a691be29d3"
+        },
+        {
+          "task": "PnPStoveToCounter",
+          "repeat": 2,
+          "policy_ms": 120.76891499999999,
+          "expert_ms": 72.29679870605469,
+          "network_ms": 115.12767791748047,
+          "action_sha256": "39ca754e5ed3732498f18a4bf01f90a9662ba2a1e46547a02a9e4006da19d504"
+        },
+        {
+          "task": "OpenSingleDoor",
+          "repeat": 2,
+          "policy_ms": 113.674318,
+          "expert_ms": 72.9705581665039,
+          "network_ms": 108.12445068359375,
+          "action_sha256": "a92258457805f2e9fed9f384d012a195977be8d0155a484b0f503291498b2c15"
+        },
+        {
+          "task": "CloseSingleDoor",
+          "repeat": 2,
+          "policy_ms": 116.67746899999999,
+          "expert_ms": 76.0186538696289,
+          "network_ms": 111.17279815673828,
+          "action_sha256": "be36241612d31522813b3fa0e3db52ee965248401bf96d6f49a8b34208a4e49f"
+        },
+        {
+          "task": "OpenDoubleDoor",
+          "repeat": 2,
+          "policy_ms": 116.73523899999999,
+          "expert_ms": 75.85100555419922,
+          "network_ms": 110.88249969482422,
+          "action_sha256": "011387b6ab7ebba9b5112b96e41010105ff42bbfec6db383eea69ea622d422e6"
+        },
+        {
+          "task": "CloseDoubleDoor",
+          "repeat": 2,
+          "policy_ms": 117.170431,
+          "expert_ms": 75.88851165771484,
+          "network_ms": 111.22169494628906,
+          "action_sha256": "b53337ffdfd8ab0557c8b03e6bba52d0dddf12f619bb021fe53f142cd743842b"
+        },
+        {
+          "task": "OpenDrawer",
+          "repeat": 2,
+          "policy_ms": 114.707752,
+          "expert_ms": 74.29357147216797,
+          "network_ms": 109.2162857055664,
+          "action_sha256": "b0c3621dff5e549b647fe5bfc171e588bd9d606489528e2a9cd92dcea3a55a02"
+        },
+        {
+          "task": "CloseDrawer",
+          "repeat": 2,
+          "policy_ms": 116.92035,
+          "expert_ms": 75.82614135742188,
+          "network_ms": 111.27760314941406,
+          "action_sha256": "f25736df47d20ce9cf20ee60fcd7987d9a019058d071aa11a35b71f3cc5aced3"
+        },
+        {
+          "task": "TurnOnStove",
+          "repeat": 2,
+          "policy_ms": 115.815016,
+          "expert_ms": 75.1478042602539,
+          "network_ms": 110.33878326416016,
+          "action_sha256": "9d102e2b47ba70a411b767ee77631de97087a2beb41d4d559963c92ac04f3f9d"
+        },
+        {
+          "task": "TurnOffStove",
+          "repeat": 2,
+          "policy_ms": 116.264538,
+          "expert_ms": 74.95814514160156,
+          "network_ms": 110.5360336303711,
+          "action_sha256": "5d26046e4cbe55f17ddc7093b84e01fbfbe73a023f4e45388186f8af172d3ca7"
+        },
+        {
+          "task": "TurnOnSinkFaucet",
+          "repeat": 2,
+          "policy_ms": 116.21774699999999,
+          "expert_ms": 75.54025268554688,
+          "network_ms": 110.63235473632812,
+          "action_sha256": "5358a0ef4d2dc9cd66975e31e8cfa5c447d51d6ccd7d04e6feb99af3e0af3b31"
+        },
+        {
+          "task": "TurnOffSinkFaucet",
+          "repeat": 2,
+          "policy_ms": 116.583019,
+          "expert_ms": 75.23725128173828,
+          "network_ms": 110.83932495117188,
+          "action_sha256": "1a86c154a56828c8d3c1f1a2fb0b4ae1b7103b416685529f4f4b1b7a8e0a478a"
+        },
+        {
+          "task": "TurnSinkSpout",
+          "repeat": 2,
+          "policy_ms": 117.46046199999999,
+          "expert_ms": 75.47417449951172,
+          "network_ms": 111.30879974365234,
+          "action_sha256": "d79f92f1d3a2d05acefbe01925a3469416c91b151927da9b193359880fab450c"
+        },
+        {
+          "task": "CoffeeSetupMug",
+          "repeat": 2,
+          "policy_ms": 122.83459099999999,
+          "expert_ms": 74.46412658691406,
+          "network_ms": 117.20861053466797,
+          "action_sha256": "43b733aae5ee4409080fe9b1bf1d15f530bab072265e4245149275f8b9780d5a"
+        },
+        {
+          "task": "CoffeeServeMug",
+          "repeat": 2,
+          "policy_ms": 121.82747699999999,
+          "expert_ms": 73.02764892578125,
+          "network_ms": 116.11251068115234,
+          "action_sha256": "9d6a602d47eb2f13ded36571ce3967577b710e60b82b956771c9af0e0c592911"
+        },
+        {
+          "task": "CoffeePressButton",
+          "repeat": 2,
+          "policy_ms": 117.080781,
+          "expert_ms": 75.62777709960938,
+          "network_ms": 111.24076843261719,
+          "action_sha256": "f60ccd608aea7bb3da8cd4f16c23297c51e8cf9567ba5a352d8e252c96edbf35"
+        },
+        {
+          "task": "TurnOnMicrowave",
+          "repeat": 2,
+          "policy_ms": 115.430764,
+          "expert_ms": 74.43062591552734,
+          "network_ms": 109.86176300048828,
+          "action_sha256": "09de2c822df10f62a927200ec263a4fd55a6470ee26ff696f8770620e75b46d1"
+        },
+        {
+          "task": "TurnOffMicrowave",
+          "repeat": 2,
+          "policy_ms": 114.3034,
+          "expert_ms": 73.03692626953125,
+          "network_ms": 108.58799743652344,
+          "action_sha256": "783fc4b0bbe8460cb170cc1b5c9415629feeeb0f72b27dcdb7a3b2ca15acbd6f"
+        }
+      ],
+      "identical_repeat_actions": 24,
+      "median_ms": {
+        "policy_ms": 117.125606,
+        "expert_ms": 74.86233520507812,
+        "network_ms": 111.25918579101562
+      }
+    },
+    "M40_N10": {
+      "steps": 10,
+      "saved_map_cells": 200,
+      "warmups": 1,
+      "samples": [
+        {
+          "task": "PnPCounterToCab",
+          "repeat": 1,
+          "policy_ms": 158.465362,
+          "expert_ms": 108.96575927734375,
+          "network_ms": 152.58685302734375,
+          "action_sha256": "32132375edc47b35de407624babbc5782bc2d979388433a85f950fac0c12ee30"
+        },
+        {
+          "task": "PnPCabToCounter",
+          "repeat": 1,
+          "policy_ms": 158.433752,
+          "expert_ms": 109.54576110839844,
+          "network_ms": 152.3817901611328,
+          "action_sha256": "692129cd130918a43f8fa81be02f206d25a963e0bb3cd6aff393ae36029ae776"
+        },
+        {
+          "task": "PnPCounterToSink",
+          "repeat": 1,
+          "policy_ms": 157.280377,
+          "expert_ms": 108.6316146850586,
+          "network_ms": 151.52259826660156,
+          "action_sha256": "85cc726224dcace3d029995b67e096d692502c7949b0c7d695cf0bb7ed1f7e6e"
+        },
+        {
+          "task": "PnPSinkToCounter",
+          "repeat": 1,
+          "policy_ms": 158.31443099999998,
+          "expert_ms": 109.81484985351562,
+          "network_ms": 152.6267852783203,
+          "action_sha256": "cf367e8d89dfda1a6b12b273b102a0d63f84016a01091c9c26e7cab478e7c74e"
+        },
+        {
+          "task": "PnPCounterToMicrowave",
+          "repeat": 1,
+          "policy_ms": 161.11752099999998,
+          "expert_ms": 112.43660736083984,
+          "network_ms": 155.28086853027344,
+          "action_sha256": "8c0219af06b9751d8f5af97151d1557f02091c5d80fdd5d64c79a881c163135a"
+        },
+        {
+          "task": "PnPMicrowaveToCounter",
+          "repeat": 1,
+          "policy_ms": 152.92153199999998,
+          "expert_ms": 104.18141174316406,
+          "network_ms": 147.28102111816406,
+          "action_sha256": "ab1e2f758a6fbcf3e37a6fc094e6614ce777293e90fcfb9acb0ff686c8b9d5af"
+        },
+        {
+          "task": "PnPCounterToStove",
+          "repeat": 1,
+          "policy_ms": 157.459828,
+          "expert_ms": 109.17779541015625,
+          "network_ms": 151.9470977783203,
+          "action_sha256": "0ee0fec8f24b5136b320e180dc4ecc6a25cc7913cdbc8c2ff4a397c7cb9daf77"
+        },
+        {
+          "task": "PnPStoveToCounter",
+          "repeat": 1,
+          "policy_ms": 157.75798899999998,
+          "expert_ms": 109.25247955322266,
+          "network_ms": 152.1845703125,
+          "action_sha256": "67bf9074027f9f59c4bf383a27a750a84dcba9ad03d92e643f5b26d838db4449"
+        },
+        {
+          "task": "OpenSingleDoor",
+          "repeat": 1,
+          "policy_ms": 153.721914,
+          "expert_ms": 111.87849426269531,
+          "network_ms": 147.75347900390625,
+          "action_sha256": "8658b8eff894ace6efc2654d04f93972b048404d5d462ccaa33f20054db95b5e"
+        },
+        {
+          "task": "CloseSingleDoor",
+          "repeat": 1,
+          "policy_ms": 151.02801399999998,
+          "expert_ms": 109.1455078125,
+          "network_ms": 145.166748046875,
+          "action_sha256": "23fe553ccffc52eea725d83d3a6012a0159636eaeedf4b352ea04b4bb640f8a5"
+        },
+        {
+          "task": "OpenDoubleDoor",
+          "repeat": 1,
+          "policy_ms": 149.09376699999999,
+          "expert_ms": 108.35475158691406,
+          "network_ms": 143.58111572265625,
+          "action_sha256": "4b3cd1fdce84ddb7fee08b63b9118897eda02bea4a30530333e713cc8303dc59"
+        },
+        {
+          "task": "CloseDoubleDoor",
+          "repeat": 1,
+          "policy_ms": 154.05739499999999,
+          "expert_ms": 112.39984130859375,
+          "network_ms": 148.42498779296875,
+          "action_sha256": "5890fb92a35729f9259e680fa8272d6b1ae40b868eff676d4bda7981a39f5d75"
+        },
+        {
+          "task": "OpenDrawer",
+          "repeat": 1,
+          "policy_ms": 151.469396,
+          "expert_ms": 109.3978271484375,
+          "network_ms": 145.45289611816406,
+          "action_sha256": "7beff6d6226d8b0ad66a5ab46b3ad55dc6b435c2da413205a88523f0f1481979"
+        },
+        {
+          "task": "CloseDrawer",
+          "repeat": 1,
+          "policy_ms": 151.558696,
+          "expert_ms": 110.24668884277344,
+          "network_ms": 145.78179931640625,
+          "action_sha256": "603120862508045f0f67f347ada404af517c50ed7a91b2236c4f30940c9f9472"
+        },
+        {
+          "task": "TurnOnStove",
+          "repeat": 1,
+          "policy_ms": 149.03948599999998,
+          "expert_ms": 107.7201919555664,
+          "network_ms": 143.22752380371094,
+          "action_sha256": "4d7233a33df4acae3d69c2269357679fb54ed000c510168e76f13416f2af5820"
+        },
+        {
+          "task": "TurnOffStove",
+          "repeat": 1,
+          "policy_ms": 151.939407,
+          "expert_ms": 111.17916870117188,
+          "network_ms": 146.38954162597656,
+          "action_sha256": "8a94b2b30e07e03a67610ac0ef997a7305bc643b8ca1a1157139133b6446ad6f"
+        },
+        {
+          "task": "TurnOnSinkFaucet",
+          "repeat": 1,
+          "policy_ms": 149.629748,
+          "expert_ms": 108.24585723876953,
+          "network_ms": 143.8363800048828,
+          "action_sha256": "15d00317373f07355b787f08a66d5923d0d8a2fe5fa83b686d43b1c4091cd651"
+        },
+        {
+          "task": "TurnOffSinkFaucet",
+          "repeat": 1,
+          "policy_ms": 151.111654,
+          "expert_ms": 110.68201446533203,
+          "network_ms": 145.53514099121094,
+          "action_sha256": "2774a3865a3f1fd993dbfed484bc966103e14b10256f441320cff37ec6489b7b"
+        },
+        {
+          "task": "TurnSinkSpout",
+          "repeat": 1,
+          "policy_ms": 153.50989199999998,
+          "expert_ms": 111.82665252685547,
+          "network_ms": 147.65513610839844,
+          "action_sha256": "10fc884af99d5e1ecc202af536df7e611945fbe37c6f483eb5a132e5fc9cd387"
+        },
+        {
+          "task": "CoffeeSetupMug",
+          "repeat": 1,
+          "policy_ms": 159.964247,
+          "expert_ms": 110.78540802001953,
+          "network_ms": 154.1347198486328,
+          "action_sha256": "9d0d3a48621ec02bd594e0ad3f1753f0e4921f1d637d7d85d93ee3440bcc3774"
+        },
+        {
+          "task": "CoffeeServeMug",
+          "repeat": 1,
+          "policy_ms": 155.772471,
+          "expert_ms": 106.82556915283203,
+          "network_ms": 150.12176513671875,
+          "action_sha256": "d8a07bea07d15af5ed333817a143b2fc5d1e22e56f503e3d55bcd5e5026f6157"
+        },
+        {
+          "task": "CoffeePressButton",
+          "repeat": 1,
+          "policy_ms": 151.99220699999998,
+          "expert_ms": 111.03900909423828,
+          "network_ms": 146.44297790527344,
+          "action_sha256": "b499bd66085dd8dadb3d78cac8eb2da4b97635c50782283c387764cda8d68070"
+        },
+        {
+          "task": "TurnOnMicrowave",
+          "repeat": 1,
+          "policy_ms": 151.938986,
+          "expert_ms": 110.35948944091797,
+          "network_ms": 146.06825256347656,
+          "action_sha256": "9479f58b0a605045db2b3e6570cd2946d3ecfde65c9116979b17662823101f51"
+        },
+        {
+          "task": "TurnOffMicrowave",
+          "repeat": 1,
+          "policy_ms": 150.503382,
+          "expert_ms": 109.27536010742188,
+          "network_ms": 144.88426208496094,
+          "action_sha256": "1743f9b9fb362eb6fd8376ff967246395d17f123adfdc9b1f129d26cf5378d48"
+        },
+        {
+          "task": "PnPCounterToCab",
+          "repeat": 2,
+          "policy_ms": 162.41922499999998,
+          "expert_ms": 110.96198272705078,
+          "network_ms": 155.82546997070312,
+          "action_sha256": "32132375edc47b35de407624babbc5782bc2d979388433a85f950fac0c12ee30"
+        },
+        {
+          "task": "PnPCabToCounter",
+          "repeat": 2,
+          "policy_ms": 158.76742199999998,
+          "expert_ms": 110.2425308227539,
+          "network_ms": 153.11602783203125,
+          "action_sha256": "692129cd130918a43f8fa81be02f206d25a963e0bb3cd6aff393ae36029ae776"
+        },
+        {
+          "task": "PnPCounterToSink",
+          "repeat": 2,
+          "policy_ms": 156.03675099999998,
+          "expert_ms": 107.12489318847656,
+          "network_ms": 150.3270721435547,
+          "action_sha256": "85cc726224dcace3d029995b67e096d692502c7949b0c7d695cf0bb7ed1f7e6e"
+        },
+        {
+          "task": "PnPSinkToCounter",
+          "repeat": 2,
+          "policy_ms": 155.97542099999998,
+          "expert_ms": 108.18351745605469,
+          "network_ms": 150.6669464111328,
+          "action_sha256": "cf367e8d89dfda1a6b12b273b102a0d63f84016a01091c9c26e7cab478e7c74e"
+        },
+        {
+          "task": "PnPCounterToMicrowave",
+          "repeat": 2,
+          "policy_ms": 156.68532399999998,
+          "expert_ms": 108.33833312988281,
+          "network_ms": 151.1459503173828,
+          "action_sha256": "8c0219af06b9751d8f5af97151d1557f02091c5d80fdd5d64c79a881c163135a"
+        },
+        {
+          "task": "PnPMicrowaveToCounter",
+          "repeat": 2,
+          "policy_ms": 156.06505099999998,
+          "expert_ms": 107.38195037841797,
+          "network_ms": 150.40150451660156,
+          "action_sha256": "ab1e2f758a6fbcf3e37a6fc094e6614ce777293e90fcfb9acb0ff686c8b9d5af"
+        },
+        {
+          "task": "PnPCounterToStove",
+          "repeat": 2,
+          "policy_ms": 157.163525,
+          "expert_ms": 108.23651123046875,
+          "network_ms": 151.274658203125,
+          "action_sha256": "0ee0fec8f24b5136b320e180dc4ecc6a25cc7913cdbc8c2ff4a397c7cb9daf77"
+        },
+        {
+          "task": "PnPStoveToCounter",
+          "repeat": 2,
+          "policy_ms": 157.443196,
+          "expert_ms": 109.4131851196289,
+          "network_ms": 152.02056884765625,
+          "action_sha256": "67bf9074027f9f59c4bf383a27a750a84dcba9ad03d92e643f5b26d838db4449"
+        },
+        {
+          "task": "OpenSingleDoor",
+          "repeat": 2,
+          "policy_ms": 150.085749,
+          "expert_ms": 109.04019165039062,
+          "network_ms": 144.45184326171875,
+          "action_sha256": "8658b8eff894ace6efc2654d04f93972b048404d5d462ccaa33f20054db95b5e"
+        },
+        {
+          "task": "CloseSingleDoor",
+          "repeat": 2,
+          "policy_ms": 152.594749,
+          "expert_ms": 111.45216369628906,
+          "network_ms": 146.96243286132812,
+          "action_sha256": "23fe553ccffc52eea725d83d3a6012a0159636eaeedf4b352ea04b4bb640f8a5"
+        },
+        {
+          "task": "OpenDoubleDoor",
+          "repeat": 2,
+          "policy_ms": 149.724158,
+          "expert_ms": 108.47103881835938,
+          "network_ms": 143.8654327392578,
+          "action_sha256": "4b3cd1fdce84ddb7fee08b63b9118897eda02bea4a30530333e713cc8303dc59"
+        },
+        {
+          "task": "CloseDoubleDoor",
+          "repeat": 2,
+          "policy_ms": 149.387017,
+          "expert_ms": 108.70626831054688,
+          "network_ms": 143.92962646484375,
+          "action_sha256": "5890fb92a35729f9259e680fa8272d6b1ae40b868eff676d4bda7981a39f5d75"
+        },
+        {
+          "task": "OpenDrawer",
+          "repeat": 2,
+          "policy_ms": 152.746019,
+          "expert_ms": 111.36339569091797,
+          "network_ms": 146.90130615234375,
+          "action_sha256": "7beff6d6226d8b0ad66a5ab46b3ad55dc6b435c2da413205a88523f0f1481979"
+        },
+        {
+          "task": "CloseDrawer",
+          "repeat": 2,
+          "policy_ms": 154.608035,
+          "expert_ms": 113.41264343261719,
+          "network_ms": 148.89479064941406,
+          "action_sha256": "603120862508045f0f67f347ada404af517c50ed7a91b2236c4f30940c9f9472"
+        },
+        {
+          "task": "TurnOnStove",
+          "repeat": 2,
+          "policy_ms": 148.630993,
+          "expert_ms": 107.50434875488281,
+          "network_ms": 142.9003448486328,
+          "action_sha256": "4d7233a33df4acae3d69c2269357679fb54ed000c510168e76f13416f2af5820"
+        },
+        {
+          "task": "TurnOffStove",
+          "repeat": 2,
+          "policy_ms": 150.46238,
+          "expert_ms": 109.4366683959961,
+          "network_ms": 145.0001983642578,
+          "action_sha256": "8a94b2b30e07e03a67610ac0ef997a7305bc643b8ca1a1157139133b6446ad6f"
+        },
+        {
+          "task": "TurnOnSinkFaucet",
+          "repeat": 2,
+          "policy_ms": 153.26912099999998,
+          "expert_ms": 111.111328125,
+          "network_ms": 147.17510986328125,
+          "action_sha256": "15d00317373f07355b787f08a66d5923d0d8a2fe5fa83b686d43b1c4091cd651"
+        },
+        {
+          "task": "TurnOffSinkFaucet",
+          "repeat": 2,
+          "policy_ms": 154.147653,
+          "expert_ms": 112.77689361572266,
+          "network_ms": 148.405029296875,
+          "action_sha256": "2774a3865a3f1fd993dbfed484bc966103e14b10256f441320cff37ec6489b7b"
+        },
+        {
+          "task": "TurnSinkSpout",
+          "repeat": 2,
+          "policy_ms": 153.01381899999998,
+          "expert_ms": 111.45807647705078,
+          "network_ms": 147.27593994140625,
+          "action_sha256": "10fc884af99d5e1ecc202af536df7e611945fbe37c6f483eb5a132e5fc9cd387"
+        },
+        {
+          "task": "CoffeeSetupMug",
+          "repeat": 2,
+          "policy_ms": 155.632039,
+          "expert_ms": 107.33782196044922,
+          "network_ms": 150.1269073486328,
+          "action_sha256": "9d0d3a48621ec02bd594e0ad3f1753f0e4921f1d637d7d85d93ee3440bcc3774"
+        },
+        {
+          "task": "CoffeeServeMug",
+          "repeat": 2,
+          "policy_ms": 158.62971,
+          "expert_ms": 109.82556915283203,
+          "network_ms": 152.86236572265625,
+          "action_sha256": "d8a07bea07d15af5ed333817a143b2fc5d1e22e56f503e3d55bcd5e5026f6157"
+        },
+        {
+          "task": "CoffeePressButton",
+          "repeat": 2,
+          "policy_ms": 156.02850999999998,
+          "expert_ms": 113.99584197998047,
+          "network_ms": 149.95263671875,
+          "action_sha256": "b499bd66085dd8dadb3d78cac8eb2da4b97635c50782283c387764cda8d68070"
+        },
+        {
+          "task": "TurnOnMicrowave",
+          "repeat": 2,
+          "policy_ms": 149.155305,
+          "expert_ms": 105.46141052246094,
+          "network_ms": 143.26991271972656,
+          "action_sha256": "9479f58b0a605045db2b3e6570cd2946d3ecfde65c9116979b17662823101f51"
+        },
+        {
+          "task": "TurnOffMicrowave",
+          "repeat": 2,
+          "policy_ms": 151.685674,
+          "expert_ms": 109.93689727783203,
+          "network_ms": 145.87794494628906,
+          "action_sha256": "1743f9b9fb362eb6fd8376ff967246395d17f123adfdc9b1f129d26cf5378d48"
+        }
+      ],
+      "identical_repeat_actions": 24,
+      "median_ms": {
+        "policy_ms": 153.615903,
+        "expert_ms": 109.4249267578125,
+        "network_ms": 147.70430755615234
+      }
+    },
+    "S5": {
+      "steps": 5,
+      "saved_map_cells": 0,
+      "warmups": 1,
+      "samples": [
+        {
+          "task": "PnPCounterToCab",
+          "repeat": 1,
+          "policy_ms": 112.91622299999999,
+          "expert_ms": 62.905792236328125,
+          "network_ms": 105.9862060546875,
+          "action_sha256": "2060c6cc956e6ab4f4d0e1c5812b9c3bd9b8d94cef44d47ad2a79d8e969225f8"
+        },
+        {
+          "task": "PnPCabToCounter",
+          "repeat": 1,
+          "policy_ms": 112.25207999999999,
+          "expert_ms": 63.06911849975586,
+          "network_ms": 105.8603515625,
+          "action_sha256": "87ed04814c9ddcbd4c0c84b8c586c39b5f817bfec8fad3bab577909c7f54cb28"
+        },
+        {
+          "task": "PnPCounterToSink",
+          "repeat": 1,
+          "policy_ms": 111.25920699999999,
+          "expert_ms": 62.428382873535156,
+          "network_ms": 105.22649383544922,
+          "action_sha256": "e1f8a01fb8d2980d7b2670d13f584c7a81720791685c4ffa4cbeef2efad78cde"
+        },
+        {
+          "task": "PnPSinkToCounter",
+          "repeat": 1,
+          "policy_ms": 113.001483,
+          "expert_ms": 63.85276794433594,
+          "network_ms": 106.99302673339844,
+          "action_sha256": "f29f96b0ee8fd00455dce409e7cbcd70b3d2957c83d886921f80183387bcfd74"
+        },
+        {
+          "task": "PnPCounterToMicrowave",
+          "repeat": 1,
+          "policy_ms": 111.60225799999999,
+          "expert_ms": 62.7690544128418,
+          "network_ms": 105.59782409667969,
+          "action_sha256": "5830a8969324e53a68b230d3a4ae02cc62407f7751ea6c93a242fb9b9aa8f43c"
+        },
+        {
+          "task": "PnPMicrowaveToCounter",
+          "repeat": 1,
+          "policy_ms": 109.990262,
+          "expert_ms": 61.37721633911133,
+          "network_ms": 104.29535675048828,
+          "action_sha256": "446c2cca6086c727a3f8692b77fbe8f10e469f641f29cd33298756ea6c859755"
+        },
+        {
+          "task": "PnPCounterToStove",
+          "repeat": 1,
+          "policy_ms": 112.014139,
+          "expert_ms": 63.2026252746582,
+          "network_ms": 106.1536636352539,
+          "action_sha256": "270a0c20c36dbc19cfbb73ee00a9cac8c848200d8a88bf545f3912c24acfad98"
+        },
+        {
+          "task": "PnPStoveToCounter",
+          "repeat": 1,
+          "policy_ms": 111.283946,
+          "expert_ms": 62.811073303222656,
+          "network_ms": 105.60765075683594,
+          "action_sha256": "b2e4defa8cfa734eb1e89be1260d7c312feeab0f21d5061df2f9e3e7f1e791eb"
+        },
+        {
+          "task": "OpenSingleDoor",
+          "repeat": 1,
+          "policy_ms": 102.868285,
+          "expert_ms": 61.565887451171875,
+          "network_ms": 97.06924438476562,
+          "action_sha256": "5786c853e764717ee32a43c0f0fc6a370679f986bdfcea7b65d7e5000b368969"
+        },
+        {
+          "task": "CloseSingleDoor",
+          "repeat": 1,
+          "policy_ms": 102.177973,
+          "expert_ms": 62.14044952392578,
+          "network_ms": 96.78998565673828,
+          "action_sha256": "62bf94344bb13f0af1aa843f2d5d6897318cdbfd0b63914e17105302f23e577b"
+        },
+        {
+          "task": "OpenDoubleDoor",
+          "repeat": 1,
+          "policy_ms": 103.338757,
+          "expert_ms": 62.262718200683594,
+          "network_ms": 97.69926452636719,
+          "action_sha256": "9cd3267fe587801c9675e88dc8c0d061a7aa58a3997c2a12e1bed3b013d86d18"
+        },
+        {
+          "task": "CloseDoubleDoor",
+          "repeat": 1,
+          "policy_ms": 103.373408,
+          "expert_ms": 62.57740783691406,
+          "network_ms": 97.83356475830078,
+          "action_sha256": "be7ff88907863c2578d01ce388e8eaf7b65d9b6a652250a0e5ac803ca1f87544"
+        },
+        {
+          "task": "OpenDrawer",
+          "repeat": 1,
+          "policy_ms": 104.550051,
+          "expert_ms": 63.0761604309082,
+          "network_ms": 98.69462585449219,
+          "action_sha256": "c895971cf1da11c9b691739b60110bbd5ddd08a8b90ddfdc70b199c591f8ed82"
+        },
+        {
+          "task": "CloseDrawer",
+          "repeat": 1,
+          "policy_ms": 104.53222199999999,
+          "expert_ms": 63.262977600097656,
+          "network_ms": 98.8755874633789,
+          "action_sha256": "3f49d4ff75627d87f79f91d746d0e86f373ebf73e29c6b1e7dfae16bab33a058"
+        },
+        {
+          "task": "TurnOnStove",
+          "repeat": 1,
+          "policy_ms": 103.966729,
+          "expert_ms": 62.62508773803711,
+          "network_ms": 98.1212158203125,
+          "action_sha256": "7bd7afa4988e00f224425a4c5ca629c0cdf975a0b71cc3f3e3b80a714dcbbd27"
+        },
+        {
+          "task": "TurnOffStove",
+          "repeat": 1,
+          "policy_ms": 103.447018,
+          "expert_ms": 62.30332946777344,
+          "network_ms": 97.77203369140625,
+          "action_sha256": "46bf1acc5235e0f0dbb2bda4c837557896a84de36c1b589fd40835655f48ee45"
+        },
+        {
+          "task": "TurnOnSinkFaucet",
+          "repeat": 1,
+          "policy_ms": 103.535488,
+          "expert_ms": 62.46166229248047,
+          "network_ms": 97.86742401123047,
+          "action_sha256": "5c5917cc5714c6e43f7ebfce4215d299de375039ff06a0ef5f261764859dbd89"
+        },
+        {
+          "task": "TurnOffSinkFaucet",
+          "repeat": 1,
+          "policy_ms": 104.25678099999999,
+          "expert_ms": 63.2184944152832,
+          "network_ms": 98.5584945678711,
+          "action_sha256": "a7f8c942df954596cd27e44fa8d64123e60164ac22189118a20ec95ef81bd54e"
+        },
+        {
+          "task": "TurnSinkSpout",
+          "repeat": 1,
+          "policy_ms": 104.34773,
+          "expert_ms": 62.80332946777344,
+          "network_ms": 98.51990509033203,
+          "action_sha256": "799a4256c179dc06b1763c6aa826e95e20a46442934e253ecc71550e64700a72"
+        },
+        {
+          "task": "CoffeeSetupMug",
+          "repeat": 1,
+          "policy_ms": 109.41946899999999,
+          "expert_ms": 61.61439895629883,
+          "network_ms": 103.98665618896484,
+          "action_sha256": "be7b7ad40e35fbd7caf6f934d5024d2c8eab795b7351753a77626a8a97ce5953"
+        },
+        {
+          "task": "CoffeeServeMug",
+          "repeat": 1,
+          "policy_ms": 109.37477899999999,
+          "expert_ms": 61.10438537597656,
+          "network_ms": 103.80585479736328,
+          "action_sha256": "f63994052daff2ecf5dafa36d37c64f36068b50cbc365979ee67776bec036e31"
+        },
+        {
+          "task": "CoffeePressButton",
+          "repeat": 1,
+          "policy_ms": 102.619405,
+          "expert_ms": 61.57795333862305,
+          "network_ms": 97.09404754638672,
+          "action_sha256": "ac2c5ccd84a531d5a4766892c4c4b6fd0c3dfbbf1cdaf9705c58f95222494fb3"
+        },
+        {
+          "task": "TurnOnMicrowave",
+          "repeat": 1,
+          "policy_ms": 101.68770099999999,
+          "expert_ms": 61.320289611816406,
+          "network_ms": 96.30924987792969,
+          "action_sha256": "33eb2b4c2768a774d3358aab949544121df96686a6668cc4be0e8011b19b64ff"
+        },
+        {
+          "task": "TurnOffMicrowave",
+          "repeat": 1,
+          "policy_ms": 102.831915,
+          "expert_ms": 61.779327392578125,
+          "network_ms": 97.26822662353516,
+          "action_sha256": "060527bc315efb4507fadff476ef5d213f316203c09db559c1e76ee9b488b688"
+        },
+        {
+          "task": "PnPCounterToCab",
+          "repeat": 2,
+          "policy_ms": 115.69196199999999,
+          "expert_ms": 65.1728286743164,
+          "network_ms": 108.99581146240234,
+          "action_sha256": "2060c6cc956e6ab4f4d0e1c5812b9c3bd9b8d94cef44d47ad2a79d8e969225f8"
+        },
+        {
+          "task": "PnPCabToCounter",
+          "repeat": 2,
+          "policy_ms": 109.49905,
+          "expert_ms": 60.90332794189453,
+          "network_ms": 103.30665588378906,
+          "action_sha256": "87ed04814c9ddcbd4c0c84b8c586c39b5f817bfec8fad3bab577909c7f54cb28"
+        },
+        {
+          "task": "PnPCounterToSink",
+          "repeat": 2,
+          "policy_ms": 108.513516,
+          "expert_ms": 60.50969696044922,
+          "network_ms": 102.9044189453125,
+          "action_sha256": "e1f8a01fb8d2980d7b2670d13f584c7a81720791685c4ffa4cbeef2efad78cde"
+        },
+        {
+          "task": "PnPSinkToCounter",
+          "repeat": 2,
+          "policy_ms": 110.46538199999999,
+          "expert_ms": 62.26172637939453,
+          "network_ms": 104.77078247070312,
+          "action_sha256": "f29f96b0ee8fd00455dce409e7cbcd70b3d2957c83d886921f80183387bcfd74"
+        },
+        {
+          "task": "PnPCounterToMicrowave",
+          "repeat": 2,
+          "policy_ms": 109.84600999999999,
+          "expert_ms": 61.3133430480957,
+          "network_ms": 103.95657348632812,
+          "action_sha256": "5830a8969324e53a68b230d3a4ae02cc62407f7751ea6c93a242fb9b9aa8f43c"
+        },
+        {
+          "task": "PnPMicrowaveToCounter",
+          "repeat": 2,
+          "policy_ms": 108.73293699999999,
+          "expert_ms": 60.2022705078125,
+          "network_ms": 102.78092956542969,
+          "action_sha256": "446c2cca6086c727a3f8692b77fbe8f10e469f641f29cd33298756ea6c859755"
+        },
+        {
+          "task": "PnPCounterToStove",
+          "repeat": 2,
+          "policy_ms": 110.202282,
+          "expert_ms": 61.63622283935547,
+          "network_ms": 104.35228729248047,
+          "action_sha256": "270a0c20c36dbc19cfbb73ee00a9cac8c848200d8a88bf545f3912c24acfad98"
+        },
+        {
+          "task": "PnPStoveToCounter",
+          "repeat": 2,
+          "policy_ms": 109.05760699999999,
+          "expert_ms": 60.644222259521484,
+          "network_ms": 103.36857604980469,
+          "action_sha256": "b2e4defa8cfa734eb1e89be1260d7c312feeab0f21d5061df2f9e3e7f1e791eb"
+        },
+        {
+          "task": "OpenSingleDoor",
+          "repeat": 2,
+          "policy_ms": 101.139118,
+          "expert_ms": 60.13459014892578,
+          "network_ms": 95.2655029296875,
+          "action_sha256": "5786c853e764717ee32a43c0f0fc6a370679f986bdfcea7b65d7e5000b368969"
+        },
+        {
+          "task": "CloseSingleDoor",
+          "repeat": 2,
+          "policy_ms": 107.701032,
+          "expert_ms": 65.22169494628906,
+          "network_ms": 102.26850891113281,
+          "action_sha256": "62bf94344bb13f0af1aa843f2d5d6897318cdbfd0b63914e17105302f23e577b"
+        },
+        {
+          "task": "OpenDoubleDoor",
+          "repeat": 2,
+          "policy_ms": 105.051283,
+          "expert_ms": 63.54307174682617,
+          "network_ms": 99.25167846679688,
+          "action_sha256": "9cd3267fe587801c9675e88dc8c0d061a7aa58a3997c2a12e1bed3b013d86d18"
+        },
+        {
+          "task": "CloseDoubleDoor",
+          "repeat": 2,
+          "policy_ms": 102.813244,
+          "expert_ms": 61.03104019165039,
+          "network_ms": 97.12620544433594,
+          "action_sha256": "be7ff88907863c2578d01ce388e8eaf7b65d9b6a652250a0e5ac803ca1f87544"
+        },
+        {
+          "task": "OpenDrawer",
+          "repeat": 2,
+          "policy_ms": 105.134823,
+          "expert_ms": 63.202911376953125,
+          "network_ms": 98.91667175292969,
+          "action_sha256": "c895971cf1da11c9b691739b60110bbd5ddd08a8b90ddfdc70b199c591f8ed82"
+        },
+        {
+          "task": "CloseDrawer",
+          "repeat": 2,
+          "policy_ms": 105.35941299999999,
+          "expert_ms": 64.09734344482422,
+          "network_ms": 99.63481903076172,
+          "action_sha256": "3f49d4ff75627d87f79f91d746d0e86f373ebf73e29c6b1e7dfae16bab33a058"
+        },
+        {
+          "task": "TurnOnStove",
+          "repeat": 2,
+          "policy_ms": 103.957098,
+          "expert_ms": 62.95561599731445,
+          "network_ms": 98.39724731445312,
+          "action_sha256": "7bd7afa4988e00f224425a4c5ca629c0cdf975a0b71cc3f3e3b80a714dcbbd27"
+        },
+        {
+          "task": "TurnOffStove",
+          "repeat": 2,
+          "policy_ms": 104.84602199999999,
+          "expert_ms": 63.2823371887207,
+          "network_ms": 99.0804443359375,
+          "action_sha256": "46bf1acc5235e0f0dbb2bda4c837557896a84de36c1b589fd40835655f48ee45"
+        },
+        {
+          "task": "TurnOnSinkFaucet",
+          "repeat": 2,
+          "policy_ms": 104.3219,
+          "expert_ms": 63.20131301879883,
+          "network_ms": 98.5771484375,
+          "action_sha256": "5c5917cc5714c6e43f7ebfce4215d299de375039ff06a0ef5f261764859dbd89"
+        },
+        {
+          "task": "TurnOffSinkFaucet",
+          "repeat": 2,
+          "policy_ms": 102.773984,
+          "expert_ms": 61.6616325378418,
+          "network_ms": 97.1424331665039,
+          "action_sha256": "a7f8c942df954596cd27e44fa8d64123e60164ac22189118a20ec95ef81bd54e"
+        },
+        {
+          "task": "TurnSinkSpout",
+          "repeat": 2,
+          "policy_ms": 104.947402,
+          "expert_ms": 63.42816162109375,
+          "network_ms": 99.21513366699219,
+          "action_sha256": "799a4256c179dc06b1763c6aa826e95e20a46442934e253ecc71550e64700a72"
+        },
+        {
+          "task": "CoffeeSetupMug",
+          "repeat": 2,
+          "policy_ms": 111.310806,
+          "expert_ms": 62.25324630737305,
+          "network_ms": 105.5864028930664,
+          "action_sha256": "be7b7ad40e35fbd7caf6f934d5024d2c8eab795b7351753a77626a8a97ce5953"
+        },
+        {
+          "task": "CoffeeServeMug",
+          "repeat": 2,
+          "policy_ms": 110.47339199999999,
+          "expert_ms": 61.44937515258789,
+          "network_ms": 104.65606689453125,
+          "action_sha256": "f63994052daff2ecf5dafa36d37c64f36068b50cbc365979ee67776bec036e31"
+        },
+        {
+          "task": "CoffeePressButton",
+          "repeat": 2,
+          "policy_ms": 106.026866,
+          "expert_ms": 63.713409423828125,
+          "network_ms": 99.73251342773438,
+          "action_sha256": "ac2c5ccd84a531d5a4766892c4c4b6fd0c3dfbbf1cdaf9705c58f95222494fb3"
+        },
+        {
+          "task": "TurnOnMicrowave",
+          "repeat": 2,
+          "policy_ms": 103.63008699999999,
+          "expert_ms": 62.32463836669922,
+          "network_ms": 97.92098999023438,
+          "action_sha256": "33eb2b4c2768a774d3358aab949544121df96686a6668cc4be0e8011b19b64ff"
+        },
+        {
+          "task": "TurnOffMicrowave",
+          "repeat": 2,
+          "policy_ms": 107.03985999999999,
+          "expert_ms": 62.53523254394531,
+          "network_ms": 101.08086395263672,
+          "action_sha256": "060527bc315efb4507fadff476ef5d213f316203c09db559c1e76ee9b488b688"
+        }
+      ],
+      "identical_repeat_actions": 24,
+      "median_ms": {
+        "policy_ms": 105.247118,
+        "expert_ms": 62.44502258300781,
+        "network_ms": 99.4432487487793
+      }
+    },
+    "S3": {
+      "steps": 3,
+      "saved_map_cells": 0,
+      "warmups": 1,
+      "samples": [
+        {
+          "task": "PnPCounterToCab",
+          "repeat": 1,
+          "policy_ms": 85.423711,
+          "expert_ms": 35.50230407714844,
+          "network_ms": 79.56368255615234,
+          "action_sha256": "b601409b7faa58a9c03f1793a2c89193c121db0f5c703980f2ef59af5dabdbd5"
+        },
+        {
+          "task": "PnPCabToCounter",
+          "repeat": 1,
+          "policy_ms": 85.34373099999999,
+          "expert_ms": 37.75699234008789,
+          "network_ms": 79.70259094238281,
+          "action_sha256": "9c4b9ce2038245de8c84168bdacc5e5cb0d36ff1fed7127625f2057534332faf"
+        },
+        {
+          "task": "PnPCounterToSink",
+          "repeat": 1,
+          "policy_ms": 85.20434999999999,
+          "expert_ms": 36.74195098876953,
+          "network_ms": 79.55382537841797,
+          "action_sha256": "67f280e79c3e0f0a644cb53ea685fda746bb6429714862081518e8c44d4de400"
+        },
+        {
+          "task": "PnPSinkToCounter",
+          "repeat": 1,
+          "policy_ms": 85.372241,
+          "expert_ms": 36.81689453125,
+          "network_ms": 79.50297546386719,
+          "action_sha256": "181016d5051bd2c69b0280b1d7e4c601eb7256308bbdd77b2cf5e5c758d8e42b"
+        },
+        {
+          "task": "PnPCounterToMicrowave",
+          "repeat": 1,
+          "policy_ms": 85.544342,
+          "expert_ms": 37.09123229980469,
+          "network_ms": 79.83551788330078,
+          "action_sha256": "d23dde47710480ec8c46fcc8e72c732d071fb8d3dbd8f7570faeeb6f6e498b05"
+        },
+        {
+          "task": "PnPMicrowaveToCounter",
+          "repeat": 1,
+          "policy_ms": 84.597368,
+          "expert_ms": 36.231327056884766,
+          "network_ms": 78.995361328125,
+          "action_sha256": "5d31d5fef0a53d772d0bca87fe0ca3596eee51ebca02aef482feb8a8b5df5eb4"
+        },
+        {
+          "task": "PnPCounterToStove",
+          "repeat": 1,
+          "policy_ms": 87.24456699999999,
+          "expert_ms": 38.81737518310547,
+          "network_ms": 81.53302764892578,
+          "action_sha256": "83808df771a81a6a6b01835d333edf08e184982a5fd26fed1fe64cf055decd1f"
+        },
+        {
+          "task": "PnPStoveToCounter",
+          "repeat": 1,
+          "policy_ms": 84.546707,
+          "expert_ms": 35.821537017822266,
+          "network_ms": 78.91964721679688,
+          "action_sha256": "e5fdf8a7dbf5692815fe7316cb2e879644a731c160245837d14b2262ecaec221"
+        },
+        {
+          "task": "OpenSingleDoor",
+          "repeat": 1,
+          "policy_ms": 78.578206,
+          "expert_ms": 37.78022384643555,
+          "network_ms": 72.95606231689453,
+          "action_sha256": "c13af034f706dd79ab21b01899d981f0da4c7a097e8701a063c2189da151f6d9"
+        },
+        {
+          "task": "CloseSingleDoor",
+          "repeat": 1,
+          "policy_ms": 79.134937,
+          "expert_ms": 37.918304443359375,
+          "network_ms": 73.35485076904297,
+          "action_sha256": "fb025577c61834af09138df51dccdd9f067a43e2678d9283c906677852ab4644"
+        },
+        {
+          "task": "OpenDoubleDoor",
+          "repeat": 1,
+          "policy_ms": 79.114848,
+          "expert_ms": 38.07545471191406,
+          "network_ms": 73.51789093017578,
+          "action_sha256": "b80a287676b9a1e0e28b6510b15f93032e39b82c473d7dd2c9965c7cfee89253"
+        },
+        {
+          "task": "CloseDoubleDoor",
+          "repeat": 1,
+          "policy_ms": 79.513229,
+          "expert_ms": 38.21760177612305,
+          "network_ms": 73.74153900146484,
+          "action_sha256": "a59bc5a2a631390c364869b59d459f6e7d9c669c5fe437c80f8753b81e82c4c5"
+        },
+        {
+          "task": "OpenDrawer",
+          "repeat": 1,
+          "policy_ms": 79.442759,
+          "expert_ms": 38.38230514526367,
+          "network_ms": 73.82118225097656,
+          "action_sha256": "4767998451a6a9321088552bb06ba8cf4a510e98897b4809c05651282b4f9951"
+        },
+        {
+          "task": "CloseDrawer",
+          "repeat": 1,
+          "policy_ms": 82.136608,
+          "expert_ms": 38.12156677246094,
+          "network_ms": 76.39353942871094,
+          "action_sha256": "5ca51d0984e7a01830799e05f8d7a170ed6852439da77284719a38a5f8d85c46"
+        },
+        {
+          "task": "TurnOnStove",
+          "repeat": 1,
+          "policy_ms": 78.69137599999999,
+          "expert_ms": 37.99897766113281,
+          "network_ms": 73.2688980102539,
+          "action_sha256": "6d49ac596c5e4379825d0f6065d054f73e4c2cfef01af055b8a1d87e346095f2"
+        },
+        {
+          "task": "TurnOffStove",
+          "repeat": 1,
+          "policy_ms": 79.338349,
+          "expert_ms": 37.998592376708984,
+          "network_ms": 73.6773452758789,
+          "action_sha256": "83fe8a1a6104334de5951a7134a705af6a33f29091890d477d074720209a6c14"
+        },
+        {
+          "task": "TurnOnSinkFaucet",
+          "repeat": 1,
+          "policy_ms": 79.124028,
+          "expert_ms": 37.57398223876953,
+          "network_ms": 73.28559875488281,
+          "action_sha256": "0ca26289206121e0d9b0ea527d309fb18ded2db1f7bbae40ceb81bc14b97fbd9"
+        },
+        {
+          "task": "TurnOffSinkFaucet",
+          "repeat": 1,
+          "policy_ms": 78.878447,
+          "expert_ms": 38.043617248535156,
+          "network_ms": 73.34204864501953,
+          "action_sha256": "b31e19c0fb1e066db83c8654536cb354e7e10048165ac802ad96977aceb83d3b"
+        },
+        {
+          "task": "TurnSinkSpout",
+          "repeat": 1,
+          "policy_ms": 78.699236,
+          "expert_ms": 37.52764892578125,
+          "network_ms": 73.06857299804688,
+          "action_sha256": "49acc30339c53efe5b4d95753e8c0751ac1e907eb89560eaefd9c82850f2383e"
+        },
+        {
+          "task": "CoffeeSetupMug",
+          "repeat": 1,
+          "policy_ms": 85.531781,
+          "expert_ms": 36.936031341552734,
+          "network_ms": 79.70381164550781,
+          "action_sha256": "9db7fa1390dac22f49d7eba2384354e2d90464578974eda201ccd23e938e4dbe"
+        },
+        {
+          "task": "CoffeeServeMug",
+          "repeat": 1,
+          "policy_ms": 84.635317,
+          "expert_ms": 36.59564971923828,
+          "network_ms": 79.12588500976562,
+          "action_sha256": "d3be6dd786e5c846139542e85a08f837db7298b358c5f41cf920ec42e3386127"
+        },
+        {
+          "task": "CoffeePressButton",
+          "repeat": 1,
+          "policy_ms": 79.077897,
+          "expert_ms": 37.643104553222656,
+          "network_ms": 73.33235168457031,
+          "action_sha256": "e727a1a85c852e27aeb67bdb468b35c7957e4fda611daac28ffee7badc360ba2"
+        },
+        {
+          "task": "TurnOnMicrowave",
+          "repeat": 1,
+          "policy_ms": 77.82409299999999,
+          "expert_ms": 36.94566345214844,
+          "network_ms": 72.22156524658203,
+          "action_sha256": "3da2e194a10ca774f2fb3f3d50dc1e052c61c1b6b5a3f50272ba33ea8f3fd9ab"
+        },
+        {
+          "task": "TurnOffMicrowave",
+          "repeat": 1,
+          "policy_ms": 78.484436,
+          "expert_ms": 37.78521728515625,
+          "network_ms": 72.97180938720703,
+          "action_sha256": "024af8616b29b738aa1da31de448717917860099f13e3401dc29530e638a2550"
+        },
+        {
+          "task": "PnPCounterToCab",
+          "repeat": 2,
+          "policy_ms": 86.63016499999999,
+          "expert_ms": 35.93580627441406,
+          "network_ms": 80.38595581054688,
+          "action_sha256": "b601409b7faa58a9c03f1793a2c89193c121db0f5c703980f2ef59af5dabdbd5"
+        },
+        {
+          "task": "PnPCabToCounter",
+          "repeat": 2,
+          "policy_ms": 86.546065,
+          "expert_ms": 37.269920349121094,
+          "network_ms": 80.31302642822266,
+          "action_sha256": "9c4b9ce2038245de8c84168bdacc5e5cb0d36ff1fed7127625f2057534332faf"
+        },
+        {
+          "task": "PnPCounterToSink",
+          "repeat": 2,
+          "policy_ms": 86.134873,
+          "expert_ms": 37.25801467895508,
+          "network_ms": 80.03040313720703,
+          "action_sha256": "67f280e79c3e0f0a644cb53ea685fda746bb6429714862081518e8c44d4de400"
+        },
+        {
+          "task": "PnPSinkToCounter",
+          "repeat": 2,
+          "policy_ms": 86.227963,
+          "expert_ms": 37.46966552734375,
+          "network_ms": 80.3825912475586,
+          "action_sha256": "181016d5051bd2c69b0280b1d7e4c601eb7256308bbdd77b2cf5e5c758d8e42b"
+        },
+        {
+          "task": "PnPCounterToMicrowave",
+          "repeat": 2,
+          "policy_ms": 86.16945299999999,
+          "expert_ms": 37.291744232177734,
+          "network_ms": 80.36131286621094,
+          "action_sha256": "d23dde47710480ec8c46fcc8e72c732d071fb8d3dbd8f7570faeeb6f6e498b05"
+        },
+        {
+          "task": "PnPMicrowaveToCounter",
+          "repeat": 2,
+          "policy_ms": 85.206949,
+          "expert_ms": 36.35007858276367,
+          "network_ms": 79.38201904296875,
+          "action_sha256": "5d31d5fef0a53d772d0bca87fe0ca3596eee51ebca02aef482feb8a8b5df5eb4"
+        },
+        {
+          "task": "PnPCounterToStove",
+          "repeat": 2,
+          "policy_ms": 84.66742699999999,
+          "expert_ms": 36.25584030151367,
+          "network_ms": 79.12786865234375,
+          "action_sha256": "83808df771a81a6a6b01835d333edf08e184982a5fd26fed1fe64cf055decd1f"
+        },
+        {
+          "task": "PnPStoveToCounter",
+          "repeat": 2,
+          "policy_ms": 83.801844,
+          "expert_ms": 35.874366760253906,
+          "network_ms": 78.3755874633789,
+          "action_sha256": "e5fdf8a7dbf5692815fe7316cb2e879644a731c160245837d14b2262ecaec221"
+        },
+        {
+          "task": "OpenSingleDoor",
+          "repeat": 2,
+          "policy_ms": 77.529032,
+          "expert_ms": 37.03696060180664,
+          "network_ms": 72.1081314086914,
+          "action_sha256": "c13af034f706dd79ab21b01899d981f0da4c7a097e8701a063c2189da151f6d9"
+        },
+        {
+          "task": "CloseSingleDoor",
+          "repeat": 2,
+          "policy_ms": 78.554566,
+          "expert_ms": 38.01513671875,
+          "network_ms": 73.08332824707031,
+          "action_sha256": "fb025577c61834af09138df51dccdd9f067a43e2678d9283c906677852ab4644"
+        },
+        {
+          "task": "OpenDoubleDoor",
+          "repeat": 2,
+          "policy_ms": 78.891026,
+          "expert_ms": 37.51116943359375,
+          "network_ms": 73.06566619873047,
+          "action_sha256": "b80a287676b9a1e0e28b6510b15f93032e39b82c473d7dd2c9965c7cfee89253"
+        },
+        {
+          "task": "CloseDoubleDoor",
+          "repeat": 2,
+          "policy_ms": 77.535111,
+          "expert_ms": 36.88924789428711,
+          "network_ms": 71.93606567382812,
+          "action_sha256": "a59bc5a2a631390c364869b59d459f6e7d9c669c5fe437c80f8753b81e82c4c5"
+        },
+        {
+          "task": "OpenDrawer",
+          "repeat": 2,
+          "policy_ms": 77.434112,
+          "expert_ms": 37.25481414794922,
+          "network_ms": 72.0334701538086,
+          "action_sha256": "4767998451a6a9321088552bb06ba8cf4a510e98897b4809c05651282b4f9951"
+        },
+        {
+          "task": "CloseDrawer",
+          "repeat": 2,
+          "policy_ms": 78.800516,
+          "expert_ms": 37.81193542480469,
+          "network_ms": 73.10063934326172,
+          "action_sha256": "5ca51d0984e7a01830799e05f8d7a170ed6852439da77284719a38a5f8d85c46"
+        },
+        {
+          "task": "TurnOnStove",
+          "repeat": 2,
+          "policy_ms": 79.56262799999999,
+          "expert_ms": 38.362335205078125,
+          "network_ms": 73.6921615600586,
+          "action_sha256": "6d49ac596c5e4379825d0f6065d054f73e4c2cfef01af055b8a1d87e346095f2"
+        },
+        {
+          "task": "TurnOffStove",
+          "repeat": 2,
+          "policy_ms": 79.00110699999999,
+          "expert_ms": 37.5082893371582,
+          "network_ms": 73.15046691894531,
+          "action_sha256": "83fe8a1a6104334de5951a7134a705af6a33f29091890d477d074720209a6c14"
+        },
+        {
+          "task": "TurnOnSinkFaucet",
+          "repeat": 2,
+          "policy_ms": 78.64893599999999,
+          "expert_ms": 37.49363327026367,
+          "network_ms": 73.06214141845703,
+          "action_sha256": "0ca26289206121e0d9b0ea527d309fb18ded2db1f7bbae40ceb81bc14b97fbd9"
+        },
+        {
+          "task": "TurnOffSinkFaucet",
+          "repeat": 2,
+          "policy_ms": 78.66496599999999,
+          "expert_ms": 37.33967971801758,
+          "network_ms": 72.95094299316406,
+          "action_sha256": "b31e19c0fb1e066db83c8654536cb354e7e10048165ac802ad96977aceb83d3b"
+        },
+        {
+          "task": "TurnSinkSpout",
+          "repeat": 2,
+          "policy_ms": 78.26339399999999,
+          "expert_ms": 37.073760986328125,
+          "network_ms": 72.62620544433594,
+          "action_sha256": "49acc30339c53efe5b4d95753e8c0751ac1e907eb89560eaefd9c82850f2383e"
+        },
+        {
+          "task": "CoffeeSetupMug",
+          "repeat": 2,
+          "policy_ms": 86.400964,
+          "expert_ms": 37.597984313964844,
+          "network_ms": 80.71974182128906,
+          "action_sha256": "9db7fa1390dac22f49d7eba2384354e2d90464578974eda201ccd23e938e4dbe"
+        },
+        {
+          "task": "CoffeeServeMug",
+          "repeat": 2,
+          "policy_ms": 85.26419,
+          "expert_ms": 36.288734436035156,
+          "network_ms": 79.4702377319336,
+          "action_sha256": "d3be6dd786e5c846139542e85a08f837db7298b358c5f41cf920ec42e3386127"
+        },
+        {
+          "task": "CoffeePressButton",
+          "repeat": 2,
+          "policy_ms": 79.71750899999999,
+          "expert_ms": 38.06012725830078,
+          "network_ms": 73.85151672363281,
+          "action_sha256": "e727a1a85c852e27aeb67bdb468b35c7957e4fda611daac28ffee7badc360ba2"
+        },
+        {
+          "task": "TurnOnMicrowave",
+          "repeat": 2,
+          "policy_ms": 77.38299099999999,
+          "expert_ms": 35.79670333862305,
+          "network_ms": 71.55133056640625,
+          "action_sha256": "3da2e194a10ca774f2fb3f3d50dc1e052c61c1b6b5a3f50272ba33ea8f3fd9ab"
+        },
+        {
+          "task": "TurnOffMicrowave",
+          "repeat": 2,
+          "policy_ms": 75.945286,
+          "expert_ms": 35.71526336669922,
+          "network_ms": 70.57091522216797,
+          "action_sha256": "024af8616b29b738aa1da31de448717917860099f13e3401dc29530e638a2550"
+        }
+      ],
+      "identical_repeat_actions": 24,
+      "median_ms": {
+        "policy_ms": 79.477994,
+        "expert_ms": 37.404672622680664,
+        "network_ms": 73.71685028076172
+      }
+    },
+    "M40_N5": {
+      "steps": 5,
+      "saved_map_cells": 144,
+      "warmups": 1,
+      "samples": [
+        {
+          "task": "PnPCounterToCab",
+          "repeat": 1,
+          "policy_ms": 94.08442199999999,
+          "expert_ms": 44.601951599121094,
+          "network_ms": 87.96844482421875,
+          "action_sha256": "dedfabf07248a59fd7dbd5a95028cec69e8f1842ba2cee5d997a22c2fe342ace"
+        },
+        {
+          "task": "PnPCabToCounter",
+          "repeat": 1,
+          "policy_ms": 93.49364899999999,
+          "expert_ms": 43.95008087158203,
+          "network_ms": 87.30355072021484,
+          "action_sha256": "479e87922760fb66fe7fbffd7015b957cab90157c1c5a83968cd0aeae8184b75"
+        },
+        {
+          "task": "PnPCounterToSink",
+          "repeat": 1,
+          "policy_ms": 92.793686,
+          "expert_ms": 44.181793212890625,
+          "network_ms": 87.02969360351562,
+          "action_sha256": "6e12736263db424efd2e8cc691ec72ecb434f64605a5acbcb5aad447cefa6da2"
+        },
+        {
+          "task": "PnPSinkToCounter",
+          "repeat": 1,
+          "policy_ms": 93.301018,
+          "expert_ms": 44.984737396240234,
+          "network_ms": 87.714111328125,
+          "action_sha256": "1d3ced0112f3a4019df4b3d283b823e9a92791ea60fa3f3f90b01e5eae66ea70"
+        },
+        {
+          "task": "PnPCounterToMicrowave",
+          "repeat": 1,
+          "policy_ms": 90.655039,
+          "expert_ms": 42.18796920776367,
+          "network_ms": 85.0164794921875,
+          "action_sha256": "381ad9f9db5683f1771b76725198d5eab5a1e839cdf05dc59c2c6e388edd7212"
+        },
+        {
+          "task": "PnPMicrowaveToCounter",
+          "repeat": 1,
+          "policy_ms": 88.87234199999999,
+          "expert_ms": 41.07804870605469,
+          "network_ms": 83.50482940673828,
+          "action_sha256": "96ce98ecc41ff9a1ca391d3a77770cb3159552972b1e765ba5b9f9129d3f6dc0"
+        },
+        {
+          "task": "PnPCounterToStove",
+          "repeat": 1,
+          "policy_ms": 88.48028099999999,
+          "expert_ms": 41.668670654296875,
+          "network_ms": 83.43424224853516,
+          "action_sha256": "e1c4c2918d6770c378be756220fea26802ea6a8c3f75c200f7e4a17cf6d35a17"
+        },
+        {
+          "task": "PnPStoveToCounter",
+          "repeat": 1,
+          "policy_ms": 88.06461999999999,
+          "expert_ms": 41.52150344848633,
+          "network_ms": 83.18739318847656,
+          "action_sha256": "19c2537809d502765ae6f529200c6c6f0aad2f901345dc51ee17baae418c20b5"
+        },
+        {
+          "task": "OpenSingleDoor",
+          "repeat": 1,
+          "policy_ms": 81.34345499999999,
+          "expert_ms": 42.19900894165039,
+          "network_ms": 76.52953338623047,
+          "action_sha256": "42b114649886eb45b0f319d51a23f6d14c99c45d68df0cafea8fc258f5f22d0d"
+        },
+        {
+          "task": "CloseSingleDoor",
+          "repeat": 1,
+          "policy_ms": 80.97265399999999,
+          "expert_ms": 42.156288146972656,
+          "network_ms": 76.22716522216797,
+          "action_sha256": "2a32dc45fd815e70e1cd7fc2a0a5cfd6e52e863b485063c93f9d96a985f8ce64"
+        },
+        {
+          "task": "OpenDoubleDoor",
+          "repeat": 1,
+          "policy_ms": 81.94554699999999,
+          "expert_ms": 42.733665466308594,
+          "network_ms": 77.12051391601562,
+          "action_sha256": "543a3761e22761c4678e6714bc8eaea38c91b76f72ddae7879a3aad8949f7544"
+        },
+        {
+          "task": "CloseDoubleDoor",
+          "repeat": 1,
+          "policy_ms": 81.672797,
+          "expert_ms": 42.34086227416992,
+          "network_ms": 76.73817443847656,
+          "action_sha256": "371ad4570aaf90473805516913c41ee10d6e8f6cd3b0c00ca6ba5ea4b61cf252"
+        },
+        {
+          "task": "OpenDrawer",
+          "repeat": 1,
+          "policy_ms": 82.891381,
+          "expert_ms": 42.94623947143555,
+          "network_ms": 77.89859008789062,
+          "action_sha256": "8013c3ac03b7262911a4242eec8ec01031ca36e821efacd5fea4121ad9496147"
+        },
+        {
+          "task": "CloseDrawer",
+          "repeat": 1,
+          "policy_ms": 82.089298,
+          "expert_ms": 42.33193588256836,
+          "network_ms": 76.96864318847656,
+          "action_sha256": "6c08d93a4d34695295cc94c5ec0f33772db38deb5c48c004708acc3ce3d49f1d"
+        },
+        {
+          "task": "TurnOnStove",
+          "repeat": 1,
+          "policy_ms": 81.149154,
+          "expert_ms": 42.03833770751953,
+          "network_ms": 76.27225494384766,
+          "action_sha256": "4b87f2235801436479c6ef90d012a64c39071c04737bd46eb30e2052f62591c8"
+        },
+        {
+          "task": "TurnOffStove",
+          "repeat": 1,
+          "policy_ms": 81.317095,
+          "expert_ms": 42.15139389038086,
+          "network_ms": 76.47494506835938,
+          "action_sha256": "354d7678c53f6fadb9deead7c0a16102934048517c305419cdfd6fb48343a7c0"
+        },
+        {
+          "task": "TurnOnSinkFaucet",
+          "repeat": 1,
+          "policy_ms": 83.843834,
+          "expert_ms": 44.464542388916016,
+          "network_ms": 78.89020538330078,
+          "action_sha256": "bde9029d2b642fdebeacafd09bf6b2ec8d2497f9c2faebee897a6c875cc76887"
+        },
+        {
+          "task": "TurnOffSinkFaucet",
+          "repeat": 1,
+          "policy_ms": 85.58801,
+          "expert_ms": 44.37184143066406,
+          "network_ms": 79.90553283691406,
+          "action_sha256": "475d410503d330ceee19f28f63b4aa7edcc6c5dc84798a682aad7722cdf9b2f5"
+        },
+        {
+          "task": "TurnSinkSpout",
+          "repeat": 1,
+          "policy_ms": 85.37223,
+          "expert_ms": 44.02227020263672,
+          "network_ms": 79.68096160888672,
+          "action_sha256": "116af7723be9041904e14928ae013c5b068cf1c49a0465c1fef4c52430ab11bf"
+        },
+        {
+          "task": "CoffeeSetupMug",
+          "repeat": 1,
+          "policy_ms": 92.91164599999999,
+          "expert_ms": 44.19523239135742,
+          "network_ms": 87.2709732055664,
+          "action_sha256": "e5c70279ec0bd6352fd2af35626f317f865d48257ec226174f59eed0678c8dc2"
+        },
+        {
+          "task": "CoffeeServeMug",
+          "repeat": 1,
+          "policy_ms": 92.364735,
+          "expert_ms": 43.59267044067383,
+          "network_ms": 86.646240234375,
+          "action_sha256": "400a4927402b4a9da60e644f86a0c05de1b08b74aae2b1295b447dca4f1d871a"
+        },
+        {
+          "task": "CoffeePressButton",
+          "repeat": 1,
+          "policy_ms": 86.48133299999999,
+          "expert_ms": 44.92070388793945,
+          "network_ms": 80.65974426269531,
+          "action_sha256": "096852880ac23aed6d973d1b5e083843a7b01670472e8edf5be2e2615e371721"
+        },
+        {
+          "task": "TurnOnMicrowave",
+          "repeat": 1,
+          "policy_ms": 85.959631,
+          "expert_ms": 44.5994873046875,
+          "network_ms": 80.20816040039062,
+          "action_sha256": "3a9b2ecc1b1908aa71cefca41001ce063f33ac551cadf18181d090dea35cd9bc"
+        },
+        {
+          "task": "TurnOffMicrowave",
+          "repeat": 1,
+          "policy_ms": 85.78803099999999,
+          "expert_ms": 43.96547317504883,
+          "network_ms": 79.97245025634766,
+          "action_sha256": "1b3b3257728ec6fccdb8ad71445fbce21bf5b0f8a615f854f4ffa71ab98d46da"
+        },
+        {
+          "task": "PnPCounterToCab",
+          "repeat": 2,
+          "policy_ms": 93.17697799999999,
+          "expert_ms": 44.010623931884766,
+          "network_ms": 87.13804626464844,
+          "action_sha256": "dedfabf07248a59fd7dbd5a95028cec69e8f1842ba2cee5d997a22c2fe342ace"
+        },
+        {
+          "task": "PnPCabToCounter",
+          "repeat": 2,
+          "policy_ms": 93.311908,
+          "expert_ms": 44.8164176940918,
+          "network_ms": 87.68335723876953,
+          "action_sha256": "479e87922760fb66fe7fbffd7015b957cab90157c1c5a83968cd0aeae8184b75"
+        },
+        {
+          "task": "PnPCounterToSink",
+          "repeat": 2,
+          "policy_ms": 93.290988,
+          "expert_ms": 44.76579284667969,
+          "network_ms": 87.61564636230469,
+          "action_sha256": "6e12736263db424efd2e8cc691ec72ecb434f64605a5acbcb5aad447cefa6da2"
+        },
+        {
+          "task": "PnPSinkToCounter",
+          "repeat": 2,
+          "policy_ms": 92.308844,
+          "expert_ms": 43.980735778808594,
+          "network_ms": 86.82588958740234,
+          "action_sha256": "1d3ced0112f3a4019df4b3d283b823e9a92791ea60fa3f3f90b01e5eae66ea70"
+        },
+        {
+          "task": "PnPCounterToMicrowave",
+          "repeat": 2,
+          "policy_ms": 94.663202,
+          "expert_ms": 45.35228729248047,
+          "network_ms": 88.7119369506836,
+          "action_sha256": "381ad9f9db5683f1771b76725198d5eab5a1e839cdf05dc59c2c6e388edd7212"
+        },
+        {
+          "task": "PnPMicrowaveToCounter",
+          "repeat": 2,
+          "policy_ms": 92.60137499999999,
+          "expert_ms": 43.70512008666992,
+          "network_ms": 86.97923278808594,
+          "action_sha256": "96ce98ecc41ff9a1ca391d3a77770cb3159552972b1e765ba5b9f9129d3f6dc0"
+        },
+        {
+          "task": "PnPCounterToStove",
+          "repeat": 2,
+          "policy_ms": 94.36625099999999,
+          "expert_ms": 45.0863037109375,
+          "network_ms": 88.4491195678711,
+          "action_sha256": "e1c4c2918d6770c378be756220fea26802ea6a8c3f75c200f7e4a17cf6d35a17"
+        },
+        {
+          "task": "PnPStoveToCounter",
+          "repeat": 2,
+          "policy_ms": 93.04619699999999,
+          "expert_ms": 44.55583953857422,
+          "network_ms": 87.56877136230469,
+          "action_sha256": "19c2537809d502765ae6f529200c6c6f0aad2f901345dc51ee17baae418c20b5"
+        },
+        {
+          "task": "OpenSingleDoor",
+          "repeat": 2,
+          "policy_ms": 87.895218,
+          "expert_ms": 46.11702346801758,
+          "network_ms": 82.04105377197266,
+          "action_sha256": "42b114649886eb45b0f319d51a23f6d14c99c45d68df0cafea8fc258f5f22d0d"
+        },
+        {
+          "task": "CloseSingleDoor",
+          "repeat": 2,
+          "policy_ms": 86.12937199999999,
+          "expert_ms": 44.67484664916992,
+          "network_ms": 80.43414306640625,
+          "action_sha256": "2a32dc45fd815e70e1cd7fc2a0a5cfd6e52e863b485063c93f9d96a985f8ce64"
+        },
+        {
+          "task": "OpenDoubleDoor",
+          "repeat": 2,
+          "policy_ms": 85.20357899999999,
+          "expert_ms": 44.30579376220703,
+          "network_ms": 79.68463897705078,
+          "action_sha256": "543a3761e22761c4678e6714bc8eaea38c91b76f72ddae7879a3aad8949f7544"
+        },
+        {
+          "task": "CloseDoubleDoor",
+          "repeat": 2,
+          "policy_ms": 85.53123,
+          "expert_ms": 44.68214416503906,
+          "network_ms": 80.07977294921875,
+          "action_sha256": "371ad4570aaf90473805516913c41ee10d6e8f6cd3b0c00ca6ba5ea4b61cf252"
+        },
+        {
+          "task": "OpenDrawer",
+          "repeat": 2,
+          "policy_ms": 86.437743,
+          "expert_ms": 45.724735260009766,
+          "network_ms": 80.99270629882812,
+          "action_sha256": "8013c3ac03b7262911a4242eec8ec01031ca36e821efacd5fea4121ad9496147"
+        },
+        {
+          "task": "CloseDrawer",
+          "repeat": 2,
+          "policy_ms": 86.735264,
+          "expert_ms": 45.26688003540039,
+          "network_ms": 80.99436950683594,
+          "action_sha256": "6c08d93a4d34695295cc94c5ec0f33772db38deb5c48c004708acc3ce3d49f1d"
+        },
+        {
+          "task": "TurnOnStove",
+          "repeat": 2,
+          "policy_ms": 86.99289499999999,
+          "expert_ms": 45.503807067871094,
+          "network_ms": 81.14297485351562,
+          "action_sha256": "4b87f2235801436479c6ef90d012a64c39071c04737bd46eb30e2052f62591c8"
+        },
+        {
+          "task": "TurnOffStove",
+          "repeat": 2,
+          "policy_ms": 85.65751,
+          "expert_ms": 44.16476821899414,
+          "network_ms": 79.84806060791016,
+          "action_sha256": "354d7678c53f6fadb9deead7c0a16102934048517c305419cdfd6fb48343a7c0"
+        },
+        {
+          "task": "TurnOnSinkFaucet",
+          "repeat": 2,
+          "policy_ms": 86.411153,
+          "expert_ms": 44.93183898925781,
+          "network_ms": 80.60704040527344,
+          "action_sha256": "bde9029d2b642fdebeacafd09bf6b2ec8d2497f9c2faebee897a6c875cc76887"
+        },
+        {
+          "task": "TurnOffSinkFaucet",
+          "repeat": 2,
+          "policy_ms": 85.255129,
+          "expert_ms": 44.62364959716797,
+          "network_ms": 79.71609497070312,
+          "action_sha256": "475d410503d330ceee19f28f63b4aa7edcc6c5dc84798a682aad7722cdf9b2f5"
+        },
+        {
+          "task": "TurnSinkSpout",
+          "repeat": 2,
+          "policy_ms": 85.194869,
+          "expert_ms": 44.05091094970703,
+          "network_ms": 79.55308532714844,
+          "action_sha256": "116af7723be9041904e14928ae013c5b068cf1c49a0465c1fef4c52430ab11bf"
+        },
+        {
+          "task": "CoffeeSetupMug",
+          "repeat": 2,
+          "policy_ms": 91.60036099999999,
+          "expert_ms": 43.3370246887207,
+          "network_ms": 86.09059143066406,
+          "action_sha256": "e5c70279ec0bd6352fd2af35626f317f865d48257ec226174f59eed0678c8dc2"
+        },
+        {
+          "task": "CoffeeServeMug",
+          "repeat": 2,
+          "policy_ms": 92.25963399999999,
+          "expert_ms": 43.93369674682617,
+          "network_ms": 86.70674896240234,
+          "action_sha256": "400a4927402b4a9da60e644f86a0c05de1b08b74aae2b1295b447dca4f1d871a"
+        },
+        {
+          "task": "CoffeePressButton",
+          "repeat": 2,
+          "policy_ms": 87.362256,
+          "expert_ms": 45.67385482788086,
+          "network_ms": 81.55503845214844,
+          "action_sha256": "096852880ac23aed6d973d1b5e083843a7b01670472e8edf5be2e2615e371721"
+        },
+        {
+          "task": "TurnOnMicrowave",
+          "repeat": 2,
+          "policy_ms": 84.47109499999999,
+          "expert_ms": 43.266815185546875,
+          "network_ms": 78.997314453125,
+          "action_sha256": "3a9b2ecc1b1908aa71cefca41001ce063f33ac551cadf18181d090dea35cd9bc"
+        },
+        {
+          "task": "TurnOffMicrowave",
+          "repeat": 2,
+          "policy_ms": 86.060312,
+          "expert_ms": 45.126529693603516,
+          "network_ms": 80.41097259521484,
+          "action_sha256": "1b3b3257728ec6fccdb8ad71445fbce21bf5b0f8a615f854f4ffa71ab98d46da"
+        }
+      ],
+      "identical_repeat_actions": 24,
+      "median_ms": {
+        "policy_ms": 86.60829849999999,
+        "expert_ms": 44.17328071594238,
+        "network_ms": 80.99353790283203
+      }
+    }
+  }
+}

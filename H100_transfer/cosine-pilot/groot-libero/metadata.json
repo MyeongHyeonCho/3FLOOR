@@ -1,0 +1,41 @@
+{
+  "model": "GR00T N1.6",
+  "benchmark": "LIBERO-Spatial",
+  "task": "libero_spatial:0",
+  "suite": "libero_spatial",
+  "task_id": 0,
+  "init": 0,
+  "task_instruction": "pick up the black bowl between the plate and the ramekin and place it on the plate",
+  "checkpoint": "0xAnkitSingh/GR00T-N1.6-LIBERO",
+  "checkpoint_revision": "d690a226ad06e81736786f56cf879d2ed1dd3f0f",
+  "upstream_revision": "ead52833afbbf4243f8cd5e7664f48a94de03b19",
+  "seed": 1000,
+  "steps": 4,
+  "native_steps": 4,
+  "full_steps": 4,
+  "policy_batch": 1,
+  "layers": 32,
+  "branches": [
+    "attn",
+    "mlp"
+  ],
+  "observations": 8,
+  "calls": 8,
+  "sample_rows": 3072,
+  "env_steps": 77,
+  "max_env_steps": 280,
+  "success": true,
+  "reused_cells": 0,
+  "source": "Fresh end-to-end LIBERO simulator rollout, checkpoint-native four dense Euler steps, ten actions per call.",
+  "same_outcome_and_length_as_archived_S4": true,
+  "source_rollout_dir": "/data1/myeonghyeon_cho/3floor-eval/groot/n16/results/libero/S4/libero_spatial",
+  "rollout_seconds": 6.703482987941243,
+  "elapsed_seconds": 14.412771253031678,
+  "cosine_precision": "FP32 vector normalization, elementwise multiplication and sum; policy precision unchanged.",
+  "recorder_sha256": "dc420005c9748f70736243697b870906f561f9b1d3ea714d407b1f9b106a5360",
+  "branches_observed": {
+    "attn": "BasicTransformerBlock.attn1 output",
+    "mlp": "BasicTransformerBlock.ff output"
+  },
+  "observation_shape_policy": "One live simulator observation per call"
+}
