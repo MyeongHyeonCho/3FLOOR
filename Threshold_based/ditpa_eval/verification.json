@@ -1,0 +1,372 @@
+{
+  "verified": true,
+  "suite": "LIBERO-Long (libero_10)",
+  "tasks": [
+    0,
+    1,
+    2,
+    8,
+    9
+  ],
+  "init": 0,
+  "measured_policy_calls": 60,
+  "input_manifest_sha256": "ebd3c11ee0ace6ab9cb067671e23d3f6a604b4f348197bf1a917c028b25e394a",
+  "models": {
+    "pi-libero": {
+      "settings": {
+        "pair": "pi-libero",
+        "batch_size": 1,
+        "steps": 10,
+        "layers": 18,
+        "skipped_step_indices": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "anchor_step": 0,
+        "reused_branches_per_call": 144,
+        "repeats": 3,
+        "warmups_per_condition": 3,
+        "input_manifest_sha256": "ebd3c11ee0ace6ab9cb067671e23d3f6a604b4f348197bf1a917c028b25e394a",
+        "clock_limits": {
+          "gpc_hz": {
+            "min": 1386000000,
+            "max": 1386000000
+          },
+          "emc_hz": {
+            "min": 4266000000,
+            "max": 4266000000
+          },
+          "policy0_khz": {
+            "min": 2601000,
+            "max": 2601000
+          },
+          "policy10_khz": {
+            "min": 2601000,
+            "max": 2601000
+          },
+          "policy12_khz": {
+            "min": 2601000,
+            "max": 2601000
+          },
+          "policy2_khz": {
+            "min": 2601000,
+            "max": 2601000
+          },
+          "policy4_khz": {
+            "min": 2601000,
+            "max": 2601000
+          },
+          "policy6_khz": {
+            "min": 2601000,
+            "max": 2601000
+          },
+          "policy8_khz": {
+            "min": 2601000,
+            "max": 2601000
+          }
+        },
+        "runtime": {
+          "gpu": "NVIDIA Thor",
+          "gpu_uuid": "thor-run-gpu",
+          "hostname": "thor-run-host",
+          "torch_version": "2.10.0+cu130",
+          "cuda_version": "13.0",
+          "matmul_precision": "highest"
+        },
+        "power_mode": "NV Power Mode: 120W\n1"
+      },
+      "branch_audit": {
+        "dense": {
+          "method": "untimed forward hooks on every expert attention and MLP module",
+          "fresh_attention_mlp_calls_by_step": [
+            [
+              18,
+              18
+            ],
+            [
+              18,
+              18
+            ],
+            [
+              18,
+              18
+            ],
+            [
+              18,
+              18
+            ],
+            [
+              18,
+              18
+            ],
+            [
+              18,
+              18
+            ],
+            [
+              18,
+              18
+            ],
+            [
+              18,
+              18
+            ],
+            [
+              18,
+              18
+            ],
+            [
+              18,
+              18
+            ]
+          ]
+        },
+        "ditpa": {
+          "method": "untimed forward hooks on every expert attention and MLP module",
+          "fresh_attention_mlp_calls_by_step": [
+            [
+              18,
+              18
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              18,
+              18
+            ],
+            [
+              18,
+              18
+            ],
+            [
+              18,
+              18
+            ],
+            [
+              18,
+              18
+            ],
+            [
+              18,
+              18
+            ]
+          ]
+        }
+      },
+      "measured_calls": 30,
+      "dense_original_hash_matches": 9,
+      "tasks_with_different_actions": [
+        0,
+        1,
+        2,
+        8,
+        9
+      ]
+    },
+    "gr00t-libero": {
+      "settings": {
+        "pair": "gr00t-libero",
+        "batch_size": 1,
+        "steps": 4,
+        "layers": 32,
+        "skipped_step_indices": [
+          1,
+          2
+        ],
+        "anchor_step": 0,
+        "reused_branches_per_call": 128,
+        "repeats": 3,
+        "warmups_per_condition": 3,
+        "input_manifest_sha256": "ebd3c11ee0ace6ab9cb067671e23d3f6a604b4f348197bf1a917c028b25e394a",
+        "clock_limits": {
+          "gpc_hz": {
+            "min": 1386000000,
+            "max": 1386000000
+          },
+          "emc_hz": {
+            "min": 4266000000,
+            "max": 4266000000
+          },
+          "policy0_khz": {
+            "min": 2601000,
+            "max": 2601000
+          },
+          "policy10_khz": {
+            "min": 2601000,
+            "max": 2601000
+          },
+          "policy12_khz": {
+            "min": 2601000,
+            "max": 2601000
+          },
+          "policy2_khz": {
+            "min": 2601000,
+            "max": 2601000
+          },
+          "policy4_khz": {
+            "min": 2601000,
+            "max": 2601000
+          },
+          "policy6_khz": {
+            "min": 2601000,
+            "max": 2601000
+          },
+          "policy8_khz": {
+            "min": 2601000,
+            "max": 2601000
+          }
+        },
+        "runtime": {
+          "gpu": "NVIDIA Thor",
+          "gpu_uuid": "thor-run-gpu",
+          "hostname": "thor-run-host",
+          "torch_version": "2.10.0",
+          "cuda_version": "13.0",
+          "matmul_precision": "high"
+        },
+        "power_mode": "NV Power Mode: 120W\n1"
+      },
+      "branch_audit": {
+        "dense": {
+          "method": "native GR00T predictor checks controller reuse count per call",
+          "checked_branches_per_call": 0
+        },
+        "ditpa": {
+          "method": "native GR00T predictor checks controller reuse count per call",
+          "checked_branches_per_call": 128
+        }
+      },
+      "measured_calls": 30,
+      "dense_original_hash_matches": 9,
+      "tasks_with_different_actions": [
+        0,
+        1,
+        2,
+        8,
+        9
+      ]
+    }
+  },
+  "clock_limits": {
+    "gpc_hz": {
+      "min": 1386000000,
+      "max": 1386000000
+    },
+    "emc_hz": {
+      "min": 4266000000,
+      "max": 4266000000
+    },
+    "policy0_khz": {
+      "min": 2601000,
+      "max": 2601000
+    },
+    "policy10_khz": {
+      "min": 2601000,
+      "max": 2601000
+    },
+    "policy12_khz": {
+      "min": 2601000,
+      "max": 2601000
+    },
+    "policy2_khz": {
+      "min": 2601000,
+      "max": 2601000
+    },
+    "policy4_khz": {
+      "min": 2601000,
+      "max": 2601000
+    },
+    "policy6_khz": {
+      "min": 2601000,
+      "max": 2601000
+    },
+    "policy8_khz": {
+      "min": 2601000,
+      "max": 2601000
+    }
+  },
+  "clock_telemetry_rows": 1260,
+  "clock_frequencies": {
+    "gpc_hz": {
+      "target": 1386000000,
+      "observed": [
+        1386000000
+      ],
+      "non_target_samples": 0
+    },
+    "emc_hz": {
+      "target": 4266000000,
+      "observed": [
+        4266000000
+      ],
+      "non_target_samples": 0
+    },
+    "policy0_khz": {
+      "target": 2601000,
+      "observed": [
+        2601000
+      ],
+      "non_target_samples": 0
+    },
+    "policy10_khz": {
+      "target": 2601000,
+      "observed": [
+        2601000
+      ],
+      "non_target_samples": 0
+    },
+    "policy12_khz": {
+      "target": 2601000,
+      "observed": [
+        2601000
+      ],
+      "non_target_samples": 0
+    },
+    "policy2_khz": {
+      "target": 2601000,
+      "observed": [
+        2601000
+      ],
+      "non_target_samples": 0
+    },
+    "policy4_khz": {
+      "target": 2601000,
+      "observed": [
+        2601000
+      ],
+      "non_target_samples": 0
+    },
+    "policy6_khz": {
+      "target": 2601000,
+      "observed": [
+        2601000
+      ],
+      "non_target_samples": 0
+    },
+    "policy8_khz": {
+      "target": 2601000,
+      "observed": [
+        2601000
+      ],
+      "non_target_samples": 0
+    }
+  },
+  "calls_overlapping_clock_samples": 60,
+  "calls_with_off_target_clocks": 0
+}

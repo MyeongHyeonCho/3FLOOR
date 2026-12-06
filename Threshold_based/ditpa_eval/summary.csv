@@ -1,0 +1,5 @@
+pair,condition,task_count,repeats,samples,active_gpu_clocks_verified,native_steps,reused_step_count,fresh_branches_per_call,reused_branches_per_call,e2e_p50_ms,speedup_vs_dense
+pi-libero,dense,5,3,15,True,10,0,360,0,361.924841,1.0
+pi-libero,ditpa,5,3,15,True,10,4,216,144,302.113791,1.1979752390714267
+gr00t-libero,dense,5,3,15,True,4,0,256,0,194.793924,1.0
+gr00t-libero,ditpa,5,3,15,True,4,2,128,128,144.56777,1.3474229006921807

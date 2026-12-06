@@ -1,0 +1,15 @@
+$HOME/3floor-thor/env-sim/lib/python3.12/site-packages/robosuite/__init__.py:30: SyntaxWarning: invalid escape sequence '\ '
+  __logo__ = """
+[robosuite WARNING] No private macro file found! (__init__.py:7)
+[robosuite WARNING] It is recommended to use a private macro file (__init__.py:8)
+[robosuite WARNING] To setup, run: python $HOME/3floor-thor/env-sim/lib/python3.12/site-packages/robosuite/scripts/setup_macros.py (__init__.py:9)
+libero_10_t00_i00: captured reset observation, 2 prior model hashes checked
+libero_10_t01_i00: captured reset observation, 0 prior model hashes checked
+libero_10_t02_i00: captured reset observation, 0 prior model hashes checked
+libero_10_t08_i00: captured reset observation, 2 prior model hashes checked
+libero_10_t09_i00: captured reset observation, 2 prior model hashes checked
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
