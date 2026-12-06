@@ -1,0 +1,25 @@
+{
+  "first_success_commit": "f1ddc401a98c5bc8b90855e26cd4b1218d836bce",
+  "previous_success_commit": "ed50b3e1428a627df8d71d7cfaa7c473e28d0548",
+  "previous_success_path": "Threshold_based/H100/additional_thresholds/success_rate",
+  "previous_runner_sha256": "3fee5645be4a5b307e1c9903bb8e8bdd8469c596ad1d3267e6d0a07c833c8e37",
+  "extended_runner_sha256": "4a206d39951da9d7d28b28b6a443f734d650bd8c8364b3c5cc4eae54d1d4b2a9",
+  "profile_policy": "Same 48 H100 dense episodes per model, including valid successes and failures",
+  "map_rule": "Equal-episode-weight empirical P10 versus last computed step",
+  "new_thresholds": {
+    "gr00t-robocasa": [
+      "0.82",
+      "0.78"
+    ],
+    "xiaomi-robocasa": [
+      "0.76",
+      "0.72"
+    ]
+  },
+  "existing_success_episodes": 4320,
+  "additional_episodes": 960,
+  "combined_success_episodes": 5280,
+  "new_condition_repeats_per_task": 10,
+  "evaluation_schedule": "success-only",
+  "latency_measurement": "H100 latency remains paused"
+}

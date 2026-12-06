@@ -1,0 +1,275 @@
+{
+  "style_spec": "CoCo Style Figure v1.6",
+  "benchmark": "RoboCasa Kitchen 24",
+  "datasets": {
+    "success-only": {
+      "caption": "Success rollouts (240 episodes per model and condition)",
+      "record_directory": "eval",
+      "episodes_per_model_and_condition": 240,
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "total_episodes": 5280,
+      "original_episodes": 2400,
+      "first_extension_episodes": 1920,
+      "second_extension_episodes": 960
+    },
+    "dense-profile": {
+      "caption": "Dense profiles (48 episodes per model, seeds 100\u2013101)",
+      "record_directory": "profile",
+      "episodes_per_model": 48,
+      "seeds": [
+        100,
+        101
+      ]
+    }
+  },
+  "figures": [
+    {
+      "figure": "success_rate",
+      "chart_type": "multi_panel_bar",
+      "output_column": "double",
+      "output_source_size_cm": [
+        74.83,
+        13.13
+      ],
+      "source_font": {
+        "family": "Calibri",
+        "pt": 24
+      },
+      "actual_rendered_font": "Calibri",
+      "latex_include_width": "0.98\\linewidth",
+      "example_print_font_pt_for_7_in_linewidth": 5.59,
+      "major_y_ticks": [
+        0,
+        25,
+        50,
+        75,
+        100
+      ],
+      "actual_y_limits": [
+        0,
+        100
+      ],
+      "applied_palette": [
+        "#000000"
+      ],
+      "stroke_default_pt": {
+        "data_line": 2.6,
+        "reference_line": 2.0,
+        "plot_spine": 1.2,
+        "legend_frame": 1.2,
+        "grid": 0.6
+      },
+      "no_chart_title": true,
+      "source_data": {
+        "gr00t-robocasa": {
+          "path_relative_to_results": "gr00t-robocasa/success_summary.csv",
+          "sha256": "14dc9831e411d4009d49d6b2377ba2e5c755b3931dc7d1344bbf5352cf2fb5d9",
+          "map_cells_per_condition": 256
+        },
+        "xiaomi-robocasa": {
+          "path_relative_to_results": "xiaomi-robocasa/success_summary.csv",
+          "sha256": "14a9fc05c3c78c961b2a09f13ad238fd5dcbc52ad7ad601020f987805496ca47",
+          "map_cells_per_condition": 360
+        }
+      },
+      "dataset": "success-only",
+      "overrides_from_tunable_defaults": [],
+      "exceptions_from_locked_rules": [],
+      "data_quality_notes": [],
+      "validation": {
+        "colors_and_background": "pass",
+        "legend_and_grid": "pass",
+        "text_hierarchy": "pass",
+        "source_canvas_size_and_font": "pass",
+        "text_renderer_bbox_inside_canvas": "pass",
+        "value_annotations_inside_plot": "pass",
+        "nice_major_tick_spacing_and_density": "pass",
+        "y_axis_limits_equal_outer_major_ticks": "pass",
+        "labels_and_clipping": "pass",
+        "single_series_legend_suppression": "pass",
+        "data_integrity": "pass",
+        "data_and_reference_linewidths": "not_applicable",
+        "legend_frame_spine_alignment": "not_applicable",
+        "legend_item_equal_free_space_gaps": "not_applicable",
+        "legend_plot_border_equal_width": "not_applicable",
+        "axis_sentence_case_and_parenthesized_units": "pass",
+        "academic_metric_naming_and_semantics": "pass",
+        "label_shorten_then_wrap_then_layout": "pass",
+        "legend_geometry": null
+      }
+    },
+    {
+      "figure": "reuse_cell_share",
+      "chart_type": "multi_panel_bar",
+      "output_column": "double",
+      "output_source_size_cm": [
+        74.83,
+        13.13
+      ],
+      "source_font": {
+        "family": "Calibri",
+        "pt": 24
+      },
+      "actual_rendered_font": "Calibri",
+      "latex_include_width": "0.98\\linewidth",
+      "example_print_font_pt_for_7_in_linewidth": 5.59,
+      "major_y_ticks": [
+        0,
+        25,
+        50,
+        75,
+        100
+      ],
+      "actual_y_limits": [
+        0,
+        100
+      ],
+      "applied_palette": [
+        "#000000"
+      ],
+      "stroke_default_pt": {
+        "data_line": 2.6,
+        "reference_line": 2.0,
+        "plot_spine": 1.2,
+        "legend_frame": 1.2,
+        "grid": 0.6
+      },
+      "no_chart_title": true,
+      "source_data": {
+        "gr00t-robocasa": {
+          "path_relative_to_results": "gr00t-robocasa/success_summary.csv",
+          "sha256": "14dc9831e411d4009d49d6b2377ba2e5c755b3931dc7d1344bbf5352cf2fb5d9",
+          "map_cells_per_condition": 256
+        },
+        "xiaomi-robocasa": {
+          "path_relative_to_results": "xiaomi-robocasa/success_summary.csv",
+          "sha256": "14a9fc05c3c78c961b2a09f13ad238fd5dcbc52ad7ad601020f987805496ca47",
+          "map_cells_per_condition": 360
+        }
+      },
+      "dataset": "dense-profile",
+      "overrides_from_tunable_defaults": [],
+      "exceptions_from_locked_rules": [],
+      "data_quality_notes": [],
+      "validation": {
+        "colors_and_background": "pass",
+        "legend_and_grid": "pass",
+        "text_hierarchy": "pass",
+        "source_canvas_size_and_font": "pass",
+        "text_renderer_bbox_inside_canvas": "pass",
+        "value_annotations_inside_plot": "pass",
+        "nice_major_tick_spacing_and_density": "pass",
+        "y_axis_limits_equal_outer_major_ticks": "pass",
+        "labels_and_clipping": "pass",
+        "single_series_legend_suppression": "pass",
+        "data_integrity": "pass",
+        "data_and_reference_linewidths": "not_applicable",
+        "legend_frame_spine_alignment": "not_applicable",
+        "legend_item_equal_free_space_gaps": "not_applicable",
+        "legend_plot_border_equal_width": "not_applicable",
+        "axis_sentence_case_and_parenthesized_units": "pass",
+        "academic_metric_naming_and_semantics": "pass",
+        "label_shorten_then_wrap_then_layout": "pass",
+        "legend_geometry": null
+      }
+    },
+    {
+      "figure": "paired_success_changes",
+      "chart_type": "multi_panel_grouped_bar",
+      "output_column": "double",
+      "output_source_size_cm": [
+        74.83,
+        13.13
+      ],
+      "source_font": {
+        "family": "Calibri",
+        "pt": 24
+      },
+      "actual_rendered_font": "Calibri",
+      "latex_include_width": "0.98\\linewidth",
+      "example_print_font_pt_for_7_in_linewidth": 5.59,
+      "major_y_ticks": [
+        0.0,
+        10.0,
+        20.0,
+        30.0,
+        40.0
+      ],
+      "actual_y_limits": [
+        0.0,
+        40.0
+      ],
+      "applied_palette": [
+        "#000000",
+        "#FF0000"
+      ],
+      "stroke_default_pt": {
+        "data_line": 2.6,
+        "reference_line": 2.0,
+        "plot_spine": 1.2,
+        "legend_frame": 1.2,
+        "grid": 0.6
+      },
+      "no_chart_title": true,
+      "source_data": {
+        "gr00t-robocasa": {
+          "path_relative_to_results": "gr00t-robocasa/success_summary.csv",
+          "sha256": "14dc9831e411d4009d49d6b2377ba2e5c755b3931dc7d1344bbf5352cf2fb5d9",
+          "map_cells_per_condition": 256
+        },
+        "xiaomi-robocasa": {
+          "path_relative_to_results": "xiaomi-robocasa/success_summary.csv",
+          "sha256": "14a9fc05c3c78c961b2a09f13ad238fd5dcbc52ad7ad601020f987805496ca47",
+          "map_cells_per_condition": 360
+        }
+      },
+      "dataset": "success-only",
+      "overrides_from_tunable_defaults": [],
+      "exceptions_from_locked_rules": [],
+      "data_quality_notes": [],
+      "validation": {
+        "colors_and_background": "pass",
+        "legend_and_grid": "pass",
+        "text_hierarchy": "pass",
+        "source_canvas_size_and_font": "pass",
+        "text_renderer_bbox_inside_canvas": "pass",
+        "value_annotations_inside_plot": "pass",
+        "nice_major_tick_spacing_and_density": "pass",
+        "y_axis_limits_equal_outer_major_ticks": "pass",
+        "labels_and_clipping": "pass",
+        "single_series_legend_suppression": "pass",
+        "data_integrity": "pass",
+        "data_and_reference_linewidths": "not_applicable",
+        "legend_frame_spine_alignment": "pass",
+        "legend_item_equal_free_space_gaps": "pass",
+        "legend_plot_border_equal_width": "pass",
+        "axis_sentence_case_and_parenthesized_units": "pass",
+        "academic_metric_naming_and_semantics": "pass",
+        "label_shorten_then_wrap_then_layout": "pass",
+        "legend_geometry": {
+          "frame_alignment_error_pt": [
+            0.0,
+            0.0
+          ],
+          "free_space_gaps_pt": [
+            519.0364356955379,
+            519.0364356955378,
+            519.036435695538
+          ]
+        }
+      }
+    }
+  ],
+  "matplotlib_version": "3.10.8"
+}
