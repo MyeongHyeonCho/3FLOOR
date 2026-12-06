@@ -28,7 +28,11 @@ def rows(p: Path):
 
 
 def fmt(x, f="{:.2e}"):
-    return f.format(float(x)) if x not in ("", None) else "–"
+    if x in ("", None):
+        return "–"
+    if f == "{:.3f}" and float(x) < 0.001:
+        return f"{float(x):.1e}"
+    return f.format(float(x))
 
 
 def main():
@@ -177,7 +181,12 @@ def readme(fits, sweep, success, lad_rows=()):
         w("- 맵 이름의 τ는 그 집합이 나오는 가장 높은 τ다. 주 조건(계획 τ 범위의 Pareto)은 바꾸지 않았다.")
         w("- 폐루프는 사다리마다 한 실행에서 새 dense와 짝지었다(`run_tau_ladder.sh`, `run_tau_ladder_pi.sh`).")
         w("  - π0.5는 절감 20·30·70·80·90%에서 그 절감이 처음 나오는 가장 높은 τ의 맵을 돌렸다. 40–60%는 위의 폐루프 결과를 쓴다.")
-        w("  - RoboCasa는 {1,3}만 새 맵이고, 나머지는 기존 exp5 n=1–3 맵과 같아 다시 돌리지 않았다.\n")
+        w("  - RoboCasa는 {1,3}만 새 맵이고, 나머지는 기존 exp5 n=1–3 맵과 같아 다시 돌리지 않았다.")
+        w("- 결과 (eager, GPU 공유, 130 에피소드, 에피소드마다 같은 GPU에서 dense와 짝):")
+        w("  - π0.5: τ0.99–0.83(절감 20–80%)은 모두 dense 125/130과 차이가 없다(최저 τ0.83 122/130, p 0.453). "
+          "같은 절감의 기존 연속 맵(`../sweep_curve.csv`, 스윕 실행, GPU0, 그 실행 dense 125/130)은 n=7 121/130, n=8 114/130(p 0.003)이다. "
+          "90%(τ0.535)는 연속 n=9와 같은 맵이고 95/130으로 떨어진다(스윕 n=9 94/130).")
+        w("  - GR00T-LIBERO: τ0.96–0.77(절감 25–75%) 4개 맵 모두 dense 123/130과 차이가 없다.\n")
         for pair in dict.fromkeys(r["pair"] for r in lad_rows):
             w(f"### {NAME[pair]}\n")
             w("| 맵 | τ 범위 | 재사용 step | 절감 | 연속? | MSE 중앙값(선택) | 폐루프 | 성공 | dense | 얻음/잃음 | p |")
