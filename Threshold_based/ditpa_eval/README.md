@@ -27,6 +27,10 @@ LIBERO-Long 태스크 **0·1·2·8·9**의 init 0 첫 관측을 사용했다. �
 
 RoboCasa24의 seed 0 관측 5개를 Dense와 연속 스텝 재사용으로 각 3회 재생했다. 4회 스케줄러 업데이트 중 스텝 0과 3에서 attention·MLP를 계산하고 스텝 1과 2는 스텝 0 결과를 재사용했다. [결과와 검증](gr00t-robocasa/) · [슬라이드 비교](../summary/ditpa_comparison/)
 
+## Xiaomi-Robotics-1 · RoboCasa24
+
+RoboCasa24의 seed 0 관측 5개를 임의 추출해 기본 5회와 4회 디노이징 조건으로 각 3회 재생했다. 4회 조건은 Xiaomi의 스텝 수 설정을 바꿔 매 스텝을 계산했다. [결과와 검증](xiaomi-robocasa/) · [슬라이드 비교](../summary/ditpa_comparison/)
+
 ## 산출물
 
 - π0.5 · [CoCo PNG](figures/pi-libero/03_policy_latency.png) · [PDF](figures/pi-libero/03_policy_latency.pdf) · [호출 원자료](pi-libero/replay.json)

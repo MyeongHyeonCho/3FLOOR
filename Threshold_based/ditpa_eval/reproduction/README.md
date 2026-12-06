@@ -37,3 +37,19 @@ mkdir -p "$out"
     thor_py gr00t-robocasa reproduction/robocasa_replay.py --out "$out"
 ) 2>&1 | tee -a "$out/run.log"
 ```
+
+## Xiaomi-Robotics-1 · RoboCasa24
+
+같은 RoboCasa24 seed 0 실행의 Xiaomi 관측, Dense 지연 기록과 정책 어댑터를 사용한다. 고정 시드로 태스크 다섯 개를 뽑고 5회·4회 denoising을 교차 재생한다. `out`을 유지하면 완료한 반복부터 재개한다.
+
+```bash
+source_run=/path/to/robocasa-round2-seed0-20261206-180253
+out=/path/to/ditpa-xiaomi-robocasa
+source "$source_run/scripts/env.sh"
+mkdir -p "$out"
+(
+    exec 9>"$ROBO_GPU_LOCK"
+    flock -n 9
+    thor_py xiaomi-robocasa reproduction/xiaomi_replay.py --out "$out"
+) 2>&1 | tee -a "$out/run.log"
+```

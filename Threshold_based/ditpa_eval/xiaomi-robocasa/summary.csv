@@ -1,0 +1,3 @@
+pair,condition,task_count,repeats,samples,active_gpu_clocks_verified,native_steps,denoising_steps,reused_step_count,e2e_p50_ms,speedup_vs_dense
+xiaomi-robocasa,dense,5,3,15,True,5,5,0,299.395221,1.0
+xiaomi-robocasa,ditpa,5,3,15,True,5,4,0,264.395562,1.132376121351084

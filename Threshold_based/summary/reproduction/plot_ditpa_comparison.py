@@ -24,8 +24,12 @@ LATENCY_COLORS = {"Naive": "#B9B9B9", "DiTPA": "#1D376B", "Ours": "#16999D"}
 SUCCESS_COLOR = "#DE6025"
 TRADEOFF = "data/success_latency_tradeoff.csv"
 DITPA_SUCCESS = Path("../ditpa_eval/success_rate.csv")
-DITPA_LATENCY = Path("../ditpa_eval/summary.csv")
-ROBOCASA_DITPA_LATENCY = Path("../ditpa_eval/gr00t-robocasa/summary.csv")
+DITPA_LATENCY_SOURCES = {
+    Path("../ditpa_eval/summary.csv"): "Consecutive-step reuse on LIBERO-Long",
+    Path("../ditpa_eval/gr00t-robocasa/summary.csv"): "Consecutive-step reuse on RoboCasa24",
+    Path("../ditpa_eval/xiaomi-robocasa/summary.csv"): "Four denoising updates on RoboCasa24",
+}
+DITPA_USER_SUCCESS = {"gr00t-robocasa": 63.3, "xiaomi-robocasa": 73.7}
 FIELDS = (
     "pair", "method", "tradeoff_latency_rank", "tradeoff_condition", "map_path", "map_sha256",
     "success_rate_pct", "success_count", "success_episodes", "success_variant",
@@ -50,11 +54,8 @@ def tradeoff_metric(pair, method, point):
 def comparison_rows(root):
     ditpa_success = {row["pair"]: row for row in rows(root / DITPA_SUCCESS)}
     ditpa_latency = {
-        row["pair"]: (row, source, benchmark)
-        for source, benchmark in (
-            (DITPA_LATENCY, "LIBERO-Long"),
-            (ROBOCASA_DITPA_LATENCY, "RoboCasa24"),
-        )
+        row["pair"]: (row, source, variant)
+        for source, variant in DITPA_LATENCY_SOURCES.items()
         for row in rows(root / source)
         if row["condition"] == "ditpa"
     }
@@ -82,17 +83,17 @@ def comparison_rows(root):
                 success_variant=success["condition"], success_hardware="Unreported in figure",
                 success_source=DITPA_SUCCESS.as_posix(),
             )
-        elif pair == "gr00t-robocasa":
+        elif pair in DITPA_USER_SUCCESS:
             ditpa.update(
-                success_rate_pct=63.3,
+                success_rate_pct=DITPA_USER_SUCCESS[pair],
                 success_variant="User-specified",
                 success_source="User input",
             )
         if pair in ditpa_latency:
-            timing, source, benchmark = ditpa_latency[pair]
+            timing, source, variant = ditpa_latency[pair]
             ditpa.update(
                 e2e_p50_ms=timing["e2e_p50_ms"], latency_samples=timing["samples"],
-                latency_variant=f"Consecutive-step reuse on {benchmark}",
+                latency_variant=variant,
                 latency_hardware="Jetson Thor", latency_source=source.as_posix(),
             )
         ours = dict(
