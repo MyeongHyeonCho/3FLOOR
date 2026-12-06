@@ -97,7 +97,6 @@ def plot(points, out):
     style.ticks(latency_axis, (0, .25, .5, .75, 1, 1.25))
     success_axis.set_ylabel("Success rate (%)", labelpad=9)
     latency_axis.set_ylabel("Normalized E2E P50\n(Naive = 1)", labelpad=7)
-    marker_to_success_scale = success_axis.get_ylim()[1] / latency_axis.get_ylim()[1]
 
     ticks, method_labels = [], []
     for index, (pair, (label, _)) in enumerate(PAIRS.items()):
@@ -110,14 +109,6 @@ def plot(points, out):
             if "success_rate_pct" in point:
                 rate = float(point["success_rate_pct"])
                 success_axis.bar(x, rate, width=.72, color=style.BLACK, zorder=3)
-                approx = "≈" if point["method"] == "DiTPA" else ""
-                # Keep success labels clear of normalized latency markers above the bars.
-                marker_height = marker_to_success_scale * point.get("e2e_p50_vs_naive", nan)
-                label_height = marker_height if rate <= marker_height <= rate + 16 else rate
-                success_axis.annotate(
-                    f"{approx}{rate:.1f}", (x, label_height), xytext=(0, 5),
-                    textcoords="offset points", ha="center", va="bottom", clip_on=False,
-                )
             elif "e2e_p50_ms" not in point:
                 success_axis.text(x, 9, "N/A", ha="center", va="center")
 
