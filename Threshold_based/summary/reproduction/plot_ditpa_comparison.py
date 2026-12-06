@@ -90,11 +90,13 @@ def comparison_rows(root):
 
 def plot(points, out):
     fig, (success_axis,) = style.layout(
-        left=.074, right=.904, bottom=.333, top=.948, size_cm=(45, 13.5),
+        left=.097, right=.903, bottom=.305, top=.84, size_cm=(45, 13.5),
     )
     latency_axis = success_axis.twinx()
-    style.axis(success_axis)
-    style.axis(latency_axis, grid=None)
+    success_axis.set_zorder(latency_axis.get_zorder() + 1)
+    success_axis.patch.set_visible(False)
+    style.axis(success_axis, grid=None)
+    style.axis(latency_axis)
     style.ticks(success_axis, (0, 20, 40, 60, 80, 100))
     style.ticks(latency_axis, (0, .25, .5, .75, 1, 1.25))
     success_axis.set_ylabel("Success rate (%)", labelpad=9)
@@ -108,26 +110,29 @@ def plot(points, out):
         method_labels.extend(METHODS)
         group = [point for point in points if point["pair"] == pair]
         for x, point in zip(xs, group, strict=True):
-            if "success_rate_pct" in point:
-                rate = float(point["success_rate_pct"])
-                success_axis.bar(x, rate, width=.72, color=style.BLACK, zorder=3)
-            elif "e2e_p50_ms" not in point:
+            if "e2e_p50_vs_naive" in point:
+                latency_axis.bar(x, point["e2e_p50_vs_naive"], width=.72, color=style.BLACK, zorder=3)
+            elif "success_rate_pct" not in point:
                 success_axis.text(x, 9, "N/A", ha="center", va="center")
 
-        latency_axis.plot(
-            xs, [point.get("e2e_p50_vs_naive", nan) for point in group],
+        success_axis.plot(
+            xs, [float(point.get("success_rate_pct", nan)) for point in group],
             color=style.RED, marker="o", markersize=7, markeredgewidth=1.6,
-            markerfacecolor=style.WHITE, zorder=5,
+            markerfacecolor=style.WHITE, clip_on=False, zorder=7,
         )
         if index:
             success_axis.axvline(start - .65, color=style.BLACK, linewidth=.8, zorder=2)
         success_axis.text(
-            start + 1, -.183, label, transform=success_axis.get_xaxis_transform(),
+            start + 1, -.196, label, transform=success_axis.get_xaxis_transform(),
             ha="center", va="top", weight="bold", clip_on=False,
         )
 
     success_axis.set_xticks(ticks, method_labels)
     success_axis.set_xlim(-.58, ticks[-1] + .58)
+    style.legend(fig, (success_axis,), (
+        ("E2E latency", style.BLACK),
+        ("Success rate", style.RED, None, "o"),
+    ))
     style.RECORDS.clear()
     style.save(fig, out / "ditpa_comparison")
     style.write_report(out / "coco-validation.json")

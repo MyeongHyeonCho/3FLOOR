@@ -11,7 +11,7 @@
 
 ## 슬라이드용 DiTPA 비교
 
-검은 막대는 왼쪽 축의 성공률이다. 오른쪽 축의 빨간 점과 선은 Jetson Thor E2E P50을 같은 모델·벤치마크의 Naive P50으로 나눈 값이다. Naive는 각 trade-off의 Dense 조건이며 정규화 값은 1이다. Ours는 trade-off에 포함된 Th 맵을 E2E P50 오름차순으로 정렬해 지정한 순위에서 선택했다.
+왼쪽 축의 빨간 점과 선은 성공률이다. 오른쪽 축의 검은 막대는 Jetson Thor E2E P50을 같은 모델·벤치마크의 Naive P50으로 나눈 값이다. Naive는 각 trade-off의 Dense 조건이며 정규화 값은 1이다. Ours는 trade-off에 포함된 Th 맵을 E2E P50 오름차순으로 정렬해 지정한 순위에서 선택했다.
 
 [![Naive, DiTPA, Ours의 성공률과 E2E P50](ditpa_comparison/ditpa_comparison.png)](ditpa_comparison/ditpa_comparison.pdf)
 
@@ -24,7 +24,7 @@
 
 Naive와 Ours 성공률은 각 모델·벤치마크의 `data/success_primary.csv`에서 Dense 및 해당 Th 조건을 집계해 trade-off 표에 기록한 값이다. LIBERO는 RTX 5090, RoboCasa24는 H100에서 평가했다. Thor 고정 클록 지연은 조건당 LIBERO 39호출, RoboCasa24 72호출이다. [LIBERO Dense 집계](../5090/additional_th084_th078/summary.csv) · [GR00T RoboCasa24 Dense 집계](../H100/additional_thresholds/round2/success_rate/gr00t-robocasa/success_summary.csv) · [Xiaomi RoboCasa24 Dense 집계](../H100/additional_thresholds/round2/success_rate/xiaomi-robocasa/success_summary.csv)
 
-LIBERO DiTPA 막대는 모델당 130회 폐루프 평가 그림의 DiTPA-τ 주 조건 판독값이며, 제공된 그림에 평가 GPU 모델은 나오지 않는다. DiTPA 지연은 연속 스텝 재사용으로 Thor 고정 클록에서 실측한 LIBERO-Long 5개 관측 × 3회 결과다. 두 지표에는 서로 다른 재사용 방식과 평가 표본이 쓰였다. RoboCasa24 DiTPA는 두 지표 모두 N/A다. [DiTPA 평가 원본](../ditpa_eval/)
+LIBERO DiTPA 성공률은 모델당 130회 폐루프 평가 그림의 DiTPA-τ 주 조건 판독값이며, 제공된 그림에 평가 GPU 모델은 나오지 않는다. DiTPA 지연은 연속 스텝 재사용으로 Thor 고정 클록에서 실측한 LIBERO-Long 5개 관측 × 3회 결과다. 두 지표에는 서로 다른 재사용 방식과 평가 표본이 쓰였다. RoboCasa24 DiTPA는 두 지표 모두 N/A다. [DiTPA 평가 원본](../ditpa_eval/)
 
 [슬라이드용 PDF](ditpa_comparison/ditpa_comparison.pdf) · [PNG](ditpa_comparison/ditpa_comparison.png) · [값·출처·맵 SHA-256 CSV](ditpa_comparison/points.csv)
 
