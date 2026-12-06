@@ -23,7 +23,7 @@ DITPA_LATENCY = Path("../ditpa_eval/summary.csv")
 FIELDS = (
     "pair", "method", "tradeoff_latency_rank", "tradeoff_condition", "map_path", "map_sha256",
     "success_rate_pct", "success_count", "success_episodes", "success_variant",
-    "success_hardware", "success_source", "e2e_p50_ms", "latency_samples",
+    "success_hardware", "success_source", "e2e_p50_ms", "e2e_p50_vs_naive", "latency_samples",
     "latency_variant", "latency_hardware", "latency_source",
 )
 
@@ -59,7 +59,7 @@ def comparison_rows(root):
         digest = sha256((root / map_path).read_bytes()).hexdigest()
         if digest != map_index[map_path.name]["sha256"]:
             raise ValueError(f"Unexpected reuse map SHA-256 for {map_path}")
-        yield tradeoff_metric(pair, "Naive", dense)
+        naive = tradeoff_metric(pair, "Naive", dense)
 
         ditpa = dict(pair=pair, method="DiTPA")
         if pair in ditpa_success:
@@ -77,21 +77,27 @@ def comparison_rows(root):
                 latency_variant="Consecutive-step reuse on LIBERO-Long",
                 latency_hardware="Jetson Thor", latency_source=DITPA_LATENCY.as_posix(),
             )
-        yield ditpa
-
-        ours = tradeoff_metric(pair, "Ours", selected)
-        yield dict(ours, tradeoff_latency_rank=rank, map_path=map_path.as_posix(), map_sha256=digest)
+        ours = dict(
+            tradeoff_metric(pair, "Ours", selected),
+            tradeoff_latency_rank=rank, map_path=map_path.as_posix(), map_sha256=digest,
+        )
+        baseline = float(naive["e2e_p50_ms"])
+        for point in (naive, ditpa, ours):
+            if "e2e_p50_ms" in point:
+                point["e2e_p50_vs_naive"] = float(point["e2e_p50_ms"]) / baseline
+            yield point
 
 
 def plot(points, out):
-    fig, (success_axis,) = style.layout(left=.086, right=.893, bottom=.36, top=.86)
+    fig, (success_axis,) = style.layout(left=.086, right=.888, bottom=.36, top=.86)
     latency_axis = success_axis.twinx()
     style.axis(success_axis)
     style.axis(latency_axis, grid=None)
-    style.ticks(success_axis, (0, 25, 50, 75, 100))
-    style.ticks(latency_axis, (0, 100, 200, 300, 400))
+    style.ticks(success_axis, (0, 20, 40, 60, 80, 100))
+    style.ticks(latency_axis, (0, .25, .5, .75, 1, 1.25))
     success_axis.set_ylabel("Success rate (%)", labelpad=9)
-    latency_axis.set_ylabel("E2E inference latency\nP50 (ms)", labelpad=9)
+    latency_axis.set_ylabel("Normalized E2E P50\n(Naive = 1)", labelpad=7)
+    marker_to_success_scale = success_axis.get_ylim()[1] / latency_axis.get_ylim()[1]
 
     ticks, method_labels = [], []
     for index, (pair, (label, _)) in enumerate(PAIRS.items()):
@@ -105,15 +111,18 @@ def plot(points, out):
                 rate = float(point["success_rate_pct"])
                 success_axis.bar(x, rate, width=.72, color=style.BLACK, zorder=3)
                 approx = "≈" if point["method"] == "DiTPA" else ""
+                # Keep success labels clear of normalized latency markers above the bars.
+                marker_height = marker_to_success_scale * point.get("e2e_p50_vs_naive", nan)
+                label_height = marker_height if rate <= marker_height <= rate + 16 else rate
                 success_axis.annotate(
-                    f"{approx}{rate:.1f}", (x, rate), xytext=(0, 5),
+                    f"{approx}{rate:.1f}", (x, label_height), xytext=(0, 5),
                     textcoords="offset points", ha="center", va="bottom", clip_on=False,
                 )
             elif "e2e_p50_ms" not in point:
                 success_axis.text(x, 9, "N/A", ha="center", va="center")
 
         latency_axis.plot(
-            xs, [float(point.get("e2e_p50_ms", nan)) for point in group],
+            xs, [point.get("e2e_p50_vs_naive", nan) for point in group],
             color=style.RED, marker="o", markersize=7, markeredgewidth=1.6,
             markerfacecolor=style.WHITE, zorder=5,
         )
