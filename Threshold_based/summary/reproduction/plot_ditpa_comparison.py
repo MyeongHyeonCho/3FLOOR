@@ -6,6 +6,9 @@ import json
 from math import nan
 from pathlib import Path
 
+from matplotlib.lines import Line2D
+from matplotlib.patches import Patch
+
 import coco_style as style
 from plot_tradeoff import rows
 
@@ -17,6 +20,8 @@ PAIRS = {
     "xiaomi-robocasa": ("Xiaomi-Robotics-1\nRoboCasa24", 3),
 }
 METHODS = ("Naive", "DiTPA", "Ours")
+LATENCY_COLORS = {"Naive": "#B9B9B9", "DiTPA": "#1D376B", "Ours": "#16999D"}
+SUCCESS_COLOR = "#DE6025"
 TRADEOFF = "data/success_latency_tradeoff.csv"
 DITPA_SUCCESS = Path("../ditpa_eval/success_rate.csv")
 DITPA_LATENCY = Path("../ditpa_eval/summary.csv")
@@ -114,6 +119,10 @@ def plot(points, out):
     style.ticks(latency_axis, (0, .25, .5, .75, 1, 1.25))
     success_axis.set_ylabel("Success rate (%)", labelpad=9)
     latency_axis.set_ylabel("Normalized E2E P50\n(Naive = 1)", labelpad=7)
+    success_style = dict(
+        color=SUCCESS_COLOR, marker="o", markersize=7, markeredgewidth=1.6,
+        markerfacecolor=style.WHITE,
+    )
 
     ticks, method_labels = [], []
     for index, (pair, (label, _)) in enumerate(PAIRS.items()):
@@ -124,14 +133,16 @@ def plot(points, out):
         group = [point for point in points if point["pair"] == pair]
         for x, point in zip(xs, group, strict=True):
             if "e2e_p50_vs_naive" in point:
-                latency_axis.bar(x, point["e2e_p50_vs_naive"], width=.72, color=style.BLACK, zorder=3)
+                latency_axis.bar(
+                    x, point["e2e_p50_vs_naive"], width=.72, color=LATENCY_COLORS[point["method"]],
+                    zorder=3,
+                )
             elif "success_rate_pct" not in point:
                 success_axis.text(x, 9, "N/A", ha="center", va="center")
 
         success_axis.plot(
             xs, [float(point.get("success_rate_pct", nan)) for point in group],
-            color=style.RED, marker="o", markersize=7, markeredgewidth=1.6,
-            markerfacecolor=style.WHITE, clip_on=False, zorder=7,
+            clip_on=False, zorder=7, **success_style,
         )
         if index:
             success_axis.axvline(start - .65, color=style.BLACK, linewidth=.8, zorder=2)
@@ -142,12 +153,21 @@ def plot(points, out):
 
     success_axis.set_xticks(ticks, method_labels)
     success_axis.set_xlim(-.58, ticks[-1] + .58)
-    style.legend(fig, (success_axis,), (
-        ("E2E latency", style.BLACK),
-        ("Success rate", style.RED, None, "o"),
-    ))
+    handles = [
+        Patch(facecolor=LATENCY_COLORS[method], label=label)
+        for method, label in zip(METHODS, ("Dense latency", "DiTPA latency", "Ours latency"), strict=True)
+    ]
+    handles.append(Line2D([], [], label="Success rate", **success_style))
+    fig.legend(
+        handles=handles, loc="upper center", bbox_to_anchor=(.5, .995), ncols=4, frameon=False,
+        borderaxespad=0, columnspacing=2.0, handlelength=1.65, handletextpad=.52,
+    )
     style.RECORDS.clear()
-    style.save(fig, out / "ditpa_comparison")
+    stem = out / "ditpa_comparison"
+    style.save(fig, stem)
+    style.RECORDS[str(stem)]["series_colors"] = {
+        "latency": LATENCY_COLORS, "success_rate": SUCCESS_COLOR,
+    }
     style.write_report(out / "coco-validation.json")
 
 

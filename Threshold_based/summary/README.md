@@ -11,7 +11,7 @@
 
 ## 슬라이드용 DiTPA 비교
 
-왼쪽 축의 빨간 점과 선은 성공률이다. 오른쪽 축의 검은 막대는 Jetson Thor E2E P50을 같은 모델·벤치마크의 Naive P50으로 나눈 값이다. Naive는 각 trade-off의 Dense 조건이며 정규화 값은 1이다. Ours는 trade-off에 포함된 Th 맵을 E2E P50 오름차순으로 정렬해 지정한 순위에서 선택했다.
+왼쪽 축의 주황색 점과 선은 성공률이다. 오른쪽 축의 막대는 Jetson Thor E2E P50을 같은 모델·벤치마크의 Naive P50으로 나눈 값이다. 회색은 Dense, 남색은 DiTPA, 청록색은 Ours다. Naive는 각 trade-off의 Dense 조건이며 정규화 값은 1이다. Ours는 trade-off에 포함된 Th 맵을 E2E P50 오름차순으로 정렬해 지정한 순위에서 선택했다.
 
 [![Naive, DiTPA, Ours의 성공률과 E2E P50](ditpa_comparison/ditpa_comparison.png)](ditpa_comparison/ditpa_comparison.pdf)
 

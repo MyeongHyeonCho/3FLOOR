@@ -55,13 +55,15 @@
           ]
         }
       ],
-      "legend_gaps_pt": [
-        [
-          242.0553,
-          242.0553,
-          242.0553
-        ]
-      ]
+      "legend_gaps_pt": [],
+      "series_colors": {
+        "latency": {
+          "Naive": "#B9B9B9",
+          "DiTPA": "#1D376B",
+          "Ours": "#16999D"
+        },
+        "success_rate": "#DE6025"
+      }
     }
   }
 }
