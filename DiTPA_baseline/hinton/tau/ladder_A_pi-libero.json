@@ -1,0 +1,266 @@
+{
+ "pair": "pi-libero",
+ "rule": "A (cell mean)",
+ "taus": [
+  0.5,
+  0.995
+ ],
+ "ladder": [
+  {
+   "map": "ditpa_dtau0990_A",
+   "steps": [
+    1,
+    3
+   ],
+   "tau_range": [
+    0.99,
+    0.99
+   ],
+   "saving_cells": 0.2,
+   "sel_mse_median": 5.363094942367752e-06,
+   "contiguous": false
+  },
+  {
+   "map": "ditpa_dtau0985_A",
+   "steps": [
+    1,
+    3,
+    5
+   ],
+   "tau_range": [
+    0.985,
+    0.985
+   ],
+   "saving_cells": 0.3,
+   "sel_mse_median": 1.7639188627072144e-05,
+   "contiguous": false
+  },
+  {
+   "map": "ditpa_dtau0980_A",
+   "steps": [
+    1,
+    3,
+    5,
+    7
+   ],
+   "tau_range": [
+    0.975,
+    0.98
+   ],
+   "saving_cells": 0.4,
+   "sel_mse_median": 6.559045141329989e-05,
+   "contiguous": false
+  },
+  {
+   "map": "ditpa_dtau0970_A",
+   "steps": [
+    1,
+    2,
+    4,
+    6,
+    8
+   ],
+   "tau_range": [
+    0.96,
+    0.97
+   ],
+   "saving_cells": 0.5,
+   "sel_mse_median": 0.000167378420883324,
+   "contiguous": false
+  },
+  {
+   "map": "ditpa_dtau0955_A",
+   "steps": [
+    1,
+    2,
+    4,
+    5,
+    7,
+    9
+   ],
+   "tau_range": [
+    0.95,
+    0.955
+   ],
+   "saving_cells": 0.6,
+   "sel_mse_median": 0.0012578992755152285,
+   "contiguous": false
+  },
+  {
+   "map": "ditpa_dtau0945_A",
+   "steps": [
+    1,
+    2,
+    3,
+    5,
+    6,
+    8
+   ],
+   "tau_range": [
+    0.91,
+    0.945
+   ],
+   "saving_cells": 0.6,
+   "sel_mse_median": 0.0003657099441625178,
+   "contiguous": false
+  },
+  {
+   "map": "ditpa_dtau0905_A",
+   "steps": [
+    1,
+    2,
+    3,
+    4,
+    6,
+    7,
+    9
+   ],
+   "tau_range": [
+    0.88,
+    0.905
+   ],
+   "saving_cells": 0.7,
+   "sel_mse_median": 0.0015010274364612997,
+   "contiguous": false
+  },
+  {
+   "map": "ditpa_dtau0875_A",
+   "steps": [
+    1,
+    2,
+    3,
+    4,
+    6,
+    7,
+    8
+   ],
+   "tau_range": [
+    0.855,
+    0.875
+   ],
+   "saving_cells": 0.7,
+   "sel_mse_median": 0.0018198354518972337,
+   "contiguous": false
+  },
+  {
+   "map": "ditpa_dtau0850_A",
+   "steps": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    7,
+    8
+   ],
+   "tau_range": [
+    0.835,
+    0.85
+   ],
+   "saving_cells": 0.7,
+   "sel_mse_median": 0.001451960764825344,
+   "contiguous": false
+  },
+  {
+   "map": "ditpa_dtau0830_A",
+   "steps": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    7,
+    8,
+    9
+   ],
+   "tau_range": [
+    0.795,
+    0.83
+   ],
+   "saving_cells": 0.8,
+   "sel_mse_median": 0.010955444537103176,
+   "contiguous": false
+  },
+  {
+   "map": "ditpa_dtau0790_A",
+   "steps": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    8,
+    9
+   ],
+   "tau_range": [
+    0.725,
+    0.79
+   ],
+   "saving_cells": 0.8,
+   "sel_mse_median": 0.004659503931179643,
+   "contiguous": false
+  },
+  {
+   "map": "ditpa_dtau0720_A",
+   "steps": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    9
+   ],
+   "tau_range": [
+    0.645,
+    0.72
+   ],
+   "saving_cells": 0.8,
+   "sel_mse_median": 0.005003004567697644,
+   "contiguous": false
+  },
+  {
+   "map": "ditpa_dtau0640_A",
+   "steps": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ],
+   "tau_range": [
+    0.54,
+    0.64
+   ],
+   "saving_cells": 0.8,
+   "sel_mse_median": 0.030353457666933537,
+   "contiguous": true
+  },
+  {
+   "map": "ditpa_dtau0535_A",
+   "steps": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+   ],
+   "tau_range": [
+    0.5,
+    0.535
+   ],
+   "saving_cells": 0.9,
+   "sel_mse_median": 0.25705546140670776,
+   "contiguous": true
+  }
+ ]
+}

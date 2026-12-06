@@ -7,7 +7,7 @@ gr00t-libero,D_0.98,ditpa_dtau0980_A,,"C(tau) empty -> same as dense, not run",,
 gr00t-libero,D_0.96,ditpa_dtau0960_A,1,"same steps as existing exp5 ditpa_d25 (n=1), not run",,,123,,,,
 gr00t-libero,D_0.94,ditpa_dtau0940_A,1,"same steps as existing exp5 ditpa_d25 (n=1), not run",,,123,,,,
 gr00t-libero,main,ditpa_dtau0900_A,1 3,run,126,130,123,5,2,0.453125,NVIDIA RTX PRO 6000 Blackwell Max-Q Workstation Edition x112 / NVIDIA RTX PRO 5000 Blackwell x18
-gr00t-robocasa,D_0.98,ditpa_dtau0980_A,,"C(tau) empty -> same as dense, not run",,,,,,,
-gr00t-robocasa,D_0.96,ditpa_dtau0960_A,1,"same steps as existing exp5 ditpa_d25 (n=1), not run",,,,,,,
-gr00t-robocasa,D_0.94,ditpa_dtau0940_A,1,"same steps as existing exp5 ditpa_d25 (n=1), not run",,,,,,,
-gr00t-robocasa,main,ditpa_dtau0900_A,1 3,run,,,,,,,
+gr00t-robocasa,D_0.98,ditpa_dtau0980_A,,"C(tau) empty -> same as dense, not run",,,156,,,,
+gr00t-robocasa,D_0.96,ditpa_dtau0960_A,1,"same steps as existing exp5 ditpa_d25 (n=1), not run",,,156,,,,
+gr00t-robocasa,D_0.94,ditpa_dtau0940_A,1,"same steps as existing exp5 ditpa_d25 (n=1), not run",,,156,,,,
+gr00t-robocasa,main,ditpa_dtau0900_A,1 3,run,152,240,156,19,23,0.6439689563703723,NVIDIA RTX PRO 6000 Blackwell Max-Q Workstation Edition x142 / NVIDIA RTX PRO 5000 Blackwell x98

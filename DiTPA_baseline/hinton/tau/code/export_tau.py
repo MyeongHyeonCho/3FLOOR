@@ -17,7 +17,9 @@ DST = Path(os.environ.get("EXPORT_TAU_DST", Path.home() / "git/3FLOOR/DiTPA_base
 PAIRS = ("pi-libero", "gr00t-libero", "gr00t-robocasa")
 NAME = {"pi-libero": "π0.5 · LIBERO", "gr00t-libero": "GR00T N1.6 · LIBERO", "gr00t-robocasa": "GR00T N1.6 · RoboCasa Kitchen 24"}
 CODE = ("fit_tau.py", "tau_eval_maps.py", "run_tau.sh", "export_tau.py", "subset_pi05.py", "th_subsets.py",
-        "run_th_subsets_worker.sh", "run_subsets.sh", "fit_subsets.py")
+        "run_th_subsets_worker.sh", "run_subsets.sh", "fit_subsets.py", "fit_tau_ext.py", "run_tau_gr_now.sh",
+        "run_tau_rc.sh", "run_tau_ladder.sh", "run_tau_ladder_pi.sh")
+LADDER_WORK = {"pi-libero": "pi05", "gr00t-libero": "gr00t-libero"}
 TH_CELLS = {"pi-libero": {"0.940": 231, "0.960": 212, "0.980": 157}, "gr00t-libero": {"0.940": 105, "0.960": 81, "0.980": 47}}
 
 
@@ -34,7 +36,7 @@ def main():
         shutil.rmtree(DST)
     (DST / "maps").mkdir(parents=True)
     (DST / "code").mkdir()
-    sweep, success, fits, plans = [], [], {}, {}
+    sweep, success, fits, plans, ladders, lad_rows = [], [], {}, {}, {}, []
     for pair in PAIRS:
         res = HERE / "results" / pair / "tau"
         if not (res / "fit_tau.json").exists():
@@ -63,7 +65,41 @@ def main():
             work = HERE / "work" / ("pi05" if pair == "pi-libero" else pair) / "tau" / "out"
             if work.exists():
                 EX.tar_dir(work, DST / f"closed_loop_{pair}_eval.tar.gz", f"{pair}/tau_eval")
-    for name, data in (("tau_sweep.csv", sweep), ("success.csv", success)):
+        # tau ladder below the plan's grid (user request 12-06), fit_tau_ext.py + run_tau_ladder*.sh
+        if (res / "ladder_A.json").exists():
+            ladders[pair] = json.loads((res / "ladder_A.json").read_text())
+            EX.copy_clean(res / "ladder_A.json", DST / f"ladder_A_{pair}.json")
+            EX.copy_clean(res / "tau_sweep_ext.csv", DST / f"tau_sweep_ext_{pair}.csv")
+            lad_cl = {r["condition"]: r for r in rows(res / "closed_loop_ladder" / "summary.csv")}
+            main_cl = {r["condition"]: r for r in rows(res / "closed_loop" / "summary.csv")}
+            main_steps = {tuple(m.get("steps", [])): m["map"] for m in plans.get(pair, {}).get("maps", []) if m.get("status") == "run"}
+            lad_names = {tuple(json.loads(f.read_text())["selected"]): f.stem
+                         for f in sorted((HERE / "maps" / pair / "tau_ladder_run").glob("*.json"))}
+            for x in ladders[pair]["ladder"]:
+                st = tuple(x["steps"])
+                if st in lad_names:
+                    name, cl = lad_names[st], lad_cl
+                    status = "사다리 실행" if lad_cl.get(lad_names[st]) else "사다리 실행 중"
+                elif st in main_steps:
+                    name, cl, status = main_steps[st], main_cl, "1차 τ 실행"
+                else:
+                    name, cl = x["map"], {}
+                    status = f"기존 exp5 n={len(st)}과 같은 맵" if x["contiguous"] else "돌리지 않음"
+                r = cl.get(name, {})
+                lad_rows.append({"pair": pair, "map": x["map"], "run_as": name if r else "", "reuse_steps": " ".join(map(str, st)),
+                                 "tau_min": x["tau_range"][0], "tau_max": x["tau_range"][1], "saving_cells": x["saving_cells"],
+                                 "sel_mse_median": x.get("sel_mse_median", x.get("calib_mse_median")),
+                                 "contiguous": x["contiguous"], "closed_loop": status, "success": r.get("success", ""),
+                                 "episodes": r.get("episodes", ""), "dense_success": cl.get("dense", {}).get("success", "") if r else "",
+                                 "gained": r.get("gained", ""), "lost": r.get("lost", ""), "mcnemar_exact_p": r.get("mcnemar_exact_p", ""),
+                                 "libero_10_success": r.get("libero_10_success", ""),
+                                 "libero_spatial_success": r.get("libero_spatial_success", "")})
+            for f in sorted((res / "closed_loop_ladder").glob("*.csv")):
+                EX.copy_clean(f, DST / f"closed_loop_ladder_{pair}_{f.name}")
+            lw = HERE / "work" / LADDER_WORK.get(pair, "-") / "tau_ladder" / "out"
+            if lw.exists() and (res / "closed_loop_ladder" / "summary.csv").exists():
+                EX.tar_dir(lw, DST / f"closed_loop_ladder_{pair}_eval.tar.gz", f"{pair}/tau_ladder_eval")
+    for name, data in (("tau_sweep.csv", sweep), ("success.csv", success), ("ladder_success.csv", lad_rows)):
         if data:
             keys = list(dict.fromkeys(k for r in data for k in r))
             with (DST / name).open("w", newline="") as f:
@@ -72,12 +108,12 @@ def main():
                 w.writerows(data)
     for c in CODE:
         EX.copy_clean(HERE / c, DST / "code" / c)
-    (DST / "README.md").write_text(EX.clean(readme(fits, sweep, success)))
+    (DST / "README.md").write_text(EX.clean(readme(fits, sweep, success, lad_rows)))
     EX.scan(DST)
     print("exported to", DST)
 
 
-def readme(fits, sweep, success):
+def readme(fits, sweep, success, lad_rows=()):
     L = []
     w = L.append
     w("# DiTPA-τ: 유사도 임계값으로 후보를 고르는 DiTPA S2 (Hinton)\n")
@@ -124,7 +160,7 @@ def readme(fits, sweep, success):
         w("")
     if success:
         w("## 폐루프 성공률\n")
-        w("- 조건: 130 에피소드(init 0–9)를 같은 프로세스·같은 GPU에서 dense와 짝지어 돌렸다.")
+        w("- 조건: LIBERO 130 에피소드(init 0–9), RoboCasa Kitchen 24 240 에피소드를 같은 프로세스·같은 GPU에서 dense와 짝지어 돌렸다.")
         w("- 판정: McNemar exact 양측 검정. 실행은 eager이고, 지연시간은 재지 않았다.\n")
         w("| 조합 | 맵 | 재사용 step | 성공 | dense | 얻음/잃음 | p | 비고 |")
         w("|---|---|---|---|---|---|---|---|")
@@ -134,6 +170,24 @@ def readme(fits, sweep, success):
               f"{('+' + r['gained'] + '/−' + r['lost']) if r['gained'] else '–'} | {fmt(r['mcnemar_exact_p'], '{:.3f}')} | "
               f"{'' if r['status'] == 'run' else r['status']} |")
         w("")
+    if lad_rows:
+        w("## τ 사다리: τ를 0.500까지 낮춘 맵 (계획 밖 추가)\n")
+        w("- 계획의 τ 범위(0.900–0.995)에서는 GR00T 맵이 {1}, {1,3} 둘뿐이고, π0.5는 절감 40–60%만 폐루프를 돌렸다.")
+        w("- 같은 규칙 A(칸 평균, 마지막 계산 step 기준, 재확인 포함)로 τ를 0.500까지 낮춰, 재사용 step 집합이 바뀌는 지점마다 맵을 하나씩 만들었다(`fit_tau_ext.py`).")
+        w("- 맵 이름의 τ는 그 집합이 나오는 가장 높은 τ다. 주 조건(계획 τ 범위의 Pareto)은 바꾸지 않았다.")
+        w("- 폐루프는 사다리마다 한 실행에서 새 dense와 짝지었다(`run_tau_ladder.sh`, `run_tau_ladder_pi.sh`).")
+        w("  - π0.5는 절감 20·30·70·80·90%에서 그 절감이 처음 나오는 가장 높은 τ의 맵을 돌렸다. 40–60%는 위의 폐루프 결과를 쓴다.")
+        w("  - RoboCasa는 {1,3}만 새 맵이고, 나머지는 기존 exp5 n=1–3 맵과 같아 다시 돌리지 않았다.\n")
+        for pair in dict.fromkeys(r["pair"] for r in lad_rows):
+            w(f"### {NAME[pair]}\n")
+            w("| 맵 | τ 범위 | 재사용 step | 절감 | 연속? | MSE 중앙값(선택) | 폐루프 | 성공 | dense | 얻음/잃음 | p |")
+            w("|---|---|---|---|---|---|---|---|---|---|---|")
+            for r in [x for x in lad_rows if x["pair"] == pair]:
+                w(f"| `{r['map']}` | {r['tau_min']:.3f}–{r['tau_max']:.3f} | {r['reuse_steps']} | {r['saving_cells']:.0%} | "
+                  f"{'예' if r['contiguous'] else '아니오'} | {fmt(r['sel_mse_median'])} | "
+                  f"{r['closed_loop']} | {(r['success'] + '/' + r['episodes']) if r['success'] else '–'} | {r['dense_success'] or '–'} | "
+                  f"{('+' + r['gained'] + '/−' + r['lost']) if r['gained'] else '–'} | {fmt(r['mcnemar_exact_p'], '{:.3f}')} |")
+            w("")
     w("## 원문·계획과 다른 점\n")
     w("1. Pareto 비용으로 지연시간 대신 명목 절감(재사용 칸 ÷ 전체 칸)을 썼다. π0.5는 tau_sweep.csv에 MAC 기준 절감도 함께 적었다.")
     w("2. 원문의 \"20 iteration마다 full denoising\"은 생략했다.")
@@ -149,6 +203,9 @@ def readme(fits, sweep, success):
     w("   - GR00T-RoboCasa: Hinton에서 다시 잰 값을 썼다.")
     w("   - 단독 생략 MSE와 폐루프는 Hinton에서 쟀다.")
     w("7. 마지막 step을 강제로 계산하지는 않는다. 계획서와 같다.")
+    w("8. τ 사다리(위 절)는 계획 밖 추가다. τ를 0.500까지 낮췄고, 주 조건은 계획 범위에서 정한 그대로 두었다.")
+    w("9. GR00T-LIBERO {1,3}은 두 번 돌렸다. 1차는 126/130(dense 123, p 0.45), 사다리 실행은 124/130(dense 123, p 1.0)이다.")
+    w("10. GR00T-RoboCasa {1,3} 폐루프는 계획의 \"시간이 남으면\" 항목으로 돌렸다. Xiaomi-RoboCasa는 돌리지 않았다.")
     return "\n".join(L) + "\n"
 
 
