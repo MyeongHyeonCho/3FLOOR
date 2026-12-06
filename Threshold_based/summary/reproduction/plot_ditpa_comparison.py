@@ -89,7 +89,9 @@ def comparison_rows(root):
 
 
 def plot(points, out):
-    fig, (success_axis,) = style.layout(left=.086, right=.888, bottom=.36, top=.86)
+    fig, (success_axis,) = style.layout(
+        left=.074, right=.904, bottom=.333, top=.948, size_cm=(45, 13.5),
+    )
     latency_axis = success_axis.twinx()
     style.axis(success_axis)
     style.axis(latency_axis, grid=None)
@@ -100,7 +102,7 @@ def plot(points, out):
 
     ticks, method_labels = [], []
     for index, (pair, (label, _)) in enumerate(PAIRS.items()):
-        start = 3.1 * index
+        start = 3.3 * index
         xs = [start + offset for offset in range(len(METHODS))]
         ticks.extend(xs)
         method_labels.extend(METHODS)
@@ -118,9 +120,9 @@ def plot(points, out):
             markerfacecolor=style.WHITE, zorder=5,
         )
         if index:
-            success_axis.axvline(start - .55, color=style.BLACK, linewidth=.8, zorder=2)
+            success_axis.axvline(start - .65, color=style.BLACK, linewidth=.8, zorder=2)
         success_axis.text(
-            start + 1, -.27, label, transform=success_axis.get_xaxis_transform(),
+            start + 1, -.183, label, transform=success_axis.get_xaxis_transform(),
             ha="center", va="top", weight="bold", clip_on=False,
         )
 

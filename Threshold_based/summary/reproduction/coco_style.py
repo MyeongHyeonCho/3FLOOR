@@ -42,11 +42,14 @@ def configure():
     return actual
 
 
-def layout(panels=1, *, left=.085, right=.975, bottom=.25, top=.75, gap=.075, double=None):
+def layout(panels=1, *, left=.085, right=.975, bottom=.25, top=.75, gap=.075,
+           double=None, size_cm=None):
     if double is None:
         double = panels > 1
-    cm = DOUBLE if double else SINGLE
+    cm = size_cm if size_cm is not None else (DOUBLE if double else SINGLE)
     fig = plt.figure(figsize=[v / 2.54 for v in cm], dpi=100, layout=None)
+    if size_cm is not None:
+        fig._coco_size_cm = tuple(size_cm)
     width = (right-left-gap*(panels-1))/panels
     if width <= 0:
         raise ValueError("Panel layout leaves no plot area")
@@ -241,7 +244,8 @@ def validate(fig):
                 raise ValueError(f"Legend free spaces differ: {gaps}")
             legend_gaps.append([round(g, 4) for g in gaps])
     size = [float(v)*2.54 for v in fig.get_size_inches()]
-    if not any(np.allclose(size, canvas, rtol=0, atol=1.e-7) for canvas in (SINGLE, DOUBLE)):
+    canvases = (fig._coco_size_cm,) if hasattr(fig, "_coco_size_cm") else (SINGLE, DOUBLE)
+    if not any(np.allclose(size, canvas, rtol=0, atol=1.e-7) for canvas in canvases):
         raise ValueError(f"Unexpected source canvas: {size}")
     return {"size_cm": size, "axes":axes_info, "legend_gaps_pt":legend_gaps}
 
