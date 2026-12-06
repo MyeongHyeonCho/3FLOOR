@@ -1,0 +1,90 @@
+{
+  "th0.96.json": {
+    "source_commit": "5856edde89032a9edafedc272d8c5619074f6775",
+    "source_path": "Threshold_based/H100/success_rate/xiaomi-robocasa/maps/th0.96.json",
+    "thor_published_path": "Threshold_based/5090/thor_latency_robocasa24/models/xiaomi-robocasa/maps/th0.96.json",
+    "thor_verified_run": "robocasa-round2-seed0-20261206-180253",
+    "sha256": "4d312d694b63a290385d49e47f2b2d881bee0df8e4d3c2af53bae749c114ee98",
+    "reuse_cells": 33
+  },
+  "th0.94.json": {
+    "source_commit": "5856edde89032a9edafedc272d8c5619074f6775",
+    "source_path": "Threshold_based/H100/success_rate/xiaomi-robocasa/maps/th0.94.json",
+    "thor_published_path": "Threshold_based/5090/thor_latency_robocasa24/models/xiaomi-robocasa/maps/th0.94.json",
+    "thor_verified_run": "robocasa-round2-seed0-20261206-180253",
+    "sha256": "9ba3f1431aff777c735568b1fd7f0e3775c4e6c3b03510a0706fea7c78f909ae",
+    "reuse_cells": 46
+  },
+  "th0.92.json": {
+    "source_commit": "5856edde89032a9edafedc272d8c5619074f6775",
+    "source_path": "Threshold_based/H100/success_rate/xiaomi-robocasa/maps/th0.92.json",
+    "thor_published_path": "Threshold_based/5090/thor_latency_robocasa24/models/xiaomi-robocasa/maps/th0.92.json",
+    "thor_verified_run": "robocasa-round2-seed0-20261206-180253",
+    "sha256": "8d4ae11ca111f24b5441a9400026937f127fc8aa35b74804e7f6a936853ed46a",
+    "reuse_cells": 63
+  },
+  "th0.90.json": {
+    "source_commit": "5856edde89032a9edafedc272d8c5619074f6775",
+    "source_path": "Threshold_based/H100/success_rate/xiaomi-robocasa/maps/th0.90.json",
+    "thor_published_path": "Threshold_based/5090/thor_latency_robocasa24/models/xiaomi-robocasa/maps/th0.90.json",
+    "thor_verified_run": "robocasa-round2-seed0-20261206-180253",
+    "sha256": "1e8d9f4c15a028393c92185ecd5904ccecb35cc1d6c30a540d4d89ab93d38195",
+    "reuse_cells": 86
+  },
+  "th0.88.json": {
+    "source_commit": "5856edde89032a9edafedc272d8c5619074f6775",
+    "source_path": "Threshold_based/H100/success_rate/xiaomi-robocasa/maps/th0.88.json",
+    "thor_published_path": "Threshold_based/5090/thor_latency_robocasa24/models/xiaomi-robocasa/maps/th0.88.json",
+    "thor_verified_run": "robocasa-round2-seed0-20261206-180253",
+    "sha256": "edf0decf3fb5cbf420401475acc597c05240b43ea2db21b428047ad7582c57a1",
+    "reuse_cells": 105
+  },
+  "th0.86.json": {
+    "source_commit": "5856edde89032a9edafedc272d8c5619074f6775",
+    "source_path": "Threshold_based/H100/additional_thresholds/round2/xiaomi-robocasa/maps/th0.86.json",
+    "thor_published_path": "Threshold_based/5090/thor_latency_robocasa24/models/xiaomi-robocasa/maps/th0.86.json",
+    "thor_verified_run": "robocasa-round2-seed0-20261206-180253",
+    "sha256": "b14c93cfe9be4cd3ec9745cff2c11e6b786840d286d977facc9990c90a3a20d3",
+    "reuse_cells": 135
+  },
+  "th0.84.json": {
+    "source_commit": "5856edde89032a9edafedc272d8c5619074f6775",
+    "source_path": "Threshold_based/H100/additional_thresholds/round2/xiaomi-robocasa/maps/th0.84.json",
+    "thor_published_path": "Threshold_based/5090/thor_latency_robocasa24/models/xiaomi-robocasa/maps/th0.84.json",
+    "thor_verified_run": "robocasa-round2-seed0-20261206-180253",
+    "sha256": "e0326330ba390f003fa367f23abdd6dbaca5012912a452fd284d1df6255ded96",
+    "reuse_cells": 144
+  },
+  "th0.82.json": {
+    "source_commit": "5856edde89032a9edafedc272d8c5619074f6775",
+    "source_path": "Threshold_based/H100/additional_thresholds/round2/xiaomi-robocasa/maps/th0.82.json",
+    "thor_published_path": "Threshold_based/5090/thor_latency_robocasa24/models/xiaomi-robocasa/maps/th0.82.json",
+    "thor_verified_run": "robocasa-round2-seed0-20261206-180253",
+    "sha256": "cc14e1246ef30af6f7f15ea5783d2c1ff343389e04fa9e1f2dc067c4bc4e625b",
+    "reuse_cells": 151
+  },
+  "th0.80.json": {
+    "source_commit": "5856edde89032a9edafedc272d8c5619074f6775",
+    "source_path": "Threshold_based/H100/additional_thresholds/round2/xiaomi-robocasa/maps/th0.80.json",
+    "thor_published_path": "Threshold_based/5090/thor_latency_robocasa24/models/xiaomi-robocasa/maps/th0.80.json",
+    "thor_verified_run": "robocasa-round2-seed0-20261206-180253",
+    "sha256": "7b120170a7a4923a2900c53492018fd343592badf9b071b8e3838ea3760bf643",
+    "reuse_cells": 162
+  },
+  "th0.76.json": {
+    "source_commit": "5856edde89032a9edafedc272d8c5619074f6775",
+    "source_path": "Threshold_based/H100/additional_thresholds/round2/xiaomi-robocasa/maps/th0.76.json",
+    "thor_published_path": "Threshold_based/5090/thor_latency_robocasa24/models/xiaomi-robocasa/maps/th0.76.json",
+    "thor_verified_run": "robocasa-round2-seed0-20261206-180253",
+    "sha256": "aee1690ceede7a23b1e874467c1afa3690a01c55d26806674b5ed4573e7cbe28",
+    "reuse_cells": 173
+  },
+  "th0.72.json": {
+    "source_commit": "5856edde89032a9edafedc272d8c5619074f6775",
+    "source_path": "Threshold_based/H100/additional_thresholds/round2/xiaomi-robocasa/maps/th0.72.json",
+    "thor_published_path": "Threshold_based/5090/thor_latency_robocasa24/models/xiaomi-robocasa/maps/th0.72.json",
+    "thor_verified_run": "robocasa-round2-seed0-20261206-180253",
+    "sha256": "6907f5802b788c6612656955c59f59f0d14f7cdcec40eda7728c5862247f9b1d",
+    "reuse_cells": 185
+  }
+}

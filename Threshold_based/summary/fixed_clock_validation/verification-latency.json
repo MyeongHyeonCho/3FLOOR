@@ -1,0 +1,76 @@
+{
+  "source_run": "robocasa-round2-seed0-20261206-180253",
+  "counts": {
+    "plain": 1584,
+    "profiled": 1584
+  },
+  "models": {
+    "gr00t-robocasa": {
+      "condition_count": 10,
+      "tasks": 24,
+      "repeats": 3,
+      "plain": 720,
+      "profiled": 720,
+      "original_hash_matched": 1440
+    },
+    "xiaomi-robocasa": {
+      "condition_count": 12,
+      "tasks": 24,
+      "repeats": 3,
+      "plain": 864,
+      "profiled": 864,
+      "original_hash_matched": 1728
+    }
+  },
+  "fixed_clock_setpoints": {
+    "gpc_hz": {
+      "min": 1386000000,
+      "max": 1386000000
+    },
+    "emc_hz": {
+      "min": 4266000000,
+      "max": 4266000000
+    },
+    "policy0_khz": {
+      "min": 2601000,
+      "max": 2601000
+    },
+    "policy10_khz": {
+      "min": 2601000,
+      "max": 2601000
+    },
+    "policy12_khz": {
+      "min": 2601000,
+      "max": 2601000
+    },
+    "policy2_khz": {
+      "min": 2601000,
+      "max": 2601000
+    },
+    "policy4_khz": {
+      "min": 2601000,
+      "max": 2601000
+    },
+    "policy6_khz": {
+      "min": 2601000,
+      "max": 2601000
+    },
+    "policy8_khz": {
+      "min": 2601000,
+      "max": 2601000
+    }
+  },
+  "bootstrap": {
+    "draws": 5000,
+    "seed": 20261206,
+    "unit": "task",
+    "estimator": "Median of 24 within-task medians of three paired repeat deltas"
+  },
+  "timing": {
+    "e2e": "Uninstrumented CUDA-synchronized policy wall time",
+    "vlm": "Backbone forward CUDA interval within the instrumented E2E call",
+    "dit": "Sum of native DiT forward CUDA intervals within that same instrumented E2E call",
+    "profiled_remainder": "Instrumented E2E wall time minus same-call VLM and DiT intervals"
+  },
+  "direction": "Lower threshold minus previous higher threshold in milliseconds. Negative means faster."
+}

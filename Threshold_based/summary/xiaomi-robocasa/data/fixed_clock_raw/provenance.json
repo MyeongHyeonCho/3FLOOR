@@ -1,0 +1,30 @@
+{
+  "fixed_run": "robocasa-fixed-recheck-20261206-195935",
+  "source_run": "robocasa-round2-seed0-20261206-180253",
+  "model": "xiaomi-robocasa",
+  "original_source_sha256": {
+    "metadata.json": "fb55459f7dbd54bde828d5f15ffd6898b44bcfbdbfbfd8df8048c6a0f70cc836",
+    "plain/repeat-01.json": "a8ab9fd4d8f0b1f342add2fc7e90b275a396300709f2b601ba0ca9e814681988",
+    "plain/repeat-02.json": "4fff34e03e745f7629e1706fe81914cb196bdfdda0187139358bba4cf2e476f6",
+    "plain/repeat-03.json": "a41ff846ba7d087b5b1d24f49ddd6df472575b1540f61b0a2ff4124583a797db",
+    "profiled/repeat-01.json": "231745c70533563b57b3f3a643aed91e86e45abd2169aef942aacf52ae19c64d",
+    "profiled/repeat-02.json": "76b7f2aacc6666cddad8400799f8af758d54ca11d13b1aafac0b288c7b65d2cc",
+    "profiled/repeat-03.json": "7e22fa0e1f27a0f2d1986b1ede420f162baf6179ece34a08baf30367bc54502f"
+  },
+  "original_source_manifest_sha256": "d709a3d809fadec9264902dbb614be30b9d4f884bfc1d98a43cae4047b11b9ff",
+  "published_archive_sha256": "cf43b894f650b3dc8e19d31b969ddfb953efd3f2c48f3d9fe33e448b6a57ba66",
+  "published_member_sha256": {
+    "metadata.json": "41b45fb667cd41b45b3e9d21841e11e631a79519c77686c76c5f4ed132b1c776",
+    "plain/repeat-01.json": "4d7308d40ca7bc95868a58f976362732b91d18f0e88a13551907decac05b0f40",
+    "plain/repeat-02.json": "c4167e1e8bbb27b267250529b10256fd75a3a75f8762567aac13eece6237e8ea",
+    "plain/repeat-03.json": "b662bd0fb14f1219f537c9be5d8c225599a5fb48a7fc8b5d71eb960eb67343ec",
+    "profiled/repeat-01.json": "9b8cda8330ca17ad5c24682aeee04fb01867d6810a9d9a2e03b587ec7af9b556",
+    "profiled/repeat-02.json": "7cc2c7befd08ed2b42c4cfca8c93b8933e781003d9f0f255e174fbeaf801ce05",
+    "profiled/repeat-03.json": "630829c53828df32c3b3ec4b5f2af30e7dce932bf3e2446218a37ef5d39f3a6b"
+  },
+  "validated_call_counts": {
+    "plain": 864,
+    "profiled": 864
+  },
+  "redaction": "Host name and GPU UUID in device metadata use publication placeholders. Home paths, where present, use $HOME. Timing and inference hashes retain their source values."
+}

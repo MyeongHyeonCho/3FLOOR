@@ -1,0 +1,90 @@
+{
+  "th0.98.json": {
+    "source_commit": "5856edde89032a9edafedc272d8c5619074f6775",
+    "source_path": "Threshold_based/5090/gr00t-libero/maps/th0.98.json",
+    "thor_published_path": "Threshold_based/5090/thor_latency_libero/models/gr00t-libero/maps/th0.98.json",
+    "thor_verified_run": "thor-libero-init0-20261206-121913",
+    "sha256": "cda79fe8c484729833cd2e74dd5b1c3be3eb0d1c31ba0ce58ce27f007290aabb",
+    "reuse_cells": 47
+  },
+  "th0.96.json": {
+    "source_commit": "5856edde89032a9edafedc272d8c5619074f6775",
+    "source_path": "Threshold_based/5090/gr00t-libero/maps/th0.96.json",
+    "thor_published_path": "Threshold_based/5090/thor_latency_libero/models/gr00t-libero/maps/th0.96.json",
+    "thor_verified_run": "thor-libero-init0-20261206-121913",
+    "sha256": "391d91615b81c0817685f94cf48efe6efa4df5793dfdbda0607e6b12c342f332",
+    "reuse_cells": 81
+  },
+  "th0.94.json": {
+    "source_commit": "5856edde89032a9edafedc272d8c5619074f6775",
+    "source_path": "Threshold_based/5090/gr00t-libero/maps/th0.94.json",
+    "thor_published_path": "Threshold_based/5090/thor_latency_libero/models/gr00t-libero/maps/th0.94.json",
+    "thor_verified_run": "thor-libero-init0-20261206-121913",
+    "sha256": "63b432bd2a787323f94dda5735fb3bc124b8fc8988ea27295c00656ff6b541ee",
+    "reuse_cells": 105
+  },
+  "th0.92.json": {
+    "source_commit": "5856edde89032a9edafedc272d8c5619074f6775",
+    "source_path": "Threshold_based/5090/additional_th092_th090/gr00t-libero/maps/th0.92.json",
+    "thor_published_path": "Threshold_based/5090/thor_latency_libero/models/gr00t-libero/maps/th0.92.json",
+    "thor_verified_run": "thor-libero-init0-20261206-121913",
+    "sha256": "f1fbeb53654e065b1f4a1a1198a36fda35fd9644e4dfbe194c7787de8d75307b",
+    "reuse_cells": 119
+  },
+  "th0.90.json": {
+    "source_commit": "5856edde89032a9edafedc272d8c5619074f6775",
+    "source_path": "Threshold_based/5090/additional_th092_th090/gr00t-libero/maps/th0.90.json",
+    "thor_published_path": "Threshold_based/5090/thor_latency_libero/models/gr00t-libero/maps/th0.90.json",
+    "thor_verified_run": "thor-libero-init0-20261206-121913",
+    "sha256": "366069e0cc60be6c43cab4dd7493af76facbcf494f4f017909b29ab502db656e",
+    "reuse_cells": 130
+  },
+  "th0.88.json": {
+    "source_commit": "5856edde89032a9edafedc272d8c5619074f6775",
+    "source_path": "Threshold_based/5090/additional_th088_th086/gr00t-libero/maps/th0.88.json",
+    "thor_published_path": "Threshold_based/5090/thor_latency_libero/models/gr00t-libero/maps/th0.88.json",
+    "thor_verified_run": "thor-libero-init0-20261206-121913",
+    "sha256": "5d0842aaca6e423accdac710dc1d0ce5197c89239b3473c06df79fac2b07b0f5",
+    "reuse_cells": 138
+  },
+  "th0.86.json": {
+    "source_commit": "5856edde89032a9edafedc272d8c5619074f6775",
+    "source_path": "Threshold_based/5090/additional_th088_th086/gr00t-libero/maps/th0.86.json",
+    "thor_published_path": "Threshold_based/5090/thor_latency_libero/models/gr00t-libero/maps/th0.86.json",
+    "thor_verified_run": "thor-libero-init0-20261206-121913",
+    "sha256": "897349f4218c109e87744a1ee3fca4f2991d1d4ac0b61eb7939787ac5cf63dcf",
+    "reuse_cells": 145
+  },
+  "th0.84.json": {
+    "source_commit": "5856edde89032a9edafedc272d8c5619074f6775",
+    "source_path": "Threshold_based/5090/additional_th084_th078/gr00t-libero/maps/th0.84.json",
+    "thor_published_path": "Threshold_based/5090/thor_latency_libero/models/gr00t-libero/maps/th0.84.json",
+    "thor_verified_run": "thor-libero-init0-20261206-121913",
+    "sha256": "199e9b54e4d803cb90c7a0630a949cf0ca81cbb7cb2980b30c18ca33f9820cca",
+    "reuse_cells": 147
+  },
+  "th0.82.json": {
+    "source_commit": "5856edde89032a9edafedc272d8c5619074f6775",
+    "source_path": "Threshold_based/5090/additional_th084_th078/gr00t-libero/maps/th0.82.json",
+    "thor_published_path": "Threshold_based/5090/thor_latency_libero/models/gr00t-libero/maps/th0.82.json",
+    "thor_verified_run": "thor-libero-init0-20261206-121913",
+    "sha256": "7883b7540bb4af84c74f72d6d7d1a8218627b2de807e2de0bfccd5bdbc46f57a",
+    "reuse_cells": 158
+  },
+  "th0.80.json": {
+    "source_commit": "5856edde89032a9edafedc272d8c5619074f6775",
+    "source_path": "Threshold_based/5090/additional_th084_th078/gr00t-libero/maps/th0.80.json",
+    "thor_published_path": "Threshold_based/5090/thor_latency_libero/models/gr00t-libero/maps/th0.80.json",
+    "thor_verified_run": "thor-libero-init0-20261206-121913",
+    "sha256": "8401099da93c87744923dc8c44b946be723ac936220d43fbbcbe4446beac5979",
+    "reuse_cells": 164
+  },
+  "th0.78.json": {
+    "source_commit": "5856edde89032a9edafedc272d8c5619074f6775",
+    "source_path": "Threshold_based/5090/additional_th084_th078/gr00t-libero/maps/th0.78.json",
+    "thor_published_path": "Threshold_based/5090/thor_latency_libero/models/gr00t-libero/maps/th0.78.json",
+    "thor_verified_run": "thor-libero-init0-20261206-121913",
+    "sha256": "00d369b1f842d4fc05f4fa294de1b486c57ff836ca8c3f87c890dc9b61156207",
+    "reuse_cells": 169
+  }
+}

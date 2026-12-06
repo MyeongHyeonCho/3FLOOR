@@ -1,0 +1,50 @@
+{
+  "primary": {
+    "hardware": "NVIDIA H100 NVL",
+    "episodes_per_condition": 240,
+    "tasks_per_condition": 24,
+    "seeds": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+    ]
+  },
+  "thor": {
+    "hardware": "Jetson Thor",
+    "episodes_per_condition": 24,
+    "tasks_per_condition": 24,
+    "seeds": [
+      0
+    ],
+    "pairing": "task, seed, initial simulator state, instruction"
+  },
+  "sources": {
+    "h100_success": {
+      "path": "Threshold_based/H100/additional_thresholds/round2/success_rate/xiaomi-robocasa/success_summary.csv",
+      "git_commit": "5856edde89032a9edafedc272d8c5619074f6775",
+      "sha256": "14a9fc05c3c78c961b2a09f13ad238fd5dcbc52ad7ad601020f987805496ca47"
+    },
+    "h100_by_task": {
+      "path": "Threshold_based/H100/additional_thresholds/round2/success_rate/xiaomi-robocasa/success_by_task.csv",
+      "git_commit": "5856edde89032a9edafedc272d8c5619074f6775",
+      "sha256": "b7d007e433cc842ac40e33cbcceef87aafa47c4ee9ccb512872e1712baf11458"
+    },
+    "thor_summary": {
+      "path": "Threshold_based/5090/thor_latency_robocasa24/models/xiaomi-robocasa/summary/summary.csv",
+      "git_commit": "5856edde89032a9edafedc272d8c5619074f6775",
+      "sha256": "0997891b38e663ea80d3109e94161d58ad07b23fd6f1ccee8479f4b272e3b112"
+    },
+    "thor_rollouts": {
+      "path": "Threshold_based/5090/thor_latency_robocasa24/models/xiaomi-robocasa/raw/rollouts.tar.gz",
+      "git_commit": "5856edde89032a9edafedc272d8c5619074f6775",
+      "sha256": "cdfae7ff3114b06ae19dbd09d0bf5efecf2c374261e8a1fdbd20e9221cf1f798"
+    }
+  }
+}

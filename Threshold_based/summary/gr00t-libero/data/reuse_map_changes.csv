@@ -1,0 +1,11 @@
+pair,higher_threshold,lower_threshold,previous_reuse_cells,current_reuse_cells,newly_reused_cells,recomputed_cells,net_change
+gr00t-libero,0.98,0.96,47,81,45,11,34
+gr00t-libero,0.96,0.94,81,105,29,5,24
+gr00t-libero,0.94,0.92,105,119,17,3,14
+gr00t-libero,0.92,0.90,119,130,21,10,11
+gr00t-libero,0.90,0.88,130,138,12,4,8
+gr00t-libero,0.88,0.86,138,145,10,3,7
+gr00t-libero,0.86,0.84,145,147,6,4,2
+gr00t-libero,0.84,0.82,147,158,12,1,11
+gr00t-libero,0.82,0.80,158,164,7,1,6
+gr00t-libero,0.80,0.78,164,169,5,0,5

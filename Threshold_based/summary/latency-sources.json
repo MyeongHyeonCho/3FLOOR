@@ -1,0 +1,42 @@
+{
+  "Threshold_based/5090/additional_th084_th078/summary.csv": {
+    "commit": "5856edde89032a9edafedc272d8c5619074f6775",
+    "sha256": "c8aeaa941a5bf72bfb178972bbe8a3d87ac95f3e64b513dd0e060eaccf6b1153"
+  },
+  "Threshold_based/5090/additional_th084_th078/component/summary.csv": {
+    "commit": "5856edde89032a9edafedc272d8c5619074f6775",
+    "sha256": "2c6b99feca24b0204e1a2befa8b4bd056afd2207b3197b68b25fbdd97647d472"
+  },
+  "Threshold_based/5090/additional_th084_th078/component/by_step.csv": {
+    "commit": "5856edde89032a9edafedc272d8c5619074f6775",
+    "sha256": "b95da25e9ed61c6207954389ca14cc32abe14ee5f176855d9f52882533c2ee52"
+  },
+  "Threshold_based/5090/thor_latency_libero/summary/summary.csv": {
+    "commit": "5856edde89032a9edafedc272d8c5619074f6775",
+    "sha256": "6a67e1c868893b53b4d5289c826a69e7d5fe2af46c3314ed4f8e0e58c3f4152b"
+  },
+  "Threshold_based/5090/thor_latency_libero/summary/component_by_step.csv": {
+    "commit": "5856edde89032a9edafedc272d8c5619074f6775",
+    "sha256": "ea2b21f01028e737f3f3b982071429e22a53eb9622444057ae50182da5b0aa40"
+  },
+  "Threshold_based/5090/thor_latency_robocasa24/models/gr00t-robocasa/summary/summary.csv": {
+    "commit": "5856edde89032a9edafedc272d8c5619074f6775",
+    "sha256": "78337860b1c388cd96da7d7c6c3cc19c86a0e311bc86f0f459edc5f3bd0bba4b"
+  },
+  "Threshold_based/5090/thor_latency_robocasa24/models/xiaomi-robocasa/summary/summary.csv": {
+    "commit": "5856edde89032a9edafedc272d8c5619074f6775",
+    "sha256": "0997891b38e663ea80d3109e94161d58ad07b23fd6f1ccee8479f4b272e3b112"
+  },
+  "robocasa-fixed-recheck-20261206-195935/summary.csv": {
+    "sha256": "45f44f8cd742b1565f98edf09b1f8bee2e335fdb32cfb132ed474ee7c4bbc74a"
+  },
+  "robocasa-fixed-recheck-20261206-195935/component_by_step.csv": {
+    "sha256": "f09a960ff2888cf5b21e2b5595b65d5693bb15a7fe4b7ffe2aa0630634ab6d34"
+  },
+  "robocasa-fixed-recheck-20261206-195935/verification-latency.json": {
+    "sha256": "6e6b1398e2f43316f1a1f77590fc4ce1176cf4b15eb704f25e9acb1bb64279c0"
+  },
+  "robocasa-fixed-recheck-20261206-195935/clock-verification.json": {
+    "sha256": "28ff79b63bdd50b866388a1efbc4b8a4e3d5e72ee2b49372c14e7a0bd052c2a3"
+  }
+}

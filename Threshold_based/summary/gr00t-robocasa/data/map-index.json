@@ -1,0 +1,74 @@
+{
+  "th0.98.json": {
+    "source_commit": "5856edde89032a9edafedc272d8c5619074f6775",
+    "source_path": "Threshold_based/H100/success_rate/gr00t-robocasa/maps/th0.98.json",
+    "thor_published_path": "Threshold_based/5090/thor_latency_robocasa24/models/gr00t-robocasa/maps/th0.98.json",
+    "thor_verified_run": "robocasa-round2-seed0-20261206-180253",
+    "sha256": "a4455eb13b68b587bc8a99d7b637b603e3dc70d3cc19456c188df9e3c9b610e6",
+    "reuse_cells": 38
+  },
+  "th0.96.json": {
+    "source_commit": "5856edde89032a9edafedc272d8c5619074f6775",
+    "source_path": "Threshold_based/H100/success_rate/gr00t-robocasa/maps/th0.96.json",
+    "thor_published_path": "Threshold_based/5090/thor_latency_robocasa24/models/gr00t-robocasa/maps/th0.96.json",
+    "thor_verified_run": "robocasa-round2-seed0-20261206-180253",
+    "sha256": "d66e924ffa15ca82c246e996b4e42a634114dc9af5c20e09174846b9de8caf7a",
+    "reuse_cells": 77
+  },
+  "th0.94.json": {
+    "source_commit": "5856edde89032a9edafedc272d8c5619074f6775",
+    "source_path": "Threshold_based/H100/success_rate/gr00t-robocasa/maps/th0.94.json",
+    "thor_published_path": "Threshold_based/5090/thor_latency_robocasa24/models/gr00t-robocasa/maps/th0.94.json",
+    "thor_verified_run": "robocasa-round2-seed0-20261206-180253",
+    "sha256": "abfdb384ea7567df57921f5eb9081b4185705765e6ef8f1af79674e2e8229029",
+    "reuse_cells": 99
+  },
+  "th0.92.json": {
+    "source_commit": "5856edde89032a9edafedc272d8c5619074f6775",
+    "source_path": "Threshold_based/H100/additional_thresholds/round2/gr00t-robocasa/maps/th0.92.json",
+    "thor_published_path": "Threshold_based/5090/thor_latency_robocasa24/models/gr00t-robocasa/maps/th0.92.json",
+    "thor_verified_run": "robocasa-round2-seed0-20261206-180253",
+    "sha256": "9fd22816383ccdc6e874403ac5855423f1e3d7f1d17e9cc77c70f6577f9ee19d",
+    "reuse_cells": 111
+  },
+  "th0.90.json": {
+    "source_commit": "5856edde89032a9edafedc272d8c5619074f6775",
+    "source_path": "Threshold_based/H100/additional_thresholds/round2/gr00t-robocasa/maps/th0.90.json",
+    "thor_published_path": "Threshold_based/5090/thor_latency_robocasa24/models/gr00t-robocasa/maps/th0.90.json",
+    "thor_verified_run": "robocasa-round2-seed0-20261206-180253",
+    "sha256": "28736af370556b0514cd0628b572b9abeb09d47d99279cacfb4ed9a94cb9c4de",
+    "reuse_cells": 126
+  },
+  "th0.88.json": {
+    "source_commit": "5856edde89032a9edafedc272d8c5619074f6775",
+    "source_path": "Threshold_based/H100/additional_thresholds/round2/gr00t-robocasa/maps/th0.88.json",
+    "thor_published_path": "Threshold_based/5090/thor_latency_robocasa24/models/gr00t-robocasa/maps/th0.88.json",
+    "thor_verified_run": "robocasa-round2-seed0-20261206-180253",
+    "sha256": "53306ad50aa639b4708735231d17830e2c4378054c4baaf7c79d92699103f332",
+    "reuse_cells": 129
+  },
+  "th0.86.json": {
+    "source_commit": "5856edde89032a9edafedc272d8c5619074f6775",
+    "source_path": "Threshold_based/H100/additional_thresholds/round2/gr00t-robocasa/maps/th0.86.json",
+    "thor_published_path": "Threshold_based/5090/thor_latency_robocasa24/models/gr00t-robocasa/maps/th0.86.json",
+    "thor_verified_run": "robocasa-round2-seed0-20261206-180253",
+    "sha256": "6a3217c76469e96ff53dba87cb125a49588cd2a8473c02c2be3f476ce6436d28",
+    "reuse_cells": 137
+  },
+  "th0.82.json": {
+    "source_commit": "5856edde89032a9edafedc272d8c5619074f6775",
+    "source_path": "Threshold_based/H100/additional_thresholds/round2/gr00t-robocasa/maps/th0.82.json",
+    "thor_published_path": "Threshold_based/5090/thor_latency_robocasa24/models/gr00t-robocasa/maps/th0.82.json",
+    "thor_verified_run": "robocasa-round2-seed0-20261206-180253",
+    "sha256": "9e138d8c61f67335aa2bf8814bdcddcb1aa36ef06ebdb73c1b4518da7b9aeefb",
+    "reuse_cells": 152
+  },
+  "th0.78.json": {
+    "source_commit": "5856edde89032a9edafedc272d8c5619074f6775",
+    "source_path": "Threshold_based/H100/additional_thresholds/round2/gr00t-robocasa/maps/th0.78.json",
+    "thor_published_path": "Threshold_based/5090/thor_latency_robocasa24/models/gr00t-robocasa/maps/th0.78.json",
+    "thor_verified_run": "robocasa-round2-seed0-20261206-180253",
+    "sha256": "f4dc27fb83d420bb5f90bf12e9e6dde6268d233520ed88bebfb1670378134322",
+    "reuse_cells": 162
+  }
+}

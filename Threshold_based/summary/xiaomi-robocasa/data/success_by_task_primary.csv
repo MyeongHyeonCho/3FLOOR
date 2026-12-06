@@ -1,0 +1,289 @@
+condition,task_id,task_label,successes,episodes
+dense,PnPCounterToCab,Counter → cab.,8,10
+dense,PnPCabToCounter,Cab. → counter,6,10
+dense,PnPCounterToSink,Counter → sink,7,10
+dense,PnPSinkToCounter,Sink → counter,6,10
+dense,PnPCounterToMicrowave,Counter → micro.,3,10
+dense,PnPMicrowaveToCounter,Micro. → counter,4,10
+dense,PnPCounterToStove,Counter → stove,8,10
+dense,PnPStoveToCounter,Stove → counter,5,10
+dense,OpenSingleDoor,Open single door,10,10
+dense,CloseSingleDoor,Close single door,10,10
+dense,OpenDoubleDoor,Open double door,9,10
+dense,CloseDoubleDoor,Close double door,9,10
+dense,OpenDrawer,Open drawer,9,10
+dense,CloseDrawer,Close drawer,9,10
+dense,TurnOnStove,Stove on,9,10
+dense,TurnOffStove,Stove off,1,10
+dense,TurnOnSinkFaucet,Faucet on,9,10
+dense,TurnOffSinkFaucet,Faucet off,10,10
+dense,TurnSinkSpout,Turn spout,9,10
+dense,CoffeeSetupMug,Set up mug,1,10
+dense,CoffeeServeMug,Serve mug,8,10
+dense,CoffeePressButton,Brew coffee,9,10
+dense,TurnOnMicrowave,Microwave on,10,10
+dense,TurnOffMicrowave,Microwave off,10,10
+th0.96,PnPCounterToCab,Counter → cab.,8,10
+th0.96,PnPCabToCounter,Cab. → counter,8,10
+th0.96,PnPCounterToSink,Counter → sink,8,10
+th0.96,PnPSinkToCounter,Sink → counter,6,10
+th0.96,PnPCounterToMicrowave,Counter → micro.,3,10
+th0.96,PnPMicrowaveToCounter,Micro. → counter,6,10
+th0.96,PnPCounterToStove,Counter → stove,7,10
+th0.96,PnPStoveToCounter,Stove → counter,7,10
+th0.96,OpenSingleDoor,Open single door,9,10
+th0.96,CloseSingleDoor,Close single door,10,10
+th0.96,OpenDoubleDoor,Open double door,10,10
+th0.96,CloseDoubleDoor,Close double door,10,10
+th0.96,OpenDrawer,Open drawer,8,10
+th0.96,CloseDrawer,Close drawer,9,10
+th0.96,TurnOnStove,Stove on,7,10
+th0.96,TurnOffStove,Stove off,0,10
+th0.96,TurnOnSinkFaucet,Faucet on,9,10
+th0.96,TurnOffSinkFaucet,Faucet off,9,10
+th0.96,TurnSinkSpout,Turn spout,9,10
+th0.96,CoffeeSetupMug,Set up mug,4,10
+th0.96,CoffeeServeMug,Serve mug,7,10
+th0.96,CoffeePressButton,Brew coffee,9,10
+th0.96,TurnOnMicrowave,Microwave on,10,10
+th0.96,TurnOffMicrowave,Microwave off,10,10
+th0.94,PnPCounterToCab,Counter → cab.,5,10
+th0.94,PnPCabToCounter,Cab. → counter,7,10
+th0.94,PnPCounterToSink,Counter → sink,8,10
+th0.94,PnPSinkToCounter,Sink → counter,9,10
+th0.94,PnPCounterToMicrowave,Counter → micro.,2,10
+th0.94,PnPMicrowaveToCounter,Micro. → counter,5,10
+th0.94,PnPCounterToStove,Counter → stove,7,10
+th0.94,PnPStoveToCounter,Stove → counter,5,10
+th0.94,OpenSingleDoor,Open single door,10,10
+th0.94,CloseSingleDoor,Close single door,10,10
+th0.94,OpenDoubleDoor,Open double door,10,10
+th0.94,CloseDoubleDoor,Close double door,10,10
+th0.94,OpenDrawer,Open drawer,8,10
+th0.94,CloseDrawer,Close drawer,9,10
+th0.94,TurnOnStove,Stove on,8,10
+th0.94,TurnOffStove,Stove off,0,10
+th0.94,TurnOnSinkFaucet,Faucet on,9,10
+th0.94,TurnOffSinkFaucet,Faucet off,10,10
+th0.94,TurnSinkSpout,Turn spout,9,10
+th0.94,CoffeeSetupMug,Set up mug,1,10
+th0.94,CoffeeServeMug,Serve mug,9,10
+th0.94,CoffeePressButton,Brew coffee,9,10
+th0.94,TurnOnMicrowave,Microwave on,9,10
+th0.94,TurnOffMicrowave,Microwave off,10,10
+th0.92,PnPCounterToCab,Counter → cab.,7,10
+th0.92,PnPCabToCounter,Cab. → counter,7,10
+th0.92,PnPCounterToSink,Counter → sink,7,10
+th0.92,PnPSinkToCounter,Sink → counter,7,10
+th0.92,PnPCounterToMicrowave,Counter → micro.,3,10
+th0.92,PnPMicrowaveToCounter,Micro. → counter,5,10
+th0.92,PnPCounterToStove,Counter → stove,8,10
+th0.92,PnPStoveToCounter,Stove → counter,5,10
+th0.92,OpenSingleDoor,Open single door,10,10
+th0.92,CloseSingleDoor,Close single door,10,10
+th0.92,OpenDoubleDoor,Open double door,9,10
+th0.92,CloseDoubleDoor,Close double door,9,10
+th0.92,OpenDrawer,Open drawer,8,10
+th0.92,CloseDrawer,Close drawer,10,10
+th0.92,TurnOnStove,Stove on,9,10
+th0.92,TurnOffStove,Stove off,1,10
+th0.92,TurnOnSinkFaucet,Faucet on,7,10
+th0.92,TurnOffSinkFaucet,Faucet off,10,10
+th0.92,TurnSinkSpout,Turn spout,9,10
+th0.92,CoffeeSetupMug,Set up mug,3,10
+th0.92,CoffeeServeMug,Serve mug,6,10
+th0.92,CoffeePressButton,Brew coffee,7,10
+th0.92,TurnOnMicrowave,Microwave on,10,10
+th0.92,TurnOffMicrowave,Microwave off,10,10
+th0.90,PnPCounterToCab,Counter → cab.,7,10
+th0.90,PnPCabToCounter,Cab. → counter,8,10
+th0.90,PnPCounterToSink,Counter → sink,7,10
+th0.90,PnPSinkToCounter,Sink → counter,6,10
+th0.90,PnPCounterToMicrowave,Counter → micro.,2,10
+th0.90,PnPMicrowaveToCounter,Micro. → counter,4,10
+th0.90,PnPCounterToStove,Counter → stove,8,10
+th0.90,PnPStoveToCounter,Stove → counter,4,10
+th0.90,OpenSingleDoor,Open single door,10,10
+th0.90,CloseSingleDoor,Close single door,10,10
+th0.90,OpenDoubleDoor,Open double door,9,10
+th0.90,CloseDoubleDoor,Close double door,9,10
+th0.90,OpenDrawer,Open drawer,7,10
+th0.90,CloseDrawer,Close drawer,10,10
+th0.90,TurnOnStove,Stove on,9,10
+th0.90,TurnOffStove,Stove off,2,10
+th0.90,TurnOnSinkFaucet,Faucet on,10,10
+th0.90,TurnOffSinkFaucet,Faucet off,10,10
+th0.90,TurnSinkSpout,Turn spout,9,10
+th0.90,CoffeeSetupMug,Set up mug,1,10
+th0.90,CoffeeServeMug,Serve mug,6,10
+th0.90,CoffeePressButton,Brew coffee,5,10
+th0.90,TurnOnMicrowave,Microwave on,10,10
+th0.90,TurnOffMicrowave,Microwave off,10,10
+th0.88,PnPCounterToCab,Counter → cab.,8,10
+th0.88,PnPCabToCounter,Cab. → counter,7,10
+th0.88,PnPCounterToSink,Counter → sink,6,10
+th0.88,PnPSinkToCounter,Sink → counter,5,10
+th0.88,PnPCounterToMicrowave,Counter → micro.,1,10
+th0.88,PnPMicrowaveToCounter,Micro. → counter,4,10
+th0.88,PnPCounterToStove,Counter → stove,8,10
+th0.88,PnPStoveToCounter,Stove → counter,3,10
+th0.88,OpenSingleDoor,Open single door,10,10
+th0.88,CloseSingleDoor,Close single door,10,10
+th0.88,OpenDoubleDoor,Open double door,9,10
+th0.88,CloseDoubleDoor,Close double door,10,10
+th0.88,OpenDrawer,Open drawer,7,10
+th0.88,CloseDrawer,Close drawer,10,10
+th0.88,TurnOnStove,Stove on,8,10
+th0.88,TurnOffStove,Stove off,0,10
+th0.88,TurnOnSinkFaucet,Faucet on,10,10
+th0.88,TurnOffSinkFaucet,Faucet off,10,10
+th0.88,TurnSinkSpout,Turn spout,8,10
+th0.88,CoffeeSetupMug,Set up mug,2,10
+th0.88,CoffeeServeMug,Serve mug,7,10
+th0.88,CoffeePressButton,Brew coffee,7,10
+th0.88,TurnOnMicrowave,Microwave on,10,10
+th0.88,TurnOffMicrowave,Microwave off,10,10
+th0.86,PnPCounterToCab,Counter → cab.,8,10
+th0.86,PnPCabToCounter,Cab. → counter,8,10
+th0.86,PnPCounterToSink,Counter → sink,9,10
+th0.86,PnPSinkToCounter,Sink → counter,6,10
+th0.86,PnPCounterToMicrowave,Counter → micro.,1,10
+th0.86,PnPMicrowaveToCounter,Micro. → counter,5,10
+th0.86,PnPCounterToStove,Counter → stove,8,10
+th0.86,PnPStoveToCounter,Stove → counter,7,10
+th0.86,OpenSingleDoor,Open single door,10,10
+th0.86,CloseSingleDoor,Close single door,10,10
+th0.86,OpenDoubleDoor,Open double door,10,10
+th0.86,CloseDoubleDoor,Close double door,10,10
+th0.86,OpenDrawer,Open drawer,6,10
+th0.86,CloseDrawer,Close drawer,10,10
+th0.86,TurnOnStove,Stove on,7,10
+th0.86,TurnOffStove,Stove off,3,10
+th0.86,TurnOnSinkFaucet,Faucet on,9,10
+th0.86,TurnOffSinkFaucet,Faucet off,9,10
+th0.86,TurnSinkSpout,Turn spout,9,10
+th0.86,CoffeeSetupMug,Set up mug,2,10
+th0.86,CoffeeServeMug,Serve mug,8,10
+th0.86,CoffeePressButton,Brew coffee,9,10
+th0.86,TurnOnMicrowave,Microwave on,10,10
+th0.86,TurnOffMicrowave,Microwave off,10,10
+th0.84,PnPCounterToCab,Counter → cab.,8,10
+th0.84,PnPCabToCounter,Cab. → counter,7,10
+th0.84,PnPCounterToSink,Counter → sink,9,10
+th0.84,PnPSinkToCounter,Sink → counter,6,10
+th0.84,PnPCounterToMicrowave,Counter → micro.,1,10
+th0.84,PnPMicrowaveToCounter,Micro. → counter,6,10
+th0.84,PnPCounterToStove,Counter → stove,7,10
+th0.84,PnPStoveToCounter,Stove → counter,7,10
+th0.84,OpenSingleDoor,Open single door,10,10
+th0.84,CloseSingleDoor,Close single door,10,10
+th0.84,OpenDoubleDoor,Open double door,9,10
+th0.84,CloseDoubleDoor,Close double door,9,10
+th0.84,OpenDrawer,Open drawer,6,10
+th0.84,CloseDrawer,Close drawer,10,10
+th0.84,TurnOnStove,Stove on,6,10
+th0.84,TurnOffStove,Stove off,1,10
+th0.84,TurnOnSinkFaucet,Faucet on,8,10
+th0.84,TurnOffSinkFaucet,Faucet off,9,10
+th0.84,TurnSinkSpout,Turn spout,9,10
+th0.84,CoffeeSetupMug,Set up mug,3,10
+th0.84,CoffeeServeMug,Serve mug,6,10
+th0.84,CoffeePressButton,Brew coffee,7,10
+th0.84,TurnOnMicrowave,Microwave on,10,10
+th0.84,TurnOffMicrowave,Microwave off,10,10
+th0.82,PnPCounterToCab,Counter → cab.,8,10
+th0.82,PnPCabToCounter,Cab. → counter,8,10
+th0.82,PnPCounterToSink,Counter → sink,7,10
+th0.82,PnPSinkToCounter,Sink → counter,7,10
+th0.82,PnPCounterToMicrowave,Counter → micro.,2,10
+th0.82,PnPMicrowaveToCounter,Micro. → counter,4,10
+th0.82,PnPCounterToStove,Counter → stove,9,10
+th0.82,PnPStoveToCounter,Stove → counter,5,10
+th0.82,OpenSingleDoor,Open single door,10,10
+th0.82,CloseSingleDoor,Close single door,10,10
+th0.82,OpenDoubleDoor,Open double door,10,10
+th0.82,CloseDoubleDoor,Close double door,8,10
+th0.82,OpenDrawer,Open drawer,6,10
+th0.82,CloseDrawer,Close drawer,9,10
+th0.82,TurnOnStove,Stove on,7,10
+th0.82,TurnOffStove,Stove off,1,10
+th0.82,TurnOnSinkFaucet,Faucet on,9,10
+th0.82,TurnOffSinkFaucet,Faucet off,10,10
+th0.82,TurnSinkSpout,Turn spout,9,10
+th0.82,CoffeeSetupMug,Set up mug,1,10
+th0.82,CoffeeServeMug,Serve mug,8,10
+th0.82,CoffeePressButton,Brew coffee,9,10
+th0.82,TurnOnMicrowave,Microwave on,10,10
+th0.82,TurnOffMicrowave,Microwave off,10,10
+th0.80,PnPCounterToCab,Counter → cab.,8,10
+th0.80,PnPCabToCounter,Cab. → counter,8,10
+th0.80,PnPCounterToSink,Counter → sink,8,10
+th0.80,PnPSinkToCounter,Sink → counter,7,10
+th0.80,PnPCounterToMicrowave,Counter → micro.,2,10
+th0.80,PnPMicrowaveToCounter,Micro. → counter,6,10
+th0.80,PnPCounterToStove,Counter → stove,6,10
+th0.80,PnPStoveToCounter,Stove → counter,7,10
+th0.80,OpenSingleDoor,Open single door,10,10
+th0.80,CloseSingleDoor,Close single door,10,10
+th0.80,OpenDoubleDoor,Open double door,9,10
+th0.80,CloseDoubleDoor,Close double door,9,10
+th0.80,OpenDrawer,Open drawer,6,10
+th0.80,CloseDrawer,Close drawer,10,10
+th0.80,TurnOnStove,Stove on,7,10
+th0.80,TurnOffStove,Stove off,1,10
+th0.80,TurnOnSinkFaucet,Faucet on,9,10
+th0.80,TurnOffSinkFaucet,Faucet off,10,10
+th0.80,TurnSinkSpout,Turn spout,9,10
+th0.80,CoffeeSetupMug,Set up mug,3,10
+th0.80,CoffeeServeMug,Serve mug,7,10
+th0.80,CoffeePressButton,Brew coffee,9,10
+th0.80,TurnOnMicrowave,Microwave on,10,10
+th0.80,TurnOffMicrowave,Microwave off,10,10
+th0.76,PnPCounterToCab,Counter → cab.,6,10
+th0.76,PnPCabToCounter,Cab. → counter,8,10
+th0.76,PnPCounterToSink,Counter → sink,7,10
+th0.76,PnPSinkToCounter,Sink → counter,7,10
+th0.76,PnPCounterToMicrowave,Counter → micro.,2,10
+th0.76,PnPMicrowaveToCounter,Micro. → counter,7,10
+th0.76,PnPCounterToStove,Counter → stove,7,10
+th0.76,PnPStoveToCounter,Stove → counter,6,10
+th0.76,OpenSingleDoor,Open single door,10,10
+th0.76,CloseSingleDoor,Close single door,10,10
+th0.76,OpenDoubleDoor,Open double door,9,10
+th0.76,CloseDoubleDoor,Close double door,8,10
+th0.76,OpenDrawer,Open drawer,8,10
+th0.76,CloseDrawer,Close drawer,10,10
+th0.76,TurnOnStove,Stove on,7,10
+th0.76,TurnOffStove,Stove off,0,10
+th0.76,TurnOnSinkFaucet,Faucet on,10,10
+th0.76,TurnOffSinkFaucet,Faucet off,10,10
+th0.76,TurnSinkSpout,Turn spout,9,10
+th0.76,CoffeeSetupMug,Set up mug,2,10
+th0.76,CoffeeServeMug,Serve mug,7,10
+th0.76,CoffeePressButton,Brew coffee,9,10
+th0.76,TurnOnMicrowave,Microwave on,10,10
+th0.76,TurnOffMicrowave,Microwave off,10,10
+th0.72,PnPCounterToCab,Counter → cab.,6,10
+th0.72,PnPCabToCounter,Cab. → counter,8,10
+th0.72,PnPCounterToSink,Counter → sink,7,10
+th0.72,PnPSinkToCounter,Sink → counter,6,10
+th0.72,PnPCounterToMicrowave,Counter → micro.,1,10
+th0.72,PnPMicrowaveToCounter,Micro. → counter,5,10
+th0.72,PnPCounterToStove,Counter → stove,7,10
+th0.72,PnPStoveToCounter,Stove → counter,4,10
+th0.72,OpenSingleDoor,Open single door,10,10
+th0.72,CloseSingleDoor,Close single door,10,10
+th0.72,OpenDoubleDoor,Open double door,10,10
+th0.72,CloseDoubleDoor,Close double door,10,10
+th0.72,OpenDrawer,Open drawer,8,10
+th0.72,CloseDrawer,Close drawer,10,10
+th0.72,TurnOnStove,Stove on,7,10
+th0.72,TurnOffStove,Stove off,0,10
+th0.72,TurnOnSinkFaucet,Faucet on,8,10
+th0.72,TurnOffSinkFaucet,Faucet off,10,10
+th0.72,TurnSinkSpout,Turn spout,9,10
+th0.72,CoffeeSetupMug,Set up mug,3,10
+th0.72,CoffeeServeMug,Serve mug,8,10
+th0.72,CoffeePressButton,Brew coffee,8,10
+th0.72,TurnOnMicrowave,Microwave on,10,10
+th0.72,TurnOffMicrowave,Microwave off,10,10
