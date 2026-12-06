@@ -1,0 +1,62 @@
+2026-12-06T12:23:04+09:00
+Using Python 3.12.3 environment at: 3floor-thor/env-sim
+Checked 111 packages in 1ms
+Found 1 incompatibility
+The package `hf-libero` has multiple installed distributions: 
+  - ${TH_PROJECT}/env-sim/lib/python3.12/site-packages/hf_libero-0.1.3.dist-info
+  - ${TH_PROJECT}/env-sim/lib/python3.12/site-packages/hf_libero-0.1.3.egg-info
+2026-12-06T12:23:25+09:00
+drwxrwxr-x 3 myeonghyeon_cho myeonghyeon_cho  4096 Dec  6 12:22 ${TH_PROJECT}/env-sim/lib/python3.12/site-packages/hf_libero-0.1.3.dist-info
+-rw-rw-r-- 2 myeonghyeon_cho myeonghyeon_cho 10125 Dec  6 12:21 ${TH_PROJECT}/env-sim/lib/python3.12/site-packages/hf_libero-0.1.3.egg-info
+Using Python 3.12.3 environment at: 3floor-thor/env-sim
+Checked 110 packages in 1ms
+All installed packages are compatible
+${TH_PROJECT}/env-sim/lib/python3.12/site-packages/robosuite/__init__.py:30: SyntaxWarning: invalid escape sequence '\ '
+  __logo__ = """
+Traceback (most recent call last):
+  File "${TH_PROJECT}/env-sim/lib/python3.12/site-packages/robosuite/__init__.py", line 2, in <module>
+    from robosuite.macros_private import *
+ModuleNotFoundError: No module named 'robosuite.macros_private'
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "<stdin>", line 5, in <module>
+  File "${TH_PROJECT}/env-sim/lib/python3.12/site-packages/robosuite/__init__.py", line 5, in <module>
+    from robosuite.utils.log_utils import ROBOSUITE_DEFAULT_LOGGER
+  File "${TH_PROJECT}/env-sim/lib/python3.12/site-packages/robosuite/utils/log_utils.py", line 94, in <module>
+    ROBOSUITE_DEFAULT_LOGGER = DefaultLogger(
+                               ^^^^^^^^^^^^^^
+  File "${TH_PROJECT}/env-sim/lib/python3.12/site-packages/robosuite/utils/log_utils.py", line 71, in __init__
+    fh = logging.FileHandler("/tmp/robosuite.log")
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/logging/__init__.py", line 1231, in __init__
+    StreamHandler.__init__(self, self._open())
+                                 ^^^^^^^^^^^^
+  File "/usr/lib/python3.12/logging/__init__.py", line 1263, in _open
+    return open_func(self.baseFilename, self.mode,
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+PermissionError: [Errno 13] Permission denied: '/tmp/robosuite.log'
+2026-12-06T12:24:03+09:00
+Using Python 3.12.3 environment at: 3floor-thor/env-sim
+Checked 110 packages in 1ms
+All installed packages are compatible
+${TH_PROJECT}/env-sim/lib/python3.12/site-packages/robosuite/__init__.py:30: SyntaxWarning: invalid escape sequence '\ '
+  __logo__ = """
+[robosuite WARNING] No private macro file found! (__init__.py:7)
+[robosuite WARNING] It is recommended to use a private macro file (__init__.py:8)
+[robosuite WARNING] To setup, run: python ${TH_PROJECT}/env-sim/lib/python3.12/site-packages/robosuite/scripts/setup_macros.py (__init__.py:9)
+hf-libero 0.1.3
+robosuite 1.4.0
+mujoco 3.3.1
+gymnasium 0.29.1
+PyOpenGL 3.1.10
+hf-egl-probe 1.0.1
+torch 2.9.1+cpu
+torchvision 0.24.1
+numpy 1.26.4
+LIBERO package ${TH_PROJECT}/env-sim/lib/python3.12/site-packages/libero/libero/__init__.py
+assets ${TH_PROJECT}/source/LIBERO/libero/libero/assets
+bddl_files ${TH_PROJECT}/source/LIBERO/libero/libero/bddl_files
+init_states ${TH_PROJECT}/source/LIBERO/libero/libero/init_files
+Torch CUDA build None

@@ -1,0 +1,16 @@
+{
+  "mode": "gr00t-libero",
+  "python": "3.12.3",
+  "torch": "2.10.0",
+  "torchvision": "0.25.0",
+  "cuda": "13.0",
+  "transformers": "4.51.3",
+  "device": "NVIDIA Thor",
+  "compute_capability": [
+    11,
+    0
+  ],
+  "uuid": "thor-run-gpu",
+  "bf16_gemm_ms": 82.08124542236328,
+  "flash_attn": "2.8.4"
+}
