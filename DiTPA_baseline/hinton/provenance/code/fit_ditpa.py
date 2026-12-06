@@ -37,6 +37,9 @@ def main():
     ap.add_argument("--calib", type=Path, required=True)
     ap.add_argument("--maps", type=Path, required=True)
     ap.add_argument("--n", type=int, nargs="+", required=True)
+    ap.add_argument("--saturate", action="store_true",
+                    help="n with ceil(1.5n) > steps-1: every step 1..steps-1 is a candidate (tau = lowest score), "
+                         "i.e. the cosine filter is vacuous and the n smallest-MSE steps are chosen")
     ap.add_argument("--saved-fraction", default=None, help="python 'module:function' taking the plan (optional)")
     a = ap.parse_args()
     S, L = a.steps, a.layers
@@ -73,9 +76,10 @@ def main():
     out = {}
     for n in a.n:
         need = math.ceil(1.5 * n)
-        if need > S - 1:
+        saturated = need > S - 1
+        if saturated and not (a.saturate and n <= S - 1):
             raise SystemExit(f"n={n}: needs {need} candidates, only {S - 1} steps")
-        tau = float(np.sort(s)[::-1][need - 1])
+        tau = float(np.sort(s)[::-1][min(need, S - 1) - 1])
         cand = [k for k in range(1, S) if s[k - 1] >= tau]
         chosen = sorted(sorted(cand, key=lambda k: (med[k - 1], k))[:n])
         plan, cells = [], []
@@ -107,7 +111,7 @@ def main():
                    ditpa=dict(n=n, candidates_needed=need, tau=tau, candidates=cand, chosen_steps=chosen,
                               reused_cells=len(plan), reused_cells_per_call=len(plan),
                               longest_consecutive_reused_steps=consec, calib_episodes=len(files), calib_calls=n_calls,
-                              step_table=table))
+                              step_table=table, **({"saturated": True} if saturated else {})))
         if a.saved_fraction:
             import importlib
             mod, fn = a.saved_fraction.split(":")
@@ -115,6 +119,7 @@ def main():
         p = a.maps / f"{cond}.json"
         p.write_text(json.dumps(obj, indent=1))
         out[cond] = {"path": str(p), "tau": tau, "candidates": cand, "chosen_steps": chosen, "reused_cells": len(plan),
+                     **({"saturated": True} if saturated else {}),
                      **({"saved_fraction_nominal": obj["ditpa"]["saved_fraction_nominal"]} if a.saved_fraction else {})}
     rep = {"pair": a.pair, "calib_episodes": len(files), "calib_calls": n_calls, "step_table": table, "maps": out}
     (a.maps / f"ditpa_fit_{a.pair}.json").write_text(json.dumps(rep, indent=1))

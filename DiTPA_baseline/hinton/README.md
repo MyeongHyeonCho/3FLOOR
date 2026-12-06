@@ -6,14 +6,25 @@
 
 | 조합 | 기본 스텝 | 맵 | 재사용 스텝 | 후보 스텝 | τ | 재사용 칸 | 명목 절감 |
 | --- | ---: | --- | --- | --- | ---: | ---: | ---: |
-| π0.5 · LIBERO | 10 | [ditpa_d40](pi-libero/maps/ditpa_d40.json) | 1, 2, 3, 4 | 1, 2, 3, 4, 5, 6 | 0.98925 | 144/360 | 39.7% |
+| π0.5 · LIBERO | 10 | [ditpa_d10](pi-libero/maps/ditpa_d10.json) | 1 | 1, 3 | 0.99433 | 36/360 | 9.9% |
 | π0.5 · LIBERO | 10 | [ditpa_d20](pi-libero/maps/ditpa_d20.json) | 1, 2 | 1, 2, 3 | 0.99413 | 72/360 | 19.9% |
-| GR00T N1.6 · LIBERO | 4 | [ditpa_d50](gr00t-libero/maps/ditpa_d50.json) | 1, 2 | 1, 2, 3 | 0.95557 | 128/256 | – |
+| π0.5 · LIBERO | 10 | [ditpa_d30](pi-libero/maps/ditpa_d30.json) | 1, 2, 3 | 1, 2, 3, 4, 5 | 0.99098 | 108/360 | 29.8% |
+| π0.5 · LIBERO | 10 | [ditpa_d40](pi-libero/maps/ditpa_d40.json) | 1, 2, 3, 4 | 1, 2, 3, 4, 5, 6 | 0.98925 | 144/360 | 39.7% |
+| π0.5 · LIBERO | 10 | [ditpa_d50](pi-libero/maps/ditpa_d50.json) | 1, 2, 3, 4, 5 | 1, 2, 3, 4, 5, 6, 7, 8 | 0.98513 | 180/360 | 49.7% |
+| π0.5 · LIBERO | 10 | [ditpa_d60](pi-libero/maps/ditpa_d60.json) | 1, 2, 3, 4, 5, 6 | 1, 2, 3, 4, 5, 6, 7, 8, 9 | 0.97111 | 216/360 | 59.6% |
+| π0.5 · LIBERO | 10 | [ditpa_d70](pi-libero/maps/ditpa_d70.json) | 1, 2, 3, 4, 5, 6, 7 | 1, 2, 3, 4, 5, 6, 7, 8, 9 (포화) | 0.97111 | 252/360 | 69.6% |
+| π0.5 · LIBERO | 10 | [ditpa_d80](pi-libero/maps/ditpa_d80.json) | 1, 2, 3, 4, 5, 6, 7, 8 | 1, 2, 3, 4, 5, 6, 7, 8, 9 (포화) | 0.97111 | 288/360 | 79.5% |
+| π0.5 · LIBERO | 10 | [ditpa_d90](pi-libero/maps/ditpa_d90.json) | 1, 2, 3, 4, 5, 6, 7, 8, 9 | 1, 2, 3, 4, 5, 6, 7, 8, 9 (포화) | 0.97111 | 324/360 | 89.4% |
 | GR00T N1.6 · LIBERO | 4 | [ditpa_d25](gr00t-libero/maps/ditpa_d25.json) | 1 | 1, 2 | 0.96366 | 64/256 | – |
-| GR00T N1.6 · RoboCasa Kitchen 24 | 4 | [ditpa_d50](gr00t-robocasa/maps/ditpa_d50.json) | 1, 2 | 1, 2, 3 | 0.95700 | 128/256 | – |
+| GR00T N1.6 · LIBERO | 4 | [ditpa_d50](gr00t-libero/maps/ditpa_d50.json) | 1, 2 | 1, 2, 3 | 0.95557 | 128/256 | – |
+| GR00T N1.6 · LIBERO | 4 | [ditpa_d75](gr00t-libero/maps/ditpa_d75.json) | 1, 2, 3 | 1, 2, 3 (포화) | 0.95557 | 192/256 | – |
 | GR00T N1.6 · RoboCasa Kitchen 24 | 4 | [ditpa_d25](gr00t-robocasa/maps/ditpa_d25.json) | 1 | 1, 2 | 0.96829 | 64/256 | – |
-| Xiaomi-Robotics-1 · RoboCasa Kitchen 24 | 5 | [ditpa_d40](xiaomi-robocasa/maps/ditpa_d40.json) | 2, 3 | 2, 3, 4 | 0.91632 | 144/360 | – |
+| GR00T N1.6 · RoboCasa Kitchen 24 | 4 | [ditpa_d50](gr00t-robocasa/maps/ditpa_d50.json) | 1, 2 | 1, 2, 3 | 0.95700 | 128/256 | – |
+| GR00T N1.6 · RoboCasa Kitchen 24 | 4 | [ditpa_d75](gr00t-robocasa/maps/ditpa_d75.json) | 1, 2, 3 | 1, 2, 3 (포화) | 0.95700 | 192/256 | – |
 | Xiaomi-Robotics-1 · RoboCasa Kitchen 24 | 5 | [ditpa_d20](xiaomi-robocasa/maps/ditpa_d20.json) | 3 | 3, 4 | 0.93034 | 72/360 | – |
+| Xiaomi-Robotics-1 · RoboCasa Kitchen 24 | 5 | [ditpa_d40](xiaomi-robocasa/maps/ditpa_d40.json) | 2, 3 | 2, 3, 4 | 0.91632 | 144/360 | – |
+| Xiaomi-Robotics-1 · RoboCasa Kitchen 24 | 5 | [ditpa_d60](xiaomi-robocasa/maps/ditpa_d60.json) | 1, 2, 3 | 1, 2, 3, 4 (포화) | 0.90090 | 216/360 | – |
+| Xiaomi-Robotics-1 · RoboCasa Kitchen 24 | 5 | [ditpa_d80](xiaomi-robocasa/maps/ditpa_d80.json) | 1, 2, 3, 4 | 1, 2, 3, 4 (포화) | 0.90090 | 288/360 | – |
 
 - Xiaomi-Robotics-1 · RoboCasa Kitchen 24 ditpa_d40: 스텝 1의 단독 생략 MSE 중앙값(4.76e-05)은 선택 스텝의 최댓값(1.74e-04)보다 작았지만 코사인 점수(0.9009)가 τ보다 낮아 후보에서 빠졌다(DiTPA 규칙 그대로).
 - Xiaomi-Robotics-1 · RoboCasa Kitchen 24 ditpa_d20: 스텝 1, 2의 단독 생략 MSE 중앙값(4.76e-05, 6.23e-05)은 선택 스텝의 최댓값(1.74e-04)보다 작았지만 코사인 점수(0.9009, 0.9163)가 τ보다 낮아 후보에서 빠졌다(DiTPA 규칙 그대로).
@@ -21,7 +32,8 @@
 - 보정 에피소드는 Threshold 실험과 같다. LIBERO는 Spatial 태스크 0–9와 LIBERO-10 태스크 0·8·9의 init 20·21(26회), Kitchen 24는 각 태스크 시드 100·101(48회)이다. 모두 이 서버에서 dense로 다시 돌렸다.
 - 스텝 점수 s_k(k=1…n−1)는 스텝 k−1과 k의 attention·FFN 출력(잔차 합산 전 전체 텐서, FP32)의 코사인을 모든 층·분기에 대해 산술평균하고, 호출 평균을 에피소드별 동일 가중으로 평균한 값이다. 칸·호출 최솟값은 fit JSON의 `cos_min_cell_call`에 있다.
 - τ는 s_k ≥ τ인 스텝이 ⌈1.5n⌉개 이상 남는 가장 큰 값, 즉 ⌈1.5n⌉번째로 큰 s_k다. 스텝 0은 후보에서 제외했다.
-- 후보마다 그 스텝 하나만 건너뛰고(36·64·72칸 전부 직전 계산 스텝 재사용) dense 대비 액션 MSE를 보정 호출 전체에서 구해 중앙값이 작은 n개를 골랐다. π0.5는 n=4(D_40, 주 조건)·n=2(D_20), GR00T(4스텝)는 n=2(D_50)·n=1(D_25), Xiaomi(5스텝)는 n=2(D_40)·n=1(D_20)이다.
+- **포화**: ⌈1.5n⌉이 후보 가능한 스텝 수(기본 스텝 − 1)보다 크면(π0.5 n≥7, GR00T n=3, Xiaomi n≥3) 모든 스텝이 후보가 되고 τ는 가장 낮은 점수가 된다. 이때 코사인 조건은 아무것도 거르지 않고 단독 생략 MSE 순위만으로 고른다(E 스윕용 확장, 원 규칙에는 이 경우가 정의돼 있지 않음). 스텝 0은 재사용할 이전 출력이 없어 n의 최댓값은 기본 스텝 − 1이다.
+- 후보마다 그 스텝 하나만 건너뛰고(36·64·72칸 전부 직전 계산 스텝 재사용) dense 대비 액션 MSE를 보정 호출 전체에서 구해 중앙값이 작은 n개를 골랐다. π0.5는 n=4(D_40, 주 조건)·n=2(D_20), GR00T(4스텝)는 n=2(D_50)·n=1(D_25), Xiaomi(5스텝)는 n=2(D_40)·n=1(D_20)이다. 나머지 n(π0.5 1·3·5–9, GR00T 3, Xiaomi 3·4)은 E의 스윕에 쓴 맵이다. 맵 이름의 숫자는 round(100·n/기본 스텝)이다.
 - 맵 JSON은 Threshold 맵과 같은 키(pair, steps, layers, plan, always_compute_steps, max_consecutive_reuse, rule, profile_episodes, cells)를 쓰고 `condition`, `ditpa`(스텝별 점수·MSE 표)를 더했다. `cells[].compared_step`은 k−1, `source_step`은 직전 계산 스텝이다. 연속 재사용 제한은 없다(DiTPA 그대로).
 
 ## C. 폐루프 성공률
@@ -75,6 +87,24 @@ ditpa_d20 승률(호출별 MSE가 더 작은 비율, 동률 0.5): vs P_40 98.6%,
 
 ditpa_d40 승률(호출별 MSE가 더 작은 비율, 동률 0.5): vs P_40 0.0%, vs S6 57.1%
 
+## E. 재사용 스텝 수 전체 스윕
+
+각 조합에서 n = 1 … 기본 스텝 − 1을 모두 A와 같은 규칙으로 만들어 돌렸다. C에서 이미 돌린 두 맵 외의 맵은 같은 평가 에피소드(LIBERO 130, Kitchen 24 240)마다 dense를 새로 한 번 더 돌리고 같은 프로세스·같은 GPU에서 이어서 실행했다. 각 조건은 자기 실행의 dense와 짝지었다(실행 열: C 또는 스윕). eager, 다른 사용자와 GPU 공유, 지연시간은 재지 않았다.
+
+| 조합 | n | 조건 | 건너뛰는 스텝 | 재사용 칸 | 명목 절감 | 성공 | 짝 dense | 얻음/잃음 | McNemar p | 실행 |
+| --- | ---: | --- | --- | ---: | ---: | ---: | ---: | ---: | ---: | --- |
+| π0.5 · LIBERO | | 진행 중 | | | | | | | | |
+| GR00T N1.6 · LIBERO | 0 | dense | – | 0 | – | 123/130 (94.6%) | – | – | – | C |
+| GR00T N1.6 · LIBERO | 0 | dense | – | 0 | – | 124/130 (95.4%) | – | – | – | sweep |
+| GR00T N1.6 · LIBERO | 1 | ditpa_d25 | 1 | 64 | – | 124/130 (95.4%) | 123 | +4/−3 | 1.000 | C |
+| GR00T N1.6 · LIBERO | 2 | ditpa_d50 | 1, 2 | 128 | – | 123/130 (94.6%) | 123 | +3/−3 | 1.000 | C |
+| GR00T N1.6 · LIBERO | 3 (포화) | ditpa_d75 | 1, 2, 3 | 192 | – | 126/130 (96.9%) | 124 | +5/−3 | 0.727 | sweep |
+| GR00T N1.6 · RoboCasa Kitchen 24 | | 진행 중 | | | | | | | | |
+| Xiaomi-Robotics-1 · RoboCasa Kitchen 24 | | 진행 중 | | | | | | | | |
+
+- GR00T N1.6 · LIBERO dense 재실행(C 실행의 dense 대 스윕 실행의 dense, 같은 에피소드가 같은 GPU에서 돈 67개): 성공 64 → 64, 얻음/잃음 +0/−0 (p=1.000), 성공 여부 같음 67/67, 전체 액션 해시 같음 67/67, 초기 상태 해시 같음 67/67. 스윕 짝(조건 대 스윕 dense)의 초기 상태 불일치 합계 0. 스윕 실행 GPU 분포: RTX PRO 6000 x92 / RTX PRO 5000 x38.
+- dense 재실행의 얻음/잃음은 재사용이 전혀 없을 때의 실행 간 잡음이다. 재사용 조건의 얻음/잃음이 이 범위 안이면 재사용 효과와 잡음을 구분할 수 없다(추정).
+
 ## 직렬·병렬 일치 검사
 
 - π0.5 · LIBERO: 직렬 실행(GPU별 단일 워커) 16건 중 병렬 평가와 같은 GPU에서 돈 8건에서 초기 관측 해시·성공 여부·전체 액션 해시가 모두 같은 건수 7/8. GPU별(모두 같음/건수): RTX PRO 6000 7/8.
@@ -114,6 +144,7 @@ ditpa_d40 승률(호출별 MSE가 더 작은 비율, 동률 0.5): vs P_40 0.0%, 
 5. **실행 코드**: π0.5는 exp2 하네스(x2core: Gemma 층 forward 훅, 시드·노이즈는 Threshold 러너와 같은 식)를 썼다. GR00T·Xiaomi는 팀원 H100 러너(`runner.py`)를 수정 없이 import해 같은 job·시뮬레이터 워커·재사용 컨트롤러·에피소드 루프를 쓰고, 보정 분석과 에피소드 단위 워커 분배만 감쌌다.
 6. **환경**: Xiaomi 정책은 torch 2.9.0 / transformers 4.57.3 / flash-attn 2.8.3 환경에서 돌렸다(권장 2.8.0 / 4.57.1). Xiaomi 시뮬레이터 쪽에는 torch 2.8.0(CPU)·torchvision 0.23.0·transformers 4.57.1·tyro overlay를 더했고, Kitchen 에셋은 GR00T 체크아웃의 legacy 에셋(RoboCasa 0.2.0)을 하드링크했다(Xiaomi XML 보존). GR00T-LIBERO 시뮬레이터는 lerobot LIBERO 환경에서 5090 재현 패키지의 `sim_env.py`·`simulation.py`로 돌렸고, 초기 상태 해시가 5090 기록과 같다.
 7. **일치 검사 순서**: 계획은 평가 전 직렬·병렬 일치 검사였다. π0.5·GR00T의 GPU0 세트는 평가 전에 돌렸지만, 평가 워커의 GPU 배정은 메모리 상황에 따라 정해져 같은 GPU 짝이 생기지 않는 경우가 있었다. 그래서 같은 GPU 짝이 3건 미만인 GPU는 평가가 끝난 뒤 그 GPU에서 평가된 에피소드 3개(처음·중간·끝)를 같은 메모리 상한으로 직렬 재실행했다(`conf_post_g*`). Xiaomi는 다른 작업과 GPU를 나눠 쓰는 동안 평가 전 검사가 메모리 대기로 평가 시작을 막아서, 평가 뒤에만 돌렸다. GR00T 세트는 맵 로딩 버그(fit 보고서가 맵으로 읽힘)로 한 번 실패해 다시 돌렸다. π0.5 평가 130회는 모두 GPU0에서 돌아 GPU1 직렬 세트는 GPU 간 비교만 된다.
+8. **n 스윕(E)**: 계획의 두 n 외에 가능한 n을 모두 돌렸다. ⌈1.5n⌉이 후보 수를 넘는 n은 코사인 조건이 의미를 잃는 포화 구간으로 확장했다(A 참고). 새 맵은 C의 dense를 재사용하지 않고 에피소드마다 dense를 다시 돌려 짝지었다. 실행 순서는 GR00T-LIBERO → GR00T-RoboCasa → π0.5 → Xiaomi였고, 앞 조합의 남은 유닛이 모두 배정되면 다음 조합을 시작해 두 GPU를 함께 썼다. 스윕에서는 직렬·병렬 일치 검사를 따로 하지 않았다.
 
 ## 파일
 
@@ -122,3 +153,4 @@ ditpa_d40 승률(호출별 MSE가 더 작은 비율, 동률 0.5): vs P_40 0.0%, 
 - `<조합>/calib.tar.gz`: 보정 에피소드 JSON(호출별 코사인 9×층×2, 스텝별 단독 생략 MSE·해시). `eval.tar.gz`: 평가 에피소드 JSON.
 - `<조합>/conformance_runs.tar.gz`: 직렬 일치 검사 에피소드 JSON(`conf_g*`: 평가 전, `conf_post_g*`: 평가 후 같은 GPU, π0.5 `conf_g0_rep*`: 불일치 재현 실험). `pi-libero/conformance_probe.json`: 재현 실험 요약.
 - `pi-libero/check_b_g*.json`, `offline_d.json`. `provenance/`: 코드, STATUS 로그, GPU 목록. `artifact_manifest.json`: SHA-256.
+- `<조합>/sweep/`: E 스윕의 `summary.csv`·`by_task.csv`·`paired_episodes.csv`·`paired_success.csv`, n별 곡선 `curve.csv`, dense 재실행 비교 `dense_rerun.json`, 에피소드 JSON `sweep_eval.tar.gz`. π0.5는 `check_b_g0.json`·`offline_d.json`도 있다. 상위 `sweep_curve.csv`: 네 조합의 n별 성공을 한 표로 모은 것.

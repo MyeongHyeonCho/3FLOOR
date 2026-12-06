@@ -76,10 +76,11 @@ def main():
         if not fit:
             w(f"| {model} · {bench} | {n} | 진행 중 | | | | | |")
             continue
-        for cond, m in fit["maps"].items():
+        for cond, m in sorted(fit["maps"].items(), key=lambda kv: kv[1]["reused_cells"]):
             sv = f"{100 * m['saved_fraction_nominal']:.1f}%" if "saved_fraction_nominal" in m else "–"
             w(f"| {model} · {bench} | {n} | [{cond}]({pair}/maps/{cond}.json) | {', '.join(map(str, m['chosen_steps']))} | "
-              f"{', '.join(map(str, m['candidates']))} | {m['tau']:.5f} | {m['reused_cells']}/{n * layers * 2} | {sv} |")
+              f"{', '.join(map(str, m['candidates']))}{' (포화)' if m.get('saturated') else ''} | {m['tau']:.5f} | "
+              f"{m['reused_cells']}/{n * layers * 2} | {sv} |")
     w("")
     for pair, model, bench in PAIRS:  # steps the cosine gate excluded although their single-skip MSE was small
         fit = rd(HERE / "maps" / pair / f"ditpa_fit_{pair}.json")
@@ -101,9 +102,13 @@ def main():
     w("- 스텝 점수 s_k(k=1…n−1)는 스텝 k−1과 k의 attention·FFN 출력(잔차 합산 전 전체 텐서, FP32)의 코사인을 모든 층·분기에 대해 "
       "산술평균하고, 호출 평균을 에피소드별 동일 가중으로 평균한 값이다. 칸·호출 최솟값은 fit JSON의 `cos_min_cell_call`에 있다.")
     w("- τ는 s_k ≥ τ인 스텝이 ⌈1.5n⌉개 이상 남는 가장 큰 값, 즉 ⌈1.5n⌉번째로 큰 s_k다. 스텝 0은 후보에서 제외했다.")
+    w("- **포화**: ⌈1.5n⌉이 후보 가능한 스텝 수(기본 스텝 − 1)보다 크면(π0.5 n≥7, GR00T n=3, Xiaomi n≥3) 모든 스텝이 후보가 되고 "
+      "τ는 가장 낮은 점수가 된다. 이때 코사인 조건은 아무것도 거르지 않고 단독 생략 MSE 순위만으로 고른다(E 스윕용 확장, 원 규칙에는 "
+      "이 경우가 정의돼 있지 않음). 스텝 0은 재사용할 이전 출력이 없어 n의 최댓값은 기본 스텝 − 1이다.")
     w("- 후보마다 그 스텝 하나만 건너뛰고(36·64·72칸 전부 직전 계산 스텝 재사용) dense 대비 액션 MSE를 보정 호출 전체에서 구해 "
       "중앙값이 작은 n개를 골랐다. π0.5는 n=4(D_40, 주 조건)·n=2(D_20), GR00T(4스텝)는 n=2(D_50)·n=1(D_25), "
-      "Xiaomi(5스텝)는 n=2(D_40)·n=1(D_20)이다.")
+      "Xiaomi(5스텝)는 n=2(D_40)·n=1(D_20)이다. 나머지 n(π0.5 1·3·5–9, GR00T 3, Xiaomi 3·4)은 E의 스윕에 쓴 맵이다. "
+      "맵 이름의 숫자는 round(100·n/기본 스텝)이다.")
     w("- 맵 JSON은 Threshold 맵과 같은 키(pair, steps, layers, plan, always_compute_steps, max_consecutive_reuse, rule, "
       "profile_episodes, cells)를 쓰고 `condition`, `ditpa`(스텝별 점수·MSE 표)를 더했다. `cells[].compared_step`은 k−1, "
       "`source_step`은 직전 계산 스텝이다. 연속 재사용 제한은 없다(DiTPA 그대로).\n")
@@ -184,6 +189,62 @@ def main():
         w("")
     else:
         w("진행 중\n")
+    # ---- E: sweep over every n
+    sw = [(pair, model, bench, csvrows(HERE / "results" / pair / "sweep" / "curve.csv")) for pair, model, bench in PAIRS]
+    if any(c for *_, c in sw) or (HERE / "work/pi05/sweep/units").exists():
+        w("## E. 재사용 스텝 수 전체 스윕\n")
+        w("각 조합에서 n = 1 … 기본 스텝 − 1을 모두 A와 같은 규칙으로 만들어 돌렸다. C에서 이미 돌린 두 맵 외의 맵은 같은 평가 "
+          "에피소드(LIBERO 130, Kitchen 24 240)마다 dense를 새로 한 번 더 돌리고 같은 프로세스·같은 GPU에서 이어서 실행했다. "
+          "각 조건은 자기 실행의 dense와 짝지었다(실행 열: C 또는 스윕). eager, 다른 사용자와 GPU 공유, 지연시간은 재지 않았다.\n")
+        w("| 조합 | n | 조건 | 건너뛰는 스텝 | 재사용 칸 | 명목 절감 | 성공 | 짝 dense | 얻음/잃음 | McNemar p | 실행 |")
+        w("| --- | ---: | --- | --- | ---: | ---: | ---: | ---: | ---: | ---: | --- |")
+        for pair, model, bench, cv in sw:
+            if not cv:
+                w(f"| {model} · {bench} | | 진행 중 | | | | | | | | |")
+                continue
+            for r in cv:
+                ep = int(r["episodes"])
+                succ = f"{r['success']}/{ep} ({100 * int(r['success']) / ep:.1f}%)"
+                if r["condition"] == "dense":
+                    w(f"| {model} · {bench} | 0 | dense | – | 0 | – | {succ} | – | – | – | {r['source']} |")
+                    continue
+                sv = f"{100 * float(r['saved_nominal']):.1f}%" if r["saved_nominal"] else "–"
+                w(f"| {model} · {bench} | {r['n']}{' (포화)' if r['saturated'] == '1' else ''} | {r['condition']} | "
+                  f"{r['chosen_steps'].replace(' ', ', ')} | {r['reused_cells']} | {sv} | {succ} | {r['paired_dense_success']} | "
+                  f"+{r['gained']}/−{r['lost']} | {float(r['mcnemar_exact_p']):.3f} | {r['source']} |")
+        w("")
+        for pair, model, bench, cv in sw:
+            dr = rd(HERE / "results" / pair / "sweep" / "dense_rerun.json")
+            if not dr:
+                continue
+            g = dr["same_gpu"]
+            st = [r for r in (cv or []) if r["source"] == "sweep" and r["condition"] != "dense"]
+            mis = sum(int(r["initial_state_hash_mismatches"]) for r in st)
+            w(f"- {model} · {bench} dense 재실행(C 실행의 dense 대 스윕 실행의 dense, 같은 에피소드가 같은 GPU에서 돈 {g['episodes']}개): "
+              f"성공 {g['success_C']} → {g['success_sweep']}, 얻음/잃음 +{g['gained']}/−{g['lost']} (p={g['mcnemar_exact_p']:.3f}), "
+              f"성공 여부 같음 {g['success_equal']}/{g['episodes']}, 전체 액션 해시 같음 {g['action_trace_equal']}/{g['episodes']}, "
+              f"초기 상태 해시 같음 {g['initial_state_equal']}/{g['episodes']}. 스윕 짝(조건 대 스윕 dense)의 초기 상태 불일치 합계 {mis}. "
+              f"스윕 실행 GPU 분포: {next((gpu_short(r['gpu']) for r in (cv or []) if r['condition'] == 'dense' and r['source'] == 'sweep'), '–')}.")
+        w("- dense 재실행의 얻음/잃음은 재사용이 전혀 없을 때의 실행 간 잡음이다. 재사용 조건의 얻음/잃음이 이 범위 안이면 "
+          "재사용 효과와 잡음을 구분할 수 없다(추정).")
+        cb = rd(HERE / "results/pi-libero/sweep/check_b_g0.json")
+        if cb:
+            w(f"- π0.5 실행 경로 검증(B, {gpu_short(cb['gpu'])}, 모든 맵 {len(cb['maps'])}개 × {len(cb['calls'])}호출): "
+              f"{'전부 비트 단위 일치' if cb['all_bit_exact'] else '불일치 있음'}. [check_b_g0.json](pi-libero/sweep/check_b_g0.json)")
+        d2 = rd(HERE / "results/pi-libero/sweep/offline_d.json")
+        if d2:
+            d1 = rd(HERE / "results/pi-libero/offline_d.json") or {"conditions": {}}
+            same = [k for k in d1["conditions"] if k in d2["conditions"]
+                    and d1["conditions"][k]["median"] == d2["conditions"][k]["median"]
+                    and d1["conditions"][k]["mean"] == d2["conditions"][k]["mean"]]
+            w(f"\nπ0.5 오프라인 오차(D와 같은 test 관측 {d2['calls']}개, {gpu_short(d2['gpu'])}, eager). "
+              f"D에 있던 조건({', '.join(same)})은 D와 같은 값이 나왔다.\n" if same else
+              f"\nπ0.5 오프라인 오차(D와 같은 test 관측 {d2['calls']}개, {gpu_short(d2['gpu'])}, eager).\n")
+            w("| 조건 | 명목 절감 | 중앙값 | 평균 | p90 |")
+            w("| --- | ---: | ---: | ---: | ---: |")
+            for k, v in sorted(d2["conditions"].items(), key=lambda kv: kv[1]["saved_nominal"]):
+                w(f"| {k} | {100 * v['saved_nominal']:.1f}% | {v['median']:.3g} | {v['mean']:.3g} | {v['p90']:.3g} |")
+        w("")
     # ---- conformance
     w("## 직렬·병렬 일치 검사\n")
     all_same = []
@@ -263,7 +324,13 @@ def main():
       "배정은 메모리 상황에 따라 정해져 같은 GPU 짝이 생기지 않는 경우가 있었다. 그래서 같은 GPU 짝이 3건 미만인 GPU는 평가가 끝난 뒤 "
       "그 GPU에서 평가된 에피소드 3개(처음·중간·끝)를 같은 메모리 상한으로 직렬 재실행했다(`conf_post_g*`). Xiaomi는 다른 작업과 "
       "GPU를 나눠 쓰는 동안 평가 전 검사가 메모리 대기로 평가 시작을 막아서, 평가 뒤에만 돌렸다. GR00T 세트는 맵 로딩 버그"
-      "(fit 보고서가 맵으로 읽힘)로 한 번 실패해 다시 돌렸다. π0.5 평가 130회는 모두 GPU0에서 돌아 GPU1 직렬 세트는 GPU 간 비교만 된다.\n")
+      "(fit 보고서가 맵으로 읽힘)로 한 번 실패해 다시 돌렸다. π0.5 평가 130회는 모두 GPU0에서 돌아 GPU1 직렬 세트는 GPU 간 비교만 된다.")
+    if (HERE / "work/pi05/sweep/units").exists():
+        w("8. **n 스윕(E)**: 계획의 두 n 외에 가능한 n을 모두 돌렸다. ⌈1.5n⌉이 후보 수를 넘는 n은 코사인 조건이 의미를 잃는 "
+          "포화 구간으로 확장했다(A 참고). 새 맵은 C의 dense를 재사용하지 않고 에피소드마다 dense를 다시 돌려 짝지었다. 실행 순서는 "
+          "GR00T-LIBERO → GR00T-RoboCasa → π0.5 → Xiaomi였고, 앞 조합의 남은 유닛이 모두 배정되면 다음 조합을 시작해 두 GPU를 함께 썼다. "
+          "스윕에서는 직렬·병렬 일치 검사를 따로 하지 않았다.")
+    w("")
     w("## 파일\n")
     w("- `<조합>/maps/ditpa_d*.json`: 스케줄. `ditpa_fit_<조합>.json`: 스텝별 점수·MSE 표.")
     w("- `<조합>/summary.csv`, `by_task.csv`, `paired_episodes.csv`, `conformance.json`. 상위 `paired_success.csv`는 Threshold 형식.")
@@ -271,6 +338,10 @@ def main():
     w("- `<조합>/conformance_runs.tar.gz`: 직렬 일치 검사 에피소드 JSON(`conf_g*`: 평가 전, `conf_post_g*`: 평가 후 같은 GPU, "
       "π0.5 `conf_g0_rep*`: 불일치 재현 실험). `pi-libero/conformance_probe.json`: 재현 실험 요약.")
     w("- `pi-libero/check_b_g*.json`, `offline_d.json`. `provenance/`: 코드, STATUS 로그, GPU 목록. `artifact_manifest.json`: SHA-256.")
+    if (HERE / "work/pi05/sweep/units").exists():
+        w("- `<조합>/sweep/`: E 스윕의 `summary.csv`·`by_task.csv`·`paired_episodes.csv`·`paired_success.csv`, n별 곡선 `curve.csv`, "
+          "dense 재실행 비교 `dense_rerun.json`, 에피소드 JSON `sweep_eval.tar.gz`. π0.5는 `check_b_g0.json`·`offline_d.json`도 있다. "
+          "상위 `sweep_curve.csv`: 네 조합의 n별 성공을 한 표로 모은 것.")
     out = a.repo / "DiTPA_baseline/hinton/README.md"
     out.parent.mkdir(parents=True, exist_ok=True)
     out.write_text("\n".join(L) + "\n")

@@ -288,3 +288,38 @@
 [12-06 13:15:01] exp5 xiaomi-robocasa conformance (same GPU): 12 same-GPU serial/parallel pairs: initial obs equal 12, success equal 11, action trace equal 3 (conf_post.sh)
 [12-06 13:15:57] exp5 final export: all chains finished
 [12-06 13:16:01] exp5 final export: committed 0d4c7f7 Update Hinton DiTPA S2 baseline with all finished pairs on ditpa-baseline-hinton (not pushed)
+[12-06 13:19:14] exp5 README update committed 733d2b2 on ditpa-baseline-hinton (not pushed): success-flip note, per-GPU conformance, deterministic tar.gz. exp5 DONE
+[12-06 14:07:39] exp5 sweep: start (order gr00t-libero -> gr00t-robocasa -> pi-libero -> xiaomi-robocasa; fresh dense + new n per episode)
+[12-06 14:07:39] exp5 sweep gr00t-libero: pool start (130 episodes x dense ditpa_d75)
+[12-06 14:07:39] pool gr00t-libero_sweep: start, 130/130 units pending, gpus [0, 1], need 10.0 GiB
+[12-06 14:07:39] pool gr00t-libero_sweep: launch worker 3683887 on GPU0 (free 56436 MiB, 1 on GPU0, 130 units pending)
+[12-06 14:07:39] pool gr00t-libero_sweep: 0/130 done, workers {0: 1, 1: 0}
+[12-06 14:07:49] pool gr00t-libero_sweep: launch worker 3684048 on GPU1 (free 18106 MiB, 1 on GPU1, 130 units pending)
+[12-06 14:08:40] pool gr00t-libero_sweep: launch worker 3685454 on GPU0 (free 48314 MiB, 2 on GPU0, 130 units pending)
+[12-06 14:09:40] pool gr00t-libero_sweep: launch worker 3689723 on GPU0 (free 40199 MiB, 3 on GPU0, 126 units pending)
+[12-06 14:10:40] pool gr00t-libero_sweep: launch worker 3694686 on GPU0 (free 32896 MiB, 4 on GPU0, 120 units pending)
+[12-06 14:11:41] pool gr00t-libero_sweep: launch worker 3699810 on GPU0 (free 25957 MiB, 5 on GPU0, 114 units pending)
+[12-06 14:17:46] pool gr00t-libero_sweep: 95/130 done, workers {0: 5, 1: 1}
+[12-06 14:20:10] exp5 sweep gr00t-robocasa: pool start (240 episodes x dense ditpa_d75)
+[12-06 14:20:10] pool gr00t-robocasa_sweep: start, 240/240 units pending, gpus [0, 1], need 10.0 GiB
+[12-06 14:20:10] pool gr00t-robocasa_sweep: launch worker 3788124 on GPU0 (free 39740 MiB, 1 on GPU0, 240 units pending)
+[12-06 14:20:10] pool gr00t-robocasa_sweep: 0/240 done, workers {0: 1, 1: 0}
+[12-06 14:20:18] pool gr00t-libero_sweep: DONE (130 units)
+[12-06 14:20:18] exp5 sweep gr00t-libero: DONE dense 124/130 (+0/-0, p=-) | ditpa_d75 126/130 (+5/-3, p=0.727)
+[12-06 14:20:20] pool gr00t-robocasa_sweep: launch worker 3788377 on GPU1 (free 14906 MiB, 1 on GPU1, 240 units pending)
+[12-06 14:21:10] pool gr00t-robocasa_sweep: launch worker 3788966 on GPU0 (free 45323 MiB, 2 on GPU0, 240 units pending)
+[12-06 14:22:01] pool gr00t-robocasa_sweep: launch worker 3789530 on GPU1 (free 16564 MiB, 1 on GPU1, 240 units pending)
+[12-06 14:22:11] pool gr00t-robocasa_sweep: launch worker 3789630 on GPU0 (free 35063 MiB, 3 on GPU0, 240 units pending)
+[12-06 14:23:11] pool gr00t-robocasa_sweep: launch worker 3790377 on GPU0 (free 24920 MiB, 4 on GPU0, 240 units pending)
+[12-06 14:23:41] pool gr00t-robocasa_sweep: launch worker 3790769 on GPU1 (free 15944 MiB, 1 on GPU1, 240 units pending)
+[12-06 14:24:12] pool gr00t-robocasa_sweep: launch worker 3791189 on GPU0 (free 13674 MiB, 5 on GPU0, 239 units pending)
+[12-06 14:25:22] pool gr00t-robocasa_sweep: launch worker 3792028 on GPU1 (free 12804 MiB, 1 on GPU1, 238 units pending)
+[12-06 14:25:53] pool gr00t-robocasa_sweep: launch worker 3792504 on GPU0 (free 14554 MiB, 5 on GPU0, 237 units pending)
+[12-06 14:27:03] pool gr00t-robocasa_sweep: launch worker 3793391 on GPU1 (free 18006 MiB, 1 on GPU1, 235 units pending)
+[12-06 14:27:34] pool gr00t-robocasa_sweep: launch worker 3793815 on GPU0 (free 14104 MiB, 5 on GPU0, 234 units pending)
+[12-06 14:29:15] pool gr00t-robocasa_sweep: launch worker 3795212 on GPU0 (free 14024 MiB, 5 on GPU0, 233 units pending)
+[12-06 14:30:16] pool gr00t-robocasa_sweep: 10/240 done, workers {0: 4, 1: 1}
+[12-06 14:30:56] pool gr00t-robocasa_sweep: launch worker 3796726 on GPU0 (free 12776 MiB, 5 on GPU0, 228 units pending)
+[12-06 14:32:38] pool gr00t-robocasa_sweep: launch worker 3798282 on GPU0 (free 14212 MiB, 5 on GPU0, 225 units pending)
+[12-06 14:34:20] pool gr00t-robocasa_sweep: launch worker 3799923 on GPU0 (free 15178 MiB, 5 on GPU0, 220 units pending)
+[12-06 14:36:02] pool gr00t-robocasa_sweep: launch worker 3801730 on GPU0 (free 14920 MiB, 5 on GPU0, 215 units pending)

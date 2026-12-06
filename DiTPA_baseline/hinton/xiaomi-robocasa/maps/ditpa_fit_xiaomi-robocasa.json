@@ -38,7 +38,7 @@
  ],
  "maps": {
   "ditpa_d40": {
-   "path": "${PROJECT_ROOT}/exp5_ditpa/maps/xiaomi-robocasa/ditpa_d40.json",
+   "path": "maps/xiaomi-robocasa/ditpa_d40.json",
    "tau": 0.9163206570660328,
    "candidates": [
     2,
@@ -52,7 +52,7 @@
    "reused_cells": 144
   },
   "ditpa_d20": {
-   "path": "${PROJECT_ROOT}/exp5_ditpa/maps/xiaomi-robocasa/ditpa_d20.json",
+   "path": "maps/xiaomi-robocasa/ditpa_d20.json",
    "tau": 0.9303416390108015,
    "candidates": [
     3,
@@ -62,6 +62,41 @@
     3
    ],
    "reused_cells": 72
+  },
+  "ditpa_d60": {
+   "path": "maps/xiaomi-robocasa/ditpa_d60.json",
+   "tau": 0.9008978276933738,
+   "candidates": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "chosen_steps": [
+    1,
+    2,
+    3
+   ],
+   "reused_cells": 216,
+   "saturated": true
+  },
+  "ditpa_d80": {
+   "path": "maps/xiaomi-robocasa/ditpa_d80.json",
+   "tau": 0.9008978276933738,
+   "candidates": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "chosen_steps": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "reused_cells": 288,
+   "saturated": true
   }
  }
 }

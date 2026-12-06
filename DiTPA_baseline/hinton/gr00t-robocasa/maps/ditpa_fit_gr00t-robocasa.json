@@ -30,7 +30,7 @@
  ],
  "maps": {
   "ditpa_d50": {
-   "path": "${PROJECT_ROOT}/exp5_ditpa/maps/gr00t-robocasa/ditpa_d50.json",
+   "path": "maps/gr00t-robocasa/ditpa_d50.json",
    "tau": 0.9570020204442685,
    "candidates": [
     1,
@@ -44,7 +44,7 @@
    "reused_cells": 128
   },
   "ditpa_d25": {
-   "path": "${PROJECT_ROOT}/exp5_ditpa/maps/gr00t-robocasa/ditpa_d25.json",
+   "path": "maps/gr00t-robocasa/ditpa_d25.json",
    "tau": 0.9682909654109721,
    "candidates": [
     1,
@@ -54,6 +54,22 @@
     1
    ],
    "reused_cells": 64
+  },
+  "ditpa_d75": {
+   "path": "maps/gr00t-robocasa/ditpa_d75.json",
+   "tau": 0.9570020204442685,
+   "candidates": [
+    1,
+    2,
+    3
+   ],
+   "chosen_steps": [
+    1,
+    2,
+    3
+   ],
+   "reused_cells": 192,
+   "saturated": true
   }
  }
 }
