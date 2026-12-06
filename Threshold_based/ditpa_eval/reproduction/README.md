@@ -15,3 +15,9 @@ python3 reproduction/summarize.py --out "$out" --style reproduction/coco_style.p
 ```
 
 측정은 Thor CPU·GPU·EMC 클록의 상·하한이 고정됐는지 확인하고 GPU 리플레이 잠금을 획득한 뒤 시작한다. 캡처는 시뮬레이터에서 카메라와 상태를 읽은 후 액션 없이 종료한다. CoCo 그림 생성에는 Matplotlib가 설치된 Python을 사용한다.
+
+`Threshold_based/ditpa_eval`에서 판독 CSV를 바탕으로 DiTPA-τ 주 조건 성공률 그림을 재현한다.
+
+```bash
+python3 reproduction/plot_success.py --input success_rate.csv --out figures
+```

@@ -15,6 +15,12 @@ LIBERO-Long 태스크 **0·1·2·8·9**의 init 0 첫 관측을 사용했다. �
 
 120W 모드에서 GPU 1,386 MHz, EMC 4,266 MHz, CPU 2,601 MHz를 고정했다. 태스크 0·8·9는 양쪽 모델에서 이전 Dense 관측·노이즈·액션 해시와 대조했다. 다섯 태스크 모두 각 조건 안에서 반복 액션 해시가 일치했다. [검증 기록](verification.json)
 
+## DiTPA-τ 주 조건 성공률
+
+제공된 LIBERO 폐루프 평가 그림에서 주황색 **주 조건** 두 점을 판독했다. π0.5는 40% 재사용 지점에서 **약 95.4%**, GR00T N1.6은 50% 재사용 지점에서 **약 96.9%**다. 그림의 모델당 130회 기준으로 각각 124회, 126회 성공에 해당하는 위치다. 위 지연 표는 연속 스텝 재사용 조건을 Thor에서 실측한 결과다. [판독값 CSV](success_rate.csv)
+
+[![DiTPA-τ 주 조건 성공률](figures/success_rate.png)](figures/success_rate.pdf)
+
 ## 산출물
 
 - π0.5 · [CoCo PNG](figures/pi-libero/03_policy_latency.png) · [PDF](figures/pi-libero/03_policy_latency.pdf) · [호출 원자료](pi-libero/replay.json)
