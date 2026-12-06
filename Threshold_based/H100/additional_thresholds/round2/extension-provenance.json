@@ -1,0 +1,28 @@
+{
+  "baseline_success_commit": "f1ddc401a98c5bc8b90855e26cd4b1218d836bce",
+  "round1_maps_commit": "e88533ba7838cc3426ce7cd52fcd6b12ebb6d432",
+  "round1_success_commit": "ed50b3e1428a627df8d71d7cfaa7c473e28d0548",
+  "extended_runner_sha256": "4a206d39951da9d7d28b28b6a443f734d650bd8c8364b3c5cc4eae54d1d4b2a9",
+  "map_rule": "Equal-episode-weight empirical P10 versus last computed step",
+  "profile_episodes_per_model": 48,
+  "new_conditions": [
+    {
+      "pair": "gr00t-robocasa",
+      "condition": "th0.82"
+    },
+    {
+      "pair": "xiaomi-robocasa",
+      "condition": "th0.76"
+    },
+    {
+      "pair": "gr00t-robocasa",
+      "condition": "th0.78"
+    },
+    {
+      "pair": "xiaomi-robocasa",
+      "condition": "th0.72"
+    }
+  ],
+  "new_h100_success_episodes": 960,
+  "combined_h100_success_episodes": 5280
+}
