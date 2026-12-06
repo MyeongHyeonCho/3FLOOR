@@ -128,10 +128,6 @@ def plot(points, out):
 
     success_axis.set_xticks(ticks, method_labels)
     success_axis.set_xlim(-.58, ticks[-1] + .58)
-    fig.text(
-        .5, .022, "DiTPA-τ success · consecutive-step DiTPA latency on LIBERO-Long",
-        ha="center", va="bottom",
-    )
     style.RECORDS.clear()
     style.save(fig, out / "ditpa_comparison")
     style.write_report(out / "coco-validation.json")
