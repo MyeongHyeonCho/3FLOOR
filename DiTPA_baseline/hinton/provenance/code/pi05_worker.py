@@ -90,9 +90,11 @@ def run_episode(policy, pre, post, env_pre, env_post, suite, task, init, cond, m
     step, done, success, n_call = 0, False, False, 0
     reused = []
     t0 = time.perf_counter()
+    call_obs, call_act = [], []  # per-call env observation / executed-action hashes (16 hex), to locate divergence
     while not done and step < max_steps:
         batch = rr.obs_to_batch(obs, env, pre, env_pre)
         if len(policy._action_queue) == 0:
+            call_obs.append(obs_hashes(obs)[1][:16])
             g = torch.Generator().manual_seed(seed * 1000 + n_call)
             noise = torch.randn(1, 50, 32, generator=g)
             with torch.inference_mode():
@@ -103,6 +105,7 @@ def run_episode(policy, pre, post, env_pre, env_post, suite, task, init, cond, m
             if first_action is None:
                 first_action = hashlib.sha256(b).hexdigest()
             trace.update(b)
+            call_act.append(hashlib.sha256(b).hexdigest()[:16])
             if on_call is not None:
                 on_call(n_call, step, batch, noise, chunk)
                 apply_condition(policy, cond, maps)
@@ -123,7 +126,8 @@ def run_episode(policy, pre, post, env_pre, env_post, suite, task, init, cond, m
     return {"suite": suite, "task": task, "init": init, "seed": seed, "cap": max_steps, "condition": cond,
             "success": success, "env_steps": step, "calls": n_call, "reused_cells_per_call": sorted(set(reused)),
             "action_trace_sha256": trace.hexdigest(), "first_action_sha256": first_action,
-            "initial_state": init_state, "initial_observation": init_obs, "rollout_s": round(time.perf_counter() - t0, 2)}
+            "initial_state": init_state, "initial_observation": init_obs, "rollout_s": round(time.perf_counter() - t0, 2),
+            "call_obs_sha16": call_obs, "call_action_sha16": call_act}
 
 
 class CalibAnalysis:

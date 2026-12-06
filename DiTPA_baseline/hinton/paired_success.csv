@@ -5,3 +5,9 @@ model,condition,n,gained,lost,delta_percentage_points,mcnemar_exact_two_sided
 GR00T N1.6,dense,130,0,0,0.0,1.0
 GR00T N1.6,ditpa_d50,130,3,3,0.0,1.0
 GR00T N1.6,ditpa_d25,130,4,3,0.7692307692307693,1.0
+GR00T N1.6,dense,240,0,0,0.0,1.0
+GR00T N1.6,ditpa_d50,240,26,20,2.5,0.4613911821367651
+GR00T N1.6,ditpa_d25,240,26,20,2.5,0.4613911821367651
+Xiaomi-Robotics-1,dense,240,0,0,0.0,1.0
+Xiaomi-Robotics-1,ditpa_d40,240,10,15,-2.0833333333333335,0.42435622215270996
+Xiaomi-Robotics-1,ditpa_d20,240,9,15,-2.5,0.30745625495910645

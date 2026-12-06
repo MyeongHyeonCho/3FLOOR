@@ -60,6 +60,19 @@ def main():
             w(f"| {model} · {bench} | {n} | [{cond}]({pair}/maps/{cond}.json) | {', '.join(map(str, m['chosen_steps']))} | "
               f"{', '.join(map(str, m['candidates']))} | {m['tau']:.5f} | {m['reused_cells']}/{n * layers * 2} | {sv} |")
     w("")
+    for pair, model, bench in PAIRS:  # steps the cosine gate excluded although their single-skip MSE was small
+        fit = rd(HERE / "maps" / pair / f"ditpa_fit_{pair}.json")
+        if not fit:
+            continue
+        mse = {r["step"]: r["mse_skip_median"] for r in fit["step_table"]}
+        cos = {r["step"]: r["cos_mean"] for r in fit["step_table"]}
+        for cond, m in fit["maps"].items():
+            worst = max(mse[k] for k in m["chosen_steps"])
+            out = [k for k in mse if k not in m["candidates"] and mse[k] < worst]
+            if out:
+                w(f"- {model} · {bench} {cond}: 스텝 {', '.join(map(str, out))}의 단독 생략 MSE 중앙값"
+                  f"({', '.join(f'{mse[k]:.2e}' for k in out)})은 선택 스텝의 최댓값({worst:.2e})보다 작았지만 코사인 점수"
+                  f"({', '.join(f'{cos[k]:.4f}' for k in out)})가 τ보다 낮아 후보에서 빠졌다(DiTPA 규칙 그대로).")
     w("- 명목 절감은 π0.5만 exp2 비용 모델(x2core, Gemma expert 블록 외 연산 포함)로 계산했다. GR00T·Xiaomi는 재사용 칸 비율(예: 128/256)이 "
       "DiT attention·FFN 분기 중 생략 비율이다(norm·블록 외 연산 미포함).")
     w("- 보정 에피소드는 Threshold 실험과 같다. LIBERO는 Spatial 태스크 0–9와 LIBERO-10 태스크 0·8·9의 init 20·21(26회), "
@@ -75,24 +88,31 @@ def main():
       "`source_step`은 직전 계산 스텝이다. 연속 재사용 제한은 없다(DiTPA 그대로).\n")
     # ---- C
     w("## C. 폐루프 성공률\n")
-    w("| 조합 | 조건 | 재사용 칸 | 스위트별 성공 | 전체 성공 | 얻음/잃음 | McNemar p | GPU |")
-    w("| --- | --- | ---: | --- | ---: | ---: | ---: | --- |")
+    w("| 조합 | 조건 | 재사용 칸 | 스위트별 성공 | 전체 성공 | 얻음/잃음 | McNemar p | 초기 상태/관측 불일치 | GPU |")
+    w("| --- | --- | ---: | --- | ---: | ---: | ---: | ---: | --- |")
     for pair, model, bench in PAIRS:
         s = csvrows(HERE / "results" / pair / "summary.csv")
         if not s:
-            w(f"| {model} · {bench} | 진행 중 | | | | | | |")
+            w(f"| {model} · {bench} | 진행 중 | | | | | | | |")
             continue
         for r in s:
             suites = " · ".join(f"{k.replace('_success', '')} {v}" for k, v in r.items() if k.endswith("_success") and k != "success")
             p = f"{float(r['mcnemar_exact_p']):.3f}" if r["mcnemar_exact_p"] else "–"
             gl = "–" if r["condition"] == "dense" else f"+{r['gained']}/−{r['lost']}"
+            mis = ("–" if r["condition"] == "dense"
+                   else f"{r['initial_state_hash_mismatches']}/{r['initial_observation_hash_mismatches']}")
             w(f"| {model} · {bench} | {r['condition']} | {r['reuse_cells']} | {suites} | {r['success']}/{r['episodes']} "
-              f"({float(r['success_pct']):.1f}%) | {gl} | {p} | {gpu_short(r['gpu'])} |")
+              f"({float(r['success_pct']):.1f}%) | {gl} | {p} | {mis} | {gpu_short(r['gpu'])} |")
     w("")
     w("- 평가 에피소드도 Threshold 실험과 같다. LIBERO는 13태스크 × init 0–9(Spatial 100 + LIBERO-10 30), Kitchen 24는 "
       "24태스크 × 시드 0–9(240). 에피소드 시드·호출별 노이즈·호출당 실행 액션 수·스텝 상한도 Threshold 러너와 같다.")
     w("- 한 에피소드의 모든 조건(dense, 맵들)은 같은 프로세스·같은 GPU에서 연달아 실행했다. 두 GPU(RTX PRO 6000, RTX PRO 5000)는 "
       "같은 입력에서도 출력이 비트 단위로 다르므로 짝은 항상 같은 GPU 안에서만 만든다. 표의 GPU 열은 에피소드 수 분포다.")
+    w("- 초기 상태/관측 불일치는 dense와 짝지은 에피소드 중 리셋 직후 해시가 다른 수다. 상태는 물리 상태(LIBERO는 proprio 포함 "
+      "비이미지 관측 또는 시뮬레이터 상태, Kitchen은 MuJoCo `sim.get_state()`), 관측은 렌더링 이미지를 포함한 해시다. 짝의 유효성은 상태 해시로 판단하고 "
+      "(모든 짝에서 0이어야 함), 관측 해시 차이는 따로 센다. 팀원 H100 감사에서도 Kitchen은 물리 상태 해시가 같은데 초기 RGB 해시가 "
+      "다른 태스크가 있었고, scene XML까지 같아도 RGB 채널 일부가 8비트 값 1만큼 달랐다(`H100_transfer/groot16-robocasa/results/"
+      "audit.json`, `H100_transfer/xiaomi/reset_audit`). 여기서는 해시만 기록해 픽셀 차이 크기는 재지 않았다.")
     w("- McNemar는 불일치 쌍(얻음·잃음)에 대한 양측 exact 이항검정이고 다중 비교 보정은 하지 않았다. "
       "[짝 비교](paired_success.csv) · 조합별 `paired_episodes.csv`(에피소드별), `by_task.csv`.\n")
     # ---- B
@@ -145,26 +165,43 @@ def main():
         w("진행 중\n")
     # ---- conformance
     w("## 직렬·병렬 일치 검사\n")
+    all_same = []
     for pair, model, bench in PAIRS:
         c = rd(HERE / "results" / pair / "conformance.json")
         if c is None:
             continue
         same = [x for x in c if x["same_gpu"]]
+        all_same += [(model, bench, x) for x in same]
         ok = sum(x["initial_observation_equal"] and x["success_equal"] and x["action_trace_equal"] for x in same)
         w(f"- {model} · {bench}: 직렬 실행(GPU별 단일 워커) {len(c)}건 중 병렬 평가와 같은 GPU에서 돈 {len(same)}건에서 "
-          f"초기 관측 해시·성공 여부·전체 액션 해시가 모두 같은 건수 {ok}/{len(same)}. GPU별: "
-          + ", ".join(f"{gpu_short(gg)} {sum(1 for x in same if x['serial_gpu'] == gg)}건"
+          f"초기 관측 해시·성공 여부·전체 액션 해시가 모두 같은 건수 {ok}/{len(same)}. GPU별(모두 같음/건수): "
+          + ", ".join(f"{gpu_short(gg)} {sum(1 for x in same if x['serial_gpu'] == gg and x['initial_observation_equal'] and x['success_equal'] and x['action_trace_equal'])}"
+                      f"/{sum(1 for x in same if x['serial_gpu'] == gg)}"
                       for gg in sorted({x['serial_gpu'] for x in same})) + ".")
         for x in same:
             if not (x["initial_observation_equal"] and x["success_equal"] and x["action_trace_equal"]):
                 diff = [k.replace("_equal", "") for k in ("initial_observation_equal", "success_equal", "action_trace_equal")
                         if not x[k]]
-                w(f"  - 불일치: {x['condition']} {'/'.join(map(str, x['episode']))} ({gpu_short(x['serial_gpu'])}): "
+                w(f"  - 불일치: {x['condition']} {'/'.join(map(str, x['episode']))} ({gpu_short(x['serial_gpu'])}, {x['serial_dir']}): "
                   f"{', '.join(diff)} 다름.")
         probe = rd(HERE / "results" / pair / "conformance_probe.json")
         if probe:
             w(f"  - 재현 실험: {probe['summary']}")
     w("- 직렬 세트 중 평가에서 다른 GPU로 배정된 에피소드는 GPU 간 비교라 위 집계에서 뺐다(`conformance.json`의 `same_gpu`=false).")
+    if all_same:
+        n_succ = sum(x["success_equal"] for _, _, x in all_same)
+        n_obs = sum(x["initial_observation_equal"] for _, _, x in all_same)
+        bad = [(m, b, x) for m, b, x in all_same if not x["action_trace_equal"]]
+        dense_bad = sorted({f"{m} · {b}" for m, b, x in bad if x["condition"] == "dense"})
+        w(f"- 같은 GPU 쌍 전체 {len(all_same)}건 중 성공 여부가 같은 건수 {n_succ}, 초기 관측 해시가 같은 건수 {n_obs}, "
+          f"전체 액션 해시가 다른 건수 {len(bad)}."
+          + (f" 액션 해시 불일치는 재사용이 없는 dense 조건에서도 나왔다({', '.join(dense_bad)}). 따라서 재사용 경로 자체의 문제로 보지 않는다."
+             if dense_bad else ""))
+    w("- π0.5 재현 실험에서 같은 GPU·같은 설정의 직렬 실행끼리도 액션 해시가 갈렸고, 한 번은 리셋 직후 물리 상태 해시가 같은데 "
+      "렌더링 이미지 해시가 달랐다. 호출별 해시를 남긴 재실행끼리는 앞선 호출의 관측·액션이 모두 같은 상태에서 환경 관측이 먼저 "
+      "달라졌다. 따라서 이 불일치는 병렬 실행 때문이 아니라 실행 간 비결정성(렌더링 포함)으로 본다(추정). GR00T·Xiaomi 워커는 "
+      "호출별 해시를 남기지 않아 관측과 액션 중 어느 쪽이 먼저 갈렸는지는 확인하지 않았다. 성공률 비교는 같은 에피소드·같은 프로세스에서 "
+      "조건을 연달아 돌린 짝이므로 이 차이는 짝 내부 잡음으로 들어간다.")
     w("")
     # ---- deviations
     w("## 계획·Threshold 프로토콜과 다른 점\n")

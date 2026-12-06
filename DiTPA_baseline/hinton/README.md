@@ -2,8 +2,6 @@
 
 계획서 "10단계(수정본)"의 DiTPA S2 기준선이다. 선택한 denoising 스텝에서 모든 층의 attention·FFN 출력을 직전에 계산한 스텝의 출력으로 대체하고, Euler 업데이트는 그대로 수행한다. 네 조합(π0.5-LIBERO, GR00T N1.6-LIBERO, GR00T N1.6-RoboCasa24, Xiaomi-RoboCasa24)에서 보정 에피소드로 스케줄을 정하고(A), 실행 경로를 검증한 뒤(B), 폐루프 성공률을 dense와 짝지어 비교했다(C). π0.5는 오프라인 오차도 비교했다(D). **지연시간은 측정하지 않았다**: 다른 사용자의 작업과 GPU를 공유하는 eager 실행이고, 지연시간은 별도 환경에서 잰다.
 
-> 중간 기록: GR00T N1.6 · RoboCasa Kitchen 24, Xiaomi-Robotics-1 · RoboCasa Kitchen 24의 평가가 아직 진행 중이다. 끝나면 같은 형식으로 채운다.
-
 ## A. 스케줄 (THOR_SCHEDULE_READY)
 
 | 조합 | 기본 스텝 | 맵 | 재사용 스텝 | 후보 스텝 | τ | 재사용 칸 | 명목 절감 |
@@ -14,8 +12,11 @@
 | GR00T N1.6 · LIBERO | 4 | [ditpa_d25](gr00t-libero/maps/ditpa_d25.json) | 1 | 1, 2 | 0.96366 | 64/256 | – |
 | GR00T N1.6 · RoboCasa Kitchen 24 | 4 | [ditpa_d50](gr00t-robocasa/maps/ditpa_d50.json) | 1, 2 | 1, 2, 3 | 0.95700 | 128/256 | – |
 | GR00T N1.6 · RoboCasa Kitchen 24 | 4 | [ditpa_d25](gr00t-robocasa/maps/ditpa_d25.json) | 1 | 1, 2 | 0.96829 | 64/256 | – |
-| Xiaomi-Robotics-1 · RoboCasa Kitchen 24 | 5 | 진행 중 | | | | | |
+| Xiaomi-Robotics-1 · RoboCasa Kitchen 24 | 5 | [ditpa_d40](xiaomi-robocasa/maps/ditpa_d40.json) | 2, 3 | 2, 3, 4 | 0.91632 | 144/360 | – |
+| Xiaomi-Robotics-1 · RoboCasa Kitchen 24 | 5 | [ditpa_d20](xiaomi-robocasa/maps/ditpa_d20.json) | 3 | 3, 4 | 0.93034 | 72/360 | – |
 
+- Xiaomi-Robotics-1 · RoboCasa Kitchen 24 ditpa_d40: 스텝 1의 단독 생략 MSE 중앙값(4.76e-05)은 선택 스텝의 최댓값(1.74e-04)보다 작았지만 코사인 점수(0.9009)가 τ보다 낮아 후보에서 빠졌다(DiTPA 규칙 그대로).
+- Xiaomi-Robotics-1 · RoboCasa Kitchen 24 ditpa_d20: 스텝 1, 2의 단독 생략 MSE 중앙값(4.76e-05, 6.23e-05)은 선택 스텝의 최댓값(1.74e-04)보다 작았지만 코사인 점수(0.9009, 0.9163)가 τ보다 낮아 후보에서 빠졌다(DiTPA 규칙 그대로).
 - 명목 절감은 π0.5만 exp2 비용 모델(x2core, Gemma expert 블록 외 연산 포함)로 계산했다. GR00T·Xiaomi는 재사용 칸 비율(예: 128/256)이 DiT attention·FFN 분기 중 생략 비율이다(norm·블록 외 연산 미포함).
 - 보정 에피소드는 Threshold 실험과 같다. LIBERO는 Spatial 태스크 0–9와 LIBERO-10 태스크 0·8·9의 init 20·21(26회), Kitchen 24는 각 태스크 시드 100·101(48회)이다. 모두 이 서버에서 dense로 다시 돌렸다.
 - 스텝 점수 s_k(k=1…n−1)는 스텝 k−1과 k의 attention·FFN 출력(잔차 합산 전 전체 텐서, FP32)의 코사인을 모든 층·분기에 대해 산술평균하고, 호출 평균을 에피소드별 동일 가중으로 평균한 값이다. 칸·호출 최솟값은 fit JSON의 `cos_min_cell_call`에 있다.
@@ -25,19 +26,24 @@
 
 ## C. 폐루프 성공률
 
-| 조합 | 조건 | 재사용 칸 | 스위트별 성공 | 전체 성공 | 얻음/잃음 | McNemar p | GPU |
-| --- | --- | ---: | --- | ---: | ---: | ---: | --- |
-| π0.5 · LIBERO | dense | 0 | libero_10 25/30 · libero_spatial 100/100 | 125/130 (96.2%) | – | – | RTX PRO 6000 x130 |
-| π0.5 · LIBERO | ditpa_d40 | 144 | libero_10 27/30 · libero_spatial 97/100 | 124/130 (95.4%) | +4/−5 | 1.000 | RTX PRO 6000 x130 |
-| π0.5 · LIBERO | ditpa_d20 | 72 | libero_10 26/30 · libero_spatial 99/100 | 125/130 (96.2%) | +2/−2 | 1.000 | RTX PRO 6000 x130 |
-| GR00T N1.6 · LIBERO | dense | 0 | libero_10 28/30 · libero_spatial 95/100 | 123/130 (94.6%) | – | – | RTX PRO 6000 x91 / RTX PRO 5000 x39 |
-| GR00T N1.6 · LIBERO | ditpa_d50 | 128 | libero_10 29/30 · libero_spatial 94/100 | 123/130 (94.6%) | +3/−3 | 1.000 | RTX PRO 6000 x91 / RTX PRO 5000 x39 |
-| GR00T N1.6 · LIBERO | ditpa_d25 | 64 | libero_10 28/30 · libero_spatial 96/100 | 124/130 (95.4%) | +4/−3 | 1.000 | RTX PRO 6000 x91 / RTX PRO 5000 x39 |
-| GR00T N1.6 · RoboCasa Kitchen 24 | 진행 중 | | | | | | |
-| Xiaomi-Robotics-1 · RoboCasa Kitchen 24 | 진행 중 | | | | | | |
+| 조합 | 조건 | 재사용 칸 | 스위트별 성공 | 전체 성공 | 얻음/잃음 | McNemar p | 초기 상태/관측 불일치 | GPU |
+| --- | --- | ---: | --- | ---: | ---: | ---: | ---: | --- |
+| π0.5 · LIBERO | dense | 0 | libero_10 25/30 · libero_spatial 100/100 | 125/130 (96.2%) | – | – | – | RTX PRO 6000 x130 |
+| π0.5 · LIBERO | ditpa_d40 | 144 | libero_10 27/30 · libero_spatial 97/100 | 124/130 (95.4%) | +4/−5 | 1.000 | 0/0 | RTX PRO 6000 x130 |
+| π0.5 · LIBERO | ditpa_d20 | 72 | libero_10 26/30 · libero_spatial 99/100 | 125/130 (96.2%) | +2/−2 | 1.000 | 0/0 | RTX PRO 6000 x130 |
+| GR00T N1.6 · LIBERO | dense | 0 | libero_10 28/30 · libero_spatial 95/100 | 123/130 (94.6%) | – | – | – | RTX PRO 6000 x91 / RTX PRO 5000 x39 |
+| GR00T N1.6 · LIBERO | ditpa_d50 | 128 | libero_10 29/30 · libero_spatial 94/100 | 123/130 (94.6%) | +3/−3 | 1.000 | 0/0 | RTX PRO 6000 x91 / RTX PRO 5000 x39 |
+| GR00T N1.6 · LIBERO | ditpa_d25 | 64 | libero_10 28/30 · libero_spatial 96/100 | 124/130 (95.4%) | +4/−3 | 1.000 | 0/0 | RTX PRO 6000 x91 / RTX PRO 5000 x39 |
+| GR00T N1.6 · RoboCasa Kitchen 24 | dense | 0 | kitchen24 153/240 | 153/240 (63.8%) | – | – | – | RTX PRO 5000 x125 / RTX PRO 6000 x115 |
+| GR00T N1.6 · RoboCasa Kitchen 24 | ditpa_d50 | 128 | kitchen24 159/240 | 159/240 (66.2%) | +26/−20 | 0.461 | 0/32 | RTX PRO 5000 x125 / RTX PRO 6000 x115 |
+| GR00T N1.6 · RoboCasa Kitchen 24 | ditpa_d25 | 64 | kitchen24 159/240 | 159/240 (66.2%) | +26/−20 | 0.461 | 0/34 | RTX PRO 5000 x125 / RTX PRO 6000 x115 |
+| Xiaomi-Robotics-1 · RoboCasa Kitchen 24 | dense | 0 | kitchen24 182/240 | 182/240 (75.8%) | – | – | – | RTX PRO 6000 x125 / RTX PRO 5000 x115 |
+| Xiaomi-Robotics-1 · RoboCasa Kitchen 24 | ditpa_d40 | 144 | kitchen24 177/240 | 177/240 (73.8%) | +10/−15 | 0.424 | 0/38 | RTX PRO 6000 x125 / RTX PRO 5000 x115 |
+| Xiaomi-Robotics-1 · RoboCasa Kitchen 24 | ditpa_d20 | 72 | kitchen24 176/240 | 176/240 (73.3%) | +9/−15 | 0.307 | 0/42 | RTX PRO 6000 x125 / RTX PRO 5000 x115 |
 
 - 평가 에피소드도 Threshold 실험과 같다. LIBERO는 13태스크 × init 0–9(Spatial 100 + LIBERO-10 30), Kitchen 24는 24태스크 × 시드 0–9(240). 에피소드 시드·호출별 노이즈·호출당 실행 액션 수·스텝 상한도 Threshold 러너와 같다.
 - 한 에피소드의 모든 조건(dense, 맵들)은 같은 프로세스·같은 GPU에서 연달아 실행했다. 두 GPU(RTX PRO 6000, RTX PRO 5000)는 같은 입력에서도 출력이 비트 단위로 다르므로 짝은 항상 같은 GPU 안에서만 만든다. 표의 GPU 열은 에피소드 수 분포다.
+- 초기 상태/관측 불일치는 dense와 짝지은 에피소드 중 리셋 직후 해시가 다른 수다. 상태는 물리 상태(LIBERO는 proprio 포함 비이미지 관측 또는 시뮬레이터 상태, Kitchen은 MuJoCo `sim.get_state()`), 관측은 렌더링 이미지를 포함한 해시다. 짝의 유효성은 상태 해시로 판단하고 (모든 짝에서 0이어야 함), 관측 해시 차이는 따로 센다. 팀원 H100 감사에서도 Kitchen은 물리 상태 해시가 같은데 초기 RGB 해시가 다른 태스크가 있었고, scene XML까지 같아도 RGB 채널 일부가 8비트 값 1만큼 달랐다(`H100_transfer/groot16-robocasa/results/audit.json`, `H100_transfer/xiaomi/reset_audit`). 여기서는 해시만 기록해 픽셀 차이 크기는 재지 않았다.
 - McNemar는 불일치 쌍(얻음·잃음)에 대한 양측 exact 이항검정이고 다중 비교 보정은 하지 않았다. [짝 비교](paired_success.csv) · 조합별 `paired_episodes.csv`(에피소드별), `by_task.csv`.
 
 ## B. 실행 경로
@@ -71,11 +77,31 @@ ditpa_d40 승률(호출별 MSE가 더 작은 비율, 동률 0.5): vs P_40 0.0%, 
 
 ## 직렬·병렬 일치 검사
 
-- π0.5 · LIBERO: 직렬 실행(GPU별 단일 워커) 16건 중 병렬 평가와 같은 GPU에서 돈 8건에서 초기 관측 해시·성공 여부·전체 액션 해시가 모두 같은 건수 7/8. GPU별: RTX PRO 6000 8건.
-  - 불일치: ditpa_d40 libero_10/9/5 (RTX PRO 6000): action_trace 다름.
-  - 재현 실험: 재실행 진행 중: serial_rep_cap14, serial_rep_cap12 남음
-- GR00T N1.6 · LIBERO: 직렬 실행(GPU별 단일 워커) 6건 중 병렬 평가와 같은 GPU에서 돈 6건에서 초기 관측 해시·성공 여부·전체 액션 해시가 모두 같은 건수 6/6. GPU별: RTX PRO 6000 6건.
+- π0.5 · LIBERO: 직렬 실행(GPU별 단일 워커) 16건 중 병렬 평가와 같은 GPU에서 돈 8건에서 초기 관측 해시·성공 여부·전체 액션 해시가 모두 같은 건수 7/8. GPU별(모두 같음/건수): RTX PRO 6000 7/8.
+  - 불일치: ditpa_d40 libero_10/9/5 (RTX PRO 6000, conf_g0): action_trace 다름.
+  - 재현 실험: d40 액션 해시 5종 / 7회, dense 2종 / 7회(같은 GPU0, 직렬 재실행 포함). 성공 여부는 모두 같다. 리셋 직후 물리 상태 해시는 같은데 렌더링 이미지 해시가 다른 실행 1회(dense/serial_rep_cap12). 호출별 해시를 남긴 실행끼리 비교한 3쌍 중 3쌍은 환경 관측(이미지·상태)이 먼저, 0쌍은 같은 관측에서 액션이 먼저 달라졌다. 처음 달라진 호출 번호: 26(0부터, 그 이전 호출의 관측·액션은 모두 같음). 결론(추정): 직렬·병렬 차이가 아니라 같은 실행 조건에서도 생기는 실행 간 비결정성이다.
+- GR00T N1.6 · LIBERO: 직렬 실행(GPU별 단일 워커) 12건 중 병렬 평가와 같은 GPU에서 돈 12건에서 초기 관측 해시·성공 여부·전체 액션 해시가 모두 같은 건수 11/12. GPU별(모두 같음/건수): RTX PRO 5000 5/6, RTX PRO 6000 6/6.
+  - 불일치: ditpa_d50 libero_10/9/8 (RTX PRO 5000, conf_post_g1): action_trace 다름.
+- GR00T N1.6 · RoboCasa Kitchen 24: 직렬 실행(GPU별 단일 워커) 18건 중 병렬 평가와 같은 GPU에서 돈 14건에서 초기 관측 해시·성공 여부·전체 액션 해시가 모두 같은 건수 8/14. GPU별(모두 같음/건수): RTX PRO 5000 6/6, RTX PRO 6000 2/8.
+  - 불일치: dense kitchen24/OpenDoubleDoor/0 (RTX PRO 6000, conf_g0): action_trace 다름.
+  - 불일치: ditpa_d50 kitchen24/OpenDoubleDoor/0 (RTX PRO 6000, conf_g0): action_trace 다름.
+  - 불일치: dense kitchen24/OpenDoubleDoor/0 (RTX PRO 6000, conf_post_g0): action_trace 다름.
+  - 불일치: dense kitchen24/CloseSingleDoor/9 (RTX PRO 6000, conf_post_g0): action_trace 다름.
+  - 불일치: ditpa_d50 kitchen24/OpenDoubleDoor/0 (RTX PRO 6000, conf_post_g0): action_trace 다름.
+  - 불일치: ditpa_d50 kitchen24/CloseSingleDoor/9 (RTX PRO 6000, conf_post_g0): action_trace 다름.
+- Xiaomi-Robotics-1 · RoboCasa Kitchen 24: 직렬 실행(GPU별 단일 워커) 12건 중 병렬 평가와 같은 GPU에서 돈 12건에서 초기 관측 해시·성공 여부·전체 액션 해시가 모두 같은 건수 3/12. GPU별(모두 같음/건수): RTX PRO 5000 3/6, RTX PRO 6000 0/6.
+  - 불일치: dense kitchen24/OpenDoubleDoor/0 (RTX PRO 6000, conf_post_g0): action_trace 다름.
+  - 불일치: dense kitchen24/OpenSingleDoor/2 (RTX PRO 6000, conf_post_g0): action_trace 다름.
+  - 불일치: dense kitchen24/CoffeePressButton/9 (RTX PRO 6000, conf_post_g0): action_trace 다름.
+  - 불일치: ditpa_d40 kitchen24/OpenDoubleDoor/0 (RTX PRO 6000, conf_post_g0): action_trace 다름.
+  - 불일치: ditpa_d40 kitchen24/OpenSingleDoor/2 (RTX PRO 6000, conf_post_g0): action_trace 다름.
+  - 불일치: ditpa_d40 kitchen24/CoffeePressButton/9 (RTX PRO 6000, conf_post_g0): action_trace 다름.
+  - 불일치: dense kitchen24/PnPStoveToCounter/6 (RTX PRO 5000, conf_post_g1): action_trace 다름.
+  - 불일치: dense kitchen24/CoffeePressButton/8 (RTX PRO 5000, conf_post_g1): action_trace 다름.
+  - 불일치: ditpa_d40 kitchen24/CoffeePressButton/8 (RTX PRO 5000, conf_post_g1): success, action_trace 다름.
 - 직렬 세트 중 평가에서 다른 GPU로 배정된 에피소드는 GPU 간 비교라 위 집계에서 뺐다(`conformance.json`의 `same_gpu`=false).
+- 같은 GPU 쌍 전체 46건 중 성공 여부가 같은 건수 45, 초기 관측 해시가 같은 건수 46, 전체 액션 해시가 다른 건수 17. 액션 해시 불일치는 재사용이 없는 dense 조건에서도 나왔다(GR00T N1.6 · RoboCasa Kitchen 24, Xiaomi-Robotics-1 · RoboCasa Kitchen 24). 따라서 재사용 경로 자체의 문제로 보지 않는다.
+- π0.5 재현 실험에서 같은 GPU·같은 설정의 직렬 실행끼리도 액션 해시가 갈렸고, 한 번은 리셋 직후 물리 상태 해시가 같은데 렌더링 이미지 해시가 달랐다. 호출별 해시를 남긴 재실행끼리는 앞선 호출의 관측·액션이 모두 같은 상태에서 환경 관측이 먼저 달라졌다. 따라서 이 불일치는 병렬 실행 때문이 아니라 실행 간 비결정성(렌더링 포함)으로 본다(추정). GR00T·Xiaomi 워커는 호출별 해시를 남기지 않아 관측과 액션 중 어느 쪽이 먼저 갈렸는지는 확인하지 않았다. 성공률 비교는 같은 에피소드·같은 프로세스에서 조건을 연달아 돌린 짝이므로 이 차이는 짝 내부 잡음으로 들어간다.
 
 ## 계획·Threshold 프로토콜과 다른 점
 
