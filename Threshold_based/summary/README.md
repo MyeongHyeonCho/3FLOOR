@@ -9,6 +9,25 @@
 | [GR00T N1.6 · RoboCasa24](gr00t-robocasa/) | Dense + 9 Th | H100 · 조건당 240회 | 156/240 (65.0%) → 144/240 (60.0%) | 199.0 → 136.3 ms |
 | [Xiaomi-Robotics-1 · RoboCasa24](xiaomi-robocasa/) | Dense + 11 Th | H100 · 조건당 240회 | 179/240 (74.6%) → 175/240 (72.9%) | 290.9 → 221.0 ms |
 
+## 슬라이드용 DiTPA 비교
+
+검은 막대는 왼쪽 축의 성공률, 빨간 점과 선은 오른쪽 축의 Jetson Thor E2E P50이다. Naive는 각 trade-off의 Dense 조건이다. Ours는 trade-off에 포함된 Th 맵을 E2E P50 오름차순으로 정렬해 지정한 순위에서 선택했다.
+
+[![Naive, DiTPA, Ours의 성공률과 E2E P50](ditpa_comparison/ditpa_comparison.png)](ditpa_comparison/ditpa_comparison.pdf)
+
+| 모델·벤치마크 | Ours 맵 | 지연 순위 | Ours 성공률 | Ours E2E P50 |
+|---|---|---:|---:|---:|
+| π0.5 · LIBERO | [Th 0.80](pi-libero/maps/th0.80.json) | 2 | 126/130 (96.9%) | 247.91 ms |
+| GR00T N1.6 · LIBERO | [Th 0.78](gr00t-libero/maps/th0.78.json) | 1 | 129/130 (99.2%) | 130.02 ms |
+| GR00T N1.6 · RoboCasa24 | [Th 0.82](gr00t-robocasa/maps/th0.82.json) | 2 | 155/240 (64.6%) | 140.47 ms |
+| Xiaomi-Robotics-1 · RoboCasa24 | [Th 0.80](xiaomi-robocasa/maps/th0.80.json) | 3 | 181/240 (75.4%) | 228.76 ms |
+
+Naive와 Ours 성공률은 LIBERO RTX 5090, RoboCasa24 H100에서 평가했다. Thor 고정 클록 지연은 조건당 LIBERO 39호출, RoboCasa24 72호출이다.
+
+LIBERO DiTPA 막대는 모델당 130회 폐루프 평가 그림의 DiTPA-τ 주 조건 판독값이며, 제공된 그림에 평가 GPU 모델은 나오지 않는다. DiTPA 지연은 연속 스텝 재사용으로 Thor 고정 클록에서 실측한 LIBERO-Long 5개 관측 × 3회 결과다. 두 지표에는 서로 다른 재사용 방식과 평가 표본이 쓰였다. RoboCasa24 DiTPA는 두 지표 모두 N/A다. [DiTPA 평가 원본](../ditpa_eval/)
+
+[슬라이드용 PDF](ditpa_comparison/ditpa_comparison.pdf) · [PNG](ditpa_comparison/ditpa_comparison.png) · [값·출처·맵 SHA-256 CSV](ditpa_comparison/points.csv)
+
 ## 측정 범위
 
 - **LIBERO 성공률**은 RTX 5090에서 13개 태스크 × 초기 상태 10개, Thor에서 같은 13개 태스크의 init 0을 평가했다. Thor 고정 클록 지연은 Dense 입력 13개 × 3회 재생으로 측정했다. RTX 5090에서 잰 P50 지연도 제공한다.
