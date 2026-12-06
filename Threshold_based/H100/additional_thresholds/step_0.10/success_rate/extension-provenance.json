@@ -1,0 +1,38 @@
+{
+  "original_success": {
+    "commit": "f1ddc401a98c5bc8b90855e26cd4b1218d836bce",
+    "path": "Threshold_based/H100/success_rate",
+    "episodes": 2400
+  },
+  "first_extension_success": {
+    "commit": "ed50b3e1428a627df8d71d7cfaa7c473e28d0548",
+    "path": "Threshold_based/H100/additional_thresholds/success_rate",
+    "episodes": 1920
+  },
+  "second_extension_success": {
+    "commit": "5856edde89032a9edafedc272d8c5619074f6775",
+    "path": "Threshold_based/H100/additional_thresholds/round2/success_rate",
+    "episodes": 960
+  },
+  "map_release": {
+    "commit": "3fcfede8341a8c01b957addd3d16bbf7876b44d2",
+    "path": "Threshold_based/H100/additional_thresholds/step_0.10"
+  },
+  "third_extension_episodes": 960,
+  "combined_success_episodes": 6240,
+  "profile_episodes_per_model": 48,
+  "repeats_per_task_per_condition": 10,
+  "new_thresholds": {
+    "gr00t-robocasa": [
+      "0.68",
+      "0.58"
+    ],
+    "xiaomi-robocasa": [
+      "0.62",
+      "0.52"
+    ]
+  },
+  "map_rule": "Equal-episode-weight empirical P10 versus last computed step",
+  "evaluation_schedule": "success-only",
+  "runner_sha256": "caf468e5b70f8127c872aaf734cec30bebb232ca1ba6e464384f2ea085f8fd5d"
+}
