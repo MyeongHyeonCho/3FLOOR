@@ -1,0 +1,38 @@
+{
+  "benchmark": "RoboCasa Kitchen atomic 24 / PandaOmron",
+  "task_horizons_Xiaomi": {
+    "PnPCounterToCab": 500,
+    "PnPCabToCounter": 500,
+    "PnPCounterToSink": 700,
+    "PnPSinkToCounter": 500,
+    "PnPCounterToMicrowave": 600,
+    "PnPMicrowaveToCounter": 500,
+    "PnPCounterToStove": 500,
+    "PnPStoveToCounter": 500,
+    "OpenSingleDoor": 500,
+    "CloseSingleDoor": 500,
+    "OpenDoubleDoor": 1000,
+    "CloseDoubleDoor": 700,
+    "OpenDrawer": 500,
+    "CloseDrawer": 500,
+    "TurnOnStove": 500,
+    "TurnOffStove": 500,
+    "TurnOnSinkFaucet": 500,
+    "TurnOffSinkFaucet": 500,
+    "TurnSinkSpout": 500,
+    "CoffeeSetupMug": 600,
+    "CoffeeServeMug": 600,
+    "CoffeePressButton": 300,
+    "TurnOnMicrowave": 500,
+    "TurnOffMicrowave": 500
+  },
+  "nvidia_documented_task_set_identical": true,
+  "sources": {
+    "Xiaomi": "https://github.com/XiaomiRobotics/Xiaomi-Robotics-1/tree/0dd7aef8dc87296246aae812a1f59ccb708e5546/eval_robocasa",
+    "NVIDIA": "https://github.com/NVIDIA/Isaac-GR00T/blob/708617f5716c63fc0a327391492ea2b91977ae90/examples/robocasa/README.md",
+    "previous_local_pi05_RoboCasa_runner": "/home/myeonghyeon_cho/WAM-VLA-analysis/experiments/denoising_sweep/scripts/run_pi05_robocasa_quick.py",
+    "NVIDIA_N1.6": "https://github.com/NVIDIA/Isaac-GR00T/blob/9b37aa1ce69c73c6d165233fa88128283bba4508/examples/robocasa/README.md"
+  },
+  "nvidia_example_command_max_steps": 720,
+  "note": "Task IDs coincide. Policy inputs, executed action horizon and simulation settings are model specific."
+}

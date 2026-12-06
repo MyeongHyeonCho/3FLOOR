@@ -1,0 +1,20 @@
+{
+  "repository": "MyeongHyeonCho/3FLOOR",
+  "commit": "d6d22dc5379227e1880f4322e8fb87517c8a6fef",
+  "archive": "Threshold_based/H100/bootstrap/H100-adapters.tar.gz",
+  "sha256": "1ab8bd11a83a29612840c6b9c7a2f69ae7b1ce9c1cfb5d00ab35548971fcd483",
+  "results_scope": {
+    "gr00t-robocasa": {
+      "profile": 48,
+      "evaluation": 960
+    },
+    "xiaomi-robocasa": {
+      "profile": 48,
+      "evaluation": 1440
+    }
+  },
+  "bootstrap_runner_identical_to_attached_runbook": true,
+  "profile_and_map_runner_sha256": "818765d9f172aacb0a63e6cf73c79f901e8e444bc8d75aee23f1492522cd5f14",
+  "split_evaluation_runner_sha256": "eb125f23976f2a553be044fc7f2bb81f728c42be4cee70a17850ba97a2be8bde",
+  "split_evaluation_protocol": "split-protocol.json"
+}
