@@ -1,0 +1,34 @@
+{
+  "pair": "xiaomi-robocasa",
+  "device": {
+    "pair": "xiaomi-robocasa",
+    "hostname": "thor-run-host",
+    "arch": "aarch64",
+    "gpu": "NVIDIA Thor",
+    "gpu_uuid": "thor-run-gpu",
+    "capability": [
+      11,
+      0
+    ],
+    "memory_bytes": 131856928768,
+    "torch_version": "2.10.0",
+    "cuda_version": "13.0",
+    "transformers_version": "4.57.1",
+    "flash_attn_version": "2.8.4"
+  },
+  "input_manifest_sha256": "1a7fcafcf7699890aeb5058784122602df218dc6b5857b1714e027945afc3cd6",
+  "map_sha256": {
+    "dense": null,
+    "th0.86": "b14c93cfe9be4cd3ec9745cff2c11e6b786840d286d977facc9990c90a3a20d3",
+    "th0.84": "e0326330ba390f003fa367f23abdd6dbaca5012912a452fd284d1df6255ded96",
+    "th0.82": "cc14e1246ef30af6f7f15ea5783d2c1ff343389e04fa9e1f2dc067c4bc4e625b",
+    "th0.80": "7b120170a7a4923a2900c53492018fd343592badf9b071b8e3838ea3760bf643",
+    "th0.76": "aee1690ceede7a23b1e874467c1afa3690a01c55d26806674b5ed4573e7cbe28",
+    "th0.72": "6907f5802b788c6612656955c59f59f0d14f7cdcec40eda7728c5862247f9b1d"
+  },
+  "seed": 20261206,
+  "rounds": 3,
+  "batch_size": 1,
+  "warmups_per_mode": 3,
+  "order": "one resident policy, deterministic shuffled observations, counterbalanced condition order"
+}

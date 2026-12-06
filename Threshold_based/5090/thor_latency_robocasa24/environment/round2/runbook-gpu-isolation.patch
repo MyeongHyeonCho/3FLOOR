@@ -1,0 +1,35 @@
+--- a/thor_robocasa.py
++++ b/thor_robocasa.py
+@@ -15,6 +15,8 @@
+ 
+ import numpy as np
+ 
++from gpu_isolation import assert_isolated
++
+ PAIRS = ("gr00t-robocasa", "xiaomi-robocasa")
+ WARMUPS = 3
+ SEED = 0
+@@ -268,6 +270,7 @@
+     with ExitStack() as stack:
+         events = StepEvents(torch, adapter.action_module, count, stack) if metric == "component" else None
+         for job, observation in zip(jobs, obs, strict=True):
++            assert_isolated()
+             torch.cuda.synchronize()
+             if events is None:
+                 start = time.perf_counter_ns()
+@@ -283,6 +286,7 @@
+             key = job["id"]
+             samples.append(dict(episode_id=key, **inputs[key], noise_seed=adapter.noise_seed(job),
+                                 action_sha256=action_sha(action), **value))
++    assert_isolated()
+     core.save(destination, dict(**header, samples=samples))
+     print(pair, mode, metric, len(samples), flush=True)
+ 
+@@ -424,6 +428,7 @@
+     modes = arg.condition or conditions(spec)
+     require(jobs and all(m in conditions(spec) for m in modes), "Unknown condition or episode key")
+ 
++    assert_isolated()
+     import torch
+ 
+     torch.backends.cudnn.benchmark = False

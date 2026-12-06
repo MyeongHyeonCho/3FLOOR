@@ -1,0 +1,351 @@
+2026-12-06T18:05:05+09:00
+NVPM VERB: Config file: /etc/nvpmodel.conf
+NVPM VERB: parsing done for /etc/nvpmodel.conf
+NVPM VERB: Current mode: NV Power Mode: 120W
+1
+NVPM VERB: PARAM CPU_ONLINE: ARG CORE_0: PATH /sys/devices/system/cpu/cpu0/online: REAL_VAL: 1 CONF_VAL: 1
+NVPM VERB: PARAM CPU_ONLINE: ARG CORE_1: PATH /sys/devices/system/cpu/cpu1/online: REAL_VAL: 1 CONF_VAL: 1
+NVPM VERB: PARAM CPU_ONLINE: ARG CORE_2: PATH /sys/devices/system/cpu/cpu2/online: REAL_VAL: 1 CONF_VAL: 1
+NVPM VERB: PARAM CPU_ONLINE: ARG CORE_3: PATH /sys/devices/system/cpu/cpu3/online: REAL_VAL: 1 CONF_VAL: 1
+NVPM VERB: PARAM CPU_ONLINE: ARG CORE_4: PATH /sys/devices/system/cpu/cpu4/online: REAL_VAL: 1 CONF_VAL: 1
+NVPM VERB: PARAM CPU_ONLINE: ARG CORE_5: PATH /sys/devices/system/cpu/cpu5/online: REAL_VAL: 1 CONF_VAL: 1
+NVPM VERB: PARAM CPU_ONLINE: ARG CORE_6: PATH /sys/devices/system/cpu/cpu6/online: REAL_VAL: 1 CONF_VAL: 1
+NVPM VERB: PARAM CPU_ONLINE: ARG CORE_7: PATH /sys/devices/system/cpu/cpu7/online: REAL_VAL: 1 CONF_VAL: 1
+NVPM VERB: PARAM CPU_ONLINE: ARG CORE_8: PATH /sys/devices/system/cpu/cpu8/online: REAL_VAL: 1 CONF_VAL: 1
+NVPM VERB: PARAM CPU_ONLINE: ARG CORE_9: PATH /sys/devices/system/cpu/cpu9/online: REAL_VAL: 1 CONF_VAL: 1
+NVPM VERB: PARAM CPU_ONLINE: ARG CORE_10: PATH /sys/devices/system/cpu/cpu10/online: REAL_VAL: 1 CONF_VAL: 1
+NVPM VERB: PARAM CPU_ONLINE: ARG CORE_11: PATH /sys/devices/system/cpu/cpu11/online: REAL_VAL: 1 CONF_VAL: 1
+NVPM VERB: PARAM CPU_ONLINE: ARG CORE_12: PATH /sys/devices/system/cpu/cpu12/online: REAL_VAL: 1 CONF_VAL: 1
+NVPM VERB: PARAM CPU_ONLINE: ARG CORE_13: PATH /sys/devices/system/cpu/cpu13/online: REAL_VAL: 1 CONF_VAL: 1
+NVPM VERB: Don't refer to GPU_POWER_GATING sysfs when using nvidia.ko
+NVPM VERB: PARAM GPU_POWER_GATING: ARG GPU_PG_MASK: PATH /dev/null: REAL_VAL: 1 CONF_VAL: 64
+NVPM VERB: PARAM GPU_POWER_CONTROL_ENABLE: ARG GPU_PWR_CNTL_EN: PATH /sys/devices/platform/bus@0/d0b0000000.pcie/pci0000:00/0000:00:00.0/0000:01:00.0/power/control: REAL_VAL: auto CONF_VAL: on
+NVPM VERB: PARAM CPU_AE_0: ARG MIN_FREQ: PATH /sys/devices/system/cpu/cpu0/cpufreq/scaling_min_freq: REAL_VAL: 972000 CONF_VAL: 972000
+NVPM VERB: PARAM CPU_AE_0: ARG MAX_FREQ: PATH /sys/devices/system/cpu/cpu0/cpufreq/scaling_max_freq: REAL_VAL: 2601000 CONF_VAL: 2601000
+NVPM VERB: PARAM CPU_AE_1: ARG MIN_FREQ: PATH /sys/devices/system/cpu/cpu1/cpufreq/scaling_min_freq: REAL_VAL: 972000 CONF_VAL: 972000
+NVPM VERB: PARAM CPU_AE_1: ARG MAX_FREQ: PATH /sys/devices/system/cpu/cpu1/cpufreq/scaling_max_freq: REAL_VAL: 2601000 CONF_VAL: 2601000
+NVPM VERB: PARAM CPU_AE_2: ARG MIN_FREQ: PATH /sys/devices/system/cpu/cpu2/cpufreq/scaling_min_freq: REAL_VAL: 972000 CONF_VAL: 972000
+NVPM VERB: PARAM CPU_AE_2: ARG MAX_FREQ: PATH /sys/devices/system/cpu/cpu2/cpufreq/scaling_max_freq: REAL_VAL: 2601000 CONF_VAL: 2601000
+NVPM VERB: PARAM CPU_AE_3: ARG MIN_FREQ: PATH /sys/devices/system/cpu/cpu3/cpufreq/scaling_min_freq: REAL_VAL: 972000 CONF_VAL: 972000
+NVPM VERB: PARAM CPU_AE_3: ARG MAX_FREQ: PATH /sys/devices/system/cpu/cpu3/cpufreq/scaling_max_freq: REAL_VAL: 2601000 CONF_VAL: 2601000
+NVPM VERB: PARAM CPU_AE_4: ARG MIN_FREQ: PATH /sys/devices/system/cpu/cpu4/cpufreq/scaling_min_freq: REAL_VAL: 972000 CONF_VAL: 972000
+NVPM VERB: PARAM CPU_AE_4: ARG MAX_FREQ: PATH /sys/devices/system/cpu/cpu4/cpufreq/scaling_max_freq: REAL_VAL: 2601000 CONF_VAL: 2601000
+NVPM VERB: PARAM CPU_AE_5: ARG MIN_FREQ: PATH /sys/devices/system/cpu/cpu5/cpufreq/scaling_min_freq: REAL_VAL: 972000 CONF_VAL: 972000
+NVPM VERB: PARAM CPU_AE_5: ARG MAX_FREQ: PATH /sys/devices/system/cpu/cpu5/cpufreq/scaling_max_freq: REAL_VAL: 2601000 CONF_VAL: 2601000
+NVPM VERB: PARAM CPU_AE_6: ARG MIN_FREQ: PATH /sys/devices/system/cpu/cpu6/cpufreq/scaling_min_freq: REAL_VAL: 972000 CONF_VAL: 972000
+NVPM VERB: PARAM CPU_AE_6: ARG MAX_FREQ: PATH /sys/devices/system/cpu/cpu6/cpufreq/scaling_max_freq: REAL_VAL: 2601000 CONF_VAL: 2601000
+NVPM VERB: PARAM CPU_AE_7: ARG MIN_FREQ: PATH /sys/devices/system/cpu/cpu7/cpufreq/scaling_min_freq: REAL_VAL: 972000 CONF_VAL: 972000
+NVPM VERB: PARAM CPU_AE_7: ARG MAX_FREQ: PATH /sys/devices/system/cpu/cpu7/cpufreq/scaling_max_freq: REAL_VAL: 2601000 CONF_VAL: 2601000
+NVPM VERB: PARAM CPU_AE_8: ARG MIN_FREQ: PATH /sys/devices/system/cpu/cpu8/cpufreq/scaling_min_freq: REAL_VAL: 972000 CONF_VAL: 972000
+NVPM VERB: PARAM CPU_AE_8: ARG MAX_FREQ: PATH /sys/devices/system/cpu/cpu8/cpufreq/scaling_max_freq: REAL_VAL: 2601000 CONF_VAL: 2601000
+NVPM VERB: PARAM CPU_AE_9: ARG MIN_FREQ: PATH /sys/devices/system/cpu/cpu9/cpufreq/scaling_min_freq: REAL_VAL: 972000 CONF_VAL: 972000
+NVPM VERB: PARAM CPU_AE_9: ARG MAX_FREQ: PATH /sys/devices/system/cpu/cpu9/cpufreq/scaling_max_freq: REAL_VAL: 2601000 CONF_VAL: 2601000
+NVPM VERB: PARAM CPU_AE_10: ARG MIN_FREQ: PATH /sys/devices/system/cpu/cpu10/cpufreq/scaling_min_freq: REAL_VAL: 972000 CONF_VAL: 972000
+NVPM VERB: PARAM CPU_AE_10: ARG MAX_FREQ: PATH /sys/devices/system/cpu/cpu10/cpufreq/scaling_max_freq: REAL_VAL: 2601000 CONF_VAL: 2601000
+NVPM VERB: PARAM CPU_AE_11: ARG MIN_FREQ: PATH /sys/devices/system/cpu/cpu11/cpufreq/scaling_min_freq: REAL_VAL: 972000 CONF_VAL: 972000
+NVPM VERB: PARAM CPU_AE_11: ARG MAX_FREQ: PATH /sys/devices/system/cpu/cpu11/cpufreq/scaling_max_freq: REAL_VAL: 2601000 CONF_VAL: 2601000
+NVPM VERB: PARAM CPU_AE_12: ARG MIN_FREQ: PATH /sys/devices/system/cpu/cpu12/cpufreq/scaling_min_freq: REAL_VAL: 972000 CONF_VAL: 972000
+NVPM VERB: PARAM CPU_AE_12: ARG MAX_FREQ: PATH /sys/devices/system/cpu/cpu12/cpufreq/scaling_max_freq: REAL_VAL: 2601000 CONF_VAL: 2601000
+NVPM VERB: PARAM CPU_AE_13: ARG MIN_FREQ: PATH /sys/devices/system/cpu/cpu13/cpufreq/scaling_min_freq: REAL_VAL: 972000 CONF_VAL: 972000
+NVPM VERB: PARAM CPU_AE_13: ARG MAX_FREQ: PATH /sys/devices/system/cpu/cpu13/cpufreq/scaling_max_freq: REAL_VAL: 2601000 CONF_VAL: 2601000
+NVPM VERB: PARAM GPU: ARG MIN_FREQ: PATH /sys/class/devfreq/gpu-gpc-0/min_freq: REAL_VAL: 315000000 CONF_VAL: 315000000
+NVPM VERB: PARAM GPU: ARG MAX_FREQ: PATH /sys/class/devfreq/gpu-gpc-0/max_freq: REAL_VAL: 1386000000 CONF_VAL: 1386000000
+NVPM VERB: PARAM VIDEO: ARG MIN_FREQ: PATH /sys/class/devfreq/gpu-nvd-0/min_freq: REAL_VAL: 315000000 CONF_VAL: 315000000
+NVPM VERB: PARAM VIDEO: ARG MAX_FREQ: PATH /sys/class/devfreq/gpu-nvd-0/max_freq: REAL_VAL: 1557000000 CONF_VAL: 1557000000
+NVPM VERB: PARAM GPU_POWER_CONTROL_DISABLE: ARG GPU_PWR_CNTL_DIS: PATH /sys/devices/platform/bus@0/d0b0000000.pcie/pci0000:00/0000:00:00.0/0000:01:00.0/power/control: REAL_VAL: auto CONF_VAL: auto
+NVPM VERB: PARAM EMC: ARG MAX_FREQ: PATH /sys/class/devfreq/bwmgr/max_freq: REAL_VAL: 4266000000 CONF_VAL: 4266000000
+NVPM VERB: PARAM PVA0_VPS: ARG MAX_FREQ: PATH /sys/devices/platform/bus@0/8181200000.host1x/818c000000.pva0/clk_cap/pva0_vps: REAL_VAL: 1215000000 CONF_VAL: 1215000000
+NVPM VERB: PARAM PVA0_AXI: ARG MAX_FREQ: PATH /sys/devices/platform/bus@0/8181200000.host1x/818c000000.pva0/clk_cap/pva0_cpu_axi: REAL_VAL: 909000000 CONF_VAL: 909000000
+
+==============NVSMI LOG==============
+
+Timestamp                                              : Sun Dec  6 18:05:05 2026
+Driver Version                                         : 595.78
+CUDA Version                                           : 13.2
+
+Attached GPUs                                          : 1
+GPU 00000000:01:00.0
+    Product Name                                       : NVIDIA Thor
+    Product Brand                                      : GeForce
+    Product Architecture                               : Blackwell
+    Display Mode                                       : Requested functionality has been deprecated
+    Display Attached                                   : No
+    Display Active                                     : Disabled
+    Persistence Mode                                   : Disabled
+    Addressing Mode                                    : ATS
+    MIG Mode
+        Current                                        : Disabled
+        Pending                                        : Disabled
+    Accounting Mode                                    : Disabled
+    Accounting Mode Buffer Size                        : 4000
+    Driver Model
+        Current                                        : N/A
+        Pending                                        : N/A
+    Serial Number                                      : N/A
+    GPU UUID                                           : thor-run-gpu
+    GPU PDI                                            : 0x390d81d6c78ecedd
+    Minor Number                                       : 0
+    VBIOS Version                                      : N/A
+    MultiGPU Board                                     : No
+    Board ID                                           : 0x100
+    Board Part Number                                  : N/A
+    GPU Part Number                                    : 2B00--A1
+    FRU Part Number                                    : N/A
+    Platform Info
+        Chassis Serial Number                          : N/A
+        Slot Number                                    : N/A
+        Tray Index                                     : N/A
+        Host ID                                        : N/A
+        Peer Type                                      : N/A
+        Module Id                                      : N/A
+        GPU Fabric GUID                                : N/A
+    Inforom Version
+        Image Version                                  : N/A
+        OEM Object                                     : N/A
+        ECC Object                                     : N/A
+        Power Management Object                        : N/A
+    Inforom BBX Object Flush
+        Latest Timestamp                               : N/A
+        Latest Duration                                : N/A
+    GPU Operation Mode
+        Current                                        : N/A
+        Pending                                        : N/A
+    GPU C2C Mode                                       : Disabled
+    GPU Virtualization Mode
+        Virtualization Mode                            : None
+        Host VGPU Mode                                 : N/A
+        vGPU Heterogeneous Mode                        : N/A
+    GPU Recovery Action                                : None
+    GSP Firmware Version                               : 595.78
+    IBMNPU
+        Relaxed Ordering Mode                          : N/A
+    PCI
+        Bus                                            : 0x01
+        Device                                         : 0x00
+        Domain                                         : 0x0000
+        Base Classcode                                 : 0x3
+        Sub Classcode                                  : 0x2
+        Device Id                                      : 0x2B0010DE
+        Bus Id                                         : 00000000:01:00.0
+        Sub System Id                                  : 0x00000000
+        GPU Link Info
+            PCIe Generation
+                Max                                    : 1
+                Current                                : 1
+                Device Current                         : 1
+                Device Max                             : 5
+                Host Max                               : 1
+            Link Width
+                Max                                    : 16x
+                Current                                : 1x
+        Bridge Chip
+            Type                                       : N/A
+            Firmware                                   : N/A
+        Replays Since Reset                            : 0
+        Replay Number Rollovers                        : 0
+        Tx Throughput                                  : N/A
+        Rx Throughput                                  : N/A
+        Atomic Caps Outbound                           : FETCHADD_32 FETCHADD_64 SWAP_32 SWAP_64 CAS_32 CAS_64
+        Atomic Caps Inbound                            : N/A
+    Fan Speed                                          : N/A
+    Performance State                                  : N/A
+    Clocks Event Reasons                               : N/A
+    Clocks Event Reasons Counters
+        SW Power Capping                               : N/A
+        Sync Boost                                     : N/A
+        SW Thermal Slowdown                            : N/A
+        HW Thermal Slowdown                            : N/A
+        HW Power Braking                               : N/A
+    Sparse Operation Mode                              : N/A
+    FB Memory Usage
+        Total                                          : N/A
+        Reserved                                       : N/A
+        Used                                           : N/A
+        Free                                           : N/A
+    BAR1 Memory Usage
+        Total                                          : N/A
+        Used                                           : N/A
+        Free                                           : N/A
+    Conf Compute Protected Memory Usage
+        Total                                          : 0 MiB
+        Used                                           : 0 MiB
+        Free                                           : 0 MiB
+    Compute Mode                                       : Default
+    Utilization
+        GPU                                            : 0 %
+        Memory                                         : 0 %
+        Encoder                                        : 0 %
+        Decoder                                        : 0 %
+        JPEG                                           : 0 %
+        OFA                                            : 0 %
+    Encoder Stats
+        Active Sessions                                : 0
+        Average FPS                                    : 0
+        Average Latency                                : 0
+    FBC Stats
+        Active Sessions                                : 0
+        Average FPS                                    : 0
+        Average Latency                                : 0
+    DRAM Encryption Mode
+        Current                                        : N/A
+        Pending                                        : N/A
+    ECC Mode
+        Current                                        : N/A
+        Pending                                        : N/A
+    ECC Errors
+        Volatile
+            SRAM Correctable                           : N/A
+            SRAM Uncorrectable Parity                  : N/A
+            SRAM Uncorrectable SEC-DED                 : N/A
+            DRAM Correctable                           : N/A
+            DRAM Uncorrectable                         : N/A
+        Aggregate
+            SRAM Correctable                           : N/A
+            SRAM Uncorrectable Parity                  : N/A
+            SRAM Uncorrectable SEC-DED                 : N/A
+            DRAM Correctable                           : N/A
+            DRAM Uncorrectable                         : N/A
+            SRAM Threshold Exceeded                    : N/A
+        Aggregate Uncorrectable SRAM Sources
+            SRAM L2                                    : N/A
+            SRAM SM                                    : N/A
+            SRAM Microcontroller                       : N/A
+            SRAM PCIE                                  : N/A
+            SRAM Other                                 : N/A
+        Channel Repair Pending                         : N/A
+        TPC Repair Pending                             : N/A
+        Unrepairable Memory                            : N/A
+    Retired Pages
+        Single Bit ECC                                 : N/A
+        Double Bit ECC                                 : N/A
+        Pending Page Blacklist                         : N/A
+    Remapped Rows                                      : N/A
+    Temperature
+        GPU Current Temp                               : 37 C
+        GPU T.Limit Temp                               : N/A
+        GPU Shutdown Temp                              : N/A
+        GPU Slowdown Temp                              : N/A
+        GPU Max Operating Temp                         : N/A
+        GPU Target Temperature                         : N/A
+        Memory Current Temp                            : N/A
+        Memory Max Operating Temp                      : N/A
+    GPU Power Readings
+        Average Power Draw                             : N/A
+        Instantaneous Power Draw                       : 1.97 W
+        Current Power Limit                            : N/A
+        Requested Power Limit                          : N/A
+        Default Power Limit                            : N/A
+        Min Power Limit                                : N/A
+        Max Power Limit                                : N/A
+    GPU Memory Power Readings
+        Average Power Draw                             : N/A
+        Instantaneous Power Draw                       : N/A
+    Module Power Readings
+        Average Power Draw                             : N/A
+        Instantaneous Power Draw                       : N/A
+        Current Power Limit                            : N/A
+        Requested Power Limit                          : N/A
+        Default Power Limit                            : N/A
+        Min Power Limit                                : N/A
+        Max Power Limit                                : N/A
+    Power Smoothing                                    : N/A
+    Workload Power Profiles
+        Requested Profiles                             : N/A
+        Enforced Profiles                              : N/A
+    EDPp Multiplier                                    : N/A
+    Clocks
+        Graphics                                       : 315 MHz
+        SM                                             : N/A
+        Memory                                         : N/A
+        Video                                          : 315 MHz
+    Applications Clocks
+        Graphics                                       : Requested functionality has been deprecated
+        Memory                                         : Requested functionality has been deprecated
+    Default Applications Clocks
+        Graphics                                       : Requested functionality has been deprecated
+        Memory                                         : Requested functionality has been deprecated
+    Deferred Clocks
+        Memory                                         : N/A
+    Max Clocks
+        Graphics                                       : N/A
+        SM                                             : N/A
+        Memory                                         : N/A
+        Video                                          : N/A
+    Max Customer Boost Clocks
+        Graphics                                       : N/A
+    Clock Policy
+        Auto Boost                                     : N/A
+        Auto Boost Default                             : N/A
+    Fabric
+        State                                          : N/A
+        Status                                         : N/A
+        CliqueId                                       : N/A
+        ClusterUUID                                    : N/A
+        Health
+            Summary                                    : N/A
+            Bandwidth                                  : N/A
+            Route Recovery in progress                 : N/A
+            Route Unhealthy                            : N/A
+            Access Timeout Recovery                    : N/A
+            Incorrect Configuration                    : N/A
+            Partition Assigned                         : N/A
+    Processes
+        GPU instance ID                   : N/A
+        Compute instance ID               : N/A
+        Process ID                        : 2653
+            Type                          : G
+            Name                          : /usr/lib/xorg/Xorg
+            Used GPU Memory               : 48 MiB
+        GPU instance ID                   : N/A
+        Compute instance ID               : N/A
+        Process ID                        : 2715
+            Type                          : G
+            Name                          : /usr/bin/gnome-shell
+            Used GPU Memory               : 29 MiB
+    Capabilities
+        EGM                                            : disabled
+
+{
+  "power_mode": "NV Power Mode: 120W\n1",
+  "device": "thor-run-gpu, NVIDIA Thor, 00000000:01:00.0, 595.78",
+  "clock_limits_hz": {
+    "gpu-gpc-0": {
+      "max_freq": 1386000000,
+      "min_freq": 315000000
+    },
+    "bwmgr": {
+      "max_freq": 4266000000,
+      "min_freq": 665600000
+    }
+  },
+  "cpu_clock_limits_khz": {
+    "policy0": {
+      "scaling_max_freq": 2601000,
+      "scaling_min_freq": 972000
+    },
+    "policy10": {
+      "scaling_max_freq": 2601000,
+      "scaling_min_freq": 972000
+    },
+    "policy12": {
+      "scaling_max_freq": 2601000,
+      "scaling_min_freq": 972000
+    },
+    "policy2": {
+      "scaling_max_freq": 2601000,
+      "scaling_min_freq": 972000
+    },
+    "policy4": {
+      "scaling_max_freq": 2601000,
+      "scaling_min_freq": 972000
+    },
+    "policy6": {
+      "scaling_max_freq": 2601000,
+      "scaling_min_freq": 972000
+    },
+    "policy8": {
+      "scaling_max_freq": 2601000,
+      "scaling_min_freq": 972000
+    }
+  }
+}

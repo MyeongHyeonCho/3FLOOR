@@ -1,0 +1,11 @@
+{
+  "pair": "xiaomi-robocasa",
+  "python": "3.12.3",
+  "torch": "2.10.0",
+  "torchvision": "0.25.0",
+  "cuda": "13.0",
+  "transformers": "4.57.1",
+  "flash_attn": "2.8.4",
+  "device": "_CudaDeviceProperties(name='NVIDIA Thor', major=11, minor=0, total_memory=125748MB, multi_processor_count=20, uuid=thor-run-gpu, pci_bus_id=1, pci_device_id=0, pci_domain_id=0, L2_cache_size=32MB)",
+  "bf16_flash_attn_ms": 3.2458879947662354
+}

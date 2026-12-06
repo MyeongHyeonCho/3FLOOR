@@ -1,0 +1,33 @@
+{
+  "pair": "gr00t-robocasa",
+  "device": {
+    "pair": "gr00t-robocasa",
+    "hostname": "thor-run-host",
+    "arch": "aarch64",
+    "gpu": "NVIDIA Thor",
+    "gpu_uuid": "thor-run-gpu",
+    "capability": [
+      11,
+      0
+    ],
+    "memory_bytes": 131856928768,
+    "torch_version": "2.10.0",
+    "cuda_version": "13.0",
+    "transformers_version": "4.51.3",
+    "flash_attn_version": "2.8.4"
+  },
+  "input_manifest_sha256": "542034a320f37bf509af1fbfabc483212295f6d229ba39e8cd30f4771a77b303",
+  "map_sha256": {
+    "dense": null,
+    "th0.90": "28736af370556b0514cd0628b572b9abeb09d47d99279cacfb4ed9a94cb9c4de",
+    "th0.88": "53306ad50aa639b4708735231d17830e2c4378054c4baaf7c79d92699103f332",
+    "th0.86": "6a3217c76469e96ff53dba87cb125a49588cd2a8473c02c2be3f476ce6436d28",
+    "th0.82": "9e138d8c61f67335aa2bf8814bdcddcb1aa36ef06ebdb73c1b4518da7b9aeefb",
+    "th0.78": "f4dc27fb83d420bb5f90bf12e9e6dde6268d233520ed88bebfb1670378134322"
+  },
+  "seed": 20261206,
+  "rounds": 3,
+  "batch_size": 1,
+  "warmups_per_mode": 3,
+  "order": "one resident policy, deterministic shuffled observations, counterbalanced condition order"
+}

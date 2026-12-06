@@ -1,0 +1,74 @@
+{
+  "expected_rollouts": 240,
+  "rollouts": 240,
+  "rollouts_by_condition": {
+    "dense": 24,
+    "th0.98": 24,
+    "th0.96": 24,
+    "th0.94": 24,
+    "th0.92": 24,
+    "th0.90": 24,
+    "th0.88": 24,
+    "th0.86": 24,
+    "th0.82": 24,
+    "th0.78": 24
+  },
+  "dense_npz_verified": 24,
+  "pending_dense_npz": [],
+  "paired_initial_states": 216,
+  "initial_rgb_mismatches": [
+    {
+      "condition": "th0.98",
+      "episode_id": "PnPMicrowaveToCounter_s000",
+      "dense_sha256": "15d3e1f1af8c493108bd6136e678f73d9cce5c363b3d1e3ae015afb9eb8c2f42",
+      "rollout_sha256": "7d2aaad48215c500cb35c0ffac47859c00ce6f4566f5c0e39e7152aac4f868aa"
+    },
+    {
+      "condition": "th0.96",
+      "episode_id": "PnPMicrowaveToCounter_s000",
+      "dense_sha256": "15d3e1f1af8c493108bd6136e678f73d9cce5c363b3d1e3ae015afb9eb8c2f42",
+      "rollout_sha256": "c3a2ab7dd5e38c411ad0b5d70da46fe963c0df1416f09070bed963195dcfa5ae"
+    },
+    {
+      "condition": "th0.94",
+      "episode_id": "PnPMicrowaveToCounter_s000",
+      "dense_sha256": "15d3e1f1af8c493108bd6136e678f73d9cce5c363b3d1e3ae015afb9eb8c2f42",
+      "rollout_sha256": "7d2aaad48215c500cb35c0ffac47859c00ce6f4566f5c0e39e7152aac4f868aa"
+    },
+    {
+      "condition": "th0.90",
+      "episode_id": "PnPMicrowaveToCounter_s000",
+      "dense_sha256": "15d3e1f1af8c493108bd6136e678f73d9cce5c363b3d1e3ae015afb9eb8c2f42",
+      "rollout_sha256": "90400226ddd0f71fbb2d23b6c63f4cd02714a70e5f74bed71c43f62b8a18396e"
+    },
+    {
+      "condition": "th0.88",
+      "episode_id": "PnPMicrowaveToCounter_s000",
+      "dense_sha256": "15d3e1f1af8c493108bd6136e678f73d9cce5c363b3d1e3ae015afb9eb8c2f42",
+      "rollout_sha256": "c3a2ab7dd5e38c411ad0b5d70da46fe963c0df1416f09070bed963195dcfa5ae"
+    },
+    {
+      "condition": "th0.86",
+      "episode_id": "OpenSingleDoor_s000",
+      "dense_sha256": "85558864148ac9369fb27c61a2321be67fcdf1f0c0417935d1ee44194636918e",
+      "rollout_sha256": "049ade0df57aaab4b0854f858bb00cb20be37337cbdb9246574c2d171d187271"
+    },
+    {
+      "condition": "th0.86",
+      "episode_id": "PnPMicrowaveToCounter_s000",
+      "dense_sha256": "15d3e1f1af8c493108bd6136e678f73d9cce5c363b3d1e3ae015afb9eb8c2f42",
+      "rollout_sha256": "c3a2ab7dd5e38c411ad0b5d70da46fe963c0df1416f09070bed963195dcfa5ae"
+    },
+    {
+      "condition": "th0.82",
+      "episode_id": "PnPMicrowaveToCounter_s000",
+      "dense_sha256": "15d3e1f1af8c493108bd6136e678f73d9cce5c363b3d1e3ae015afb9eb8c2f42",
+      "rollout_sha256": "7d2aaad48215c500cb35c0ffac47859c00ce6f4566f5c0e39e7152aac4f868aa"
+    }
+  ],
+  "e2e_samples": 240,
+  "action_samples": 240,
+  "paired_replay_hashes": 240,
+  "maps_verified": 9,
+  "saved_dense_inputs": 24
+}

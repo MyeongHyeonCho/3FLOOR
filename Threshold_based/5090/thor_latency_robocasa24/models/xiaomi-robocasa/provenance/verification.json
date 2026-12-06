@@ -1,0 +1,40 @@
+{
+  "expected_rollouts": 288,
+  "rollouts": 288,
+  "rollouts_by_condition": {
+    "dense": 24,
+    "th0.96": 24,
+    "th0.94": 24,
+    "th0.92": 24,
+    "th0.90": 24,
+    "th0.88": 24,
+    "th0.86": 24,
+    "th0.84": 24,
+    "th0.82": 24,
+    "th0.80": 24,
+    "th0.76": 24,
+    "th0.72": 24
+  },
+  "dense_npz_verified": 24,
+  "pending_dense_npz": [],
+  "paired_initial_states": 264,
+  "initial_rgb_mismatches": [
+    {
+      "condition": "th0.90",
+      "episode_id": "PnPMicrowaveToCounter_s000",
+      "dense_sha256": "c29024fba9e1958a38ad0cec4bf317a044744e50f81c0cf7d71287ab7b4bdbd9",
+      "rollout_sha256": "8d4751a907437beca2c53a9d99d57f7fdc2fe7f70214daccfa7d10474f72d06a"
+    },
+    {
+      "condition": "th0.86",
+      "episode_id": "PnPMicrowaveToCounter_s000",
+      "dense_sha256": "c29024fba9e1958a38ad0cec4bf317a044744e50f81c0cf7d71287ab7b4bdbd9",
+      "rollout_sha256": "8d4751a907437beca2c53a9d99d57f7fdc2fe7f70214daccfa7d10474f72d06a"
+    }
+  ],
+  "e2e_samples": 288,
+  "action_samples": 288,
+  "paired_replay_hashes": 288,
+  "maps_verified": 11,
+  "saved_dense_inputs": 24
+}

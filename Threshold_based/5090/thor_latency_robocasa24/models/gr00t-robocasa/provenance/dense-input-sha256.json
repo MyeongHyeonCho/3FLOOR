@@ -1,0 +1,242 @@
+[
+  {
+    "episode_id": "PnPCounterToCab_s000",
+    "filename": "PnPCounterToCab_s000.npz",
+    "bytes": 208831,
+    "noise_seed": 0,
+    "snapshot_sha256": "a61f5063cca694b9bf5305d90c02903b1e73ae468979468b9026c572533810ed",
+    "initial_observation": "0eb5981e91bfea43b2fa4fb20724ddf150e4e31400d8c4e4e9dff23ddd051344",
+    "initial_state": "0b9f4171691e603896d9836dcf36332bed7485eccfcbcc0864c147d19523ec61",
+    "instruction": "pick the sweet potato from the counter and place it in the cabinet"
+  },
+  {
+    "episode_id": "PnPCabToCounter_s000",
+    "filename": "PnPCabToCounter_s000.npz",
+    "bytes": 207323,
+    "noise_seed": 1000,
+    "snapshot_sha256": "f22aec64c3eac12f0c5fa5d3b94d7ab250927f62f81501fb7d432a93e44c681e",
+    "initial_observation": "c73e00ec1c25c2aa21cad7528e047c9bb545a88ce2f5667aa961fafd204df81f",
+    "initial_state": "75b77756bad6ddde0f45109188a40a5927d8b24b52987103a69f7b30cbda731b",
+    "instruction": "pick the sweet potato from the cabinet and place it on the counter"
+  },
+  {
+    "episode_id": "PnPCounterToSink_s000",
+    "filename": "PnPCounterToSink_s000.npz",
+    "bytes": 176055,
+    "noise_seed": 2000,
+    "snapshot_sha256": "7233e6bf025e84e1fb88a66cb3f3d5b1871123e6b850d9df36e3e464358ed2e1",
+    "initial_observation": "13f082fb7f9456ede180c496c5192e92183e51fa2d52cda1c750e93271bac7ee",
+    "initial_state": "e13f18330259472e3240e442f04117ba9d811f57d32c45dd94f25179749be588",
+    "instruction": "pick the wine from the counter and place it in the sink"
+  },
+  {
+    "episode_id": "PnPSinkToCounter_s000",
+    "filename": "PnPSinkToCounter_s000.npz",
+    "bytes": 175474,
+    "noise_seed": 3000,
+    "snapshot_sha256": "f56414c73350e6c8b8171f48ced6545460258921f68924a46c7d29174e451866",
+    "initial_observation": "74c2ffcf349a6050f299bcc9d0c78b6e4b437609b0d21951e9a7d25b81c8c6fd",
+    "initial_state": "3aac2e8ffec6a84408159ee4cbc91db7050c39ef8f713f26cd3ef3d3ab3f4316",
+    "instruction": "pick the apple from the sink and place it on the plate located on the counter"
+  },
+  {
+    "episode_id": "PnPCounterToMicrowave_s000",
+    "filename": "PnPCounterToMicrowave_s000.npz",
+    "bytes": 155371,
+    "noise_seed": 4000,
+    "snapshot_sha256": "9b1b902c780f08b9c3f2de6ca4d8f8669000ef1587a43482c9629d09944f8f30",
+    "initial_observation": "b23208ba69d164420c0afb93844d567f3587644ecceaa4232b9c6f322177ba05",
+    "initial_state": "558e72dda5b49d803653bbbfa2a25264fcfffa82e037f403fc70807c198ca55a",
+    "instruction": "pick the cheese from the counter and place it in the microwave"
+  },
+  {
+    "episode_id": "PnPMicrowaveToCounter_s000",
+    "filename": "PnPMicrowaveToCounter_s000.npz",
+    "bytes": 154695,
+    "noise_seed": 5000,
+    "snapshot_sha256": "cd2c9d804c92ffb302335c1c2d351080dfab70e44dea21f1c319832ba16497d7",
+    "initial_observation": "15d3e1f1af8c493108bd6136e678f73d9cce5c363b3d1e3ae015afb9eb8c2f42",
+    "initial_state": "053f85ba1e2ba40ff1b558e91278f4245feaa0736304cbebf34920845248b630",
+    "instruction": "pick the cheese from the microwave and place it on plate located on the counter"
+  },
+  {
+    "episode_id": "PnPCounterToStove_s000",
+    "filename": "PnPCounterToStove_s000.npz",
+    "bytes": 197300,
+    "noise_seed": 6000,
+    "snapshot_sha256": "8a1379613c98c6337db8aa2bf8a82fa29a9788d3f02e31e5eb05f92e8b86fe2e",
+    "initial_observation": "e31e74ddd9fd9b3addf9ff767e3f89a51aaef47974ded7e2b1dc3668ffd073e9",
+    "initial_state": "6a75f2d16b489e4d433d8e21a3ed919ce39f156a6fcd634c9640a24e40541015",
+    "instruction": "pick the lemon from the plate and place it in the pan"
+  },
+  {
+    "episode_id": "PnPStoveToCounter_s000",
+    "filename": "PnPStoveToCounter_s000.npz",
+    "bytes": 140144,
+    "noise_seed": 7000,
+    "snapshot_sha256": "4b6584b589dad39829efb26044515ecddf92f86667343d67b87996e36cb11586",
+    "initial_observation": "868b8c88b7a816ac36c51109a692fd1b98de7ba7eae7c7a2b61a6f695b914342",
+    "initial_state": "46ff343a96fbf7d4210d56524a5d9dda0eca2883bc6e4cd711f2c399854f93ce",
+    "instruction": "pick the sweet potato from the pan and place it on the plate"
+  },
+  {
+    "episode_id": "OpenSingleDoor_s000",
+    "filename": "OpenSingleDoor_s000.npz",
+    "bytes": 120539,
+    "noise_seed": 8000,
+    "snapshot_sha256": "cf97ee82bbc8f12de7dc29776a660877b9a5cc784424db4d66700e2347a12698",
+    "initial_observation": "85558864148ac9369fb27c61a2321be67fcdf1f0c0417935d1ee44194636918e",
+    "initial_state": "9c8eaf7568eebb3e99789c51a22a67f8abf167518884915a2d408d5e65920576",
+    "instruction": "open the microwave door"
+  },
+  {
+    "episode_id": "CloseSingleDoor_s000",
+    "filename": "CloseSingleDoor_s000.npz",
+    "bytes": 139690,
+    "noise_seed": 9000,
+    "snapshot_sha256": "0c949fa65c47d94180bed019705dbf5bd33ad5edb6032e13887f9ba1cc708e12",
+    "initial_observation": "e528a7b8539c83df6999a5a71b0a62958fa31f103b0da4de1e47533207a6c81b",
+    "initial_state": "9ca69f33cb1c102763e30ba12ec2811935cebc64a560bd802675c13a39393748",
+    "instruction": "close the microwave door"
+  },
+  {
+    "episode_id": "OpenDoubleDoor_s000",
+    "filename": "OpenDoubleDoor_s000.npz",
+    "bytes": 173424,
+    "noise_seed": 10000,
+    "snapshot_sha256": "b24ad3a486fea44092b968d68b42d053e389522183948a47b1818fa6f84b32fe",
+    "initial_observation": "95b799967b899b7653e08809cce05e2c0926f234f20c76ba60ce0a70aad531c0",
+    "initial_state": "988dc760db7067d2d5a7ca87bc3bc85374bf950da04a9e9865e10e5c90443066",
+    "instruction": "open the cabinet doors"
+  },
+  {
+    "episode_id": "CloseDoubleDoor_s000",
+    "filename": "CloseDoubleDoor_s000.npz",
+    "bytes": 173950,
+    "noise_seed": 11000,
+    "snapshot_sha256": "7b1e04887e097cdca30d2bab4246c4d2ba2ac0bfebaeaea1c27254a601e6d2f1",
+    "initial_observation": "01e53d8cf373193186da7c6645d60490c496b8113fc34909cadb5c8f69e53e68",
+    "initial_state": "3a7dc2db36d7cea8e36e81c4fd0a2b106eff896abd707e282a8942d216f5949e",
+    "instruction": "close the cabinet doors"
+  },
+  {
+    "episode_id": "OpenDrawer_s000",
+    "filename": "OpenDrawer_s000.npz",
+    "bytes": 184616,
+    "noise_seed": 12000,
+    "snapshot_sha256": "ddf98425670a667ff55d14fad1df705c9c41f915cb655aba64fe5ee251c8d764",
+    "initial_observation": "2f2b44829aa45c90f7527abaeed051bd39bebb2647c415f5146792315c4fb605",
+    "initial_state": "40f25c6985121e944bdfc3fa7eb5d894a86fd5d24f5f339987b289813aaf6903",
+    "instruction": "open the left drawer"
+  },
+  {
+    "episode_id": "CloseDrawer_s000",
+    "filename": "CloseDrawer_s000.npz",
+    "bytes": 179994,
+    "noise_seed": 13000,
+    "snapshot_sha256": "700d260bd3506ef6385fbdb7115f3929b1625b91416c538c65437510d87a0324",
+    "initial_observation": "164a94f589f0d638b928ec771a56bc8c9cd4e47644308a05087ade6034d5a7a8",
+    "initial_state": "441a3aa8d4b01bc4273be640bdc7e8ee18b5ebb4742a12abbfb620a2709dace8",
+    "instruction": "close the left drawer"
+  },
+  {
+    "episode_id": "TurnOnStove_s000",
+    "filename": "TurnOnStove_s000.npz",
+    "bytes": 141666,
+    "noise_seed": 14000,
+    "snapshot_sha256": "d568a57ad8fed3fd60fbf7596d27af7ab7e16c56ddf81e5dfebc0087b50e5f5f",
+    "initial_observation": "83e003b66abd687ea4722407e81ea292912d316c80d0b6f31beef7428685dffa",
+    "initial_state": "ae5e10aca72b0ebbd1fb5e53dfaf6a870c6bdbee2dce71b3dadddce8de91948f",
+    "instruction": "turn on the rear left burner of the stove"
+  },
+  {
+    "episode_id": "TurnOffStove_s000",
+    "filename": "TurnOffStove_s000.npz",
+    "bytes": 144461,
+    "noise_seed": 15000,
+    "snapshot_sha256": "c77f3ce80c2daeec2361c441abb5f957ccdce0db62671bd0fd1f3822b0779557",
+    "initial_observation": "f8a83afaad131cbae045542155e180059cae3c8b39cb62dbd1edb247a746e531",
+    "initial_state": "44580ed87605d32d562ed72c8a48933c298fbd6e38ad531bf729f362e6084f3e",
+    "instruction": "turn off the rear left burner of the stove"
+  },
+  {
+    "episode_id": "TurnOnSinkFaucet_s000",
+    "filename": "TurnOnSinkFaucet_s000.npz",
+    "bytes": 173435,
+    "noise_seed": 16000,
+    "snapshot_sha256": "2f760094e37242935d0f3a7a4e8cf46c22af6a2b9e36df35aef51d58cbef1c0d",
+    "initial_observation": "1f824d2d5f7becd458c182920df29476c6d33c90a2d0bf0596368822e332293d",
+    "initial_state": "f65b60d87167b507d7af18733f0f7187a5624a28a2fac4fec64e72bb68f2e074",
+    "instruction": "turn on the sink faucet"
+  },
+  {
+    "episode_id": "TurnOffSinkFaucet_s000",
+    "filename": "TurnOffSinkFaucet_s000.npz",
+    "bytes": 173377,
+    "noise_seed": 17000,
+    "snapshot_sha256": "a0c925860b816482a63421c9621a045e48e2df26e58018cf4617958e89d1c098",
+    "initial_observation": "503962882bb5af4af8a9c4059935d78fb0c0e487f540fa4fefa7b690d1d16be8",
+    "initial_state": "76a5f39544aa779351153f8bd09a4f21ec499adfc49171f124858fb730ca0e67",
+    "instruction": "turn off the sink faucet"
+  },
+  {
+    "episode_id": "TurnSinkSpout_s000",
+    "filename": "TurnSinkSpout_s000.npz",
+    "bytes": 178435,
+    "noise_seed": 18000,
+    "snapshot_sha256": "774b2f3834eb8ad0eafe9c0c97855b434ef38a7cac6cff32cb2418551a0bff2c",
+    "initial_observation": "781fbc4e2c2364e68d193dccc812cc57665efbb4f4992a0167bd4864aa0075e3",
+    "initial_state": "d5dcc92f55fc144a75971edfbf50b054ffc0e961bfefcc188be87edbb3aaf36a",
+    "instruction": "turn the sink spout to the right"
+  },
+  {
+    "episode_id": "CoffeeSetupMug_s000",
+    "filename": "CoffeeSetupMug_s000.npz",
+    "bytes": 164919,
+    "noise_seed": 19000,
+    "snapshot_sha256": "1edb5372f2b84c5b020ae31fbaa7450ac94b13a5d8771279f716776a82557aec",
+    "initial_observation": "1333e44e54ef54a8606ed6658cb766e6d18c59e40d8974892ddadfa7b3bb0c68",
+    "initial_state": "7d41dd16d9b4b761089de15987f1e718f3adbd19d4df4b8a663d600d204d5ad8",
+    "instruction": "pick the mug from the counter and place it under the coffee machine dispenser"
+  },
+  {
+    "episode_id": "CoffeeServeMug_s000",
+    "filename": "CoffeeServeMug_s000.npz",
+    "bytes": 272448,
+    "noise_seed": 20000,
+    "snapshot_sha256": "38f523379a25cb8d54e6f08a7a8b402b236ec63036ce9d1ca55244c106f48dab",
+    "initial_observation": "c40cabeea10cb10d516719d92db243a47827532aa8ba842a4cd81889210eaa52",
+    "initial_state": "dcd5585a5ad938694e2158d0df28d8d56f89e8968a921f9f64cb68ba1e6fb285",
+    "instruction": "pick the mug from under the coffee machine dispenser and place it on the counter"
+  },
+  {
+    "episode_id": "CoffeePressButton_s000",
+    "filename": "CoffeePressButton_s000.npz",
+    "bytes": 272417,
+    "noise_seed": 21000,
+    "snapshot_sha256": "bfee6c6cf1f7fa102eb0e0873e5ba099d068df9e3e48b46c47c702138fa4d154",
+    "initial_observation": "c40cabeea10cb10d516719d92db243a47827532aa8ba842a4cd81889210eaa52",
+    "initial_state": "dcd5585a5ad938694e2158d0df28d8d56f89e8968a921f9f64cb68ba1e6fb285",
+    "instruction": "press the button on the coffee machine to serve coffee"
+  },
+  {
+    "episode_id": "TurnOnMicrowave_s000",
+    "filename": "TurnOnMicrowave_s000.npz",
+    "bytes": 133216,
+    "noise_seed": 22000,
+    "snapshot_sha256": "29d30b388ee11244a4d63782e66a0e79bcb230d1bcc70a5a5651cb3c9ec32bb1",
+    "initial_observation": "f44af1ce654a52afb7ddee7252df1d3f3b8a1cd2221713c80f3a9ddfa8e6725b",
+    "initial_state": "894f48c9b842deba7b507ce169d22acd9eb80898ef872c7cd54c40074144fd62",
+    "instruction": "press the start button on the microwave"
+  },
+  {
+    "episode_id": "TurnOffMicrowave_s000",
+    "filename": "TurnOffMicrowave_s000.npz",
+    "bytes": 133215,
+    "noise_seed": 23000,
+    "snapshot_sha256": "b9099a4d7eac48b6c4f3568af360faa42faf4a43d10ee401262d3b0841eeda84",
+    "initial_observation": "f44af1ce654a52afb7ddee7252df1d3f3b8a1cd2221713c80f3a9ddfa8e6725b",
+    "initial_state": "894f48c9b842deba7b507ce169d22acd9eb80898ef872c7cd54c40074144fd62",
+    "instruction": "press the stop button on the microwave"
+  }
+]

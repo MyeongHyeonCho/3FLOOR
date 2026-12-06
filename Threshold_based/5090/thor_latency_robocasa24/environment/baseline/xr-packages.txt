@@ -1,0 +1,43 @@
+certifi==2026.11.20
+charset-normalizer==3.5.3
+cuda-toolkit==13.1.1
+einops==0.8.2
+filelock==4.3.3
+flash-attn @ https://pypi.jetson-ai-lab.io/sbsa/cu130/+f/621/0324cfd00b9e4/flash_attn-2.8.4-cp312-cp312-linux_aarch64.whl
+fsspec==2026.9.0
+hf-xet==1.8.0
+huggingface-hub==0.36.2
+idna==3.21
+jinja2==3.1.6
+markupsafe==3.0.4
+mpmath==1.3.0
+networkx==3.7
+numpy==2.1.3
+nvidia-cublas==13.2.1.1
+nvidia-cuda-cupti @ file://$HOME/codex_prompt/dit4dit_gr1_profiling_20260908_103100/storage_data/wheels/torch210/nvidia_cuda_cupti-13.0.85-py3-none-manylinux_2_25_aarch64.whl
+nvidia-cuda-nvrtc @ file://$HOME/codex_prompt/dit4dit_gr1_profiling_20260908_103100/storage_data/wheels/torch210/nvidia_cuda_nvrtc-13.0.88-py3-none-manylinux2014_aarch64.manylinux_2_17_aarch64.whl
+nvidia-cuda-runtime @ file://$HOME/codex_prompt/dit4dit_gr1_profiling_20260908_103100/storage_data/wheels/torch210/nvidia_cuda_runtime-13.0.96-py3-none-manylinux2014_aarch64.manylinux_2_17_aarch64.whl
+nvidia-cudnn-cu13==9.19.1.2
+nvidia-cudss-cu13==0.7.1.6
+nvidia-cufft @ file://$HOME/codex_prompt/dit4dit_gr1_profiling_20260908_103100/storage_data/wheels/torch210/nvidia_cufft-12.0.0.61-py3-none-manylinux2014_aarch64.manylinux_2_17_aarch64.whl
+nvidia-cufile @ file://$HOME/codex_prompt/dit4dit_gr1_profiling_20260908_103100/storage_data/wheels/torch210/nvidia_cufile-1.15.1.6-py3-none-manylinux_2_27_aarch64.whl
+nvidia-curand @ file://$HOME/codex_prompt/dit4dit_gr1_profiling_20260908_103100/storage_data/wheels/torch210/nvidia_curand-10.4.0.35-py3-none-manylinux_2_27_aarch64.whl
+nvidia-cusparse @ file://$HOME/codex_prompt/dit4dit_gr1_profiling_20260908_103100/storage_data/wheels/torch210/nvidia_cusparse-12.6.3.3-py3-none-manylinux2014_aarch64.manylinux_2_17_aarch64.whl
+nvidia-nvjitlink @ file://$HOME/codex_prompt/dit4dit_gr1_profiling_20260908_103100/storage_data/wheels/torch210/nvidia_nvjitlink-13.0.88-py3-none-manylinux2014_aarch64.manylinux_2_17_aarch64.whl
+nvidia-nvjpeg==13.0.1.86
+packaging==26.4
+pillow==11.3.0
+pyyaml==6.0.4
+regex==2026.12.2
+requests==2.34.2
+safetensors==0.6.2
+setuptools==84.2.1
+sympy==1.14.0
+tokenizers==0.22.2
+torch @ https://pypi.jetson-ai-lab.io/sbsa/cu130/+f/c59/7ddc0c1f8de6c/torch-2.10.0-cp312-cp312-linux_aarch64.whl
+torchvision @ https://pypi.jetson-ai-lab.io/sbsa/cu130/+f/62e/2fd4aaade43f3/torchvision-0.25.0-cp312-cp312-linux_aarch64.whl
+tqdm==4.70.1
+transformers==4.57.1
+triton @ https://pypi.jetson-ai-lab.io/sbsa/cu130/+f/968/29c4f038c9bbd/triton-3.5.0-cp312-cp312-linux_aarch64.whl
+typing-extensions==4.16.0
+urllib3==2.8.0

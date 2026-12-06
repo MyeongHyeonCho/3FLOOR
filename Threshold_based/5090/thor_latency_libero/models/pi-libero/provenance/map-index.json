@@ -1,0 +1,57 @@
+{
+  "th0.78.json": {
+    "source": "Threshold_based/5090/additional_th084_th078/pi-libero/maps/th0.78.json",
+    "sha256": "ce5093c289ff082bc78b95b75f680b367dba5ecb20695e4d3505893504e36790",
+    "reused_cells": 288
+  },
+  "th0.80.json": {
+    "source": "Threshold_based/5090/additional_th084_th078/pi-libero/maps/th0.80.json",
+    "sha256": "cd809cdecd054d8c1a3d65a9aa95469c4b22bdad1fd9781217f45c57eb1faf2c",
+    "reused_cells": 283
+  },
+  "th0.82.json": {
+    "source": "Threshold_based/5090/additional_th084_th078/pi-libero/maps/th0.82.json",
+    "sha256": "e79e2c04549cc848d3f1e4af1d1a5aa94b3e9471ef5c565e7c2fa101daeb8a4e",
+    "reused_cells": 278
+  },
+  "th0.84.json": {
+    "source": "Threshold_based/5090/additional_th084_th078/pi-libero/maps/th0.84.json",
+    "sha256": "3a9d4a27e6a09df7a8be5fa6f4ecf94c878e59e37faf239832e3e848c0684525",
+    "reused_cells": 277
+  },
+  "th0.86.json": {
+    "source": "Threshold_based/5090/additional_th088_th086/pi-libero/maps/th0.86.json",
+    "sha256": "ee11b2fc90cf7d8cd2fbdd8d0513fd96fcdbce055df193eb96f21ab9a432a2c0",
+    "reused_cells": 265
+  },
+  "th0.88.json": {
+    "source": "Threshold_based/5090/additional_th088_th086/pi-libero/maps/th0.88.json",
+    "sha256": "f7673dd6f4cf05b401c8e9aa14a7fe49369e31b3db3f6f302ad4496544dfa0a0",
+    "reused_cells": 264
+  },
+  "th0.90.json": {
+    "source": "Threshold_based/5090/additional_th092_th090/pi-libero/maps/th0.90.json",
+    "sha256": "c02f61fb990c8c86e2b4f340eb70b38881509eab280b55e3519d34032d53499f",
+    "reused_cells": 256
+  },
+  "th0.92.json": {
+    "source": "Threshold_based/5090/additional_th092_th090/pi-libero/maps/th0.92.json",
+    "sha256": "48b6067bccd3a7b074f1e9286f4724b3cd586e05b82a59de241386e28c5c5334",
+    "reused_cells": 247
+  },
+  "th0.94.json": {
+    "source": "Threshold_based/5090/pi-libero/maps/th0.94.json",
+    "sha256": "7d1ce615b2ecfbb5d8b129c09292cc962cfcecb9c3193a407f65ee7e9cce33f0",
+    "reused_cells": 231
+  },
+  "th0.96.json": {
+    "source": "Threshold_based/5090/pi-libero/maps/th0.96.json",
+    "sha256": "252ee2fbcc7ac9afd918248fae30be0807b76cc6b4182d395a51f448d13a69a4",
+    "reused_cells": 212
+  },
+  "th0.98.json": {
+    "source": "Threshold_based/5090/pi-libero/maps/th0.98.json",
+    "sha256": "0dda6385e644e17be700ee16277377e419a10221e9610bc48bc73f5a0dba5241",
+    "reused_cells": 157
+  }
+}

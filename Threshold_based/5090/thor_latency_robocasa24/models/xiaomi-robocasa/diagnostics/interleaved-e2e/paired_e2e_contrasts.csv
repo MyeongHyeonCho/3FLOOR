@@ -1,0 +1,6 @@
+pair,from_condition,to_condition,paired_tasks,block_paired_delta_ms,block_slower_tasks,interleaved_paired_delta_ms,interleaved_slower_tasks,interleaved_round_median_ms
+xiaomi-robocasa,th0.86,th0.84,24,22.162016499999993,15,-3.077298000000013,9,2.477;-7.414;-2.727
+xiaomi-robocasa,th0.86,th0.82,24,47.77921700000002,24,-5.996482499999999,4,-2.709;-6.633;-5.984
+xiaomi-robocasa,th0.86,th0.80,24,34.4147255,24,-10.659076999999996,4,-9.211;-10.403;-10.419
+xiaomi-robocasa,th0.80,th0.76,24,-16.261620000000022,5,-2.8222624999999653,9,-1.928;0.327;-3.263
+xiaomi-robocasa,th0.76,th0.72,24,14.594706500000001,18,-5.59349850000001,6,-1.671;-9.774;-4.357

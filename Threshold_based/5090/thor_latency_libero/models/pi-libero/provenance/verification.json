@@ -1,0 +1,9 @@
+{
+  "rollouts": 156,
+  "e2e_samples": 156,
+  "action_samples": 156,
+  "maps_verified": 11,
+  "saved_dense_inputs": 13,
+  "paired_replay_hashes": 156,
+  "initial_rgb_mismatches": []
+}

@@ -1,0 +1,5 @@
+pair,from_condition,to_condition,paired_tasks,block_paired_delta_ms,block_slower_tasks,interleaved_paired_delta_ms,interleaved_slower_tasks,interleaved_round_median_ms
+gr00t-robocasa,th0.90,th0.88,24,44.39916799999999,24,-2.495640999999992,8,-1.621;-3.612;-5.885
+gr00t-robocasa,th0.90,th0.86,24,41.6889305,23,-6.011613499999996,6,-6.710;1.964;-7.694
+gr00t-robocasa,th0.86,th0.82,24,-2.256326999999999,11,-6.8863694999999865,6,-4.672;-12.098;-6.569
+gr00t-robocasa,th0.82,th0.78,24,-1.9101080000000081,11,-2.368905500000011,9,-3.787;-2.369;0.095

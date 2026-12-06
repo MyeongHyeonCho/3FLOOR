@@ -1,0 +1,784 @@
+{
+  "gr00t-robocasa": {
+    "revision": "d89d481ce9c76da7f179466981676e268aa842e5",
+    "checkout": "$HOME/3floor-thor-robocasa/groot16-robocasa/upstream/external_dependencies/robocasa",
+    "prior_checkout": "$HOME/3FLOOR/gr00t-n17-thor-20261205/vendor/robocasa_panda_sim",
+    "file_counts": {
+      "textures": 220,
+      "fixtures": 784,
+      "objects/objaverse": 33335,
+      "generative_textures": 456
+    },
+    "linked": [
+      {
+        "path": "$HOME/3floor-thor-robocasa/groot16-robocasa/upstream/external_dependencies/robocasa/robocasa/models/assets/fixtures/accessories/knife_blocks/dark_wood/visuals",
+        "source": "$HOME/3FLOOR/gr00t-n17-thor-20261205/vendor/robocasa_panda_sim/robocasa/models/assets/fixtures/accessories/knife_blocks/dark_wood/visuals"
+      },
+      {
+        "path": "$HOME/3floor-thor-robocasa/groot16-robocasa/upstream/external_dependencies/robocasa/robocasa/models/assets/fixtures/accessories/knife_blocks/fuji/visuals",
+        "source": "$HOME/3FLOOR/gr00t-n17-thor-20261205/vendor/robocasa_panda_sim/robocasa/models/assets/fixtures/accessories/knife_blocks/fuji/visuals"
+      },
+      {
+        "path": "$HOME/3floor-thor-robocasa/groot16-robocasa/upstream/external_dependencies/robocasa/robocasa/models/assets/fixtures/accessories/knife_blocks/knife_block_1/visuals",
+        "source": "$HOME/3FLOOR/gr00t-n17-thor-20261205/vendor/robocasa_panda_sim/robocasa/models/assets/fixtures/accessories/knife_blocks/knife_block_1/visuals"
+      },
+      {
+        "path": "$HOME/3floor-thor-robocasa/groot16-robocasa/upstream/external_dependencies/robocasa/robocasa/models/assets/fixtures/accessories/knife_blocks/light_wood/visuals",
+        "source": "$HOME/3FLOOR/gr00t-n17-thor-20261205/vendor/robocasa_panda_sim/robocasa/models/assets/fixtures/accessories/knife_blocks/light_wood/visuals"
+      },
+      {
+        "path": "$HOME/3floor-thor-robocasa/groot16-robocasa/upstream/external_dependencies/robocasa/robocasa/models/assets/fixtures/accessories/knife_blocks/light_wood_2/visuals",
+        "source": "$HOME/3FLOOR/gr00t-n17-thor-20261205/vendor/robocasa_panda_sim/robocasa/models/assets/fixtures/accessories/knife_blocks/light_wood_2/visuals"
+      },
+      {
+        "path": "$HOME/3floor-thor-robocasa/groot16-robocasa/upstream/external_dependencies/robocasa/robocasa/models/assets/fixtures/accessories/knife_blocks/light_wood_3/visuals",
+        "source": "$HOME/3FLOOR/gr00t-n17-thor-20261205/vendor/robocasa_panda_sim/robocasa/models/assets/fixtures/accessories/knife_blocks/light_wood_3/visuals"
+      },
+      {
+        "path": "$HOME/3floor-thor-robocasa/groot16-robocasa/upstream/external_dependencies/robocasa/robocasa/models/assets/fixtures/accessories/light_switches/white_wide_switch/visuals",
+        "source": "$HOME/3FLOOR/gr00t-n17-thor-20261205/vendor/robocasa_panda_sim/robocasa/models/assets/fixtures/accessories/light_switches/white_wide_switch/visuals"
+      },
+      {
+        "path": "$HOME/3floor-thor-robocasa/groot16-robocasa/upstream/external_dependencies/robocasa/robocasa/models/assets/fixtures/accessories/outlets/simple_white/visuals",
+        "source": "$HOME/3FLOOR/gr00t-n17-thor-20261205/vendor/robocasa_panda_sim/robocasa/models/assets/fixtures/accessories/outlets/simple_white/visuals"
+      },
+      {
+        "path": "$HOME/3floor-thor-robocasa/groot16-robocasa/upstream/external_dependencies/robocasa/robocasa/models/assets/fixtures/accessories/paper_towel_holders/holder_1/visuals",
+        "source": "$HOME/3FLOOR/gr00t-n17-thor-20261205/vendor/robocasa_panda_sim/robocasa/models/assets/fixtures/accessories/paper_towel_holders/holder_1/visuals"
+      },
+      {
+        "path": "$HOME/3floor-thor-robocasa/groot16-robocasa/upstream/external_dependencies/robocasa/robocasa/models/assets/fixtures/accessories/paper_towel_holders/holder_2/visuals",
+        "source": "$HOME/3FLOOR/gr00t-n17-thor-20261205/vendor/robocasa_panda_sim/robocasa/models/assets/fixtures/accessories/paper_towel_holders/holder_2/visuals"
+      },
+      {
+        "path": "$HOME/3floor-thor-robocasa/groot16-robocasa/upstream/external_dependencies/robocasa/robocasa/models/assets/fixtures/accessories/paper_towel_holders/holder_3/visuals",
+        "source": "$HOME/3FLOOR/gr00t-n17-thor-20261205/vendor/robocasa_panda_sim/robocasa/models/assets/fixtures/accessories/paper_towel_holders/holder_3/visuals"
+      },
+      {
+        "path": "$HOME/3floor-thor-robocasa/groot16-robocasa/upstream/external_dependencies/robocasa/robocasa/models/assets/fixtures/accessories/paper_towel_holders/holder_4/visuals",
+        "source": "$HOME/3FLOOR/gr00t-n17-thor-20261205/vendor/robocasa_panda_sim/robocasa/models/assets/fixtures/accessories/paper_towel_holders/holder_4/visuals"
+      },
+      {
+        "path": "$HOME/3floor-thor-robocasa/groot16-robocasa/upstream/external_dependencies/robocasa/robocasa/models/assets/fixtures/accessories/paper_towel_holders/holder_5/visuals",
+        "source": "$HOME/3FLOOR/gr00t-n17-thor-20261205/vendor/robocasa_panda_sim/robocasa/models/assets/fixtures/accessories/paper_towel_holders/holder_5/visuals"
+      },
+      {
+        "path": "$HOME/3floor-thor-robocasa/groot16-robocasa/upstream/external_dependencies/robocasa/robocasa/models/assets/fixtures/accessories/plants/aloe/visuals",
+        "source": "$HOME/3FLOOR/gr00t-n17-thor-20261205/vendor/robocasa_panda_sim/robocasa/models/assets/fixtures/accessories/plants/aloe/visuals"
+      },
+      {
+        "path": "$HOME/3floor-thor-robocasa/groot16-robocasa/upstream/external_dependencies/robocasa/robocasa/models/assets/fixtures/accessories/plants/dodekaeder/visuals",
+        "source": "$HOME/3FLOOR/gr00t-n17-thor-20261205/vendor/robocasa_panda_sim/robocasa/models/assets/fixtures/accessories/plants/dodekaeder/visuals"
+      },
+      {
+        "path": "$HOME/3floor-thor-robocasa/groot16-robocasa/upstream/external_dependencies/robocasa/robocasa/models/assets/fixtures/accessories/plants/senecio/visuals",
+        "source": "$HOME/3FLOOR/gr00t-n17-thor-20261205/vendor/robocasa_panda_sim/robocasa/models/assets/fixtures/accessories/plants/senecio/visuals"
+      },
+      {
+        "path": "$HOME/3floor-thor-robocasa/groot16-robocasa/upstream/external_dependencies/robocasa/robocasa/models/assets/fixtures/accessories/plants/spikey_in_white_pot/visuals",
+        "source": "$HOME/3FLOOR/gr00t-n17-thor-20261205/vendor/robocasa_panda_sim/robocasa/models/assets/fixtures/accessories/plants/spikey_in_white_pot/visuals"
+      },
+      {
+        "path": "$HOME/3floor-thor-robocasa/groot16-robocasa/upstream/external_dependencies/robocasa/robocasa/models/assets/fixtures/accessories/stools/rattan_stool/visuals",
+        "source": "$HOME/3FLOOR/gr00t-n17-thor-20261205/vendor/robocasa_panda_sim/robocasa/models/assets/fixtures/accessories/stools/rattan_stool/visuals"
+      },
+      {
+        "path": "$HOME/3floor-thor-robocasa/groot16-robocasa/upstream/external_dependencies/robocasa/robocasa/models/assets/fixtures/accessories/stools/stool_1_1/visuals",
+        "source": "$HOME/3FLOOR/gr00t-n17-thor-20261205/vendor/robocasa_panda_sim/robocasa/models/assets/fixtures/accessories/stools/stool_1_1/visuals"
+      },
+      {
+        "path": "$HOME/3floor-thor-robocasa/groot16-robocasa/upstream/external_dependencies/robocasa/robocasa/models/assets/fixtures/accessories/stools/stool_1_2/visuals",
+        "source": "$HOME/3FLOOR/gr00t-n17-thor-20261205/vendor/robocasa_panda_sim/robocasa/models/assets/fixtures/accessories/stools/stool_1_2/visuals"
+      },
+      {
+        "path": "$HOME/3floor-thor-robocasa/groot16-robocasa/upstream/external_dependencies/robocasa/robocasa/models/assets/fixtures/accessories/stools/stool_1_3/visuals",
+        "source": "$HOME/3FLOOR/gr00t-n17-thor-20261205/vendor/robocasa_panda_sim/robocasa/models/assets/fixtures/accessories/stools/stool_1_3/visuals"
+      },
+      {
+        "path": "$HOME/3floor-thor-robocasa/groot16-robocasa/upstream/external_dependencies/robocasa/robocasa/models/assets/fixtures/accessories/stools/stool_2/visuals",
+        "source": "$HOME/3FLOOR/gr00t-n17-thor-20261205/vendor/robocasa_panda_sim/robocasa/models/assets/fixtures/accessories/stools/stool_2/visuals"
+      },
+      {
+        "path": "$HOME/3floor-thor-robocasa/groot16-robocasa/upstream/external_dependencies/robocasa/robocasa/models/assets/fixtures/accessories/utensil_holders/holder_1/visuals",
+        "source": "$HOME/3FLOOR/gr00t-n17-thor-20261205/vendor/robocasa_panda_sim/robocasa/models/assets/fixtures/accessories/utensil_holders/holder_1/visuals"
+      },
+      {
+        "path": "$HOME/3floor-thor-robocasa/groot16-robocasa/upstream/external_dependencies/robocasa/robocasa/models/assets/fixtures/accessories/utensil_holders/holder_2/visuals",
+        "source": "$HOME/3FLOOR/gr00t-n17-thor-20261205/vendor/robocasa_panda_sim/robocasa/models/assets/fixtures/accessories/utensil_holders/holder_2/visuals"
+      },
+      {
+        "path": "$HOME/3floor-thor-robocasa/groot16-robocasa/upstream/external_dependencies/robocasa/robocasa/models/assets/fixtures/accessories/utensil_holders/holder_3/visuals",
+        "source": "$HOME/3FLOOR/gr00t-n17-thor-20261205/vendor/robocasa_panda_sim/robocasa/models/assets/fixtures/accessories/utensil_holders/holder_3/visuals"
+      },
+      {
+        "path": "$HOME/3floor-thor-robocasa/groot16-robocasa/upstream/external_dependencies/robocasa/robocasa/models/assets/fixtures/accessories/utensil_racks/black_plastic/visuals",
+        "source": "$HOME/3FLOOR/gr00t-n17-thor-20261205/vendor/robocasa_panda_sim/robocasa/models/assets/fixtures/accessories/utensil_racks/black_plastic/visuals"
+      },
+      {
+        "path": "$HOME/3floor-thor-robocasa/groot16-robocasa/upstream/external_dependencies/robocasa/robocasa/models/assets/fixtures/accessories/utensil_racks/metal/visuals",
+        "source": "$HOME/3FLOOR/gr00t-n17-thor-20261205/vendor/robocasa_panda_sim/robocasa/models/assets/fixtures/accessories/utensil_racks/metal/visuals"
+      },
+      {
+        "path": "$HOME/3floor-thor-robocasa/groot16-robocasa/upstream/external_dependencies/robocasa/robocasa/models/assets/fixtures/accessories/utensil_racks/metal_cg/visuals",
+        "source": "$HOME/3FLOOR/gr00t-n17-thor-20261205/vendor/robocasa_panda_sim/robocasa/models/assets/fixtures/accessories/utensil_racks/metal_cg/visuals"
+      },
+      {
+        "path": "$HOME/3floor-thor-robocasa/groot16-robocasa/upstream/external_dependencies/robocasa/robocasa/models/assets/fixtures/accessories/utensil_racks/metal_cg_2/visuals",
+        "source": "$HOME/3FLOOR/gr00t-n17-thor-20261205/vendor/robocasa_panda_sim/robocasa/models/assets/fixtures/accessories/utensil_racks/metal_cg_2/visuals"
+      },
+      {
+        "path": "$HOME/3floor-thor-robocasa/groot16-robocasa/upstream/external_dependencies/robocasa/robocasa/models/assets/fixtures/accessories/utensil_racks/rack_1/visuals",
+        "source": "$HOME/3FLOOR/gr00t-n17-thor-20261205/vendor/robocasa_panda_sim/robocasa/models/assets/fixtures/accessories/utensil_racks/rack_1/visuals"
+      },
+      {
+        "path": "$HOME/3floor-thor-robocasa/groot16-robocasa/upstream/external_dependencies/robocasa/robocasa/models/assets/fixtures/coffee_machines/delonghi_espresso/visuals",
+        "source": "$HOME/3FLOOR/gr00t-n17-thor-20261205/vendor/robocasa_panda_sim/robocasa/models/assets/fixtures/coffee_machines/delonghi_espresso/visuals"
+      },
+      {
+        "path": "$HOME/3floor-thor-robocasa/groot16-robocasa/upstream/external_dependencies/robocasa/robocasa/models/assets/fixtures/coffee_machines/delonghi_espresso_2/visuals",
+        "source": "$HOME/3FLOOR/gr00t-n17-thor-20261205/vendor/robocasa_panda_sim/robocasa/models/assets/fixtures/coffee_machines/delonghi_espresso_2/visuals"
+      },
+      {
+        "path": "$HOME/3floor-thor-robocasa/groot16-robocasa/upstream/external_dependencies/robocasa/robocasa/models/assets/fixtures/coffee_machines/nespresso/visuals",
+        "source": "$HOME/3FLOOR/gr00t-n17-thor-20261205/vendor/robocasa_panda_sim/robocasa/models/assets/fixtures/coffee_machines/nespresso/visuals"
+      },
+      {
+        "path": "$HOME/3floor-thor-robocasa/groot16-robocasa/upstream/external_dependencies/robocasa/robocasa/models/assets/fixtures/coffee_machines/white/visuals",
+        "source": "$HOME/3FLOOR/gr00t-n17-thor-20261205/vendor/robocasa_panda_sim/robocasa/models/assets/fixtures/coffee_machines/white/visuals"
+      },
+      {
+        "path": "$HOME/3floor-thor-robocasa/groot16-robocasa/upstream/external_dependencies/robocasa/robocasa/models/assets/fixtures/counters/counter/visuals",
+        "source": "$HOME/3FLOOR/gr00t-n17-thor-20261205/vendor/robocasa_panda_sim/robocasa/models/assets/fixtures/counters/counter/visuals"
+      },
+      {
+        "path": "$HOME/3floor-thor-robocasa/groot16-robocasa/upstream/external_dependencies/robocasa/robocasa/models/assets/fixtures/counters/counter_with_opening/visuals",
+        "source": "$HOME/3FLOOR/gr00t-n17-thor-20261205/vendor/robocasa_panda_sim/robocasa/models/assets/fixtures/counters/counter_with_opening/visuals"
+      },
+      {
+        "path": "$HOME/3floor-thor-robocasa/groot16-robocasa/upstream/external_dependencies/robocasa/robocasa/models/assets/fixtures/dishwashers/basic_stainless/visuals",
+        "source": "$HOME/3FLOOR/gr00t-n17-thor-20261205/vendor/robocasa_panda_sim/robocasa/models/assets/fixtures/dishwashers/basic_stainless/visuals"
+      },
+      {
+        "path": "$HOME/3floor-thor-robocasa/groot16-robocasa/upstream/external_dependencies/robocasa/robocasa/models/assets/fixtures/dishwashers/pack_1/visuals",
+        "source": "$HOME/3FLOOR/gr00t-n17-thor-20261205/vendor/robocasa_panda_sim/robocasa/models/assets/fixtures/dishwashers/pack_1/visuals"
+      },
+      {
+        "path": "$HOME/3floor-thor-robocasa/groot16-robocasa/upstream/external_dependencies/robocasa/robocasa/models/assets/fixtures/dishwashers/pack_2/visuals",
+        "source": "$HOME/3FLOOR/gr00t-n17-thor-20261205/vendor/robocasa_panda_sim/robocasa/models/assets/fixtures/dishwashers/pack_2/visuals"
+      },
+      {
+        "path": "$HOME/3floor-thor-robocasa/groot16-robocasa/upstream/external_dependencies/robocasa/robocasa/models/assets/fixtures/fridges/four_doors/visuals",
+        "source": "$HOME/3FLOOR/gr00t-n17-thor-20261205/vendor/robocasa_panda_sim/robocasa/models/assets/fixtures/fridges/four_doors/visuals"
+      },
+      {
+        "path": "$HOME/3floor-thor-robocasa/groot16-robocasa/upstream/external_dependencies/robocasa/robocasa/models/assets/fixtures/fridges/full_height_doors/visuals",
+        "source": "$HOME/3FLOOR/gr00t-n17-thor-20261205/vendor/robocasa_panda_sim/robocasa/models/assets/fixtures/fridges/full_height_doors/visuals"
+      },
+      {
+        "path": "$HOME/3floor-thor-robocasa/groot16-robocasa/upstream/external_dependencies/robocasa/robocasa/models/assets/fixtures/fridges/modern/visuals",
+        "source": "$HOME/3FLOOR/gr00t-n17-thor-20261205/vendor/robocasa_panda_sim/robocasa/models/assets/fixtures/fridges/modern/visuals"
+      },
+      {
+        "path": "$HOME/3floor-thor-robocasa/groot16-robocasa/upstream/external_dependencies/robocasa/robocasa/models/assets/fixtures/fridges/pack_1/visuals",
+        "source": "$HOME/3FLOOR/gr00t-n17-thor-20261205/vendor/robocasa_panda_sim/robocasa/models/assets/fixtures/fridges/pack_1/visuals"
+      },
+      {
+        "path": "$HOME/3floor-thor-robocasa/groot16-robocasa/upstream/external_dependencies/robocasa/robocasa/models/assets/fixtures/fridges/pack_2/visuals",
+        "source": "$HOME/3FLOOR/gr00t-n17-thor-20261205/vendor/robocasa_panda_sim/robocasa/models/assets/fixtures/fridges/pack_2/visuals"
+      },
+      {
+        "path": "$HOME/3floor-thor-robocasa/groot16-robocasa/upstream/external_dependencies/robocasa/robocasa/models/assets/fixtures/handles/visuals",
+        "source": "$HOME/3FLOOR/gr00t-n17-thor-20261205/vendor/robocasa_panda_sim/robocasa/models/assets/fixtures/handles/visuals"
+      },
+      {
+        "path": "$HOME/3floor-thor-robocasa/groot16-robocasa/upstream/external_dependencies/robocasa/robocasa/models/assets/fixtures/hoods/pack_1/visuals",
+        "source": "$HOME/3FLOOR/gr00t-n17-thor-20261205/vendor/robocasa_panda_sim/robocasa/models/assets/fixtures/hoods/pack_1/visuals"
+      },
+      {
+        "path": "$HOME/3floor-thor-robocasa/groot16-robocasa/upstream/external_dependencies/robocasa/robocasa/models/assets/fixtures/hoods/pack_2/visuals",
+        "source": "$HOME/3FLOOR/gr00t-n17-thor-20261205/vendor/robocasa_panda_sim/robocasa/models/assets/fixtures/hoods/pack_2/visuals"
+      },
+      {
+        "path": "$HOME/3floor-thor-robocasa/groot16-robocasa/upstream/external_dependencies/robocasa/robocasa/models/assets/fixtures/hoods/simple_silver/visuals",
+        "source": "$HOME/3FLOOR/gr00t-n17-thor-20261205/vendor/robocasa_panda_sim/robocasa/models/assets/fixtures/hoods/simple_silver/visuals"
+      },
+      {
+        "path": "$HOME/3floor-thor-robocasa/groot16-robocasa/upstream/external_dependencies/robocasa/robocasa/models/assets/fixtures/hoods/tall_stainless/visuals",
+        "source": "$HOME/3FLOOR/gr00t-n17-thor-20261205/vendor/robocasa_panda_sim/robocasa/models/assets/fixtures/hoods/tall_stainless/visuals"
+      },
+      {
+        "path": "$HOME/3floor-thor-robocasa/groot16-robocasa/upstream/external_dependencies/robocasa/robocasa/models/assets/fixtures/microwaves/curved_door/visuals",
+        "source": "$HOME/3FLOOR/gr00t-n17-thor-20261205/vendor/robocasa_panda_sim/robocasa/models/assets/fixtures/microwaves/curved_door/visuals"
+      },
+      {
+        "path": "$HOME/3floor-thor-robocasa/groot16-robocasa/upstream/external_dependencies/robocasa/robocasa/models/assets/fixtures/microwaves/gray/visuals",
+        "source": "$HOME/3FLOOR/gr00t-n17-thor-20261205/vendor/robocasa_panda_sim/robocasa/models/assets/fixtures/microwaves/gray/visuals"
+      },
+      {
+        "path": "$HOME/3floor-thor-robocasa/groot16-robocasa/upstream/external_dependencies/robocasa/robocasa/models/assets/fixtures/microwaves/hamilton_beach/visuals",
+        "source": "$HOME/3FLOOR/gr00t-n17-thor-20261205/vendor/robocasa_panda_sim/robocasa/models/assets/fixtures/microwaves/hamilton_beach/visuals"
+      },
+      {
+        "path": "$HOME/3floor-thor-robocasa/groot16-robocasa/upstream/external_dependencies/robocasa/robocasa/models/assets/fixtures/microwaves/pack_1/visuals",
+        "source": "$HOME/3FLOOR/gr00t-n17-thor-20261205/vendor/robocasa_panda_sim/robocasa/models/assets/fixtures/microwaves/pack_1/visuals"
+      },
+      {
+        "path": "$HOME/3floor-thor-robocasa/groot16-robocasa/upstream/external_dependencies/robocasa/robocasa/models/assets/fixtures/microwaves/pack_2/visuals",
+        "source": "$HOME/3FLOOR/gr00t-n17-thor-20261205/vendor/robocasa_panda_sim/robocasa/models/assets/fixtures/microwaves/pack_2/visuals"
+      },
+      {
+        "path": "$HOME/3floor-thor-robocasa/groot16-robocasa/upstream/external_dependencies/robocasa/robocasa/models/assets/fixtures/microwaves/silver_black_metal/visuals",
+        "source": "$HOME/3FLOOR/gr00t-n17-thor-20261205/vendor/robocasa_panda_sim/robocasa/models/assets/fixtures/microwaves/silver_black_metal/visuals"
+      },
+      {
+        "path": "$HOME/3floor-thor-robocasa/groot16-robocasa/upstream/external_dependencies/robocasa/robocasa/models/assets/fixtures/microwaves/square_with_button/visuals",
+        "source": "$HOME/3FLOOR/gr00t-n17-thor-20261205/vendor/robocasa_panda_sim/robocasa/models/assets/fixtures/microwaves/square_with_button/visuals"
+      },
+      {
+        "path": "$HOME/3floor-thor-robocasa/groot16-robocasa/upstream/external_dependencies/robocasa/robocasa/models/assets/fixtures/microwaves/standard/visuals",
+        "source": "$HOME/3FLOOR/gr00t-n17-thor-20261205/vendor/robocasa_panda_sim/robocasa/models/assets/fixtures/microwaves/standard/visuals"
+      },
+      {
+        "path": "$HOME/3floor-thor-robocasa/groot16-robocasa/upstream/external_dependencies/robocasa/robocasa/models/assets/fixtures/ovens/beko/visuals",
+        "source": "$HOME/3FLOOR/gr00t-n17-thor-20261205/vendor/robocasa_panda_sim/robocasa/models/assets/fixtures/ovens/beko/visuals"
+      },
+      {
+        "path": "$HOME/3floor-thor-robocasa/groot16-robocasa/upstream/external_dependencies/robocasa/robocasa/models/assets/fixtures/ovens/bosch/visuals",
+        "source": "$HOME/3FLOOR/gr00t-n17-thor-20261205/vendor/robocasa_panda_sim/robocasa/models/assets/fixtures/ovens/bosch/visuals"
+      },
+      {
+        "path": "$HOME/3floor-thor-robocasa/groot16-robocasa/upstream/external_dependencies/robocasa/robocasa/models/assets/fixtures/ovens/gorenje/visuals",
+        "source": "$HOME/3FLOOR/gr00t-n17-thor-20261205/vendor/robocasa_panda_sim/robocasa/models/assets/fixtures/ovens/gorenje/visuals"
+      },
+      {
+        "path": "$HOME/3floor-thor-robocasa/groot16-robocasa/upstream/external_dependencies/robocasa/robocasa/models/assets/fixtures/ovens/gorenje_dark/visuals",
+        "source": "$HOME/3FLOOR/gr00t-n17-thor-20261205/vendor/robocasa_panda_sim/robocasa/models/assets/fixtures/ovens/gorenje_dark/visuals"
+      },
+      {
+        "path": "$HOME/3floor-thor-robocasa/groot16-robocasa/upstream/external_dependencies/robocasa/robocasa/models/assets/fixtures/ovens/pack_1/visuals",
+        "source": "$HOME/3FLOOR/gr00t-n17-thor-20261205/vendor/robocasa_panda_sim/robocasa/models/assets/fixtures/ovens/pack_1/visuals"
+      },
+      {
+        "path": "$HOME/3floor-thor-robocasa/groot16-robocasa/upstream/external_dependencies/robocasa/robocasa/models/assets/fixtures/ovens/westerfeld/visuals",
+        "source": "$HOME/3FLOOR/gr00t-n17-thor-20261205/vendor/robocasa_panda_sim/robocasa/models/assets/fixtures/ovens/westerfeld/visuals"
+      },
+      {
+        "path": "$HOME/3floor-thor-robocasa/groot16-robocasa/upstream/external_dependencies/robocasa/robocasa/models/assets/fixtures/sinks/1.5_bins_storage_left_stainless/visuals",
+        "source": "$HOME/3FLOOR/gr00t-n17-thor-20261205/vendor/robocasa_panda_sim/robocasa/models/assets/fixtures/sinks/1.5_bins_storage_left_stainless/visuals"
+      },
+      {
+        "path": "$HOME/3floor-thor-robocasa/groot16-robocasa/upstream/external_dependencies/robocasa/robocasa/models/assets/fixtures/sinks/1_bin_storage_left_white_silver/visuals",
+        "source": "$HOME/3FLOOR/gr00t-n17-thor-20261205/vendor/robocasa_panda_sim/robocasa/models/assets/fixtures/sinks/1_bin_storage_left_white_silver/visuals"
+      },
+      {
+        "path": "$HOME/3floor-thor-robocasa/groot16-robocasa/upstream/external_dependencies/robocasa/robocasa/models/assets/fixtures/sinks/1_bin_storage_right_dark/visuals",
+        "source": "$HOME/3FLOOR/gr00t-n17-thor-20261205/vendor/robocasa_panda_sim/robocasa/models/assets/fixtures/sinks/1_bin_storage_right_dark/visuals"
+      },
+      {
+        "path": "$HOME/3floor-thor-robocasa/groot16-robocasa/upstream/external_dependencies/robocasa/robocasa/models/assets/fixtures/sinks/1_bin_wide_top_handle/visuals",
+        "source": "$HOME/3FLOOR/gr00t-n17-thor-20261205/vendor/robocasa_panda_sim/robocasa/models/assets/fixtures/sinks/1_bin_wide_top_handle/visuals"
+      },
+      {
+        "path": "$HOME/3floor-thor-robocasa/groot16-robocasa/upstream/external_dependencies/robocasa/robocasa/models/assets/fixtures/sinks/2_bins_farmhouse/visuals",
+        "source": "$HOME/3FLOOR/gr00t-n17-thor-20261205/vendor/robocasa_panda_sim/robocasa/models/assets/fixtures/sinks/2_bins_farmhouse/visuals"
+      },
+      {
+        "path": "$HOME/3floor-thor-robocasa/groot16-robocasa/upstream/external_dependencies/robocasa/robocasa/models/assets/fixtures/sinks/2_bins_stainless/visuals",
+        "source": "$HOME/3FLOOR/gr00t-n17-thor-20261205/vendor/robocasa_panda_sim/robocasa/models/assets/fixtures/sinks/2_bins_stainless/visuals"
+      },
+      {
+        "path": "$HOME/3floor-thor-robocasa/groot16-robocasa/upstream/external_dependencies/robocasa/robocasa/models/assets/fixtures/sinks/2_bins_storage_left_stainless/visuals",
+        "source": "$HOME/3FLOOR/gr00t-n17-thor-20261205/vendor/robocasa_panda_sim/robocasa/models/assets/fixtures/sinks/2_bins_storage_left_stainless/visuals"
+      },
+      {
+        "path": "$HOME/3floor-thor-robocasa/groot16-robocasa/upstream/external_dependencies/robocasa/robocasa/models/assets/fixtures/sinks/brown_metal_sink/visuals",
+        "source": "$HOME/3FLOOR/gr00t-n17-thor-20261205/vendor/robocasa_panda_sim/robocasa/models/assets/fixtures/sinks/brown_metal_sink/visuals"
+      },
+      {
+        "path": "$HOME/3floor-thor-robocasa/groot16-robocasa/upstream/external_dependencies/robocasa/robocasa/models/assets/fixtures/sinks/concrete_sink/visuals",
+        "source": "$HOME/3FLOOR/gr00t-n17-thor-20261205/vendor/robocasa_panda_sim/robocasa/models/assets/fixtures/sinks/concrete_sink/visuals"
+      },
+      {
+        "path": "$HOME/3floor-thor-robocasa/groot16-robocasa/upstream/external_dependencies/robocasa/robocasa/models/assets/fixtures/sinks/white_sink/visuals",
+        "source": "$HOME/3FLOOR/gr00t-n17-thor-20261205/vendor/robocasa_panda_sim/robocasa/models/assets/fixtures/sinks/white_sink/visuals"
+      },
+      {
+        "path": "$HOME/3floor-thor-robocasa/groot16-robocasa/upstream/external_dependencies/robocasa/robocasa/models/assets/fixtures/stoves/basic_sleek_induc/visuals",
+        "source": "$HOME/3FLOOR/gr00t-n17-thor-20261205/vendor/robocasa_panda_sim/robocasa/models/assets/fixtures/stoves/basic_sleek_induc/visuals"
+      },
+      {
+        "path": "$HOME/3floor-thor-robocasa/groot16-robocasa/upstream/external_dependencies/robocasa/robocasa/models/assets/fixtures/stoves/coil_burners_induc/visuals",
+        "source": "$HOME/3FLOOR/gr00t-n17-thor-20261205/vendor/robocasa_panda_sim/robocasa/models/assets/fixtures/stoves/coil_burners_induc/visuals"
+      },
+      {
+        "path": "$HOME/3floor-thor-robocasa/groot16-robocasa/upstream/external_dependencies/robocasa/robocasa/models/assets/fixtures/stoves/dual_gas/visuals",
+        "source": "$HOME/3FLOOR/gr00t-n17-thor-20261205/vendor/robocasa_panda_sim/robocasa/models/assets/fixtures/stoves/dual_gas/visuals"
+      },
+      {
+        "path": "$HOME/3floor-thor-robocasa/groot16-robocasa/upstream/external_dependencies/robocasa/robocasa/models/assets/fixtures/stoves/frigidaire_gas/visuals",
+        "source": "$HOME/3FLOOR/gr00t-n17-thor-20261205/vendor/robocasa_panda_sim/robocasa/models/assets/fixtures/stoves/frigidaire_gas/visuals"
+      },
+      {
+        "path": "$HOME/3floor-thor-robocasa/groot16-robocasa/upstream/external_dependencies/robocasa/robocasa/models/assets/fixtures/stoves/simple_gas/visuals",
+        "source": "$HOME/3FLOOR/gr00t-n17-thor-20261205/vendor/robocasa_panda_sim/robocasa/models/assets/fixtures/stoves/simple_gas/visuals"
+      },
+      {
+        "path": "$HOME/3floor-thor-robocasa/groot16-robocasa/upstream/external_dependencies/robocasa/robocasa/models/assets/fixtures/stoves/square_gas/visuals",
+        "source": "$HOME/3FLOOR/gr00t-n17-thor-20261205/vendor/robocasa_panda_sim/robocasa/models/assets/fixtures/stoves/square_gas/visuals"
+      },
+      {
+        "path": "$HOME/3floor-thor-robocasa/groot16-robocasa/upstream/external_dependencies/robocasa/robocasa/models/assets/fixtures/stoves/whirlpool_induc/visuals",
+        "source": "$HOME/3FLOOR/gr00t-n17-thor-20261205/vendor/robocasa_panda_sim/robocasa/models/assets/fixtures/stoves/whirlpool_induc/visuals"
+      },
+      {
+        "path": "$HOME/3floor-thor-robocasa/groot16-robocasa/upstream/external_dependencies/robocasa/robocasa/models/assets/fixtures/stoves/wolf_gas/visuals",
+        "source": "$HOME/3FLOOR/gr00t-n17-thor-20261205/vendor/robocasa_panda_sim/robocasa/models/assets/fixtures/stoves/wolf_gas/visuals"
+      },
+      {
+        "path": "$HOME/3floor-thor-robocasa/groot16-robocasa/upstream/external_dependencies/robocasa/robocasa/models/assets/fixtures/stoves/zline_gas/visuals",
+        "source": "$HOME/3FLOOR/gr00t-n17-thor-20261205/vendor/robocasa_panda_sim/robocasa/models/assets/fixtures/stoves/zline_gas/visuals"
+      },
+      {
+        "path": "$HOME/3floor-thor-robocasa/groot16-robocasa/upstream/external_dependencies/robocasa/robocasa/models/assets/fixtures/stovetops/alborz_top_gas/visuals",
+        "source": "$HOME/3FLOOR/gr00t-n17-thor-20261205/vendor/robocasa_panda_sim/robocasa/models/assets/fixtures/stovetops/alborz_top_gas/visuals"
+      },
+      {
+        "path": "$HOME/3floor-thor-robocasa/groot16-robocasa/upstream/external_dependencies/robocasa/robocasa/models/assets/fixtures/stovetops/pack_1_top_gas/visuals",
+        "source": "$HOME/3FLOOR/gr00t-n17-thor-20261205/vendor/robocasa_panda_sim/robocasa/models/assets/fixtures/stovetops/pack_1_top_gas/visuals"
+      },
+      {
+        "path": "$HOME/3floor-thor-robocasa/groot16-robocasa/upstream/external_dependencies/robocasa/robocasa/models/assets/fixtures/stovetops/pack_1_top_induc/visuals",
+        "source": "$HOME/3FLOOR/gr00t-n17-thor-20261205/vendor/robocasa_panda_sim/robocasa/models/assets/fixtures/stovetops/pack_1_top_induc/visuals"
+      },
+      {
+        "path": "$HOME/3floor-thor-robocasa/groot16-robocasa/upstream/external_dependencies/robocasa/robocasa/models/assets/fixtures/stovetops/sleek_silver_top_gas/visuals",
+        "source": "$HOME/3FLOOR/gr00t-n17-thor-20261205/vendor/robocasa_panda_sim/robocasa/models/assets/fixtures/stovetops/sleek_silver_top_gas/visuals"
+      },
+      {
+        "path": "$HOME/3floor-thor-robocasa/groot16-robocasa/upstream/external_dependencies/robocasa/robocasa/models/assets/fixtures/toasters/basic_popup/visuals",
+        "source": "$HOME/3FLOOR/gr00t-n17-thor-20261205/vendor/robocasa_panda_sim/robocasa/models/assets/fixtures/toasters/basic_popup/visuals"
+      },
+      {
+        "path": "$HOME/3floor-thor-robocasa/groot16-robocasa/upstream/external_dependencies/robocasa/robocasa/models/assets/fixtures/toasters/basic_popup_2/visuals",
+        "source": "$HOME/3FLOOR/gr00t-n17-thor-20261205/vendor/robocasa_panda_sim/robocasa/models/assets/fixtures/toasters/basic_popup_2/visuals"
+      },
+      {
+        "path": "$HOME/3floor-thor-robocasa/groot16-robocasa/upstream/external_dependencies/robocasa/robocasa/models/assets/fixtures/toasters/boxy/visuals",
+        "source": "$HOME/3FLOOR/gr00t-n17-thor-20261205/vendor/robocasa_panda_sim/robocasa/models/assets/fixtures/toasters/boxy/visuals"
+      },
+      {
+        "path": "$HOME/3floor-thor-robocasa/groot16-robocasa/upstream/external_dependencies/robocasa/robocasa/models/assets/fixtures/toasters/fancy/visuals",
+        "source": "$HOME/3FLOOR/gr00t-n17-thor-20261205/vendor/robocasa_panda_sim/robocasa/models/assets/fixtures/toasters/fancy/visuals"
+      },
+      {
+        "path": "$HOME/3floor-thor-robocasa/groot16-robocasa/upstream/external_dependencies/robocasa/robocasa/models/assets/fixtures/toasters/vintage/visuals",
+        "source": "$HOME/3FLOOR/gr00t-n17-thor-20261205/vendor/robocasa_panda_sim/robocasa/models/assets/fixtures/toasters/vintage/visuals"
+      },
+      {
+        "path": "$HOME/3floor-thor-robocasa/groot16-robocasa/upstream/external_dependencies/robocasa/robocasa/models/assets/generative_textures",
+        "source": "$HOME/cosmos-policy-runtime/robocasa-runtime/robocasa/models/assets/generative_textures"
+      },
+      {
+        "path": "$HOME/3floor-thor-robocasa/groot16-robocasa/upstream/external_dependencies/robocasa/robocasa/models/assets/objects",
+        "source": "$HOME/cosmos-policy-runtime/robocasa-runtime/robocasa/models/assets/objects"
+      },
+      {
+        "path": "$HOME/3floor-thor-robocasa/groot16-robocasa/upstream/external_dependencies/robocasa/robocasa/models/assets/textures",
+        "source": "$HOME/cosmos-policy-runtime/robocasa-runtime/robocasa/models/assets/textures"
+      }
+    ],
+    "object_registry": "objaverse",
+    "download_scope": "Pinned download_kitchen_assets excludes the unused objects/aigen_objs registry."
+  },
+  "xiaomi-robocasa": {
+    "revision": "756598a5be52e052339bb2d957426e39015c2afb",
+    "checkout": "$HOME/3floor-thor-robocasa/xiaomi/sim-source",
+    "prior_checkout": "$HOME/codex_prompt/low_denoising_analysis_20260907_1450/20261001_031721-X-WAM-RoboCasa-NFE-sweep/sources/robocasa",
+    "file_counts": {
+      "textures": 220,
+      "fixtures": 784,
+      "objects/objaverse": 33335,
+      "generative_textures": 456
+    },
+    "linked": [
+      {
+        "path": "$HOME/3floor-thor-robocasa/xiaomi/sim-source/robocasa/models/assets/fixtures/accessories/knife_blocks/dark_wood/visuals",
+        "source": "$HOME/codex_prompt/glancewam_profiling/src/robocasa-cosmos-policy/robocasa/models/assets/fixtures/accessories/knife_blocks/dark_wood/visuals"
+      },
+      {
+        "path": "$HOME/3floor-thor-robocasa/xiaomi/sim-source/robocasa/models/assets/fixtures/accessories/knife_blocks/fuji/visuals",
+        "source": "$HOME/codex_prompt/glancewam_profiling/src/robocasa-cosmos-policy/robocasa/models/assets/fixtures/accessories/knife_blocks/fuji/visuals"
+      },
+      {
+        "path": "$HOME/3floor-thor-robocasa/xiaomi/sim-source/robocasa/models/assets/fixtures/accessories/knife_blocks/knife_block_1/visuals",
+        "source": "$HOME/codex_prompt/glancewam_profiling/src/robocasa-cosmos-policy/robocasa/models/assets/fixtures/accessories/knife_blocks/knife_block_1/visuals"
+      },
+      {
+        "path": "$HOME/3floor-thor-robocasa/xiaomi/sim-source/robocasa/models/assets/fixtures/accessories/knife_blocks/light_wood/visuals",
+        "source": "$HOME/codex_prompt/glancewam_profiling/src/robocasa-cosmos-policy/robocasa/models/assets/fixtures/accessories/knife_blocks/light_wood/visuals"
+      },
+      {
+        "path": "$HOME/3floor-thor-robocasa/xiaomi/sim-source/robocasa/models/assets/fixtures/accessories/knife_blocks/light_wood_2/visuals",
+        "source": "$HOME/codex_prompt/glancewam_profiling/src/robocasa-cosmos-policy/robocasa/models/assets/fixtures/accessories/knife_blocks/light_wood_2/visuals"
+      },
+      {
+        "path": "$HOME/3floor-thor-robocasa/xiaomi/sim-source/robocasa/models/assets/fixtures/accessories/knife_blocks/light_wood_3/visuals",
+        "source": "$HOME/codex_prompt/glancewam_profiling/src/robocasa-cosmos-policy/robocasa/models/assets/fixtures/accessories/knife_blocks/light_wood_3/visuals"
+      },
+      {
+        "path": "$HOME/3floor-thor-robocasa/xiaomi/sim-source/robocasa/models/assets/fixtures/accessories/light_switches/white_wide_switch/visuals",
+        "source": "$HOME/codex_prompt/glancewam_profiling/src/robocasa-cosmos-policy/robocasa/models/assets/fixtures/accessories/light_switches/white_wide_switch/visuals"
+      },
+      {
+        "path": "$HOME/3floor-thor-robocasa/xiaomi/sim-source/robocasa/models/assets/fixtures/accessories/outlets/simple_white/visuals",
+        "source": "$HOME/codex_prompt/glancewam_profiling/src/robocasa-cosmos-policy/robocasa/models/assets/fixtures/accessories/outlets/simple_white/visuals"
+      },
+      {
+        "path": "$HOME/3floor-thor-robocasa/xiaomi/sim-source/robocasa/models/assets/fixtures/accessories/paper_towel_holders/holder_1/visuals",
+        "source": "$HOME/codex_prompt/glancewam_profiling/src/robocasa-cosmos-policy/robocasa/models/assets/fixtures/accessories/paper_towel_holders/holder_1/visuals"
+      },
+      {
+        "path": "$HOME/3floor-thor-robocasa/xiaomi/sim-source/robocasa/models/assets/fixtures/accessories/paper_towel_holders/holder_2/visuals",
+        "source": "$HOME/codex_prompt/glancewam_profiling/src/robocasa-cosmos-policy/robocasa/models/assets/fixtures/accessories/paper_towel_holders/holder_2/visuals"
+      },
+      {
+        "path": "$HOME/3floor-thor-robocasa/xiaomi/sim-source/robocasa/models/assets/fixtures/accessories/paper_towel_holders/holder_3/visuals",
+        "source": "$HOME/codex_prompt/glancewam_profiling/src/robocasa-cosmos-policy/robocasa/models/assets/fixtures/accessories/paper_towel_holders/holder_3/visuals"
+      },
+      {
+        "path": "$HOME/3floor-thor-robocasa/xiaomi/sim-source/robocasa/models/assets/fixtures/accessories/paper_towel_holders/holder_4/visuals",
+        "source": "$HOME/codex_prompt/glancewam_profiling/src/robocasa-cosmos-policy/robocasa/models/assets/fixtures/accessories/paper_towel_holders/holder_4/visuals"
+      },
+      {
+        "path": "$HOME/3floor-thor-robocasa/xiaomi/sim-source/robocasa/models/assets/fixtures/accessories/paper_towel_holders/holder_5/visuals",
+        "source": "$HOME/codex_prompt/glancewam_profiling/src/robocasa-cosmos-policy/robocasa/models/assets/fixtures/accessories/paper_towel_holders/holder_5/visuals"
+      },
+      {
+        "path": "$HOME/3floor-thor-robocasa/xiaomi/sim-source/robocasa/models/assets/fixtures/accessories/plants/aloe/visuals",
+        "source": "$HOME/codex_prompt/glancewam_profiling/src/robocasa-cosmos-policy/robocasa/models/assets/fixtures/accessories/plants/aloe/visuals"
+      },
+      {
+        "path": "$HOME/3floor-thor-robocasa/xiaomi/sim-source/robocasa/models/assets/fixtures/accessories/plants/dodekaeder/visuals",
+        "source": "$HOME/codex_prompt/glancewam_profiling/src/robocasa-cosmos-policy/robocasa/models/assets/fixtures/accessories/plants/dodekaeder/visuals"
+      },
+      {
+        "path": "$HOME/3floor-thor-robocasa/xiaomi/sim-source/robocasa/models/assets/fixtures/accessories/plants/senecio/visuals",
+        "source": "$HOME/codex_prompt/glancewam_profiling/src/robocasa-cosmos-policy/robocasa/models/assets/fixtures/accessories/plants/senecio/visuals"
+      },
+      {
+        "path": "$HOME/3floor-thor-robocasa/xiaomi/sim-source/robocasa/models/assets/fixtures/accessories/plants/spikey_in_white_pot/visuals",
+        "source": "$HOME/codex_prompt/glancewam_profiling/src/robocasa-cosmos-policy/robocasa/models/assets/fixtures/accessories/plants/spikey_in_white_pot/visuals"
+      },
+      {
+        "path": "$HOME/3floor-thor-robocasa/xiaomi/sim-source/robocasa/models/assets/fixtures/accessories/stools/rattan_stool/visuals",
+        "source": "$HOME/codex_prompt/glancewam_profiling/src/robocasa-cosmos-policy/robocasa/models/assets/fixtures/accessories/stools/rattan_stool/visuals"
+      },
+      {
+        "path": "$HOME/3floor-thor-robocasa/xiaomi/sim-source/robocasa/models/assets/fixtures/accessories/stools/stool_1_1/visuals",
+        "source": "$HOME/codex_prompt/glancewam_profiling/src/robocasa-cosmos-policy/robocasa/models/assets/fixtures/accessories/stools/stool_1_1/visuals"
+      },
+      {
+        "path": "$HOME/3floor-thor-robocasa/xiaomi/sim-source/robocasa/models/assets/fixtures/accessories/stools/stool_1_2/visuals",
+        "source": "$HOME/codex_prompt/glancewam_profiling/src/robocasa-cosmos-policy/robocasa/models/assets/fixtures/accessories/stools/stool_1_2/visuals"
+      },
+      {
+        "path": "$HOME/3floor-thor-robocasa/xiaomi/sim-source/robocasa/models/assets/fixtures/accessories/stools/stool_1_3/visuals",
+        "source": "$HOME/codex_prompt/glancewam_profiling/src/robocasa-cosmos-policy/robocasa/models/assets/fixtures/accessories/stools/stool_1_3/visuals"
+      },
+      {
+        "path": "$HOME/3floor-thor-robocasa/xiaomi/sim-source/robocasa/models/assets/fixtures/accessories/stools/stool_2/visuals",
+        "source": "$HOME/codex_prompt/glancewam_profiling/src/robocasa-cosmos-policy/robocasa/models/assets/fixtures/accessories/stools/stool_2/visuals"
+      },
+      {
+        "path": "$HOME/3floor-thor-robocasa/xiaomi/sim-source/robocasa/models/assets/fixtures/accessories/utensil_holders/holder_1/visuals",
+        "source": "$HOME/codex_prompt/glancewam_profiling/src/robocasa-cosmos-policy/robocasa/models/assets/fixtures/accessories/utensil_holders/holder_1/visuals"
+      },
+      {
+        "path": "$HOME/3floor-thor-robocasa/xiaomi/sim-source/robocasa/models/assets/fixtures/accessories/utensil_holders/holder_2/visuals",
+        "source": "$HOME/codex_prompt/glancewam_profiling/src/robocasa-cosmos-policy/robocasa/models/assets/fixtures/accessories/utensil_holders/holder_2/visuals"
+      },
+      {
+        "path": "$HOME/3floor-thor-robocasa/xiaomi/sim-source/robocasa/models/assets/fixtures/accessories/utensil_holders/holder_3/visuals",
+        "source": "$HOME/codex_prompt/glancewam_profiling/src/robocasa-cosmos-policy/robocasa/models/assets/fixtures/accessories/utensil_holders/holder_3/visuals"
+      },
+      {
+        "path": "$HOME/3floor-thor-robocasa/xiaomi/sim-source/robocasa/models/assets/fixtures/accessories/utensil_racks/black_plastic/visuals",
+        "source": "$HOME/codex_prompt/glancewam_profiling/src/robocasa-cosmos-policy/robocasa/models/assets/fixtures/accessories/utensil_racks/black_plastic/visuals"
+      },
+      {
+        "path": "$HOME/3floor-thor-robocasa/xiaomi/sim-source/robocasa/models/assets/fixtures/accessories/utensil_racks/metal/visuals",
+        "source": "$HOME/codex_prompt/glancewam_profiling/src/robocasa-cosmos-policy/robocasa/models/assets/fixtures/accessories/utensil_racks/metal/visuals"
+      },
+      {
+        "path": "$HOME/3floor-thor-robocasa/xiaomi/sim-source/robocasa/models/assets/fixtures/accessories/utensil_racks/metal_cg/visuals",
+        "source": "$HOME/codex_prompt/glancewam_profiling/src/robocasa-cosmos-policy/robocasa/models/assets/fixtures/accessories/utensil_racks/metal_cg/visuals"
+      },
+      {
+        "path": "$HOME/3floor-thor-robocasa/xiaomi/sim-source/robocasa/models/assets/fixtures/accessories/utensil_racks/metal_cg_2/visuals",
+        "source": "$HOME/codex_prompt/glancewam_profiling/src/robocasa-cosmos-policy/robocasa/models/assets/fixtures/accessories/utensil_racks/metal_cg_2/visuals"
+      },
+      {
+        "path": "$HOME/3floor-thor-robocasa/xiaomi/sim-source/robocasa/models/assets/fixtures/accessories/utensil_racks/rack_1/visuals",
+        "source": "$HOME/codex_prompt/glancewam_profiling/src/robocasa-cosmos-policy/robocasa/models/assets/fixtures/accessories/utensil_racks/rack_1/visuals"
+      },
+      {
+        "path": "$HOME/3floor-thor-robocasa/xiaomi/sim-source/robocasa/models/assets/fixtures/coffee_machines/delonghi_espresso/visuals",
+        "source": "$HOME/codex_prompt/glancewam_profiling/src/robocasa-cosmos-policy/robocasa/models/assets/fixtures/coffee_machines/delonghi_espresso/visuals"
+      },
+      {
+        "path": "$HOME/3floor-thor-robocasa/xiaomi/sim-source/robocasa/models/assets/fixtures/coffee_machines/delonghi_espresso_2/visuals",
+        "source": "$HOME/codex_prompt/glancewam_profiling/src/robocasa-cosmos-policy/robocasa/models/assets/fixtures/coffee_machines/delonghi_espresso_2/visuals"
+      },
+      {
+        "path": "$HOME/3floor-thor-robocasa/xiaomi/sim-source/robocasa/models/assets/fixtures/coffee_machines/nespresso/visuals",
+        "source": "$HOME/codex_prompt/glancewam_profiling/src/robocasa-cosmos-policy/robocasa/models/assets/fixtures/coffee_machines/nespresso/visuals"
+      },
+      {
+        "path": "$HOME/3floor-thor-robocasa/xiaomi/sim-source/robocasa/models/assets/fixtures/coffee_machines/white/visuals",
+        "source": "$HOME/codex_prompt/glancewam_profiling/src/robocasa-cosmos-policy/robocasa/models/assets/fixtures/coffee_machines/white/visuals"
+      },
+      {
+        "path": "$HOME/3floor-thor-robocasa/xiaomi/sim-source/robocasa/models/assets/fixtures/counters/counter/visuals",
+        "source": "$HOME/codex_prompt/glancewam_profiling/src/robocasa-cosmos-policy/robocasa/models/assets/fixtures/counters/counter/visuals"
+      },
+      {
+        "path": "$HOME/3floor-thor-robocasa/xiaomi/sim-source/robocasa/models/assets/fixtures/counters/counter_with_opening/visuals",
+        "source": "$HOME/codex_prompt/glancewam_profiling/src/robocasa-cosmos-policy/robocasa/models/assets/fixtures/counters/counter_with_opening/visuals"
+      },
+      {
+        "path": "$HOME/3floor-thor-robocasa/xiaomi/sim-source/robocasa/models/assets/fixtures/dishwashers/basic_stainless/visuals",
+        "source": "$HOME/codex_prompt/glancewam_profiling/src/robocasa-cosmos-policy/robocasa/models/assets/fixtures/dishwashers/basic_stainless/visuals"
+      },
+      {
+        "path": "$HOME/3floor-thor-robocasa/xiaomi/sim-source/robocasa/models/assets/fixtures/dishwashers/pack_1/visuals",
+        "source": "$HOME/codex_prompt/glancewam_profiling/src/robocasa-cosmos-policy/robocasa/models/assets/fixtures/dishwashers/pack_1/visuals"
+      },
+      {
+        "path": "$HOME/3floor-thor-robocasa/xiaomi/sim-source/robocasa/models/assets/fixtures/dishwashers/pack_2/visuals",
+        "source": "$HOME/codex_prompt/glancewam_profiling/src/robocasa-cosmos-policy/robocasa/models/assets/fixtures/dishwashers/pack_2/visuals"
+      },
+      {
+        "path": "$HOME/3floor-thor-robocasa/xiaomi/sim-source/robocasa/models/assets/fixtures/fridges/four_doors/visuals",
+        "source": "$HOME/codex_prompt/glancewam_profiling/src/robocasa-cosmos-policy/robocasa/models/assets/fixtures/fridges/four_doors/visuals"
+      },
+      {
+        "path": "$HOME/3floor-thor-robocasa/xiaomi/sim-source/robocasa/models/assets/fixtures/fridges/full_height_doors/visuals",
+        "source": "$HOME/codex_prompt/glancewam_profiling/src/robocasa-cosmos-policy/robocasa/models/assets/fixtures/fridges/full_height_doors/visuals"
+      },
+      {
+        "path": "$HOME/3floor-thor-robocasa/xiaomi/sim-source/robocasa/models/assets/fixtures/fridges/modern/visuals",
+        "source": "$HOME/codex_prompt/glancewam_profiling/src/robocasa-cosmos-policy/robocasa/models/assets/fixtures/fridges/modern/visuals"
+      },
+      {
+        "path": "$HOME/3floor-thor-robocasa/xiaomi/sim-source/robocasa/models/assets/fixtures/fridges/pack_1/visuals",
+        "source": "$HOME/codex_prompt/glancewam_profiling/src/robocasa-cosmos-policy/robocasa/models/assets/fixtures/fridges/pack_1/visuals"
+      },
+      {
+        "path": "$HOME/3floor-thor-robocasa/xiaomi/sim-source/robocasa/models/assets/fixtures/fridges/pack_2/visuals",
+        "source": "$HOME/codex_prompt/glancewam_profiling/src/robocasa-cosmos-policy/robocasa/models/assets/fixtures/fridges/pack_2/visuals"
+      },
+      {
+        "path": "$HOME/3floor-thor-robocasa/xiaomi/sim-source/robocasa/models/assets/fixtures/handles/visuals",
+        "source": "$HOME/codex_prompt/glancewam_profiling/src/robocasa-cosmos-policy/robocasa/models/assets/fixtures/handles/visuals"
+      },
+      {
+        "path": "$HOME/3floor-thor-robocasa/xiaomi/sim-source/robocasa/models/assets/fixtures/hoods/pack_1/visuals",
+        "source": "$HOME/codex_prompt/glancewam_profiling/src/robocasa-cosmos-policy/robocasa/models/assets/fixtures/hoods/pack_1/visuals"
+      },
+      {
+        "path": "$HOME/3floor-thor-robocasa/xiaomi/sim-source/robocasa/models/assets/fixtures/hoods/pack_2/visuals",
+        "source": "$HOME/codex_prompt/glancewam_profiling/src/robocasa-cosmos-policy/robocasa/models/assets/fixtures/hoods/pack_2/visuals"
+      },
+      {
+        "path": "$HOME/3floor-thor-robocasa/xiaomi/sim-source/robocasa/models/assets/fixtures/hoods/simple_silver/visuals",
+        "source": "$HOME/codex_prompt/glancewam_profiling/src/robocasa-cosmos-policy/robocasa/models/assets/fixtures/hoods/simple_silver/visuals"
+      },
+      {
+        "path": "$HOME/3floor-thor-robocasa/xiaomi/sim-source/robocasa/models/assets/fixtures/hoods/tall_stainless/visuals",
+        "source": "$HOME/codex_prompt/glancewam_profiling/src/robocasa-cosmos-policy/robocasa/models/assets/fixtures/hoods/tall_stainless/visuals"
+      },
+      {
+        "path": "$HOME/3floor-thor-robocasa/xiaomi/sim-source/robocasa/models/assets/fixtures/microwaves/curved_door/visuals",
+        "source": "$HOME/codex_prompt/glancewam_profiling/src/robocasa-cosmos-policy/robocasa/models/assets/fixtures/microwaves/curved_door/visuals"
+      },
+      {
+        "path": "$HOME/3floor-thor-robocasa/xiaomi/sim-source/robocasa/models/assets/fixtures/microwaves/gray/visuals",
+        "source": "$HOME/codex_prompt/glancewam_profiling/src/robocasa-cosmos-policy/robocasa/models/assets/fixtures/microwaves/gray/visuals"
+      },
+      {
+        "path": "$HOME/3floor-thor-robocasa/xiaomi/sim-source/robocasa/models/assets/fixtures/microwaves/hamilton_beach/visuals",
+        "source": "$HOME/codex_prompt/glancewam_profiling/src/robocasa-cosmos-policy/robocasa/models/assets/fixtures/microwaves/hamilton_beach/visuals"
+      },
+      {
+        "path": "$HOME/3floor-thor-robocasa/xiaomi/sim-source/robocasa/models/assets/fixtures/microwaves/pack_1/visuals",
+        "source": "$HOME/codex_prompt/glancewam_profiling/src/robocasa-cosmos-policy/robocasa/models/assets/fixtures/microwaves/pack_1/visuals"
+      },
+      {
+        "path": "$HOME/3floor-thor-robocasa/xiaomi/sim-source/robocasa/models/assets/fixtures/microwaves/pack_2/visuals",
+        "source": "$HOME/codex_prompt/glancewam_profiling/src/robocasa-cosmos-policy/robocasa/models/assets/fixtures/microwaves/pack_2/visuals"
+      },
+      {
+        "path": "$HOME/3floor-thor-robocasa/xiaomi/sim-source/robocasa/models/assets/fixtures/microwaves/silver_black_metal/visuals",
+        "source": "$HOME/codex_prompt/glancewam_profiling/src/robocasa-cosmos-policy/robocasa/models/assets/fixtures/microwaves/silver_black_metal/visuals"
+      },
+      {
+        "path": "$HOME/3floor-thor-robocasa/xiaomi/sim-source/robocasa/models/assets/fixtures/microwaves/square_with_button/visuals",
+        "source": "$HOME/codex_prompt/glancewam_profiling/src/robocasa-cosmos-policy/robocasa/models/assets/fixtures/microwaves/square_with_button/visuals"
+      },
+      {
+        "path": "$HOME/3floor-thor-robocasa/xiaomi/sim-source/robocasa/models/assets/fixtures/microwaves/standard/visuals",
+        "source": "$HOME/codex_prompt/glancewam_profiling/src/robocasa-cosmos-policy/robocasa/models/assets/fixtures/microwaves/standard/visuals"
+      },
+      {
+        "path": "$HOME/3floor-thor-robocasa/xiaomi/sim-source/robocasa/models/assets/fixtures/ovens/beko/visuals",
+        "source": "$HOME/codex_prompt/glancewam_profiling/src/robocasa-cosmos-policy/robocasa/models/assets/fixtures/ovens/beko/visuals"
+      },
+      {
+        "path": "$HOME/3floor-thor-robocasa/xiaomi/sim-source/robocasa/models/assets/fixtures/ovens/bosch/visuals",
+        "source": "$HOME/codex_prompt/glancewam_profiling/src/robocasa-cosmos-policy/robocasa/models/assets/fixtures/ovens/bosch/visuals"
+      },
+      {
+        "path": "$HOME/3floor-thor-robocasa/xiaomi/sim-source/robocasa/models/assets/fixtures/ovens/gorenje/visuals",
+        "source": "$HOME/codex_prompt/glancewam_profiling/src/robocasa-cosmos-policy/robocasa/models/assets/fixtures/ovens/gorenje/visuals"
+      },
+      {
+        "path": "$HOME/3floor-thor-robocasa/xiaomi/sim-source/robocasa/models/assets/fixtures/ovens/gorenje_dark/visuals",
+        "source": "$HOME/codex_prompt/glancewam_profiling/src/robocasa-cosmos-policy/robocasa/models/assets/fixtures/ovens/gorenje_dark/visuals"
+      },
+      {
+        "path": "$HOME/3floor-thor-robocasa/xiaomi/sim-source/robocasa/models/assets/fixtures/ovens/pack_1/visuals",
+        "source": "$HOME/codex_prompt/glancewam_profiling/src/robocasa-cosmos-policy/robocasa/models/assets/fixtures/ovens/pack_1/visuals"
+      },
+      {
+        "path": "$HOME/3floor-thor-robocasa/xiaomi/sim-source/robocasa/models/assets/fixtures/ovens/westerfeld/visuals",
+        "source": "$HOME/codex_prompt/glancewam_profiling/src/robocasa-cosmos-policy/robocasa/models/assets/fixtures/ovens/westerfeld/visuals"
+      },
+      {
+        "path": "$HOME/3floor-thor-robocasa/xiaomi/sim-source/robocasa/models/assets/fixtures/sinks/1.5_bins_storage_left_stainless/visuals",
+        "source": "$HOME/codex_prompt/glancewam_profiling/src/robocasa-cosmos-policy/robocasa/models/assets/fixtures/sinks/1.5_bins_storage_left_stainless/visuals"
+      },
+      {
+        "path": "$HOME/3floor-thor-robocasa/xiaomi/sim-source/robocasa/models/assets/fixtures/sinks/1_bin_storage_left_white_silver/visuals",
+        "source": "$HOME/codex_prompt/glancewam_profiling/src/robocasa-cosmos-policy/robocasa/models/assets/fixtures/sinks/1_bin_storage_left_white_silver/visuals"
+      },
+      {
+        "path": "$HOME/3floor-thor-robocasa/xiaomi/sim-source/robocasa/models/assets/fixtures/sinks/1_bin_storage_right_dark/visuals",
+        "source": "$HOME/codex_prompt/glancewam_profiling/src/robocasa-cosmos-policy/robocasa/models/assets/fixtures/sinks/1_bin_storage_right_dark/visuals"
+      },
+      {
+        "path": "$HOME/3floor-thor-robocasa/xiaomi/sim-source/robocasa/models/assets/fixtures/sinks/1_bin_wide_top_handle/visuals",
+        "source": "$HOME/codex_prompt/glancewam_profiling/src/robocasa-cosmos-policy/robocasa/models/assets/fixtures/sinks/1_bin_wide_top_handle/visuals"
+      },
+      {
+        "path": "$HOME/3floor-thor-robocasa/xiaomi/sim-source/robocasa/models/assets/fixtures/sinks/2_bins_farmhouse/visuals",
+        "source": "$HOME/codex_prompt/glancewam_profiling/src/robocasa-cosmos-policy/robocasa/models/assets/fixtures/sinks/2_bins_farmhouse/visuals"
+      },
+      {
+        "path": "$HOME/3floor-thor-robocasa/xiaomi/sim-source/robocasa/models/assets/fixtures/sinks/2_bins_stainless/visuals",
+        "source": "$HOME/codex_prompt/glancewam_profiling/src/robocasa-cosmos-policy/robocasa/models/assets/fixtures/sinks/2_bins_stainless/visuals"
+      },
+      {
+        "path": "$HOME/3floor-thor-robocasa/xiaomi/sim-source/robocasa/models/assets/fixtures/sinks/2_bins_storage_left_stainless/visuals",
+        "source": "$HOME/codex_prompt/glancewam_profiling/src/robocasa-cosmos-policy/robocasa/models/assets/fixtures/sinks/2_bins_storage_left_stainless/visuals"
+      },
+      {
+        "path": "$HOME/3floor-thor-robocasa/xiaomi/sim-source/robocasa/models/assets/fixtures/sinks/brown_metal_sink/visuals",
+        "source": "$HOME/codex_prompt/glancewam_profiling/src/robocasa-cosmos-policy/robocasa/models/assets/fixtures/sinks/brown_metal_sink/visuals"
+      },
+      {
+        "path": "$HOME/3floor-thor-robocasa/xiaomi/sim-source/robocasa/models/assets/fixtures/sinks/concrete_sink/visuals",
+        "source": "$HOME/codex_prompt/glancewam_profiling/src/robocasa-cosmos-policy/robocasa/models/assets/fixtures/sinks/concrete_sink/visuals"
+      },
+      {
+        "path": "$HOME/3floor-thor-robocasa/xiaomi/sim-source/robocasa/models/assets/fixtures/sinks/white_sink/visuals",
+        "source": "$HOME/codex_prompt/glancewam_profiling/src/robocasa-cosmos-policy/robocasa/models/assets/fixtures/sinks/white_sink/visuals"
+      },
+      {
+        "path": "$HOME/3floor-thor-robocasa/xiaomi/sim-source/robocasa/models/assets/fixtures/stoves/basic_sleek_induc/visuals",
+        "source": "$HOME/codex_prompt/glancewam_profiling/src/robocasa-cosmos-policy/robocasa/models/assets/fixtures/stoves/basic_sleek_induc/visuals"
+      },
+      {
+        "path": "$HOME/3floor-thor-robocasa/xiaomi/sim-source/robocasa/models/assets/fixtures/stoves/coil_burners_induc/visuals",
+        "source": "$HOME/codex_prompt/glancewam_profiling/src/robocasa-cosmos-policy/robocasa/models/assets/fixtures/stoves/coil_burners_induc/visuals"
+      },
+      {
+        "path": "$HOME/3floor-thor-robocasa/xiaomi/sim-source/robocasa/models/assets/fixtures/stoves/dual_gas/visuals",
+        "source": "$HOME/codex_prompt/glancewam_profiling/src/robocasa-cosmos-policy/robocasa/models/assets/fixtures/stoves/dual_gas/visuals"
+      },
+      {
+        "path": "$HOME/3floor-thor-robocasa/xiaomi/sim-source/robocasa/models/assets/fixtures/stoves/frigidaire_gas/visuals",
+        "source": "$HOME/codex_prompt/glancewam_profiling/src/robocasa-cosmos-policy/robocasa/models/assets/fixtures/stoves/frigidaire_gas/visuals"
+      },
+      {
+        "path": "$HOME/3floor-thor-robocasa/xiaomi/sim-source/robocasa/models/assets/fixtures/stoves/simple_gas/visuals",
+        "source": "$HOME/codex_prompt/glancewam_profiling/src/robocasa-cosmos-policy/robocasa/models/assets/fixtures/stoves/simple_gas/visuals"
+      },
+      {
+        "path": "$HOME/3floor-thor-robocasa/xiaomi/sim-source/robocasa/models/assets/fixtures/stoves/square_gas/visuals",
+        "source": "$HOME/codex_prompt/glancewam_profiling/src/robocasa-cosmos-policy/robocasa/models/assets/fixtures/stoves/square_gas/visuals"
+      },
+      {
+        "path": "$HOME/3floor-thor-robocasa/xiaomi/sim-source/robocasa/models/assets/fixtures/stoves/whirlpool_induc/visuals",
+        "source": "$HOME/codex_prompt/glancewam_profiling/src/robocasa-cosmos-policy/robocasa/models/assets/fixtures/stoves/whirlpool_induc/visuals"
+      },
+      {
+        "path": "$HOME/3floor-thor-robocasa/xiaomi/sim-source/robocasa/models/assets/fixtures/stoves/wolf_gas/visuals",
+        "source": "$HOME/codex_prompt/glancewam_profiling/src/robocasa-cosmos-policy/robocasa/models/assets/fixtures/stoves/wolf_gas/visuals"
+      },
+      {
+        "path": "$HOME/3floor-thor-robocasa/xiaomi/sim-source/robocasa/models/assets/fixtures/stoves/zline_gas/visuals",
+        "source": "$HOME/codex_prompt/glancewam_profiling/src/robocasa-cosmos-policy/robocasa/models/assets/fixtures/stoves/zline_gas/visuals"
+      },
+      {
+        "path": "$HOME/3floor-thor-robocasa/xiaomi/sim-source/robocasa/models/assets/fixtures/stovetops/alborz_top_gas/visuals",
+        "source": "$HOME/codex_prompt/glancewam_profiling/src/robocasa-cosmos-policy/robocasa/models/assets/fixtures/stovetops/alborz_top_gas/visuals"
+      },
+      {
+        "path": "$HOME/3floor-thor-robocasa/xiaomi/sim-source/robocasa/models/assets/fixtures/stovetops/pack_1_top_gas/visuals",
+        "source": "$HOME/codex_prompt/glancewam_profiling/src/robocasa-cosmos-policy/robocasa/models/assets/fixtures/stovetops/pack_1_top_gas/visuals"
+      },
+      {
+        "path": "$HOME/3floor-thor-robocasa/xiaomi/sim-source/robocasa/models/assets/fixtures/stovetops/pack_1_top_induc/visuals",
+        "source": "$HOME/codex_prompt/glancewam_profiling/src/robocasa-cosmos-policy/robocasa/models/assets/fixtures/stovetops/pack_1_top_induc/visuals"
+      },
+      {
+        "path": "$HOME/3floor-thor-robocasa/xiaomi/sim-source/robocasa/models/assets/fixtures/stovetops/sleek_silver_top_gas/visuals",
+        "source": "$HOME/codex_prompt/glancewam_profiling/src/robocasa-cosmos-policy/robocasa/models/assets/fixtures/stovetops/sleek_silver_top_gas/visuals"
+      },
+      {
+        "path": "$HOME/3floor-thor-robocasa/xiaomi/sim-source/robocasa/models/assets/fixtures/toasters/basic_popup/visuals",
+        "source": "$HOME/codex_prompt/glancewam_profiling/src/robocasa-cosmos-policy/robocasa/models/assets/fixtures/toasters/basic_popup/visuals"
+      },
+      {
+        "path": "$HOME/3floor-thor-robocasa/xiaomi/sim-source/robocasa/models/assets/fixtures/toasters/basic_popup_2/visuals",
+        "source": "$HOME/codex_prompt/glancewam_profiling/src/robocasa-cosmos-policy/robocasa/models/assets/fixtures/toasters/basic_popup_2/visuals"
+      },
+      {
+        "path": "$HOME/3floor-thor-robocasa/xiaomi/sim-source/robocasa/models/assets/fixtures/toasters/boxy/visuals",
+        "source": "$HOME/codex_prompt/glancewam_profiling/src/robocasa-cosmos-policy/robocasa/models/assets/fixtures/toasters/boxy/visuals"
+      },
+      {
+        "path": "$HOME/3floor-thor-robocasa/xiaomi/sim-source/robocasa/models/assets/fixtures/toasters/fancy/visuals",
+        "source": "$HOME/codex_prompt/glancewam_profiling/src/robocasa-cosmos-policy/robocasa/models/assets/fixtures/toasters/fancy/visuals"
+      },
+      {
+        "path": "$HOME/3floor-thor-robocasa/xiaomi/sim-source/robocasa/models/assets/fixtures/toasters/vintage/visuals",
+        "source": "$HOME/codex_prompt/glancewam_profiling/src/robocasa-cosmos-policy/robocasa/models/assets/fixtures/toasters/vintage/visuals"
+      },
+      {
+        "path": "$HOME/3floor-thor-robocasa/xiaomi/sim-source/robocasa/models/assets/generative_textures",
+        "source": "$HOME/codex_prompt/glancewam_profiling/src/robocasa-cosmos-policy/robocasa/models/assets/generative_textures"
+      },
+      {
+        "path": "$HOME/3floor-thor-robocasa/xiaomi/sim-source/robocasa/models/assets/objects",
+        "source": "$HOME/codex_prompt/glancewam_profiling/src/robocasa-cosmos-policy/robocasa/models/assets/objects"
+      },
+      {
+        "path": "$HOME/3floor-thor-robocasa/xiaomi/sim-source/robocasa/models/assets/textures",
+        "source": "$HOME/codex_prompt/glancewam_profiling/src/robocasa-cosmos-policy/robocasa/models/assets/textures"
+      }
+    ],
+    "object_registry": "objaverse",
+    "download_scope": "Pinned download_kitchen_assets excludes the unused objects/aigen_objs registry."
+  }
+}

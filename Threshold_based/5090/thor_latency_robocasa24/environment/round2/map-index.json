@@ -1,0 +1,142 @@
+{
+  "gr00t-robocasa/maps/th0.98.json": {
+    "condition": "th0.98",
+    "sha256": "a4455eb13b68b587bc8a99d7b637b603e3dc70d3cc19456c188df9e3c9b610e6",
+    "reuse_cells": 38,
+    "total_cells": 256,
+    "reuse_fraction": 0.1484375
+  },
+  "gr00t-robocasa/maps/th0.96.json": {
+    "condition": "th0.96",
+    "sha256": "d66e924ffa15ca82c246e996b4e42a634114dc9af5c20e09174846b9de8caf7a",
+    "reuse_cells": 77,
+    "total_cells": 256,
+    "reuse_fraction": 0.30078125
+  },
+  "gr00t-robocasa/maps/th0.94.json": {
+    "condition": "th0.94",
+    "sha256": "abfdb384ea7567df57921f5eb9081b4185705765e6ef8f1af79674e2e8229029",
+    "reuse_cells": 99,
+    "total_cells": 256,
+    "reuse_fraction": 0.38671875
+  },
+  "gr00t-robocasa/maps/th0.92.json": {
+    "condition": "th0.92",
+    "sha256": "9fd22816383ccdc6e874403ac5855423f1e3d7f1d17e9cc77c70f6577f9ee19d",
+    "reuse_cells": 111,
+    "total_cells": 256,
+    "reuse_fraction": 0.43359375
+  },
+  "gr00t-robocasa/maps/th0.90.json": {
+    "condition": "th0.90",
+    "sha256": "28736af370556b0514cd0628b572b9abeb09d47d99279cacfb4ed9a94cb9c4de",
+    "reuse_cells": 126,
+    "total_cells": 256,
+    "reuse_fraction": 0.4921875
+  },
+  "gr00t-robocasa/maps/th0.88.json": {
+    "condition": "th0.88",
+    "sha256": "53306ad50aa639b4708735231d17830e2c4378054c4baaf7c79d92699103f332",
+    "reuse_cells": 129,
+    "total_cells": 256,
+    "reuse_fraction": 0.50390625
+  },
+  "gr00t-robocasa/maps/th0.86.json": {
+    "condition": "th0.86",
+    "sha256": "6a3217c76469e96ff53dba87cb125a49588cd2a8473c02c2be3f476ce6436d28",
+    "reuse_cells": 137,
+    "total_cells": 256,
+    "reuse_fraction": 0.53515625
+  },
+  "gr00t-robocasa/maps/th0.82.json": {
+    "condition": "th0.82",
+    "sha256": "9e138d8c61f67335aa2bf8814bdcddcb1aa36ef06ebdb73c1b4518da7b9aeefb",
+    "reuse_cells": 152,
+    "total_cells": 256,
+    "reuse_fraction": 0.59375
+  },
+  "gr00t-robocasa/maps/th0.78.json": {
+    "condition": "th0.78",
+    "sha256": "f4dc27fb83d420bb5f90bf12e9e6dde6268d233520ed88bebfb1670378134322",
+    "reuse_cells": 162,
+    "total_cells": 256,
+    "reuse_fraction": 0.6328125
+  },
+  "xiaomi-robocasa/maps/th0.96.json": {
+    "condition": "th0.96",
+    "sha256": "4d312d694b63a290385d49e47f2b2d881bee0df8e4d3c2af53bae749c114ee98",
+    "reuse_cells": 33,
+    "total_cells": 360,
+    "reuse_fraction": 0.09166666666666666
+  },
+  "xiaomi-robocasa/maps/th0.94.json": {
+    "condition": "th0.94",
+    "sha256": "9ba3f1431aff777c735568b1fd7f0e3775c4e6c3b03510a0706fea7c78f909ae",
+    "reuse_cells": 46,
+    "total_cells": 360,
+    "reuse_fraction": 0.12777777777777777
+  },
+  "xiaomi-robocasa/maps/th0.92.json": {
+    "condition": "th0.92",
+    "sha256": "8d4ae11ca111f24b5441a9400026937f127fc8aa35b74804e7f6a936853ed46a",
+    "reuse_cells": 63,
+    "total_cells": 360,
+    "reuse_fraction": 0.175
+  },
+  "xiaomi-robocasa/maps/th0.90.json": {
+    "condition": "th0.90",
+    "sha256": "1e8d9f4c15a028393c92185ecd5904ccecb35cc1d6c30a540d4d89ab93d38195",
+    "reuse_cells": 86,
+    "total_cells": 360,
+    "reuse_fraction": 0.2388888888888889
+  },
+  "xiaomi-robocasa/maps/th0.88.json": {
+    "condition": "th0.88",
+    "sha256": "edf0decf3fb5cbf420401475acc597c05240b43ea2db21b428047ad7582c57a1",
+    "reuse_cells": 105,
+    "total_cells": 360,
+    "reuse_fraction": 0.2916666666666667
+  },
+  "xiaomi-robocasa/maps/th0.86.json": {
+    "condition": "th0.86",
+    "sha256": "b14c93cfe9be4cd3ec9745cff2c11e6b786840d286d977facc9990c90a3a20d3",
+    "reuse_cells": 135,
+    "total_cells": 360,
+    "reuse_fraction": 0.375
+  },
+  "xiaomi-robocasa/maps/th0.84.json": {
+    "condition": "th0.84",
+    "sha256": "e0326330ba390f003fa367f23abdd6dbaca5012912a452fd284d1df6255ded96",
+    "reuse_cells": 144,
+    "total_cells": 360,
+    "reuse_fraction": 0.4
+  },
+  "xiaomi-robocasa/maps/th0.82.json": {
+    "condition": "th0.82",
+    "sha256": "cc14e1246ef30af6f7f15ea5783d2c1ff343389e04fa9e1f2dc067c4bc4e625b",
+    "reuse_cells": 151,
+    "total_cells": 360,
+    "reuse_fraction": 0.41944444444444445
+  },
+  "xiaomi-robocasa/maps/th0.80.json": {
+    "condition": "th0.80",
+    "sha256": "7b120170a7a4923a2900c53492018fd343592badf9b071b8e3838ea3760bf643",
+    "reuse_cells": 162,
+    "total_cells": 360,
+    "reuse_fraction": 0.45
+  },
+  "xiaomi-robocasa/maps/th0.76.json": {
+    "condition": "th0.76",
+    "sha256": "aee1690ceede7a23b1e874467c1afa3690a01c55d26806674b5ed4573e7cbe28",
+    "reuse_cells": 173,
+    "total_cells": 360,
+    "reuse_fraction": 0.48055555555555557
+  },
+  "xiaomi-robocasa/maps/th0.72.json": {
+    "condition": "th0.72",
+    "sha256": "6907f5802b788c6612656955c59f59f0d14f7cdcec40eda7728c5862247f9b1d",
+    "reuse_cells": 185,
+    "total_cells": 360,
+    "reuse_fraction": 0.5138888888888888
+  }
+}

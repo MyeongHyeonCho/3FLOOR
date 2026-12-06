@@ -1,0 +1,54 @@
+{
+  "clock_limits_hz": {
+    "bwmgr": {
+      "max_freq": 4266000000,
+      "min_freq": 665600000
+    },
+    "gpu-gpc-0": {
+      "max_freq": 1386000000,
+      "min_freq": 315000000
+    }
+  },
+  "clock_policy": "dynamic-approved",
+  "cpu_clock_limits_khz": {
+    "policy0": {
+      "scaling_max_freq": 2601000,
+      "scaling_min_freq": 972000
+    },
+    "policy10": {
+      "scaling_max_freq": 2601000,
+      "scaling_min_freq": 972000
+    },
+    "policy12": {
+      "scaling_max_freq": 2601000,
+      "scaling_min_freq": 972000
+    },
+    "policy2": {
+      "scaling_max_freq": 2601000,
+      "scaling_min_freq": 972000
+    },
+    "policy4": {
+      "scaling_max_freq": 2601000,
+      "scaling_min_freq": 972000
+    },
+    "policy6": {
+      "scaling_max_freq": 2601000,
+      "scaling_min_freq": 972000
+    },
+    "policy8": {
+      "scaling_max_freq": 2601000,
+      "scaling_min_freq": 972000
+    }
+  },
+  "device": "thor-run-gpu, NVIDIA Thor, 00000000:01:00.0, 595.78",
+  "power_mode": "NV Power Mode: 120W\n1",
+  "provenance_sha256": {
+    "checkpoint-verification.txt": "9991d413913df7fbbd50f9028ea6c2abae0911920e2d3577a8648f49e4514004",
+    "code-sha256.txt": "9054ff484004b49d80120a7ce1739476db34402a8f06c4be16c5ff490ab8e571",
+    "gr-packages.txt": "6be5b392f98b7d88325ca1f629bbc7abfada53e6db06ae06cb6c8ddb74ebaebc",
+    "input-verification.log": "38a5f1aba6fa52eeb797187e8ad732aae8ec59e4dbfcefc912308aa0cc40c817",
+    "sim-packages.txt": "e6f68bcd214717dede05ebd1df79070f15b44087b73b97c34960aef17ca826da",
+    "source-revisions.txt": "36a8bdccbcd1570d5062c43cc3d35fdedd10367d31f38ef17dfe707dbb4ce0f7",
+    "xr-packages.txt": "2413bb7206544ff023c6fd0fff7ae2b0d6c23c6547f7cde676e7d896043b4504"
+  }
+}

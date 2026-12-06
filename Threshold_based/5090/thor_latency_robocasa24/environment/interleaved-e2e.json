@@ -1,0 +1,44 @@
+{
+  "power_mode": "NV Power Mode: 120W\n1",
+  "device": "thor-run-gpu, NVIDIA Thor, 00000000:01:00.0, 595.78",
+  "clock_limits_hz": {
+    "gpu-gpc-0": {
+      "max_freq": 1386000000,
+      "min_freq": 315000000
+    },
+    "bwmgr": {
+      "max_freq": 4266000000,
+      "min_freq": 665600000
+    }
+  },
+  "cpu_clock_limits_khz": {
+    "policy0": {
+      "scaling_max_freq": 2601000,
+      "scaling_min_freq": 972000
+    },
+    "policy10": {
+      "scaling_max_freq": 2601000,
+      "scaling_min_freq": 972000
+    },
+    "policy12": {
+      "scaling_max_freq": 2601000,
+      "scaling_min_freq": 972000
+    },
+    "policy2": {
+      "scaling_max_freq": 2601000,
+      "scaling_min_freq": 972000
+    },
+    "policy4": {
+      "scaling_max_freq": 2601000,
+      "scaling_min_freq": 972000
+    },
+    "policy6": {
+      "scaling_max_freq": 2601000,
+      "scaling_min_freq": 972000
+    },
+    "policy8": {
+      "scaling_max_freq": 2601000,
+      "scaling_min_freq": 972000
+    }
+  }
+}
