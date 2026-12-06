@@ -29,6 +29,27 @@ def gpu_short(s):
              .replace("NVIDIA RTX PRO 5000 Blackwell", "RTX PRO 5000"))
 
 
+def _conf_steps(x):
+    """(serial (steps, success), parallel-eval (steps, success)) for one conformance row, or None."""
+    import glob
+    w = WORK.get(x["pair"], HERE / "work" / x["pair"])
+    ep = x["episode"]
+    if ep[0] == "kitchen24":
+        pat = f"*{ep[1]}_s{int(ep[2]):03d}.json"
+    else:
+        pat = f"*{ep[0]}_t{int(ep[1]):02d}_i{int(ep[2]):02d}.json"
+    out = []
+    for d in (w / x["serial_dir"] / "out" / x["condition"], w / "eval" / "out" / x["condition"]):
+        f = sorted(glob.glob(str(d / pat)))
+        if len(f) != 1:
+            return None
+        r = json.loads(Path(f[0]).read_text())
+        n = r.get("steps", r.get("env_steps"))
+        cap = (r.get("job") or {}).get("cap")
+        out.append((n, bool(r.get("success")), cap is not None and n == cap))
+    return out
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--repo", type=Path, default=Path.home() / "git/3FLOOR")
@@ -171,7 +192,7 @@ def main():
         if c is None:
             continue
         same = [x for x in c if x["same_gpu"]]
-        all_same += [(model, bench, x) for x in same]
+        all_same += [(model, bench, dict(x, pair=pair)) for x in same]
         ok = sum(x["initial_observation_equal"] and x["success_equal"] and x["action_trace_equal"] for x in same)
         w(f"- {model} · {bench}: 직렬 실행(GPU별 단일 워커) {len(c)}건 중 병렬 평가와 같은 GPU에서 돈 {len(same)}건에서 "
           f"초기 관측 해시·성공 여부·전체 액션 해시가 모두 같은 건수 {ok}/{len(same)}. GPU별(모두 같음/건수): "
@@ -197,6 +218,24 @@ def main():
           f"전체 액션 해시가 다른 건수 {len(bad)}."
           + (f" 액션 해시 불일치는 재사용이 없는 dense 조건에서도 나왔다({', '.join(dense_bad)}). 따라서 재사용 경로 자체의 문제로 보지 않는다."
              if dense_bad else ""))
+        ep_steps = {}
+        for m, b, x in bad:
+            st = _conf_steps(x)
+            if st:
+                ep_steps[id(x)] = st
+        n_step_diff = sum(1 for st in ep_steps.values() if st[0][0] != st[1][0])
+        if ep_steps:
+            w(f"- 액션 해시가 다른 {len(bad)}건 중 에피소드 스텝 수까지 다른 건수 {n_step_diff}/{len(ep_steps)}. 앞선 액션이 갈리면 "
+              "이후 궤적이 달라져 끝나는 시점도 바뀐다.")
+        for m, b, x in all_same:
+            if not x["success_equal"]:
+                st = ep_steps.get(id(x)) or _conf_steps(x)
+                desc = (f": 직렬 {st[0][0]}스텝{'(상한)' if st[0][2] else ''} {'성공' if st[0][1] else '실패'}, 병렬 평가 {st[1][0]}스텝{'(상한)' if st[1][2] else ''} {'성공' if st[1][1] else '실패'}"
+                        if st else "")
+                w(f"- 성공 여부가 다른 건: {m} · {b} {x['condition']} {'/'.join(map(str, x['episode']))} "
+                  f"({gpu_short(x['serial_gpu'])}){desc}. 같은 조건·같은 GPU에서 다시 돌려도 성공 여부가 바뀔 수 있으므로, "
+                  "특히 RoboCasa 조합의 얻음/잃음에는 재사용과 무관한 실행 간 잡음이 섞여 있다(추정). 이 잡음의 크기를 따로 재는 "
+                  "dense 반복 실행(dense 대 dense 짝)은 하지 않았다.")
     w("- π0.5 재현 실험에서 같은 GPU·같은 설정의 직렬 실행끼리도 액션 해시가 갈렸고, 한 번은 리셋 직후 물리 상태 해시가 같은데 "
       "렌더링 이미지 해시가 달랐다. 호출별 해시를 남긴 재실행끼리는 앞선 호출의 관측·액션이 모두 같은 상태에서 환경 관측이 먼저 "
       "달라졌다. 따라서 이 불일치는 병렬 실행 때문이 아니라 실행 간 비결정성(렌더링 포함)으로 본다(추정). GR00T·Xiaomi 워커는 "

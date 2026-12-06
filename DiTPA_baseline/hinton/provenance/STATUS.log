@@ -287,3 +287,4 @@
 [12-06 12:55:25] exp5 xiaomi-robocasa conf_post GPU1: serial run of 3 eval episodes that ran on GPU1 (002_OpenDoubleDoor_s002.json 116_PnPStoveToCounter_s006.json 238_CoffeePressButton_s008.json )
 [12-06 13:15:01] exp5 xiaomi-robocasa conformance (same GPU): 12 same-GPU serial/parallel pairs: initial obs equal 12, success equal 11, action trace equal 3 (conf_post.sh)
 [12-06 13:15:57] exp5 final export: all chains finished
+[12-06 13:16:01] exp5 final export: committed 0d4c7f7 Update Hinton DiTPA S2 baseline with all finished pairs on ditpa-baseline-hinton (not pushed)
