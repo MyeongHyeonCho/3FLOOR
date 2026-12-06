@@ -1,0 +1,3 @@
+pair,condition,task_count,repeats,samples,active_gpu_clocks_verified,native_steps,reused_step_count,fresh_branches_per_call,reused_branches_per_call,e2e_p50_ms,speedup_vs_dense
+gr00t-robocasa,dense,5,3,15,True,4,0,256,0,197.284153,1.0
+gr00t-robocasa,ditpa,5,3,15,True,4,2,128,128,147.97673,1.3332106541346063

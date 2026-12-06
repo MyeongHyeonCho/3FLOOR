@@ -21,3 +21,19 @@ python3 reproduction/summarize.py --out "$out" --style reproduction/coco_style.p
 ```bash
 python3 reproduction/plot_success.py --input success_rate.csv --out figures
 ```
+
+## GR00T N1.6 · RoboCasa24
+
+[RoboCasa24 평가 환경](../../Thor_latency/RoboCasa24.md)에서 `source_run`을 기존 seed 0 실행 폴더로 지정한다. 이 폴더의 `plan.json`, `gr00t-robocasa/latency_inputs/`, Dense 지연 기록과 정책 어댑터를 사용한다. `out`을 유지하면 검증을 마친 반복을 재사용한다.
+
+```bash
+source_run=/path/to/robocasa-round2-seed0-20261206-180253
+out=/path/to/ditpa-gr00t-robocasa
+source "$source_run/scripts/env.sh"
+mkdir -p "$out"
+(
+    exec 9>"$ROBO_GPU_LOCK"
+    flock -n 9
+    thor_py gr00t-robocasa reproduction/robocasa_replay.py --out "$out"
+) 2>&1 | tee -a "$out/run.log"
+```

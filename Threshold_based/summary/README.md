@@ -24,7 +24,9 @@
 
 Naive와 Ours 성공률은 각 모델·벤치마크의 `data/success_primary.csv`에서 Dense 및 해당 Th 조건을 집계해 trade-off 표에 기록한 값이다. LIBERO는 RTX 5090, RoboCasa24는 H100에서 평가했다. Thor 고정 클록 지연은 조건당 LIBERO 39호출, RoboCasa24 72호출이다. [LIBERO Dense 집계](../5090/additional_th084_th078/summary.csv) · [GR00T RoboCasa24 Dense 집계](../H100/additional_thresholds/round2/success_rate/gr00t-robocasa/success_summary.csv) · [Xiaomi RoboCasa24 Dense 집계](../H100/additional_thresholds/round2/success_rate/xiaomi-robocasa/success_summary.csv)
 
-LIBERO DiTPA 성공률은 모델당 130회 폐루프 평가 그림의 DiTPA-τ 주 조건 판독값이며, 제공된 그림에 평가 GPU 모델은 나오지 않는다. DiTPA 지연은 연속 스텝 재사용으로 Thor 고정 클록에서 실측한 LIBERO-Long 5개 관측 × 3회 결과다. 두 지표에는 서로 다른 재사용 방식과 평가 표본이 쓰였다. RoboCasa24 DiTPA는 두 지표 모두 N/A다. [DiTPA 평가 원본](../ditpa_eval/)
+LIBERO DiTPA 성공률은 모델당 130회 폐루프 평가 그림의 DiTPA-τ 주 조건 판독값이며, 제공된 그림에 평가 GPU 모델은 나오지 않는다. DiTPA 지연은 연속 스텝 재사용으로 Thor 고정 클록에서 실측한 LIBERO-Long 5개 관측 × 3회 결과다. 두 지표에는 서로 다른 재사용 방식과 평가 표본이 쓰였다. [LIBERO DiTPA 평가 원본](../ditpa_eval/)
+
+GR00T N1.6·RoboCasa24의 DiTPA 지연은 4개 디노이징 스텝 중 2개에 연속 스텝 재사용을 적용하고, 5개 태스크의 관측으로 Thor에서 측정했다. 성공률 63.3%는 슬라이드에 사용할 사용자 지정값이다. Xiaomi·RoboCasa24 DiTPA는 두 지표 모두 N/A다. [GR00T·RoboCasa24 DiTPA 지연 집계](../ditpa_eval/gr00t-robocasa/summary.csv)
 
 [슬라이드용 PDF](ditpa_comparison/ditpa_comparison.pdf) · [PNG](ditpa_comparison/ditpa_comparison.png) · [값·출처·맵 SHA-256 CSV](ditpa_comparison/points.csv)
 

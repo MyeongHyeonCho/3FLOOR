@@ -1,0 +1,1848 @@
+{
+  "settings": {
+    "pair": "gr00t-robocasa",
+    "source_run": "robocasa-round2-seed0-20261206-180253",
+    "tasks": [
+      "PnPCounterToCab",
+      "OpenSingleDoor",
+      "OpenDrawer",
+      "TurnOnStove",
+      "CoffeePressButton"
+    ],
+    "batch_size": 1,
+    "native_steps": 4,
+    "layers": 32,
+    "anchor_step": 0,
+    "reused_steps": [
+      1,
+      2
+    ],
+    "warmups_per_condition": 3,
+    "repeats": 3,
+    "order_seed": 20261206,
+    "active_clock_limits": {
+      "gpc_hz": {
+        "min": 1386000000,
+        "max": 1386000000
+      },
+      "emc_hz": {
+        "min": 4266000000,
+        "max": 4266000000
+      },
+      "policy0_khz": {
+        "min": 2601000,
+        "max": 2601000
+      },
+      "policy10_khz": {
+        "min": 2601000,
+        "max": 2601000
+      },
+      "policy12_khz": {
+        "min": 2601000,
+        "max": 2601000
+      },
+      "policy2_khz": {
+        "min": 2601000,
+        "max": 2601000
+      },
+      "policy4_khz": {
+        "min": 2601000,
+        "max": 2601000
+      },
+      "policy6_khz": {
+        "min": 2601000,
+        "max": 2601000
+      },
+      "policy8_khz": {
+        "min": 2601000,
+        "max": 2601000
+      }
+    },
+    "device": {
+      "pair": "gr00t-robocasa",
+      "arch": "aarch64",
+      "gpu": "NVIDIA Thor",
+      "capability": [
+        11,
+        0
+      ],
+      "memory_bytes": 131856928768,
+      "torch_version": "2.10.0",
+      "cuda_version": "13.0",
+      "transformers_version": "4.51.3",
+      "flash_attn_version": "2.8.4"
+    },
+    "power_mode": "NV Power Mode: 120W\n1",
+    "checkpoint_reference": [
+      {
+        "name": "model-00001-of-00002.safetensors",
+        "sha256": "9710d31d331b79cfa229fd23605ba9ad47e207cb0f4c7722fe0bacdc666c8326",
+        "bytes": 4991091456
+      },
+      {
+        "name": "model-00002-of-00002.safetensors",
+        "sha256": "eb79bbd7893068897cda18c86ed91064e92e20e356dea97bc398bf9c8bf2fa35",
+        "bytes": 1582283096
+      }
+    ],
+    "inputs": {
+      "PnPCounterToCab_s000": {
+        "snapshot_sha256": "a61f5063cca694b9bf5305d90c02903b1e73ae468979468b9026c572533810ed",
+        "initial_observation": "0eb5981e91bfea43b2fa4fb20724ddf150e4e31400d8c4e4e9dff23ddd051344",
+        "initial_state": "0b9f4171691e603896d9836dcf36332bed7485eccfcbcc0864c147d19523ec61",
+        "instruction": "pick the sweet potato from the counter and place it in the cabinet",
+        "task": "PnPCounterToCab",
+        "seed": 0,
+        "noise_seed": 0,
+        "dense_action_sha256": "1bcc2fa0afc2a2d0494cd554c05cc5290d59d70f0a54e43d3b772cf6823ee643"
+      },
+      "OpenSingleDoor_s000": {
+        "snapshot_sha256": "cf97ee82bbc8f12de7dc29776a660877b9a5cc784424db4d66700e2347a12698",
+        "initial_observation": "85558864148ac9369fb27c61a2321be67fcdf1f0c0417935d1ee44194636918e",
+        "initial_state": "9c8eaf7568eebb3e99789c51a22a67f8abf167518884915a2d408d5e65920576",
+        "instruction": "open the microwave door",
+        "task": "OpenSingleDoor",
+        "seed": 0,
+        "noise_seed": 8000,
+        "dense_action_sha256": "3edeebc35f8625cf7126bad25b167eaefe0416e39501afdd8540b2418dbe73e7"
+      },
+      "OpenDrawer_s000": {
+        "snapshot_sha256": "ddf98425670a667ff55d14fad1df705c9c41f915cb655aba64fe5ee251c8d764",
+        "initial_observation": "2f2b44829aa45c90f7527abaeed051bd39bebb2647c415f5146792315c4fb605",
+        "initial_state": "40f25c6985121e944bdfc3fa7eb5d894a86fd5d24f5f339987b289813aaf6903",
+        "instruction": "open the left drawer",
+        "task": "OpenDrawer",
+        "seed": 0,
+        "noise_seed": 12000,
+        "dense_action_sha256": "0b1d449cb564f55d0ce1f36d3223187be5edfe7a89a41d9b2a6acbb121850dd5"
+      },
+      "TurnOnStove_s000": {
+        "snapshot_sha256": "d568a57ad8fed3fd60fbf7596d27af7ab7e16c56ddf81e5dfebc0087b50e5f5f",
+        "initial_observation": "83e003b66abd687ea4722407e81ea292912d316c80d0b6f31beef7428685dffa",
+        "initial_state": "ae5e10aca72b0ebbd1fb5e53dfaf6a870c6bdbee2dce71b3dadddce8de91948f",
+        "instruction": "turn on the rear left burner of the stove",
+        "task": "TurnOnStove",
+        "seed": 0,
+        "noise_seed": 14000,
+        "dense_action_sha256": "5a8ae93b570f52239c127928bda8a12a5f7caaaa45adcad34a778eeebf215f98"
+      },
+      "CoffeePressButton_s000": {
+        "snapshot_sha256": "bfee6c6cf1f7fa102eb0e0873e5ba099d068df9e3e48b46c47c702138fa4d154",
+        "initial_observation": "c40cabeea10cb10d516719d92db243a47827532aa8ba842a4cd81889210eaa52",
+        "initial_state": "dcd5585a5ad938694e2158d0df28d8d56f89e8968a921f9f64cb68ba1e6fb285",
+        "instruction": "press the button on the coffee machine to serve coffee",
+        "task": "CoffeePressButton",
+        "seed": 0,
+        "noise_seed": 21000,
+        "dense_action_sha256": "7299fd287b6b83ab978f2bc9fc76258496e3672faa09c63414e27f53ebdb17d9"
+      }
+    }
+  },
+  "branch_audit": {
+    "dense": {
+      "dit_calls": 4,
+      "cached_branches": 0
+    },
+    "ditpa": {
+      "dit_calls": 4,
+      "cached_branches": 128
+    }
+  },
+  "reuse_plan": {
+    "dense": [],
+    "ditpa": [
+      [
+        1,
+        0,
+        "attn"
+      ],
+      [
+        1,
+        0,
+        "mlp"
+      ],
+      [
+        1,
+        1,
+        "attn"
+      ],
+      [
+        1,
+        1,
+        "mlp"
+      ],
+      [
+        1,
+        2,
+        "attn"
+      ],
+      [
+        1,
+        2,
+        "mlp"
+      ],
+      [
+        1,
+        3,
+        "attn"
+      ],
+      [
+        1,
+        3,
+        "mlp"
+      ],
+      [
+        1,
+        4,
+        "attn"
+      ],
+      [
+        1,
+        4,
+        "mlp"
+      ],
+      [
+        1,
+        5,
+        "attn"
+      ],
+      [
+        1,
+        5,
+        "mlp"
+      ],
+      [
+        1,
+        6,
+        "attn"
+      ],
+      [
+        1,
+        6,
+        "mlp"
+      ],
+      [
+        1,
+        7,
+        "attn"
+      ],
+      [
+        1,
+        7,
+        "mlp"
+      ],
+      [
+        1,
+        8,
+        "attn"
+      ],
+      [
+        1,
+        8,
+        "mlp"
+      ],
+      [
+        1,
+        9,
+        "attn"
+      ],
+      [
+        1,
+        9,
+        "mlp"
+      ],
+      [
+        1,
+        10,
+        "attn"
+      ],
+      [
+        1,
+        10,
+        "mlp"
+      ],
+      [
+        1,
+        11,
+        "attn"
+      ],
+      [
+        1,
+        11,
+        "mlp"
+      ],
+      [
+        1,
+        12,
+        "attn"
+      ],
+      [
+        1,
+        12,
+        "mlp"
+      ],
+      [
+        1,
+        13,
+        "attn"
+      ],
+      [
+        1,
+        13,
+        "mlp"
+      ],
+      [
+        1,
+        14,
+        "attn"
+      ],
+      [
+        1,
+        14,
+        "mlp"
+      ],
+      [
+        1,
+        15,
+        "attn"
+      ],
+      [
+        1,
+        15,
+        "mlp"
+      ],
+      [
+        1,
+        16,
+        "attn"
+      ],
+      [
+        1,
+        16,
+        "mlp"
+      ],
+      [
+        1,
+        17,
+        "attn"
+      ],
+      [
+        1,
+        17,
+        "mlp"
+      ],
+      [
+        1,
+        18,
+        "attn"
+      ],
+      [
+        1,
+        18,
+        "mlp"
+      ],
+      [
+        1,
+        19,
+        "attn"
+      ],
+      [
+        1,
+        19,
+        "mlp"
+      ],
+      [
+        1,
+        20,
+        "attn"
+      ],
+      [
+        1,
+        20,
+        "mlp"
+      ],
+      [
+        1,
+        21,
+        "attn"
+      ],
+      [
+        1,
+        21,
+        "mlp"
+      ],
+      [
+        1,
+        22,
+        "attn"
+      ],
+      [
+        1,
+        22,
+        "mlp"
+      ],
+      [
+        1,
+        23,
+        "attn"
+      ],
+      [
+        1,
+        23,
+        "mlp"
+      ],
+      [
+        1,
+        24,
+        "attn"
+      ],
+      [
+        1,
+        24,
+        "mlp"
+      ],
+      [
+        1,
+        25,
+        "attn"
+      ],
+      [
+        1,
+        25,
+        "mlp"
+      ],
+      [
+        1,
+        26,
+        "attn"
+      ],
+      [
+        1,
+        26,
+        "mlp"
+      ],
+      [
+        1,
+        27,
+        "attn"
+      ],
+      [
+        1,
+        27,
+        "mlp"
+      ],
+      [
+        1,
+        28,
+        "attn"
+      ],
+      [
+        1,
+        28,
+        "mlp"
+      ],
+      [
+        1,
+        29,
+        "attn"
+      ],
+      [
+        1,
+        29,
+        "mlp"
+      ],
+      [
+        1,
+        30,
+        "attn"
+      ],
+      [
+        1,
+        30,
+        "mlp"
+      ],
+      [
+        1,
+        31,
+        "attn"
+      ],
+      [
+        1,
+        31,
+        "mlp"
+      ],
+      [
+        2,
+        0,
+        "attn"
+      ],
+      [
+        2,
+        0,
+        "mlp"
+      ],
+      [
+        2,
+        1,
+        "attn"
+      ],
+      [
+        2,
+        1,
+        "mlp"
+      ],
+      [
+        2,
+        2,
+        "attn"
+      ],
+      [
+        2,
+        2,
+        "mlp"
+      ],
+      [
+        2,
+        3,
+        "attn"
+      ],
+      [
+        2,
+        3,
+        "mlp"
+      ],
+      [
+        2,
+        4,
+        "attn"
+      ],
+      [
+        2,
+        4,
+        "mlp"
+      ],
+      [
+        2,
+        5,
+        "attn"
+      ],
+      [
+        2,
+        5,
+        "mlp"
+      ],
+      [
+        2,
+        6,
+        "attn"
+      ],
+      [
+        2,
+        6,
+        "mlp"
+      ],
+      [
+        2,
+        7,
+        "attn"
+      ],
+      [
+        2,
+        7,
+        "mlp"
+      ],
+      [
+        2,
+        8,
+        "attn"
+      ],
+      [
+        2,
+        8,
+        "mlp"
+      ],
+      [
+        2,
+        9,
+        "attn"
+      ],
+      [
+        2,
+        9,
+        "mlp"
+      ],
+      [
+        2,
+        10,
+        "attn"
+      ],
+      [
+        2,
+        10,
+        "mlp"
+      ],
+      [
+        2,
+        11,
+        "attn"
+      ],
+      [
+        2,
+        11,
+        "mlp"
+      ],
+      [
+        2,
+        12,
+        "attn"
+      ],
+      [
+        2,
+        12,
+        "mlp"
+      ],
+      [
+        2,
+        13,
+        "attn"
+      ],
+      [
+        2,
+        13,
+        "mlp"
+      ],
+      [
+        2,
+        14,
+        "attn"
+      ],
+      [
+        2,
+        14,
+        "mlp"
+      ],
+      [
+        2,
+        15,
+        "attn"
+      ],
+      [
+        2,
+        15,
+        "mlp"
+      ],
+      [
+        2,
+        16,
+        "attn"
+      ],
+      [
+        2,
+        16,
+        "mlp"
+      ],
+      [
+        2,
+        17,
+        "attn"
+      ],
+      [
+        2,
+        17,
+        "mlp"
+      ],
+      [
+        2,
+        18,
+        "attn"
+      ],
+      [
+        2,
+        18,
+        "mlp"
+      ],
+      [
+        2,
+        19,
+        "attn"
+      ],
+      [
+        2,
+        19,
+        "mlp"
+      ],
+      [
+        2,
+        20,
+        "attn"
+      ],
+      [
+        2,
+        20,
+        "mlp"
+      ],
+      [
+        2,
+        21,
+        "attn"
+      ],
+      [
+        2,
+        21,
+        "mlp"
+      ],
+      [
+        2,
+        22,
+        "attn"
+      ],
+      [
+        2,
+        22,
+        "mlp"
+      ],
+      [
+        2,
+        23,
+        "attn"
+      ],
+      [
+        2,
+        23,
+        "mlp"
+      ],
+      [
+        2,
+        24,
+        "attn"
+      ],
+      [
+        2,
+        24,
+        "mlp"
+      ],
+      [
+        2,
+        25,
+        "attn"
+      ],
+      [
+        2,
+        25,
+        "mlp"
+      ],
+      [
+        2,
+        26,
+        "attn"
+      ],
+      [
+        2,
+        26,
+        "mlp"
+      ],
+      [
+        2,
+        27,
+        "attn"
+      ],
+      [
+        2,
+        27,
+        "mlp"
+      ],
+      [
+        2,
+        28,
+        "attn"
+      ],
+      [
+        2,
+        28,
+        "mlp"
+      ],
+      [
+        2,
+        29,
+        "attn"
+      ],
+      [
+        2,
+        29,
+        "mlp"
+      ],
+      [
+        2,
+        30,
+        "attn"
+      ],
+      [
+        2,
+        30,
+        "mlp"
+      ],
+      [
+        2,
+        31,
+        "attn"
+      ],
+      [
+        2,
+        31,
+        "mlp"
+      ]
+    ]
+  },
+  "samples": [
+    {
+      "episode_id": "TurnOnStove_s000",
+      "condition": "dense",
+      "repeat": 1,
+      "condition_position": 0,
+      "noise_seed": 14000,
+      "action_sha256": "5a8ae93b570f52239c127928bda8a12a5f7caaaa45adcad34a778eeebf215f98",
+      "snapshot_sha256": "d568a57ad8fed3fd60fbf7596d27af7ab7e16c56ddf81e5dfebc0087b50e5f5f",
+      "reused_branches": 0,
+      "started_ns": 7375581103112725,
+      "stopped_ns": 7375581301349320,
+      "e2e_ms": 198.236595,
+      "clocks_before": {
+        "gpc_hz": 1386000000,
+        "emc_hz": 4266000000,
+        "policy0_khz": 2601000,
+        "policy10_khz": 2601000,
+        "policy12_khz": 2601000,
+        "policy2_khz": 2601000,
+        "policy4_khz": 2601000,
+        "policy6_khz": 2601000,
+        "policy8_khz": 2601000
+      },
+      "clocks_after": {
+        "gpc_hz": 1386000000,
+        "emc_hz": 4266000000,
+        "policy0_khz": 2601000,
+        "policy10_khz": 2601000,
+        "policy12_khz": 2601000,
+        "policy2_khz": 2601000,
+        "policy4_khz": 2601000,
+        "policy6_khz": 2601000,
+        "policy8_khz": 2601000
+      }
+    },
+    {
+      "episode_id": "TurnOnStove_s000",
+      "condition": "ditpa",
+      "repeat": 1,
+      "condition_position": 1,
+      "noise_seed": 14000,
+      "action_sha256": "2d46d6c0a72d7e3ed4c154cabdb7d13408d8c2096953d325250b216825203a88",
+      "snapshot_sha256": "d568a57ad8fed3fd60fbf7596d27af7ab7e16c56ddf81e5dfebc0087b50e5f5f",
+      "reused_branches": 128,
+      "started_ns": 7375581330925477,
+      "stopped_ns": 7375581479157101,
+      "e2e_ms": 148.231624,
+      "clocks_before": {
+        "gpc_hz": 1386000000,
+        "emc_hz": 4266000000,
+        "policy0_khz": 2601000,
+        "policy10_khz": 2601000,
+        "policy12_khz": 2601000,
+        "policy2_khz": 2601000,
+        "policy4_khz": 2601000,
+        "policy6_khz": 2601000,
+        "policy8_khz": 2601000
+      },
+      "clocks_after": {
+        "gpc_hz": 1386000000,
+        "emc_hz": 4266000000,
+        "policy0_khz": 2601000,
+        "policy10_khz": 2601000,
+        "policy12_khz": 2601000,
+        "policy2_khz": 2601000,
+        "policy4_khz": 2601000,
+        "policy6_khz": 2601000,
+        "policy8_khz": 2601000
+      }
+    },
+    {
+      "episode_id": "OpenDrawer_s000",
+      "condition": "ditpa",
+      "repeat": 1,
+      "condition_position": 0,
+      "noise_seed": 12000,
+      "action_sha256": "ff1ac0fecfc555cb947d643d0aa3137f2dfd39dc11e43edd894dc81849afa170",
+      "snapshot_sha256": "ddf98425670a667ff55d14fad1df705c9c41f915cb655aba64fe5ee251c8d764",
+      "reused_branches": 128,
+      "started_ns": 7375581593463739,
+      "stopped_ns": 7375581756050457,
+      "e2e_ms": 162.586718,
+      "clocks_before": {
+        "gpc_hz": 1386000000,
+        "emc_hz": 4266000000,
+        "policy0_khz": 2601000,
+        "policy10_khz": 2601000,
+        "policy12_khz": 2601000,
+        "policy2_khz": 2601000,
+        "policy4_khz": 2601000,
+        "policy6_khz": 2601000,
+        "policy8_khz": 2601000
+      },
+      "clocks_after": {
+        "gpc_hz": 1386000000,
+        "emc_hz": 4266000000,
+        "policy0_khz": 2601000,
+        "policy10_khz": 2601000,
+        "policy12_khz": 2601000,
+        "policy2_khz": 2601000,
+        "policy4_khz": 2601000,
+        "policy6_khz": 2601000,
+        "policy8_khz": 2601000
+      }
+    },
+    {
+      "episode_id": "OpenDrawer_s000",
+      "condition": "dense",
+      "repeat": 1,
+      "condition_position": 1,
+      "noise_seed": 12000,
+      "action_sha256": "0b1d449cb564f55d0ce1f36d3223187be5edfe7a89a41d9b2a6acbb121850dd5",
+      "snapshot_sha256": "ddf98425670a667ff55d14fad1df705c9c41f915cb655aba64fe5ee251c8d764",
+      "reused_branches": 0,
+      "started_ns": 7375581767636406,
+      "stopped_ns": 7375581964814650,
+      "e2e_ms": 197.178244,
+      "clocks_before": {
+        "gpc_hz": 1386000000,
+        "emc_hz": 4266000000,
+        "policy0_khz": 2601000,
+        "policy10_khz": 2601000,
+        "policy12_khz": 2601000,
+        "policy2_khz": 2601000,
+        "policy4_khz": 2601000,
+        "policy6_khz": 2601000,
+        "policy8_khz": 2601000
+      },
+      "clocks_after": {
+        "gpc_hz": 1386000000,
+        "emc_hz": 4266000000,
+        "policy0_khz": 2601000,
+        "policy10_khz": 2601000,
+        "policy12_khz": 2601000,
+        "policy2_khz": 2601000,
+        "policy4_khz": 2601000,
+        "policy6_khz": 2601000,
+        "policy8_khz": 2601000
+      }
+    },
+    {
+      "episode_id": "OpenSingleDoor_s000",
+      "condition": "dense",
+      "repeat": 1,
+      "condition_position": 0,
+      "noise_seed": 8000,
+      "action_sha256": "3edeebc35f8625cf7126bad25b167eaefe0416e39501afdd8540b2418dbe73e7",
+      "snapshot_sha256": "cf97ee82bbc8f12de7dc29776a660877b9a5cc784424db4d66700e2347a12698",
+      "reused_branches": 0,
+      "started_ns": 7375582089520340,
+      "stopped_ns": 7375582286493287,
+      "e2e_ms": 196.972947,
+      "clocks_before": {
+        "gpc_hz": 1386000000,
+        "emc_hz": 4266000000,
+        "policy0_khz": 2601000,
+        "policy10_khz": 2601000,
+        "policy12_khz": 2601000,
+        "policy2_khz": 2601000,
+        "policy4_khz": 2601000,
+        "policy6_khz": 2601000,
+        "policy8_khz": 2601000
+      },
+      "clocks_after": {
+        "gpc_hz": 1386000000,
+        "emc_hz": 4266000000,
+        "policy0_khz": 2601000,
+        "policy10_khz": 2601000,
+        "policy12_khz": 2601000,
+        "policy2_khz": 2601000,
+        "policy4_khz": 2601000,
+        "policy6_khz": 2601000,
+        "policy8_khz": 2601000
+      }
+    },
+    {
+      "episode_id": "OpenSingleDoor_s000",
+      "condition": "ditpa",
+      "repeat": 1,
+      "condition_position": 1,
+      "noise_seed": 8000,
+      "action_sha256": "1a70b6803a6292fa0826740b550fa6991b29e18ad0de3441f962e0a604c5a8d2",
+      "snapshot_sha256": "cf97ee82bbc8f12de7dc29776a660877b9a5cc784424db4d66700e2347a12698",
+      "reused_branches": 128,
+      "started_ns": 7375582317594616,
+      "stopped_ns": 7375582465038963,
+      "e2e_ms": 147.444347,
+      "clocks_before": {
+        "gpc_hz": 1386000000,
+        "emc_hz": 4266000000,
+        "policy0_khz": 2601000,
+        "policy10_khz": 2601000,
+        "policy12_khz": 2601000,
+        "policy2_khz": 2601000,
+        "policy4_khz": 2601000,
+        "policy6_khz": 2601000,
+        "policy8_khz": 2601000
+      },
+      "clocks_after": {
+        "gpc_hz": 1386000000,
+        "emc_hz": 4266000000,
+        "policy0_khz": 2601000,
+        "policy10_khz": 2601000,
+        "policy12_khz": 2601000,
+        "policy2_khz": 2601000,
+        "policy4_khz": 2601000,
+        "policy6_khz": 2601000,
+        "policy8_khz": 2601000
+      }
+    },
+    {
+      "episode_id": "PnPCounterToCab_s000",
+      "condition": "ditpa",
+      "repeat": 1,
+      "condition_position": 0,
+      "noise_seed": 0,
+      "action_sha256": "b85731f11eb55163446b4354514eb8a52fdfbf73e2053706adfb73c4a95697c8",
+      "snapshot_sha256": "a61f5063cca694b9bf5305d90c02903b1e73ae468979468b9026c572533810ed",
+      "reused_branches": 128,
+      "started_ns": 7375582580893352,
+      "stopped_ns": 7375582728664721,
+      "e2e_ms": 147.771369,
+      "clocks_before": {
+        "gpc_hz": 1386000000,
+        "emc_hz": 4266000000,
+        "policy0_khz": 2601000,
+        "policy10_khz": 2601000,
+        "policy12_khz": 2601000,
+        "policy2_khz": 2601000,
+        "policy4_khz": 2601000,
+        "policy6_khz": 2601000,
+        "policy8_khz": 2601000
+      },
+      "clocks_after": {
+        "gpc_hz": 1386000000,
+        "emc_hz": 4266000000,
+        "policy0_khz": 2601000,
+        "policy10_khz": 2601000,
+        "policy12_khz": 2601000,
+        "policy2_khz": 2601000,
+        "policy4_khz": 2601000,
+        "policy6_khz": 2601000,
+        "policy8_khz": 2601000
+      }
+    },
+    {
+      "episode_id": "PnPCounterToCab_s000",
+      "condition": "dense",
+      "repeat": 1,
+      "condition_position": 1,
+      "noise_seed": 0,
+      "action_sha256": "1bcc2fa0afc2a2d0494cd554c05cc5290d59d70f0a54e43d3b772cf6823ee643",
+      "snapshot_sha256": "a61f5063cca694b9bf5305d90c02903b1e73ae468979468b9026c572533810ed",
+      "reused_branches": 0,
+      "started_ns": 7375582751308455,
+      "stopped_ns": 7375582948676770,
+      "e2e_ms": 197.368315,
+      "clocks_before": {
+        "gpc_hz": 1386000000,
+        "emc_hz": 4266000000,
+        "policy0_khz": 2601000,
+        "policy10_khz": 2601000,
+        "policy12_khz": 2601000,
+        "policy2_khz": 2601000,
+        "policy4_khz": 2601000,
+        "policy6_khz": 2601000,
+        "policy8_khz": 2601000
+      },
+      "clocks_after": {
+        "gpc_hz": 1386000000,
+        "emc_hz": 4266000000,
+        "policy0_khz": 2601000,
+        "policy10_khz": 2601000,
+        "policy12_khz": 2601000,
+        "policy2_khz": 2601000,
+        "policy4_khz": 2601000,
+        "policy6_khz": 2601000,
+        "policy8_khz": 2601000
+      }
+    },
+    {
+      "episode_id": "CoffeePressButton_s000",
+      "condition": "dense",
+      "repeat": 1,
+      "condition_position": 0,
+      "noise_seed": 21000,
+      "action_sha256": "7299fd287b6b83ab978f2bc9fc76258496e3672faa09c63414e27f53ebdb17d9",
+      "snapshot_sha256": "bfee6c6cf1f7fa102eb0e0873e5ba099d068df9e3e48b46c47c702138fa4d154",
+      "reused_branches": 0,
+      "started_ns": 7375583071880258,
+      "stopped_ns": 7375583270303604,
+      "e2e_ms": 198.423346,
+      "clocks_before": {
+        "gpc_hz": 1386000000,
+        "emc_hz": 4266000000,
+        "policy0_khz": 2601000,
+        "policy10_khz": 2601000,
+        "policy12_khz": 2601000,
+        "policy2_khz": 2601000,
+        "policy4_khz": 2601000,
+        "policy6_khz": 2601000,
+        "policy8_khz": 2601000
+      },
+      "clocks_after": {
+        "gpc_hz": 1386000000,
+        "emc_hz": 4266000000,
+        "policy0_khz": 2601000,
+        "policy10_khz": 2601000,
+        "policy12_khz": 2601000,
+        "policy2_khz": 2601000,
+        "policy4_khz": 2601000,
+        "policy6_khz": 2601000,
+        "policy8_khz": 2601000
+      }
+    },
+    {
+      "episode_id": "CoffeePressButton_s000",
+      "condition": "ditpa",
+      "repeat": 1,
+      "condition_position": 1,
+      "noise_seed": 21000,
+      "action_sha256": "b28626627469ee8369f81bce7396d6c9fefdc325d6f1932e42ae1e3431b13370",
+      "snapshot_sha256": "bfee6c6cf1f7fa102eb0e0873e5ba099d068df9e3e48b46c47c702138fa4d154",
+      "reused_branches": 128,
+      "started_ns": 7375583299894236,
+      "stopped_ns": 7375583447772391,
+      "e2e_ms": 147.878155,
+      "clocks_before": {
+        "gpc_hz": 1386000000,
+        "emc_hz": 4266000000,
+        "policy0_khz": 2601000,
+        "policy10_khz": 2601000,
+        "policy12_khz": 2601000,
+        "policy2_khz": 2601000,
+        "policy4_khz": 2601000,
+        "policy6_khz": 2601000,
+        "policy8_khz": 2601000
+      },
+      "clocks_after": {
+        "gpc_hz": 1386000000,
+        "emc_hz": 4266000000,
+        "policy0_khz": 2601000,
+        "policy10_khz": 2601000,
+        "policy12_khz": 2601000,
+        "policy2_khz": 2601000,
+        "policy4_khz": 2601000,
+        "policy6_khz": 2601000,
+        "policy8_khz": 2601000
+      }
+    },
+    {
+      "episode_id": "CoffeePressButton_s000",
+      "condition": "ditpa",
+      "repeat": 2,
+      "condition_position": 0,
+      "noise_seed": 21000,
+      "action_sha256": "b28626627469ee8369f81bce7396d6c9fefdc325d6f1932e42ae1e3431b13370",
+      "snapshot_sha256": "bfee6c6cf1f7fa102eb0e0873e5ba099d068df9e3e48b46c47c702138fa4d154",
+      "reused_branches": 128,
+      "started_ns": 7375583658031329,
+      "stopped_ns": 7375583806859733,
+      "e2e_ms": 148.828404,
+      "clocks_before": {
+        "gpc_hz": 1386000000,
+        "emc_hz": 4266000000,
+        "policy0_khz": 2601000,
+        "policy10_khz": 2601000,
+        "policy12_khz": 2601000,
+        "policy2_khz": 2601000,
+        "policy4_khz": 2601000,
+        "policy6_khz": 2601000,
+        "policy8_khz": 2601000
+      },
+      "clocks_after": {
+        "gpc_hz": 1386000000,
+        "emc_hz": 4266000000,
+        "policy0_khz": 2601000,
+        "policy10_khz": 2601000,
+        "policy12_khz": 2601000,
+        "policy2_khz": 2601000,
+        "policy4_khz": 2601000,
+        "policy6_khz": 2601000,
+        "policy8_khz": 2601000
+      }
+    },
+    {
+      "episode_id": "CoffeePressButton_s000",
+      "condition": "dense",
+      "repeat": 2,
+      "condition_position": 1,
+      "noise_seed": 21000,
+      "action_sha256": "7299fd287b6b83ab978f2bc9fc76258496e3672faa09c63414e27f53ebdb17d9",
+      "snapshot_sha256": "bfee6c6cf1f7fa102eb0e0873e5ba099d068df9e3e48b46c47c702138fa4d154",
+      "reused_branches": 0,
+      "started_ns": 7375583836211198,
+      "stopped_ns": 7375584032623137,
+      "e2e_ms": 196.411939,
+      "clocks_before": {
+        "gpc_hz": 1386000000,
+        "emc_hz": 4266000000,
+        "policy0_khz": 2601000,
+        "policy10_khz": 2601000,
+        "policy12_khz": 2601000,
+        "policy2_khz": 2601000,
+        "policy4_khz": 2601000,
+        "policy6_khz": 2601000,
+        "policy8_khz": 2601000
+      },
+      "clocks_after": {
+        "gpc_hz": 1386000000,
+        "emc_hz": 4266000000,
+        "policy0_khz": 2601000,
+        "policy10_khz": 2601000,
+        "policy12_khz": 2601000,
+        "policy2_khz": 2601000,
+        "policy4_khz": 2601000,
+        "policy6_khz": 2601000,
+        "policy8_khz": 2601000
+      }
+    },
+    {
+      "episode_id": "TurnOnStove_s000",
+      "condition": "dense",
+      "repeat": 2,
+      "condition_position": 0,
+      "noise_seed": 14000,
+      "action_sha256": "5a8ae93b570f52239c127928bda8a12a5f7caaaa45adcad34a778eeebf215f98",
+      "snapshot_sha256": "d568a57ad8fed3fd60fbf7596d27af7ab7e16c56ddf81e5dfebc0087b50e5f5f",
+      "reused_branches": 0,
+      "started_ns": 7375584156965392,
+      "stopped_ns": 7375584354216970,
+      "e2e_ms": 197.251578,
+      "clocks_before": {
+        "gpc_hz": 1386000000,
+        "emc_hz": 4266000000,
+        "policy0_khz": 2601000,
+        "policy10_khz": 2601000,
+        "policy12_khz": 2601000,
+        "policy2_khz": 2601000,
+        "policy4_khz": 2601000,
+        "policy6_khz": 2601000,
+        "policy8_khz": 2601000
+      },
+      "clocks_after": {
+        "gpc_hz": 1386000000,
+        "emc_hz": 4266000000,
+        "policy0_khz": 2601000,
+        "policy10_khz": 2601000,
+        "policy12_khz": 2601000,
+        "policy2_khz": 2601000,
+        "policy4_khz": 2601000,
+        "policy6_khz": 2601000,
+        "policy8_khz": 2601000
+      }
+    },
+    {
+      "episode_id": "TurnOnStove_s000",
+      "condition": "ditpa",
+      "repeat": 2,
+      "condition_position": 1,
+      "noise_seed": 14000,
+      "action_sha256": "2d46d6c0a72d7e3ed4c154cabdb7d13408d8c2096953d325250b216825203a88",
+      "snapshot_sha256": "d568a57ad8fed3fd60fbf7596d27af7ab7e16c56ddf81e5dfebc0087b50e5f5f",
+      "reused_branches": 128,
+      "started_ns": 7375584383059409,
+      "stopped_ns": 7375584531072094,
+      "e2e_ms": 148.012685,
+      "clocks_before": {
+        "gpc_hz": 1386000000,
+        "emc_hz": 4266000000,
+        "policy0_khz": 2601000,
+        "policy10_khz": 2601000,
+        "policy12_khz": 2601000,
+        "policy2_khz": 2601000,
+        "policy4_khz": 2601000,
+        "policy6_khz": 2601000,
+        "policy8_khz": 2601000
+      },
+      "clocks_after": {
+        "gpc_hz": 1386000000,
+        "emc_hz": 4266000000,
+        "policy0_khz": 2601000,
+        "policy10_khz": 2601000,
+        "policy12_khz": 2601000,
+        "policy2_khz": 2601000,
+        "policy4_khz": 2601000,
+        "policy6_khz": 2601000,
+        "policy8_khz": 2601000
+      }
+    },
+    {
+      "episode_id": "OpenDrawer_s000",
+      "condition": "ditpa",
+      "repeat": 2,
+      "condition_position": 0,
+      "noise_seed": 12000,
+      "action_sha256": "ff1ac0fecfc555cb947d643d0aa3137f2dfd39dc11e43edd894dc81849afa170",
+      "snapshot_sha256": "ddf98425670a667ff55d14fad1df705c9c41f915cb655aba64fe5ee251c8d764",
+      "reused_branches": 128,
+      "started_ns": 7375584646615154,
+      "stopped_ns": 7375584793844437,
+      "e2e_ms": 147.229283,
+      "clocks_before": {
+        "gpc_hz": 1386000000,
+        "emc_hz": 4266000000,
+        "policy0_khz": 2601000,
+        "policy10_khz": 2601000,
+        "policy12_khz": 2601000,
+        "policy2_khz": 2601000,
+        "policy4_khz": 2601000,
+        "policy6_khz": 2601000,
+        "policy8_khz": 2601000
+      },
+      "clocks_after": {
+        "gpc_hz": 1386000000,
+        "emc_hz": 4266000000,
+        "policy0_khz": 2601000,
+        "policy10_khz": 2601000,
+        "policy12_khz": 2601000,
+        "policy2_khz": 2601000,
+        "policy4_khz": 2601000,
+        "policy6_khz": 2601000,
+        "policy8_khz": 2601000
+      }
+    },
+    {
+      "episode_id": "OpenDrawer_s000",
+      "condition": "dense",
+      "repeat": 2,
+      "condition_position": 1,
+      "noise_seed": 12000,
+      "action_sha256": "0b1d449cb564f55d0ce1f36d3223187be5edfe7a89a41d9b2a6acbb121850dd5",
+      "snapshot_sha256": "ddf98425670a667ff55d14fad1df705c9c41f915cb655aba64fe5ee251c8d764",
+      "reused_branches": 0,
+      "started_ns": 7375584817692398,
+      "stopped_ns": 7375585014063444,
+      "e2e_ms": 196.371046,
+      "clocks_before": {
+        "gpc_hz": 1386000000,
+        "emc_hz": 4266000000,
+        "policy0_khz": 2601000,
+        "policy10_khz": 2601000,
+        "policy12_khz": 2601000,
+        "policy2_khz": 2601000,
+        "policy4_khz": 2601000,
+        "policy6_khz": 2601000,
+        "policy8_khz": 2601000
+      },
+      "clocks_after": {
+        "gpc_hz": 1386000000,
+        "emc_hz": 4266000000,
+        "policy0_khz": 2601000,
+        "policy10_khz": 2601000,
+        "policy12_khz": 2601000,
+        "policy2_khz": 2601000,
+        "policy4_khz": 2601000,
+        "policy6_khz": 2601000,
+        "policy8_khz": 2601000
+      }
+    },
+    {
+      "episode_id": "PnPCounterToCab_s000",
+      "condition": "dense",
+      "repeat": 2,
+      "condition_position": 0,
+      "noise_seed": 0,
+      "action_sha256": "1bcc2fa0afc2a2d0494cd554c05cc5290d59d70f0a54e43d3b772cf6823ee643",
+      "snapshot_sha256": "a61f5063cca694b9bf5305d90c02903b1e73ae468979468b9026c572533810ed",
+      "reused_branches": 0,
+      "started_ns": 7375585137740149,
+      "stopped_ns": 7375585335024302,
+      "e2e_ms": 197.284153,
+      "clocks_before": {
+        "gpc_hz": 1386000000,
+        "emc_hz": 4266000000,
+        "policy0_khz": 2601000,
+        "policy10_khz": 2601000,
+        "policy12_khz": 2601000,
+        "policy2_khz": 2601000,
+        "policy4_khz": 2601000,
+        "policy6_khz": 2601000,
+        "policy8_khz": 2601000
+      },
+      "clocks_after": {
+        "gpc_hz": 1386000000,
+        "emc_hz": 4266000000,
+        "policy0_khz": 2601000,
+        "policy10_khz": 2601000,
+        "policy12_khz": 2601000,
+        "policy2_khz": 2601000,
+        "policy4_khz": 2601000,
+        "policy6_khz": 2601000,
+        "policy8_khz": 2601000
+      }
+    },
+    {
+      "episode_id": "PnPCounterToCab_s000",
+      "condition": "ditpa",
+      "repeat": 2,
+      "condition_position": 1,
+      "noise_seed": 0,
+      "action_sha256": "b85731f11eb55163446b4354514eb8a52fdfbf73e2053706adfb73c4a95697c8",
+      "snapshot_sha256": "a61f5063cca694b9bf5305d90c02903b1e73ae468979468b9026c572533810ed",
+      "reused_branches": 128,
+      "started_ns": 7375585367240036,
+      "stopped_ns": 7375585514495470,
+      "e2e_ms": 147.255434,
+      "clocks_before": {
+        "gpc_hz": 1386000000,
+        "emc_hz": 4266000000,
+        "policy0_khz": 2601000,
+        "policy10_khz": 2601000,
+        "policy12_khz": 2601000,
+        "policy2_khz": 2601000,
+        "policy4_khz": 2601000,
+        "policy6_khz": 2601000,
+        "policy8_khz": 2601000
+      },
+      "clocks_after": {
+        "gpc_hz": 1386000000,
+        "emc_hz": 4266000000,
+        "policy0_khz": 2601000,
+        "policy10_khz": 2601000,
+        "policy12_khz": 2601000,
+        "policy2_khz": 2601000,
+        "policy4_khz": 2601000,
+        "policy6_khz": 2601000,
+        "policy8_khz": 2601000
+      }
+    },
+    {
+      "episode_id": "OpenSingleDoor_s000",
+      "condition": "ditpa",
+      "repeat": 2,
+      "condition_position": 0,
+      "noise_seed": 8000,
+      "action_sha256": "1a70b6803a6292fa0826740b550fa6991b29e18ad0de3441f962e0a604c5a8d2",
+      "snapshot_sha256": "cf97ee82bbc8f12de7dc29776a660877b9a5cc784424db4d66700e2347a12698",
+      "reused_branches": 128,
+      "started_ns": 7375585631746507,
+      "stopped_ns": 7375585779655506,
+      "e2e_ms": 147.908999,
+      "clocks_before": {
+        "gpc_hz": 1386000000,
+        "emc_hz": 4266000000,
+        "policy0_khz": 2601000,
+        "policy10_khz": 2601000,
+        "policy12_khz": 2601000,
+        "policy2_khz": 2601000,
+        "policy4_khz": 2601000,
+        "policy6_khz": 2601000,
+        "policy8_khz": 2601000
+      },
+      "clocks_after": {
+        "gpc_hz": 1386000000,
+        "emc_hz": 4266000000,
+        "policy0_khz": 2601000,
+        "policy10_khz": 2601000,
+        "policy12_khz": 2601000,
+        "policy2_khz": 2601000,
+        "policy4_khz": 2601000,
+        "policy6_khz": 2601000,
+        "policy8_khz": 2601000
+      }
+    },
+    {
+      "episode_id": "OpenSingleDoor_s000",
+      "condition": "dense",
+      "repeat": 2,
+      "condition_position": 1,
+      "noise_seed": 8000,
+      "action_sha256": "3edeebc35f8625cf7126bad25b167eaefe0416e39501afdd8540b2418dbe73e7",
+      "snapshot_sha256": "cf97ee82bbc8f12de7dc29776a660877b9a5cc784424db4d66700e2347a12698",
+      "reused_branches": 0,
+      "started_ns": 7375585801819760,
+      "stopped_ns": 7375585998907263,
+      "e2e_ms": 197.087503,
+      "clocks_before": {
+        "gpc_hz": 1386000000,
+        "emc_hz": 4266000000,
+        "policy0_khz": 2601000,
+        "policy10_khz": 2601000,
+        "policy12_khz": 2601000,
+        "policy2_khz": 2601000,
+        "policy4_khz": 2601000,
+        "policy6_khz": 2601000,
+        "policy8_khz": 2601000
+      },
+      "clocks_after": {
+        "gpc_hz": 1386000000,
+        "emc_hz": 4266000000,
+        "policy0_khz": 2601000,
+        "policy10_khz": 2601000,
+        "policy12_khz": 2601000,
+        "policy2_khz": 2601000,
+        "policy4_khz": 2601000,
+        "policy6_khz": 2601000,
+        "policy8_khz": 2601000
+      }
+    },
+    {
+      "episode_id": "TurnOnStove_s000",
+      "condition": "dense",
+      "repeat": 3,
+      "condition_position": 0,
+      "noise_seed": 14000,
+      "action_sha256": "5a8ae93b570f52239c127928bda8a12a5f7caaaa45adcad34a778eeebf215f98",
+      "snapshot_sha256": "d568a57ad8fed3fd60fbf7596d27af7ab7e16c56ddf81e5dfebc0087b50e5f5f",
+      "reused_branches": 0,
+      "started_ns": 7375586177535732,
+      "stopped_ns": 7375586374846934,
+      "e2e_ms": 197.311202,
+      "clocks_before": {
+        "gpc_hz": 1386000000,
+        "emc_hz": 4266000000,
+        "policy0_khz": 2601000,
+        "policy10_khz": 2601000,
+        "policy12_khz": 2601000,
+        "policy2_khz": 2601000,
+        "policy4_khz": 2601000,
+        "policy6_khz": 2601000,
+        "policy8_khz": 2601000
+      },
+      "clocks_after": {
+        "gpc_hz": 1386000000,
+        "emc_hz": 4266000000,
+        "policy0_khz": 2601000,
+        "policy10_khz": 2601000,
+        "policy12_khz": 2601000,
+        "policy2_khz": 2601000,
+        "policy4_khz": 2601000,
+        "policy6_khz": 2601000,
+        "policy8_khz": 2601000
+      }
+    },
+    {
+      "episode_id": "TurnOnStove_s000",
+      "condition": "ditpa",
+      "repeat": 3,
+      "condition_position": 1,
+      "noise_seed": 14000,
+      "action_sha256": "2d46d6c0a72d7e3ed4c154cabdb7d13408d8c2096953d325250b216825203a88",
+      "snapshot_sha256": "d568a57ad8fed3fd60fbf7596d27af7ab7e16c56ddf81e5dfebc0087b50e5f5f",
+      "reused_branches": 128,
+      "started_ns": 7375586406190059,
+      "stopped_ns": 7375586554284960,
+      "e2e_ms": 148.094901,
+      "clocks_before": {
+        "gpc_hz": 1386000000,
+        "emc_hz": 4266000000,
+        "policy0_khz": 2601000,
+        "policy10_khz": 2601000,
+        "policy12_khz": 2601000,
+        "policy2_khz": 2601000,
+        "policy4_khz": 2601000,
+        "policy6_khz": 2601000,
+        "policy8_khz": 2601000
+      },
+      "clocks_after": {
+        "gpc_hz": 1386000000,
+        "emc_hz": 4266000000,
+        "policy0_khz": 2601000,
+        "policy10_khz": 2601000,
+        "policy12_khz": 2601000,
+        "policy2_khz": 2601000,
+        "policy4_khz": 2601000,
+        "policy6_khz": 2601000,
+        "policy8_khz": 2601000
+      }
+    },
+    {
+      "episode_id": "PnPCounterToCab_s000",
+      "condition": "ditpa",
+      "repeat": 3,
+      "condition_position": 0,
+      "noise_seed": 0,
+      "action_sha256": "b85731f11eb55163446b4354514eb8a52fdfbf73e2053706adfb73c4a95697c8",
+      "snapshot_sha256": "a61f5063cca694b9bf5305d90c02903b1e73ae468979468b9026c572533810ed",
+      "reused_branches": 128,
+      "started_ns": 7375586669516883,
+      "stopped_ns": 7375586817493613,
+      "e2e_ms": 147.97673,
+      "clocks_before": {
+        "gpc_hz": 1386000000,
+        "emc_hz": 4266000000,
+        "policy0_khz": 2601000,
+        "policy10_khz": 2601000,
+        "policy12_khz": 2601000,
+        "policy2_khz": 2601000,
+        "policy4_khz": 2601000,
+        "policy6_khz": 2601000,
+        "policy8_khz": 2601000
+      },
+      "clocks_after": {
+        "gpc_hz": 1386000000,
+        "emc_hz": 4266000000,
+        "policy0_khz": 2601000,
+        "policy10_khz": 2601000,
+        "policy12_khz": 2601000,
+        "policy2_khz": 2601000,
+        "policy4_khz": 2601000,
+        "policy6_khz": 2601000,
+        "policy8_khz": 2601000
+      }
+    },
+    {
+      "episode_id": "PnPCounterToCab_s000",
+      "condition": "dense",
+      "repeat": 3,
+      "condition_position": 1,
+      "noise_seed": 0,
+      "action_sha256": "1bcc2fa0afc2a2d0494cd554c05cc5290d59d70f0a54e43d3b772cf6823ee643",
+      "snapshot_sha256": "a61f5063cca694b9bf5305d90c02903b1e73ae468979468b9026c572533810ed",
+      "reused_branches": 0,
+      "started_ns": 7375586844347456,
+      "stopped_ns": 7375587041854619,
+      "e2e_ms": 197.507163,
+      "clocks_before": {
+        "gpc_hz": 1386000000,
+        "emc_hz": 4266000000,
+        "policy0_khz": 2601000,
+        "policy10_khz": 2601000,
+        "policy12_khz": 2601000,
+        "policy2_khz": 2601000,
+        "policy4_khz": 2601000,
+        "policy6_khz": 2601000,
+        "policy8_khz": 2601000
+      },
+      "clocks_after": {
+        "gpc_hz": 1386000000,
+        "emc_hz": 4266000000,
+        "policy0_khz": 2601000,
+        "policy10_khz": 2601000,
+        "policy12_khz": 2601000,
+        "policy2_khz": 2601000,
+        "policy4_khz": 2601000,
+        "policy6_khz": 2601000,
+        "policy8_khz": 2601000
+      }
+    },
+    {
+      "episode_id": "OpenDrawer_s000",
+      "condition": "dense",
+      "repeat": 3,
+      "condition_position": 0,
+      "noise_seed": 12000,
+      "action_sha256": "0b1d449cb564f55d0ce1f36d3223187be5edfe7a89a41d9b2a6acbb121850dd5",
+      "snapshot_sha256": "ddf98425670a667ff55d14fad1df705c9c41f915cb655aba64fe5ee251c8d764",
+      "reused_branches": 0,
+      "started_ns": 7375587165547736,
+      "stopped_ns": 7375587363012737,
+      "e2e_ms": 197.465001,
+      "clocks_before": {
+        "gpc_hz": 1386000000,
+        "emc_hz": 4266000000,
+        "policy0_khz": 2601000,
+        "policy10_khz": 2601000,
+        "policy12_khz": 2601000,
+        "policy2_khz": 2601000,
+        "policy4_khz": 2601000,
+        "policy6_khz": 2601000,
+        "policy8_khz": 2601000
+      },
+      "clocks_after": {
+        "gpc_hz": 1386000000,
+        "emc_hz": 4266000000,
+        "policy0_khz": 2601000,
+        "policy10_khz": 2601000,
+        "policy12_khz": 2601000,
+        "policy2_khz": 2601000,
+        "policy4_khz": 2601000,
+        "policy6_khz": 2601000,
+        "policy8_khz": 2601000
+      }
+    },
+    {
+      "episode_id": "OpenDrawer_s000",
+      "condition": "ditpa",
+      "repeat": 3,
+      "condition_position": 1,
+      "noise_seed": 12000,
+      "action_sha256": "ff1ac0fecfc555cb947d643d0aa3137f2dfd39dc11e43edd894dc81849afa170",
+      "snapshot_sha256": "ddf98425670a667ff55d14fad1df705c9c41f915cb655aba64fe5ee251c8d764",
+      "reused_branches": 128,
+      "started_ns": 7375587400185125,
+      "stopped_ns": 7375587548269008,
+      "e2e_ms": 148.083883,
+      "clocks_before": {
+        "gpc_hz": 1386000000,
+        "emc_hz": 4266000000,
+        "policy0_khz": 2601000,
+        "policy10_khz": 2601000,
+        "policy12_khz": 2601000,
+        "policy2_khz": 2601000,
+        "policy4_khz": 2601000,
+        "policy6_khz": 2601000,
+        "policy8_khz": 2601000
+      },
+      "clocks_after": {
+        "gpc_hz": 1386000000,
+        "emc_hz": 4266000000,
+        "policy0_khz": 2601000,
+        "policy10_khz": 2601000,
+        "policy12_khz": 2601000,
+        "policy2_khz": 2601000,
+        "policy4_khz": 2601000,
+        "policy6_khz": 2601000,
+        "policy8_khz": 2601000
+      }
+    },
+    {
+      "episode_id": "OpenSingleDoor_s000",
+      "condition": "ditpa",
+      "repeat": 3,
+      "condition_position": 0,
+      "noise_seed": 8000,
+      "action_sha256": "1a70b6803a6292fa0826740b550fa6991b29e18ad0de3441f962e0a604c5a8d2",
+      "snapshot_sha256": "cf97ee82bbc8f12de7dc29776a660877b9a5cc784424db4d66700e2347a12698",
+      "reused_branches": 128,
+      "started_ns": 7375587667025703,
+      "stopped_ns": 7375587815145609,
+      "e2e_ms": 148.119906,
+      "clocks_before": {
+        "gpc_hz": 1386000000,
+        "emc_hz": 4266000000,
+        "policy0_khz": 2601000,
+        "policy10_khz": 2601000,
+        "policy12_khz": 2601000,
+        "policy2_khz": 2601000,
+        "policy4_khz": 2601000,
+        "policy6_khz": 2601000,
+        "policy8_khz": 2601000
+      },
+      "clocks_after": {
+        "gpc_hz": 1386000000,
+        "emc_hz": 4266000000,
+        "policy0_khz": 2601000,
+        "policy10_khz": 2601000,
+        "policy12_khz": 2601000,
+        "policy2_khz": 2601000,
+        "policy4_khz": 2601000,
+        "policy6_khz": 2601000,
+        "policy8_khz": 2601000
+      }
+    },
+    {
+      "episode_id": "OpenSingleDoor_s000",
+      "condition": "dense",
+      "repeat": 3,
+      "condition_position": 1,
+      "noise_seed": 8000,
+      "action_sha256": "3edeebc35f8625cf7126bad25b167eaefe0416e39501afdd8540b2418dbe73e7",
+      "snapshot_sha256": "cf97ee82bbc8f12de7dc29776a660877b9a5cc784424db4d66700e2347a12698",
+      "reused_branches": 0,
+      "started_ns": 7375587837408418,
+      "stopped_ns": 7375588034674838,
+      "e2e_ms": 197.26642,
+      "clocks_before": {
+        "gpc_hz": 1386000000,
+        "emc_hz": 4266000000,
+        "policy0_khz": 2601000,
+        "policy10_khz": 2601000,
+        "policy12_khz": 2601000,
+        "policy2_khz": 2601000,
+        "policy4_khz": 2601000,
+        "policy6_khz": 2601000,
+        "policy8_khz": 2601000
+      },
+      "clocks_after": {
+        "gpc_hz": 1386000000,
+        "emc_hz": 4266000000,
+        "policy0_khz": 2601000,
+        "policy10_khz": 2601000,
+        "policy12_khz": 2601000,
+        "policy2_khz": 2601000,
+        "policy4_khz": 2601000,
+        "policy6_khz": 2601000,
+        "policy8_khz": 2601000
+      }
+    },
+    {
+      "episode_id": "CoffeePressButton_s000",
+      "condition": "dense",
+      "repeat": 3,
+      "condition_position": 0,
+      "noise_seed": 21000,
+      "action_sha256": "7299fd287b6b83ab978f2bc9fc76258496e3672faa09c63414e27f53ebdb17d9",
+      "snapshot_sha256": "bfee6c6cf1f7fa102eb0e0873e5ba099d068df9e3e48b46c47c702138fa4d154",
+      "reused_branches": 0,
+      "started_ns": 7375588156008508,
+      "stopped_ns": 7375588353428967,
+      "e2e_ms": 197.420459,
+      "clocks_before": {
+        "gpc_hz": 1386000000,
+        "emc_hz": 4266000000,
+        "policy0_khz": 2601000,
+        "policy10_khz": 2601000,
+        "policy12_khz": 2601000,
+        "policy2_khz": 2601000,
+        "policy4_khz": 2601000,
+        "policy6_khz": 2601000,
+        "policy8_khz": 2601000
+      },
+      "clocks_after": {
+        "gpc_hz": 1386000000,
+        "emc_hz": 4266000000,
+        "policy0_khz": 2601000,
+        "policy10_khz": 2601000,
+        "policy12_khz": 2601000,
+        "policy2_khz": 2601000,
+        "policy4_khz": 2601000,
+        "policy6_khz": 2601000,
+        "policy8_khz": 2601000
+      }
+    },
+    {
+      "episode_id": "CoffeePressButton_s000",
+      "condition": "ditpa",
+      "repeat": 3,
+      "condition_position": 1,
+      "noise_seed": 21000,
+      "action_sha256": "b28626627469ee8369f81bce7396d6c9fefdc325d6f1932e42ae1e3431b13370",
+      "snapshot_sha256": "bfee6c6cf1f7fa102eb0e0873e5ba099d068df9e3e48b46c47c702138fa4d154",
+      "reused_branches": 128,
+      "started_ns": 7375588383993364,
+      "stopped_ns": 7375588531886660,
+      "e2e_ms": 147.893296,
+      "clocks_before": {
+        "gpc_hz": 1386000000,
+        "emc_hz": 4266000000,
+        "policy0_khz": 2601000,
+        "policy10_khz": 2601000,
+        "policy12_khz": 2601000,
+        "policy2_khz": 2601000,
+        "policy4_khz": 2601000,
+        "policy6_khz": 2601000,
+        "policy8_khz": 2601000
+      },
+      "clocks_after": {
+        "gpc_hz": 1386000000,
+        "emc_hz": 4266000000,
+        "policy0_khz": 2601000,
+        "policy10_khz": 2601000,
+        "policy12_khz": 2601000,
+        "policy2_khz": 2601000,
+        "policy4_khz": 2601000,
+        "policy6_khz": 2601000,
+        "policy8_khz": 2601000
+      }
+    }
+  ]
+}

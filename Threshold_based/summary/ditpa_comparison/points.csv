@@ -6,7 +6,7 @@ gr00t-libero,Naive,,dense,,,96.15384615384616,125,130,Dense,RTX 5090,gr00t-liber
 gr00t-libero,DiTPA,,,,,96.9,,130,DiTPA-τ main,Unreported in figure,../ditpa_eval/success_rate.csv,144.56777,0.7535860304335542,15,Consecutive-step reuse on LIBERO-Long,Jetson Thor,../ditpa_eval/summary.csv
 gr00t-libero,Ours,1,th0.78,gr00t-libero/maps/th0.78.json,00d369b1f842d4fc05f4fa294de1b486c57ff836ca8c3f87c890dc9b61156207,99.23076923076923,129,130,Threshold map,RTX 5090,gr00t-libero/data/success_latency_tradeoff.csv,130.019844,0.6777522965011494,39,Threshold map,Jetson Thor,gr00t-libero/data/success_latency_tradeoff.csv
 gr00t-robocasa,Naive,,dense,,,65.0,156,240,Dense,H100,gr00t-robocasa/data/success_latency_tradeoff.csv,199.031607,1.0,72,Dense,Jetson Thor,gr00t-robocasa/data/success_latency_tradeoff.csv
-gr00t-robocasa,DiTPA,,,,,,,,,,,,,,,,
+gr00t-robocasa,DiTPA,,,,,63.3,,,User-specified,,User input,147.97673,0.7434835714309436,15,Consecutive-step reuse on RoboCasa24,Jetson Thor,../ditpa_eval/gr00t-robocasa/summary.csv
 gr00t-robocasa,Ours,2,th0.82,gr00t-robocasa/maps/th0.82.json,9e138d8c61f67335aa2bf8814bdcddcb1aa36ef06ebdb73c1b4518da7b9aeefb,64.58333333333333,155,240,Threshold map,H100,gr00t-robocasa/data/success_latency_tradeoff.csv,140.4725455,0.7057800899934451,72,Threshold map,Jetson Thor,gr00t-robocasa/data/success_latency_tradeoff.csv
 xiaomi-robocasa,Naive,,dense,,,74.58333333333333,179,240,Dense,H100,xiaomi-robocasa/data/success_latency_tradeoff.csv,290.8569825,1.0,72,Dense,Jetson Thor,xiaomi-robocasa/data/success_latency_tradeoff.csv
 xiaomi-robocasa,DiTPA,,,,,,,,,,,,,,,,
