@@ -1,24 +1,24 @@
 # Jetson Thor · RoboCasa Kitchen 24 cosine-threshold 지연시간 런북
 
-Jetson Thor에서 GR00T N1.6과 Xiaomi-Robotics-1의 RoboCasa Kitchen 24 폐루프 롤아웃을 수행하고, dense에서 수집한 동일 입력으로 정책 E2E와 action Transformer 지연시간을 각각 측정한다. 실행 구조는 LIBERO용 Thor 런북을 따르고, 체크포인트·시뮬레이터·맵은 H100 RoboCasa 실험의 고정 입력을 사용한다. [LIBERO용 Thor 런북](README.md) · [H100 RoboCasa 성공률 자료](../H100/success_rate/)
+Jetson Thor에서 GR00T N1.6과 Xiaomi-Robotics-1의 RoboCasa Kitchen 24 폐루프 롤아웃을 수행하고, dense에서 수집한 동일 입력으로 정책 E2E와 action Transformer 지연시간을 각각 측정한다. 실행 구조는 LIBERO용 Thor 런북을 따르고, 체크포인트·시뮬레이터·맵은 H100 RoboCasa 실험의 고정 입력을 사용한다. [LIBERO용 Thor 런북](README.md) · [H100 RoboCasa 성공률 자료](../H100/success_rate/) · [H100 추가 Th 맵](../H100/additional_thresholds/)
 
 ## 실행 행렬
 
 | 모델 · 벤치마크 | 기본 denoising · action 층 | 조건 | 태스크 × 반복 × 조건 | 폐루프 평가 |
 | --- | --- | --- | ---: | ---: |
-| GR00T N1.6 · RoboCasa Kitchen 24 | 4스텝 · 32층 | `dense`, `th0.98`, `th0.96`, `th0.94` | 24 × 1 × 4 | 96 |
-| Xiaomi-Robotics-1 · RoboCasa Kitchen 24 | 5스텝 · 36층 | `dense`, `th0.96`, `th0.94`, `th0.92`, `th0.90`, `th0.88` | 24 × 1 × 6 | 144 |
-| **합계** | | | **24 × 1 × 10** | **240** |
+| GR00T N1.6 · RoboCasa Kitchen 24 | 4스텝 · 32층 | `dense`, `th0.98`, `th0.96`, `th0.94`, `th0.92`, `th0.90`, `th0.88`, `th0.86` | 24 × 1 × 8 | 192 |
+| Xiaomi-Robotics-1 · RoboCasa Kitchen 24 | 5스텝 · 36층 | `dense`, `th0.96`, `th0.94`, `th0.92`, `th0.90`, `th0.88`, `th0.86`, `th0.84`, `th0.82`, `th0.80` | 24 × 1 × 10 | 240 |
+| **합계** | | | **24 × 1 × 18** | **432** |
 
-- Dense 기준선 48회와 Th 맵 적용 192회를 실행한다. 태스크·모델·조건별 반복은 **환경 시드 0 한 번**이다. 태스크 순서와 horizon은 고정 `robocasa24.json`과 공개 H100 계획에서 대조한다.
-- 각 모델의 dense에서 첫 관측 24개를 저장한다. 조건마다 같은 24개를 재생하므로 **E2E 240호출과 action Transformer 240호출**을 별도로 측정한다. 고정 입력 재생은 저장된 관측을 사용해 시뮬레이터 롤아웃을 추가하지 않는다. 워밍업은 조건·패스별 3호출로 총 60호출이며, 집계에서 제외한다.
+- Dense 기준선 48회와 Th 맵 적용 384회를 실행한다. 기존 240회에 새 임계값 8개 × 24태스크로 **192회**가 추가된다. 태스크·모델·조건별 반복은 **환경 시드 0 한 번**이다. 태스크 순서와 horizon은 고정 `robocasa24.json`과 공개 H100 계획에서 대조한다.
+- 각 모델의 dense에서 첫 관측 24개를 저장한다. 조건마다 같은 24개를 재생하므로 **E2E 432호출과 action Transformer 432호출**을 별도로 측정한다. 고정 입력 재생에는 저장된 관측을 사용한다. 워밍업은 조건·패스별 3호출로 총 108호출이며, 집계에서 제외한다.
 - GR00T는 정책 호출당 환경 액션 8개와 `100000 × env_seed + 1000 × task_index + call_index`의 paired CPU 노이즈 시드를 유지한다. Xiaomi는 액션 10개와 요청 노이즈 시드 42를 유지한다. 인덱스는 0부터 센다.
-- GR00T의 맵 재사용 칸은 Th 순으로 38·77·99/256개, Xiaomi는 33·46·63·86·105/360개다. H100에서 만든 맵을 SHA-256으로 고정한다. step 0에서 각 분기를 계산하고, 표시된 칸에서는 호출 내 마지막 계산 출력을 현재 residual 경로에 공급한다. 각 정책 호출에서 캐시를 초기화한다.
+- GR00T의 맵 재사용 셀은 Th 순으로 38·77·99·111·126·129·137/256개, Xiaomi는 33·46·63·86·105·135·144·151·162/360개다. 맵 16개와 셀 수를 두 H100 고정 입력의 `map-verification.json`에서 검증한다. step 0에서 각 분기를 계산하고, 표시된 칸에서는 호출 내 마지막 계산 출력을 현재 residual 경로에 공급한다. 각 정책 호출에서 캐시를 초기화한다.
 - eager, BF16, batch 1로 실행한다. 환경 렌더링과 정책 전후처리는 각 모델의 고정 계약을 따른다.
 
 ## Thor 환경과 고정 입력 준비
 
-기준 입력 커밋은 `f1ddc401a98c5bc8b90855e26cd4b1218d836bce`다. 여기서 H100의 검증된 맵 8개, 24태스크·horizon 정의, 동일 정책·시뮬레이터 소스와 체크포인트 검증값을 가져온다. 소스 아카이브까지 SHA-256을 확인한다. CUDA와 EGL을 사용할 수 있는 Thor의 호스트 또는 같은 장비의 전용 ARM64 컨테이너에서 세 Python 환경을 준비한다. 아래 설치 예시는 Ubuntu 24.04와 CUDA 13.0용 고정 ARM64 스택을 기준으로 한다. 실제 호스트의 JetPack/L4T 및 CUDA toolkit 조합을 먼저 확인한다. [H100 부트스트랩](../H100/bootstrap/) · [검증된 맵과 성공률 자료](../H100/success_rate/) · [NVIDIA Thor CUDA 설정](https://docs.nvidia.com/jetson/agx-thor-devkit/user-guide/latest/setup_cuda.html)
+기준 입력 커밋 `f1ddc401a98c5bc8b90855e26cd4b1218d836bce`에서 기존 맵 8개, 24태스크·horizon 정의, 정책·시뮬레이터 소스와 체크포인트 검증값을 가져온다. 추가 맵 8개는 아래 `TH_EXTRA_REV` 커밋에서 가져온다. 두 맵 세트와 소스 아카이브의 SHA-256을 확인한다. CUDA와 EGL을 사용할 수 있는 Thor의 호스트 또는 같은 장비의 전용 ARM64 컨테이너에서 세 Python 환경을 준비한다. 아래 설치 예시는 Ubuntu 24.04와 CUDA 13.0용 고정 ARM64 스택을 기준으로 한다. 실제 호스트의 JetPack/L4T 및 CUDA toolkit 조합을 먼저 확인한다. [H100 부트스트랩](../H100/bootstrap/) · [기존 맵과 성공률 자료](../H100/success_rate/) · [추가 Th 맵](../H100/additional_thresholds/) · [NVIDIA Thor CUDA 설정](https://docs.nvidia.com/jetson/agx-thor-devkit/user-guide/latest/setup_cuda.html)
 
 ### NVMe와 소스
 
@@ -29,8 +29,9 @@ set -euo pipefail
 export TH_DISK="${TH_DISK:-/data1}"
 export TH_REPO="${TH_REPO:-$TH_DISK/3FLOOR-thor-input}"
 export TH_PROJECT="${TH_PROJECT:-$TH_DISK/3floor-thor-robocasa}"
-export TH_OUT="${TH_OUT:-$TH_PROJECT/runs/robocasa-seed0-$(date +%Y%m%d-%H%M%S)}"
+export TH_OUT="${TH_OUT:-$TH_PROJECT/runs/robocasa-extended-seed0-$(date +%Y%m%d-%H%M%S)}"
 export TH_DATA_REV=f1ddc401a98c5bc8b90855e26cd4b1218d836bce
+export TH_EXTRA_REV=e88533ba7838cc3426ce7cd52fcd6b12ebb6d432
 test "$(uname -m)" = aarch64
 findmnt --target "$TH_DISK"
 df -h "$TH_DISK"
@@ -46,16 +47,26 @@ git -C "$TH_REPO" sparse-checkout set Threshold_based/H100/bootstrap Threshold_b
 git -C "$TH_REPO" checkout --detach "$TH_DATA_REV"
 export TH_BOOTSTRAP="$TH_REPO/Threshold_based/H100/bootstrap"
 export TH_MAP_SOURCE="$TH_REPO/Threshold_based/H100/success_rate"
+TH_EXTRA_ROOT="$TH_PROJECT/references/$TH_EXTRA_REV"
+export TH_EXTRA_MAP_SOURCE="$TH_EXTRA_ROOT/Threshold_based/H100/additional_thresholds"
+
+mkdir -p "$TH_EXTRA_ROOT"
+if ! git -C "$TH_REPO" cat-file -e "${TH_EXTRA_REV}^{commit}" 2>/dev/null; then
+  git -C "$TH_REPO" fetch --no-tags origin "$TH_EXTRA_REV"
+fi
+git -C "$TH_REPO" archive "$TH_EXTRA_REV" Threshold_based/H100/additional_thresholds |
+  tar -x -C "$TH_EXTRA_ROOT"
 
 (cd "$TH_BOOTSTRAP" && sha256sum -c H100-adapters.tar.gz.sha256)
 (cd "$TH_MAP_SOURCE" && sha256sum -c --quiet SHA256SUMS)
+(cd "$TH_EXTRA_MAP_SOURCE" && sha256sum -c --quiet SHA256SUMS)
 if [[ ! -f "$TH_PROJECT/SHA256SUMS" ]]; then
   tar -xzf "$TH_BOOTSTRAP/H100-adapters.tar.gz" -C "$TH_PROJECT"
 fi
 (cd "$TH_PROJECT" && sha256sum -c --quiet SHA256SUMS)
 python3 "$TH_PROJECT/prepare_sources.py"
 python3 "$TH_PROJECT/prepare_sources.py" --verify | tee "$TH_OUT/logs/source-revisions.txt"
-printf '%s\n' "$TH_DATA_REV" > "$TH_OUT/logs/input-commit.txt"
+printf 'base=%s\nadditional=%s\n' "$TH_DATA_REV" "$TH_EXTRA_REV" > "$TH_OUT/logs/input-commit.txt"
 
 {
   date -Is
@@ -241,7 +252,9 @@ done
 export TH_RUNBOOK="${TH_RUNBOOK:-$TH_OUT/RoboCasa24.md}"
 export TH_CODE="$TH_OUT/code"
 if [[ ! -s "$TH_RUNBOOK" ]]; then
-  curl -fLsS     'https://raw.githubusercontent.com/MyeongHyeonCho/3FLOOR/main/Threshold_based/Thor_latency/RoboCasa24.md'     -o "$TH_RUNBOOK"
+  curl -fLsS \
+    'https://raw.githubusercontent.com/MyeongHyeonCho/3FLOOR/main/Threshold_based/Thor_latency/RoboCasa24.md' \
+    -o "$TH_RUNBOOK"
 fi
 mkdir -p "$TH_CODE"
 python3 - "$TH_RUNBOOK" "$TH_CODE" <<'PY'
@@ -267,22 +280,50 @@ PY
   sha256sum thor_robocasa.py gr_adapter.py xr_adapter.py plot_thor_robocasa.py
 ) > "$TH_OUT/logs/code-sha256.txt"
 sha256sum "$TH_RUNBOOK" > "$TH_OUT/logs/runbook-sha256.txt"
-thor_py gr00t-robocasa "$TH_CODE/thor_robocasa.py" prepare   --out "$TH_OUT" --reference "$TH_MAP_SOURCE"
+thor_py gr00t-robocasa "$TH_CODE/thor_robocasa.py" prepare \
+  --out "$TH_OUT" --reference "$TH_MAP_SOURCE" --additional-reference "$TH_EXTRA_MAP_SOURCE"
 ```
 
-`prepare`는 성공률 자료의 고정 계획에서 seed 0 행만 선택하고 원본 맵의 SHA를 대조한다. 기존 계획과 코드가 다른 경우는 새 출력 디렉터리를 사용한다. 예상 출력은 `240 rollouts, 48 saved observations, 240 E2E samples, 240 action samples`다.
+`prepare`는 두 H100 계획의 seed 0 태스크를 대조하고 원본 맵 SHA와 추가 실행 순서를 검증한다. 확장 전 런북의 출력과 코드가 이미 있으면 새 `TH_OUT`을 사용한다. 예상 출력은 `432 rollouts, 48 saved observations, 432 E2E samples, 432 action samples`다.
 
-## 폐루프 롤아웃 240회
+## 폐루프 롤아웃 432회
 
 두 모델에서 처음에는 dense의 한 키로 실제 카메라·상태·액션을 검증한다. 이 완료 레코드는 같은 정식 출력에 저장하고 전체 순회에서 건너뛰므로, 정상 실행에서 스모크용 롤아웃이 별도로 더해지지 않는다. 성공 여부는 기술적 완료를 판단하는 기준과 분리한다.
 
+기존 조건을 진행한 뒤 추가 조건 8개를 모델 교대로 실행한다. 순서는 GR00T 0.92 → Xiaomi 0.86 → GR00T 0.90 → Xiaomi 0.84 → GR00T 0.88 → Xiaomi 0.82 → GR00T 0.86 → Xiaomi 0.80이다. 각 조건의 24개 태스크를 마친 뒤 다음 조건으로 넘어간다. 동일한 순서를 두 고정 입력 재생 패스에도 적용한다.
+
 ```bash
+thor_phase() {
+  local phase="$1" pair condition added_order
+  added_order="$(python3 - "$TH_OUT/additional-schedule.json" <<'PY'
+import json
+import sys
+from pathlib import Path
+
+for arm in json.loads(Path(sys.argv[1]).read_text(encoding="utf-8")):
+    print(arm["pair"], arm["condition"])
+PY
+)"
+  thor_py gr00t-robocasa "$TH_CODE/thor_robocasa.py" "$phase" --out "$TH_OUT" \
+    --pair gr00t-robocasa --condition dense --condition th0.98 --condition th0.96 --condition th0.94 \
+    2>&1 | tee -a "$TH_OUT/logs/gr00t-robocasa-$phase.log"
+  thor_py xiaomi-robocasa "$TH_CODE/thor_robocasa.py" "$phase" --out "$TH_OUT" \
+    --pair xiaomi-robocasa --condition dense --condition th0.96 --condition th0.94 \
+    --condition th0.92 --condition th0.90 --condition th0.88 \
+    2>&1 | tee -a "$TH_OUT/logs/xiaomi-robocasa-$phase.log"
+  while read -r pair condition; do
+    thor_py "$pair" "$TH_CODE/thor_robocasa.py" "$phase" --out "$TH_OUT" \
+      --pair "$pair" --condition "$condition" \
+      2>&1 | tee -a "$TH_OUT/logs/$pair-$phase.log"
+  done <<< "$added_order"
+}
+
 for pair in gr00t-robocasa xiaomi-robocasa; do
-  thor_py "$pair" "$TH_CODE/thor_robocasa.py" rollout --out "$TH_OUT" --pair "$pair"     --condition dense --only PnPCounterToCab_s000     2>&1 | tee -a "$TH_OUT/logs/$pair-rollout.log"
+  thor_py "$pair" "$TH_CODE/thor_robocasa.py" rollout --out "$TH_OUT" --pair "$pair" \
+    --condition dense --only PnPCounterToCab_s000 \
+    2>&1 | tee -a "$TH_OUT/logs/$pair-rollout.log"
 done
-for pair in gr00t-robocasa xiaomi-robocasa; do
-  thor_py "$pair" "$TH_CODE/thor_robocasa.py" rollout --out "$TH_OUT" --pair "$pair"     2>&1 | tee -a "$TH_OUT/logs/$pair-rollout.log"
-done
+thor_phase rollout
 ```
 
 Dense에서 정책으로 들어가는 첫 관측을 `<pair>/latency_inputs/<episode_id>.npz`로 저장한다. GR00T는 raw 카메라·proprio·지시문을, Xiaomi는 원본 crop 경로를 통과한 카메라 3대와 raw proprio·지시문을 저장한다. Xiaomi의 관측 해시에는 원본 평가기의 crop 전 RGB와 상태가 들어가며, 저장 NPZ는 별도 SHA로 고정한다. 각 폐루프 레코드는 초기 물리 상태, 지시문, 첫 관측과 첫 액션 해시, 성공 여부, 환경 스텝과 정책 호출 수를 남긴다.
@@ -300,29 +341,28 @@ Dense에서 정책으로 들어가는 첫 관측을 `<pair>/latency_inputs/<epis
 E2E 파일 읽기, 환경 reset·렌더링·stepping 및 IPC는 타이머 밖에 둔다. Xiaomi 재생은 공식 EvalClient와 동일한 모델 입출력 변환으로 한 프로세스에서 처리한다. Component 이벤트는 각 forward가 사용하는 CUDA 스트림에 기록하고, 정책 호출이 끝난 뒤 한 번 동기화해 스텝별 시간을 읽는다. 스텝별 시간을 합친 24개의 정책 호출로 action P50·P90을 구한다.
 
 ```bash
-for phase in e2e component; do
-  for pair in gr00t-robocasa xiaomi-robocasa; do
-    thor_py "$pair" "$TH_CODE/thor_robocasa.py" "$phase" --out "$TH_OUT" --pair "$pair"       2>&1 | tee -a "$TH_OUT/logs/$pair-$phase.log"
-  done
-done
-thor_py gr00t-robocasa "$TH_CODE/thor_robocasa.py" report --out "$TH_OUT"   2>&1 | tee "$TH_OUT/logs/report.log"
+thor_phase e2e
+thor_phase component
+thor_py gr00t-robocasa "$TH_CODE/thor_robocasa.py" report --out "$TH_OUT" \
+  2>&1 | tee "$TH_OUT/logs/report.log"
 ```
 
 이어 실행할 때 같은 `TH_OUT`을 사용한다. 이미 검증된 롤아웃과 패스별 조건 JSON은 건너뛴다. 예를 들어 Xiaomi의 E2E 두 조건만 재개하려면 `e2e --out "$TH_OUT" --pair xiaomi-robocasa --condition th0.90 --condition th0.88`을 전달한다. 전력 모드나 소프트웨어·드라이버가 바뀌면 별도 `TH_OUT`을 사용한다.
 
 ## 완료 확인과 CoCo Style 플롯
 
-- 폐루프 JSON 240개, dense NPZ 48개, E2E 조건 JSON 10개 × 24표본, action Transformer 조건 JSON 10개 × 24표본이다.
+- 폐루프 JSON 432개, dense NPZ 48개, E2E 조건 JSON 18개 × 24표본, action Transformer 조건 JSON 18개 × 24표본이다.
 - 짝지은 태스크의 물리 상태와 지시문이 일치해야 한다. 초기 RGB 해시 차이는 집계에 따로 기록한다. 원래 롤아웃과 dense 관측의 해시가 같은 경우 첫 액션과 재생 액션도 검증한다.
 - E2E·action 두 패스에서 입력 manifest, 시드와 액션 해시가 같아야 한다. 기록한 맵 SHA, 하드웨어·런타임, 3회 워밍업, step별 양의 시간과 step 합계를 검증한다.
-- `summary.csv`는 10행으로 모델·조건별 성공 수/24, E2E 및 action P50·P90, dense 대비 배속과 감소율을 담는다. `paired_task_latency.csv`는 240행, `component_by_step.csv`는 46행이다.
+- `summary.csv`는 18행으로 모델·조건별 성공 수/24, E2E 및 action P50·P90, dense 대비 배속과 감소율을 담는다. `paired_task_latency.csv`는 432행, `component_by_step.csv`는 82행이다.
 - `logs/`에 platform, package freeze, 체크포인트·코드 SHA, 전력·온도·클록을 보존한다. Jetson에서 `tegrastats`를 실행할 수 있으면 실측 중 별도 셸에서 GPU 사용량과 온도 기록을 남긴다. 각 모델은 같은 Thor 장비, 전력 모드와 소프트웨어 환경에서 모든 조건을 순서대로 측정한다.
 
 ```bash
 uv venv --python 3.12 "$TH_PROJECT/env-plot"
 TH_PLOT_PY="$TH_PROJECT/env-plot/bin/python"
 uv pip install --python "$TH_PLOT_PY" 'matplotlib==3.10.8'
-"$TH_PLOT_PY" "$TH_CODE/plot_thor_robocasa.py" --out "$TH_OUT"   --style "$TH_MAP_SOURCE/plot_h100.py"
+"$TH_PLOT_PY" "$TH_CODE/plot_thor_robocasa.py" --out "$TH_OUT" \
+  --style "$TH_MAP_SOURCE/plot_h100.py"
 ```
 
 플롯은 E2E P50·P90, action Transformer P50·P90, 각 구간의 dense 대비 P50 배속을 CoCo Style v1.6 PDF·PNG로 저장한다. `figures/figure_generation_report.json`에 실제 렌더링 글꼴과 사용한 집계 CSV 해시가 남는다.
@@ -354,9 +394,18 @@ import numpy as np
 PAIRS = ("gr00t-robocasa", "xiaomi-robocasa")
 WARMUPS = 3
 SEED = 0
+ADDITIONAL_THRESHOLDS = {
+    "gr00t-robocasa": ("0.92", "0.90", "0.88", "0.86"),
+    "xiaomi-robocasa": ("0.86", "0.84", "0.82", "0.80"),
+}
+ADDITIONAL_SCHEDULE = [
+    {"pair": pair, "condition": f"th{threshold}"}
+    for group in zip(*(ADDITIONAL_THRESHOLDS[pair] for pair in PAIRS), strict=True)
+    for pair, threshold in zip(PAIRS, group, strict=True)
+]
 REFERENCE_MAP_COUNTS = {
-    "gr00t-robocasa": (38, 77, 99),
-    "xiaomi-robocasa": (33, 46, 63, 86, 105),
+    "gr00t-robocasa": (38, 77, 99, 111, 126, 129, 137),
+    "xiaomi-robocasa": (33, 46, 63, 86, 105, 135, 144, 151, 162),
 }
 
 
@@ -407,36 +456,51 @@ def keep_json(core, path, value):
         core.save(path, value)
 
 
-def prepare(core, out, reference):
+def prepare(core, out, reference, additional_reference):
     manifest = planned(core)
     index = {}
-    verification = read(reference / "map-verification.json")
-    publication_plan = read(reference / "plan.json")
+    base_verification = read(reference / "map-verification.json")
+    base_plan = read(reference / "plan.json")
+    additional_verification = read(additional_reference / "map-verification.json")
+    additional_plan = read(additional_reference / "plan.json")
+    schedule = read(additional_reference / "additional-schedule.json")
+    require(schedule == ADDITIONAL_SCHEDULE, "The additional condition order differs from the runbook")
     for pair, spec in manifest.items():
+        extra = ADDITIONAL_THRESHOLDS[pair]
         require(len(spec["eval"]) == 24, f"Expected 24 evaluation keys for {pair}")
-        require(spec["thresholds"] == publication_plan[pair]["thresholds"], f"Thresholds differ for {pair}")
-        require(spec["eval"] == [j for j in publication_plan[pair]["eval"] if j["seed"] == SEED],
-                f"Task order or horizon differs for {pair}")
-        entries = verification[pair]["maps"]
+        require(spec["thresholds"] == base_plan[pair]["thresholds"] + list(extra)
+                and spec["thresholds"] == additional_plan[pair]["thresholds"], f"Thresholds differ for {pair}")
+        require(all(spec["eval"] == [j for j in p[pair]["eval"] if j["seed"] == SEED]
+                    for p in (base_plan, additional_plan)), f"Task order or horizon differs for {pair}")
+        base_entries = base_verification[pair]["maps"]
+        new_entries = additional_verification[pair]["maps"]
+        require([row["condition"] for row in new_entries] == [f"th{threshold}" for threshold in extra],
+                f"Additional map names differ for {pair}")
+        entries = base_entries + new_entries
         require(tuple(row["reuse_cells"] for row in entries) == REFERENCE_MAP_COUNTS[pair],
                 f"Wrong H100 map set for {pair}")
         for mode, row in zip(conditions(spec)[1:], entries, strict=True):
             rel = Path(pair) / "maps" / f"{mode}.json"
-            require(row["condition"] == mode and sha(reference / rel) == row["sha256"],
-                    f"H100 map hash mismatch at {rel}")
+            origin = (additional_reference if mode[2:] in extra else reference) / rel
+            require(row["condition"] == mode and sha(origin) == row["sha256"],
+                    f"H100 map hash mismatch at {origin}")
             target = out / rel
             target.parent.mkdir(parents=True, exist_ok=True)
             if not target.exists():
                 temporary = target.with_suffix(".tmp")
-                shutil.copyfile(reference / rel, temporary)
+                shutil.copyfile(origin, temporary)
                 temporary.replace(target)
             require(sha(target) == row["sha256"], f"Staged map hash mismatch at {rel}")
+            plan, checksum = core.static_map(pair, out / pair, mode)
+            require(read(target)["threshold"] == mode[2:] and checksum == row["sha256"]
+                    and len(plan) == row["reuse_cells"], f"Wrong staged map at {target}")
             index[str(rel)] = row
-    require(len(index) == 8 and sum(len(conditions(s)) * len(s["eval"]) for s in manifest.values()) == 240,
+    require(len(index) == 16 and sum(len(conditions(s)) * len(s["eval"]) for s in manifest.values()) == 432,
             "Unexpected experiment size")
     keep_json(core, out / "plan.json", manifest)
     keep_json(core, out / "map-index.json", index)
-    print("240 rollouts, 48 saved observations, 240 E2E samples, 240 action samples")
+    keep_json(core, out / "additional-schedule.json", schedule)
+    print("432 rollouts, 48 saved observations, 432 E2E samples, 432 action samples")
 
 
 def verified_plan(core, out):
@@ -695,11 +759,11 @@ def report(core, out, manifest):
                 p50, p90 = np.percentile([v["step_ms"][step] for v in component["samples"]], [50, 90])
                 steps_rows.append(dict(pair=pair, condition=mode, step=step, n=len(jobs), p50_ms=p50, p90_ms=p90))
             counts = [a + len(jobs) for a in counts]
-    require(counts == [240, 240, 240] and len(summary) == 10 and len(steps_rows) == 46, "Unexpected final counts")
+    require(counts == [432, 432, 432] and len(summary) == 18 and len(steps_rows) == 82, "Unexpected final counts")
     tables(out, "summary.csv", summary)
     tables(out, "paired_task_latency.csv", tasks)
     tables(out, "component_by_step.csv", steps_rows)
-    print("Verified rollouts=240, E2E=240, action=240")
+    print("Verified rollouts=432, E2E=432, action=432")
 
 
 def main():
@@ -707,17 +771,21 @@ def main():
     parser.add_argument("phase", choices=("prepare", "rollout", "e2e", "component", "report"))
     parser.add_argument("--out", required=True, type=Path)
     parser.add_argument("--reference", type=Path)
+    parser.add_argument("--additional-reference", type=Path)
     parser.add_argument("--pair", choices=PAIRS)
     parser.add_argument("--condition", action="append")
-    parser.add_argument("--only", help="Smoke rollout key. Use a separate output directory.")
+    parser.add_argument("--only", help="Run one rollout key in the selected condition.")
     arg = parser.parse_args()
     project = Path(os.environ["TH_PROJECT"]).resolve()
     out = arg.out.resolve()
     core = import_file("bootstrap_runner", project / "runner.py")
+    for pair in PAIRS:
+        steps, layers, thresholds = core.SPECS[pair]
+        core.SPECS[pair] = (steps, layers, (*thresholds, *ADDITIONAL_THRESHOLDS[pair]))
     if arg.phase == "prepare":
-        if arg.reference is None:
-            parser.error("prepare requires --reference")
-        prepare(core, out, arg.reference.resolve())
+        if arg.reference is None or arg.additional_reference is None:
+            parser.error("prepare requires --reference and --additional-reference")
+        prepare(core, out, arg.reference.resolve(), arg.additional_reference.resolve())
         return
     manifest = verified_plan(core, out)
     if arg.phase == "report":
