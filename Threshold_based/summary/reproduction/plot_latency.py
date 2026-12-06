@@ -37,15 +37,15 @@ def draw(rows, metric, ylabel, caption, pair):
     return fig
 
 
-def main(root):
+def main(root, pairs, hardware):
     for pair_dir in sorted(root.iterdir()):
         data = pair_dir / "data"
-        if not data.is_dir():
+        if not data.is_dir() or (pairs and pair_dir.name not in pairs):
             continue
         fig_dir = pair_dir / "figures"
         for path in sorted(data.glob("latency_*.csv")):
             dataset = path.stem.removeprefix("latency_")
-            if dataset not in ("rtx5090", "thor"):
+            if dataset not in ("rtx5090", "thor") or (hardware and dataset != hardware):
                 continue
             style.RECORDS.clear()
             with path.open(newline="", encoding="utf-8") as file:
@@ -59,4 +59,7 @@ def main(root):
 if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--out", type=Path, required=True)
-    main(parser.parse_args().out)
+    parser.add_argument("--pair", action="append")
+    parser.add_argument("--hardware", choices=("rtx5090", "thor"))
+    args = parser.parse_args()
+    main(args.out, args.pair, args.hardware)

@@ -1,0 +1,13 @@
+pair,condition,success_hardware,success_episodes,successes,success_rate_pct,success_source,latency_hardware,latency_samples_e2e,latency_e2e_p50_ms,latency_source
+xiaomi-robocasa,dense,H100,240,179,74.58333333333333,success_primary.csv,Jetson Thor,72,290.8569825,latency_thor.csv
+xiaomi-robocasa,th0.96,H100,240,183,76.25,success_primary.csv,Jetson Thor,72,276.8043215,latency_thor.csv
+xiaomi-robocasa,th0.94,H100,240,179,74.58333333333333,success_primary.csv,Jetson Thor,72,271.07960149999997,latency_thor.csv
+xiaomi-robocasa,th0.92,H100,240,177,73.75,success_primary.csv,Jetson Thor,72,263.595989,latency_thor.csv
+xiaomi-robocasa,th0.90,H100,240,173,72.08333333333333,success_primary.csv,Jetson Thor,72,254.387228,latency_thor.csv
+xiaomi-robocasa,th0.88,H100,240,170,70.83333333333333,success_primary.csv,Jetson Thor,72,248.038789,latency_thor.csv
+xiaomi-robocasa,th0.86,H100,240,184,76.66666666666667,success_primary.csv,Jetson Thor,72,238.438577,latency_thor.csv
+xiaomi-robocasa,th0.84,H100,240,174,72.5,success_primary.csv,Jetson Thor,72,234.852383,latency_thor.csv
+xiaomi-robocasa,th0.82,H100,240,177,73.75,success_primary.csv,Jetson Thor,72,232.5679765,latency_thor.csv
+xiaomi-robocasa,th0.80,H100,240,181,75.41666666666667,success_primary.csv,Jetson Thor,72,228.76446099999998,latency_thor.csv
+xiaomi-robocasa,th0.76,H100,240,179,74.58333333333333,success_primary.csv,Jetson Thor,72,225.17798349999998,latency_thor.csv
+xiaomi-robocasa,th0.72,H100,240,175,72.91666666666667,success_primary.csv,Jetson Thor,72,221.0277055,latency_thor.csv

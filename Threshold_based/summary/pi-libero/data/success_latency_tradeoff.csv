@@ -1,0 +1,13 @@
+pair,condition,success_hardware,success_episodes,successes,success_rate_pct,success_source,latency_hardware,latency_samples_e2e,latency_e2e_p50_ms,latency_source
+pi-libero,dense,RTX 5090,130,125,96.15384615384616,success_primary.csv,Jetson Thor,39,364.619574,latency_thor.csv
+pi-libero,th0.98,RTX 5090,130,126,96.92307692307692,success_primary.csv,Jetson Thor,39,299.362793,latency_thor.csv
+pi-libero,th0.96,RTX 5090,130,129,99.23076923076923,success_primary.csv,Jetson Thor,39,277.28429,latency_thor.csv
+pi-libero,th0.94,RTX 5090,130,123,94.61538461538461,success_primary.csv,Jetson Thor,39,269.039823,latency_thor.csv
+pi-libero,th0.92,RTX 5090,130,126,96.92307692307692,success_primary.csv,Jetson Thor,39,263.672824,latency_thor.csv
+pi-libero,th0.90,RTX 5090,130,126,96.92307692307692,success_primary.csv,Jetson Thor,39,259.154941,latency_thor.csv
+pi-libero,th0.88,RTX 5090,130,125,96.15384615384616,success_primary.csv,Jetson Thor,39,256.260072,latency_thor.csv
+pi-libero,th0.86,RTX 5090,130,124,95.38461538461539,success_primary.csv,Jetson Thor,39,255.792962,latency_thor.csv
+pi-libero,th0.84,RTX 5090,130,124,95.38461538461539,success_primary.csv,Jetson Thor,39,251.3042,latency_thor.csv
+pi-libero,th0.82,RTX 5090,130,126,96.92307692307692,success_primary.csv,Jetson Thor,39,250.693662,latency_thor.csv
+pi-libero,th0.80,RTX 5090,130,126,96.92307692307692,success_primary.csv,Jetson Thor,39,247.913104,latency_thor.csv
+pi-libero,th0.78,RTX 5090,130,124,95.38461538461539,success_primary.csv,Jetson Thor,39,246.483132,latency_thor.csv

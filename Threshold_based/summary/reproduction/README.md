@@ -10,6 +10,8 @@ python3 reproduction/plot_threshold_maps.py --from-summary . --out generated_map
 
 지연 그래프는 모델별 `data/latency_*.csv`에서 P50을 읽고, 같은 장비와 패스의 Dense P50으로 배속을 정규화한다. 맵 생성기는 모델별 `maps/`를 읽고 `data/map-index.json`의 SHA-256과 재사용 셀 수를 검증한다.
 
+성공률–지연 trade-off의 세로축은 `data/success_primary.csv`에서 읽는다. LIBERO는 RTX 5090, RoboCasa24는 H100이다. 가로축은 두 벤치마크 모두 `data/latency_thor.csv`의 Jetson Thor 고정 클록 E2E P50이다. 같은 조건끼리 연결한 좌표와 각 표본 수는 `data/success_latency_tradeoff.csv`에 저장한다.
+
 성공률은 모델·벤치마크에 맞는 주 평가 이름을 전달해 렌더링한다. 예시는 GR00T N1.6과 RoboCasa24다.
 
 ```sh

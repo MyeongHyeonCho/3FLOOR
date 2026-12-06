@@ -1,0 +1,33 @@
+{
+  "fixed_run": "thor-libero-fixed-recheck-20261206-205003",
+  "original_source_sha256": {
+    "metadata.json": "7f4c17b74ca5f7209ad82e72f77bdbcfcd019e7870396e84e4ae23dd8b21fcf5",
+    "plain/repeat-01.json": "74f8a69a83d045224451eaf2626b1db265929718a8289a67c396667145b456ac",
+    "plain/repeat-02.json": "51aecf0a9399cf8494aa8d52876c4d0a2ea95518578d4b59b492ffbc172682a9",
+    "plain/repeat-03.json": "0401501b6870f76e7eeb0097d3976d1a935c029b3a0f5221025d161fb7df2fad",
+    "profiled/repeat-01.json": "ef30679172e247fec0bbc6650187da6e74465dc77d840beb8e5325362d087368",
+    "profiled/repeat-02.json": "2393533d1bf801eeb75e25edd7767f44de98a7ee22122af763d28e5e5cdb1aa4",
+    "profiled/repeat-03.json": "655077180a6d218535157dab4be0661b7b1fc2037abd5af641b273f0411d8dec"
+  },
+  "published_member_sha256": {
+    "metadata.json": "fc7f7969dd621577f308debc667d083d69dcd2315fd4578d2073f72991e35ec6",
+    "plain/repeat-01.json": "7a078ff1725a679e2d71da14b82f961ef45a88fd2717b351eb10473f6f456fda",
+    "plain/repeat-02.json": "7944c8c89cd59ce21ca88af0ebf4e06e99b91e1a6a3fe9d5b0d784da6d680fc0",
+    "plain/repeat-03.json": "dcad37a007943cbf05196cd475716baf6987c20aceece1d3d0b115c7c15aa063",
+    "profiled/repeat-01.json": "ea3b18bbf1d0cc93f4c09f8371b8f61bb39d5c245491d6e31bea5f7a3d43a748",
+    "profiled/repeat-02.json": "4456b903a25c01a3af7420b6e32ac32054d8cdc765d9c9d27aaa427a1bd95c7a",
+    "profiled/repeat-03.json": "837232eb420ec8eae9a0a711aed441606d3cd1effb3db9e4d821c460ea590084"
+  },
+  "published_archive_sha256": "be08a9db8a604b645c253396ef15ee1c40879e169e386145bd9e8683c87fe9e4",
+  "redaction": "Host name, GPU UUID, and absolute home paths use publication placeholders.",
+  "pair": "pi-libero",
+  "source_run": "thor-libero-init0-20261206-121913",
+  "original_input_run_manifests": {
+    "result_manifest_sha256": "b0d7915c979be2220da0e03eb3b714bf4e900685e33edf3bd105a96f09e85319",
+    "source_manifest_sha256": "bcf930836544dfdd80848bb5451c92f910290d1cc12f07c3d5ac403528d9e565"
+  },
+  "validated_call_counts": {
+    "plain": 468,
+    "profiled": 468
+  }
+}

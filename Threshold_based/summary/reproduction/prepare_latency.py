@@ -67,7 +67,16 @@ def check_and_write(out, timing, step_rows, conditions, steps, *, pair, dataset)
     write_csv(out / f"action_steps_{dataset}.csv", [step_lookup[mode, step] for mode in modes for step in range(steps)])
 
 
-def prepare(repo, revision, fixed, destination):
+def fixed_inputs(run, samples, sources):
+    checked = json.loads((run / "verification-latency.json").read_text(encoding="utf-8"))
+    if checked["counts"] != {"plain": samples, "profiled": samples}:
+        raise ValueError(f"Incomplete fixed-clock replay: {run}")
+    for name in ("summary.csv", "component_by_step.csv", "verification-latency.json", "clock-verification.json"):
+        sources[f"{run.name}/{name}"] = dict(sha256=sha256((run / name).read_bytes()).hexdigest())
+    return (run / "summary.csv").read_bytes(), (run / "component_by_step.csv").read_bytes()
+
+
+def prepare(repo, revision, fixed, libero_fixed, destination):
     sources = {}
 
     def read_git(path):
@@ -78,13 +87,8 @@ def prepare(repo, revision, fixed, destination):
     rtx_e2e = read_git(f"{RTX}/summary.csv")
     rtx_action = read_git(f"{RTX}/component/summary.csv")
     rtx_steps = read_git(f"{RTX}/component/by_step.csv")
-    thor_libero = read_git(f"{THOR_LIBERO}/summary/summary.csv")
-    thor_libero_steps = read_git(f"{THOR_LIBERO}/summary/component_by_step.csv")
-    fixed_summary = (fixed / "summary.csv").read_bytes()
-    fixed_steps = (fixed / "component_by_step.csv").read_bytes()
-    verified = json.loads((fixed / "verification-latency.json").read_text(encoding="utf-8"))
-    if verified["counts"] != {"plain": 1584, "profiled": 1584}:
-        raise ValueError("The RoboCasa24 fixed-clock replay is incomplete")
+    libero_timing, libero_steps = fixed_inputs(libero_fixed, 936, sources)
+    robocasa_timing, robocasa_steps = fixed_inputs(fixed, 1584, sources)
 
     for pair, (conditions, steps) in PAIRS.items():
         out = destination / pair / "data"
@@ -100,26 +104,26 @@ def prepare(repo, revision, fixed, destination):
             n_steps = [dict(condition=r["condition"], step=int(r["step"]), samples=int(r["n"]),
                             step_p50_ms=float(r["p50_step_ms"])) for r in split(rtx_steps, pair)]
             check_and_write(out, normalized, n_steps, conditions, steps, pair=pair, dataset="rtx5090")
-            thor_rows = split(thor_libero, pair)
-            normalized = [p50_row(r, r["e2e_p50_ms"], r["action_p50_ms"], r["n"], r["n"],
-                                  r["reused_cells"]) for r in thor_rows]
-            n_steps = [dict(condition=r["condition"], step=int(r["step"]), samples=int(r["n"]),
-                            step_p50_ms=float(r["p50_ms"])) for r in split(thor_libero_steps, pair)]
+            thor_rows, thor_steps, expected_n = split(libero_timing, pair), split(libero_steps, pair), 39
+            old_summary_path = f"{THOR_LIBERO}/models/{pair}/summary/summary.csv"
+            old_reuse_key = "reused_cells"
         else:
-            thor_rows = split(fixed_summary, pair)
-            normalized = [p50_row(r, r["e2e_p50_ms"], r["dit_p50_ms"], r["n_samples"], r["n_samples"],
-                                  r["reused_cells"], vlm=float(r["vlm_p50_ms"])) for r in thor_rows]
-            n_steps = [dict(condition=r["condition"], step=int(r["step"]), samples=int(r["n_samples"]),
-                            step_p50_ms=float(r["p50_ms"])) for r in split(fixed_steps, pair)]
-            published = split(read_git(f"{THOR_ROBOCASA}/models/{pair}/summary/summary.csv"), pair)
-            if ({r["condition"]: int(r["reuse_cells"]) for r in published}
-                    != {r["condition"]: int(r["reused_cells"]) for r in thor_rows}):
-                raise ValueError(f"{pair}: fixed replay does not match the published reuse map counts")
+            thor_rows, thor_steps, expected_n = split(robocasa_timing, pair), split(robocasa_steps, pair), 72
+            old_summary_path = f"{THOR_ROBOCASA}/models/{pair}/summary/summary.csv"
+            old_reuse_key = "reuse_cells"
+        published = split(read_git(old_summary_path), pair)
+        if ({r["condition"]: int(r[old_reuse_key]) for r in published}
+                != {r["condition"]: int(r["reused_cells"]) for r in thor_rows}):
+            raise ValueError(f"{pair}: fixed replay does not match the published reuse map counts")
+        if any(int(r["n_samples"]) != expected_n for r in thor_rows):
+            raise ValueError(f"{pair}: wrong fixed-clock sample count")
+        normalized = [p50_row(r, r["e2e_p50_ms"], r["dit_p50_ms"], r["n_samples"], r["n_samples"],
+                              r["reused_cells"], vlm=float(r["vlm_p50_ms"])) for r in thor_rows]
+        n_steps = [dict(condition=r["condition"], step=int(r["step"]), samples=int(r["n_samples"]),
+                        step_p50_ms=float(r["p50_ms"])) for r in thor_steps]
         check_and_write(out, normalized, n_steps, conditions, steps, pair=pair, dataset="thor")
         print(f"{pair}: {conditions} timing conditions per hardware, {steps} native steps")
 
-    for name in ("summary.csv", "component_by_step.csv", "verification-latency.json", "clock-verification.json"):
-        sources[f"{fixed.name}/{name}"] = dict(sha256=sha256((fixed / name).read_bytes()).hexdigest())
     (destination / "latency-sources.json").write_text(json.dumps(sources, indent=2) + "\n", encoding="utf-8")
 
 
@@ -127,7 +131,8 @@ if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--repo", required=True, type=Path)
     parser.add_argument("--fixed-run", required=True, type=Path)
+    parser.add_argument("--libero-fixed-run", required=True, type=Path)
     parser.add_argument("--out", required=True, type=Path)
     parser.add_argument("--revision", default=REVISION)
     args = parser.parse_args()
-    prepare(args.repo, args.revision, args.fixed_run, args.out)
+    prepare(args.repo, args.revision, args.fixed_run, args.libero_fixed_run, args.out)

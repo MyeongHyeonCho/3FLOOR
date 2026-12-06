@@ -1,0 +1,11 @@
+pair,condition,success_hardware,success_episodes,successes,success_rate_pct,success_source,latency_hardware,latency_samples_e2e,latency_e2e_p50_ms,latency_source
+gr00t-robocasa,dense,H100,240,156,65.0,success_primary.csv,Jetson Thor,72,199.031607,latency_thor.csv
+gr00t-robocasa,th0.98,H100,240,156,65.0,success_primary.csv,Jetson Thor,72,184.84272950000002,latency_thor.csv
+gr00t-robocasa,th0.96,H100,240,150,62.5,success_primary.csv,Jetson Thor,72,170.7110505,latency_thor.csv
+gr00t-robocasa,th0.94,H100,240,163,67.91666666666667,success_primary.csv,Jetson Thor,72,162.59546999999998,latency_thor.csv
+gr00t-robocasa,th0.92,H100,240,161,67.08333333333333,success_primary.csv,Jetson Thor,72,157.3179355,latency_thor.csv
+gr00t-robocasa,th0.90,H100,240,156,65.0,success_primary.csv,Jetson Thor,72,150.99915700000003,latency_thor.csv
+gr00t-robocasa,th0.88,H100,240,161,67.08333333333333,success_primary.csv,Jetson Thor,72,148.9413295,latency_thor.csv
+gr00t-robocasa,th0.86,H100,240,146,60.833333333333336,success_primary.csv,Jetson Thor,72,145.6751975,latency_thor.csv
+gr00t-robocasa,th0.82,H100,240,155,64.58333333333333,success_primary.csv,Jetson Thor,72,140.4725455,latency_thor.csv
+gr00t-robocasa,th0.78,H100,240,144,60.0,success_primary.csv,Jetson Thor,72,136.272184,latency_thor.csv

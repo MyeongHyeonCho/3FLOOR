@@ -21,7 +21,7 @@ Jetson Thor에서는 이전 Dense 입력 24개를 조건당 3회 재생했다. G
 
 [![Jetson Thor E2E P50 지연과 배속](figures/latency/thor/03_policy_latency.png)](figures/latency/thor/03_policy_latency.pdf)
 
-성공률과 E2E P50을 같은 장비의 결과로 함께 표시했다. [PNG](figures/tradeoff/06_latency_success.png) · [PDF](figures/tradeoff/06_latency_success.pdf)
+Trade-off의 성공률은 H100, E2E P50은 Jetson Thor 고정 클록 실측값이다. 같은 모델·Th의 고정 맵에 대응하는 값을 하나의 점으로 표시했다. [PNG](figures/tradeoff/06_latency_success.png) · [PDF](figures/tradeoff/06_latency_success.pdf) · [좌표와 측정 장비 CSV](data/success_latency_tradeoff.csv)
 
 ## 재사용 맵
 

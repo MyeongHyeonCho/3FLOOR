@@ -11,21 +11,17 @@
     "commit": "5856edde89032a9edafedc272d8c5619074f6775",
     "sha256": "b95da25e9ed61c6207954389ca14cc32abe14ee5f176855d9f52882533c2ee52"
   },
-  "Threshold_based/5090/thor_latency_libero/summary/summary.csv": {
-    "commit": "5856edde89032a9edafedc272d8c5619074f6775",
-    "sha256": "6a67e1c868893b53b4d5289c826a69e7d5fe2af46c3314ed4f8e0e58c3f4152b"
+  "thor-libero-fixed-recheck-20261206-205003/summary.csv": {
+    "sha256": "69c728309014c4522edd9ce724adf43af40a4e948c316d93921516de18185872"
   },
-  "Threshold_based/5090/thor_latency_libero/summary/component_by_step.csv": {
-    "commit": "5856edde89032a9edafedc272d8c5619074f6775",
-    "sha256": "ea2b21f01028e737f3f3b982071429e22a53eb9622444057ae50182da5b0aa40"
+  "thor-libero-fixed-recheck-20261206-205003/component_by_step.csv": {
+    "sha256": "a81c839b08784cd2f2f13cbf697079a40baa38b45aaa3807aa1c124bf6243fd2"
   },
-  "Threshold_based/5090/thor_latency_robocasa24/models/gr00t-robocasa/summary/summary.csv": {
-    "commit": "5856edde89032a9edafedc272d8c5619074f6775",
-    "sha256": "78337860b1c388cd96da7d7c6c3cc19c86a0e311bc86f0f459edc5f3bd0bba4b"
+  "thor-libero-fixed-recheck-20261206-205003/verification-latency.json": {
+    "sha256": "268ad689d10e502f2ba22f6870baea9155eadd862ec3c1427a656acb91a3778d"
   },
-  "Threshold_based/5090/thor_latency_robocasa24/models/xiaomi-robocasa/summary/summary.csv": {
-    "commit": "5856edde89032a9edafedc272d8c5619074f6775",
-    "sha256": "0997891b38e663ea80d3109e94161d58ad07b23fd6f1ccee8479f4b272e3b112"
+  "thor-libero-fixed-recheck-20261206-205003/clock-verification.json": {
+    "sha256": "aa6c9a3f57575c633a824088628f870343dd6152ace693f9f1804c881f000a52"
   },
   "robocasa-fixed-recheck-20261206-195935/summary.csv": {
     "sha256": "45f44f8cd742b1565f98edf09b1f8bee2e335fdb32cfb132ed474ee7c4bbc74a"
@@ -38,5 +34,21 @@
   },
   "robocasa-fixed-recheck-20261206-195935/clock-verification.json": {
     "sha256": "28ff79b63bdd50b866388a1efbc4b8a4e3d5e72ee2b49372c14e7a0bd052c2a3"
+  },
+  "Threshold_based/5090/thor_latency_libero/models/pi-libero/summary/summary.csv": {
+    "commit": "5856edde89032a9edafedc272d8c5619074f6775",
+    "sha256": "c31623988342b275dcd94ec9f11c6a34fe0e4f29e57f957e77551675a8aa96a6"
+  },
+  "Threshold_based/5090/thor_latency_libero/models/gr00t-libero/summary/summary.csv": {
+    "commit": "5856edde89032a9edafedc272d8c5619074f6775",
+    "sha256": "eb1b88857368c93a0fabb6c7e5f6a34e1c09ae58de6f4607c6aafc4f1bbf0496"
+  },
+  "Threshold_based/5090/thor_latency_robocasa24/models/gr00t-robocasa/summary/summary.csv": {
+    "commit": "5856edde89032a9edafedc272d8c5619074f6775",
+    "sha256": "78337860b1c388cd96da7d7c6c3cc19c86a0e311bc86f0f459edc5f3bd0bba4b"
+  },
+  "Threshold_based/5090/thor_latency_robocasa24/models/xiaomi-robocasa/summary/summary.csv": {
+    "commit": "5856edde89032a9edafedc272d8c5619074f6775",
+    "sha256": "0997891b38e663ea80d3109e94161d58ad07b23fd6f1ccee8479f4b272e3b112"
   }
 }
