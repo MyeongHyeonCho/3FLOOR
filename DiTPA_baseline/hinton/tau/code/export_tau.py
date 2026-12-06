@@ -1,0 +1,156 @@
+"""Export exp5 DiTPA-tau to 3FLOOR DiTPA_baseline/hinton/tau/ (maps/, tau_sweep.csv, success.csv, README.md, code/),
+sanitized like export_3floor.py (paths -> ${PROJECT_ROOT} etc., no other users' names); fails if anything leaks.
+  python3 export_tau.py
+"""
+from __future__ import annotations
+
+import csv
+import json
+import os
+import shutil
+from pathlib import Path
+
+import export_3floor as EX
+
+HERE = Path(__file__).resolve().parent
+DST = Path(os.environ.get("EXPORT_TAU_DST", Path.home() / "git/3FLOOR/DiTPA_baseline/hinton/tau"))  # override for dry runs
+PAIRS = ("pi-libero", "gr00t-libero", "gr00t-robocasa")
+NAME = {"pi-libero": "π0.5 · LIBERO", "gr00t-libero": "GR00T N1.6 · LIBERO", "gr00t-robocasa": "GR00T N1.6 · RoboCasa Kitchen 24"}
+CODE = ("fit_tau.py", "tau_eval_maps.py", "run_tau.sh", "export_tau.py", "subset_pi05.py", "th_subsets.py",
+        "run_th_subsets_worker.sh", "run_subsets.sh", "fit_subsets.py")
+TH_CELLS = {"pi-libero": {"0.940": 231, "0.960": 212, "0.980": 157}, "gr00t-libero": {"0.940": 105, "0.960": 81, "0.980": 47}}
+
+
+def rows(p: Path):
+    return list(csv.DictReader(p.open())) if p.exists() else []
+
+
+def fmt(x, f="{:.2e}"):
+    return f.format(float(x)) if x not in ("", None) else "–"
+
+
+def main():
+    if DST.exists():
+        shutil.rmtree(DST)
+    (DST / "maps").mkdir(parents=True)
+    (DST / "code").mkdir()
+    sweep, success, fits, plans = [], [], {}, {}
+    for pair in PAIRS:
+        res = HERE / "results" / pair / "tau"
+        if not (res / "fit_tau.json").exists():
+            continue
+        fits[pair] = json.loads((res / "fit_tau.json").read_text())
+        (DST / "maps" / pair).mkdir()
+        for f in sorted((HERE / "maps" / pair / "tau").glob("*.json")):
+            EX.copy_clean(f, DST / "maps" / pair / f.name)
+        EX.copy_clean(res / "fit_tau.json", DST / f"fit_tau_{pair}.json")
+        sweep += rows(res / "tau_sweep.csv")
+        sub = HERE / "results" / pair / "subsets" / "fit_subsets.json"
+        if sub.exists():
+            EX.copy_clean(sub, DST / f"state_aware_subsets_{pair}.json")
+        if (res / "eval_plan.json").exists():
+            plans[pair] = json.loads((res / "eval_plan.json").read_text())
+            cl = {r["condition"]: r for r in rows(res / "closed_loop" / "summary.csv")}
+            dense = cl.get("dense", {})
+            for m in plans[pair]["maps"]:
+                r = cl.get(m["map"], {})
+                success.append({"pair": pair, "label": m["label"], "map": m["map"], "reuse_steps": " ".join(map(str, m.get("steps", []))),
+                                "status": m["status"], "success": r.get("success", ""), "episodes": r.get("episodes", ""),
+                                "dense_success": dense.get("success", ""), "gained": r.get("gained", ""), "lost": r.get("lost", ""),
+                                "mcnemar_exact_p": r.get("mcnemar_exact_p", ""), "gpu": r.get("gpu", "")})
+            for f in sorted((res / "closed_loop").glob("*.csv")):
+                EX.copy_clean(f, DST / f"closed_loop_{pair}_{f.name}")
+            work = HERE / "work" / ("pi05" if pair == "pi-libero" else pair) / "tau" / "out"
+            if work.exists():
+                EX.tar_dir(work, DST / f"closed_loop_{pair}_eval.tar.gz", f"{pair}/tau_eval")
+    for name, data in (("tau_sweep.csv", sweep), ("success.csv", success)):
+        if data:
+            keys = list(dict.fromkeys(k for r in data for k in r))
+            with (DST / name).open("w", newline="") as f:
+                w = csv.DictWriter(f, keys)
+                w.writeheader()
+                w.writerows(data)
+    for c in CODE:
+        EX.copy_clean(HERE / c, DST / "code" / c)
+    (DST / "README.md").write_text(EX.clean(readme(fits, sweep, success)))
+    EX.scan(DST)
+    print("exported to", DST)
+
+
+def readme(fits, sweep, success):
+    L = []
+    w = L.append
+    w("# DiTPA-τ: 유사도 임계값으로 후보를 고르는 DiTPA S2 (Hinton)\n")
+    w("팀 계획 \"exp5_ditpa 추가: DiTPA S2의 유사도 임계값 후보 선정 반영\"을 실행한 결과다. 기존 exp5 결과(`../`)는 바꾸지 않았다.\n")
+    w("## 규칙\n")
+    w("1. 칸 값: (층, 분기, step j, step k), j<k마다 step j 출력과 step k 출력의 FP32 코사인을 구하고, 보정 call 전체에서 "
+      "에피소드 가중치를 같게 둔 경험적 P10을 쓴다. Threshold 러너의 `fit`과 같은 알고리즘이다.")
+    w("2. step 점수 s(k, r): step k의 모든 층 × {attn, mlp} 칸에서 q10(·, ·, r, k)를 묶는다. 규칙 A(주)는 칸 평균, 규칙 B(보조)는 칸 최솟값이다.")
+    w("3. 후보 C(τ): last = 0에서 시작해 k = 1…K−1을 차례로 본다. s(k, last) ≥ τ이면 후보에 넣고, 아니면 last = k로 바꾼다. step 0은 항상 계산한다.")
+    w("4. 후보마다 단독 생략 MSE를 구한다. 값은 기존 DiTPA 보정 call의 중앙값(Hinton)이고, 작은 순서로 정렬한다.")
+    w("5. 맵 두 가지를 만든다.")
+    w("   - D_τ: C(τ) 전체를 재사용한다.")
+    w("   - D_τ,n: MSE가 작은 n개만 재사용한다. |C| < n이면 불가로 기록한다.")
+    w("6. 최종 맵에서 실제 last 기준으로 s(k, last) ≥ τ를 다시 확인한다. 어긴 step은 빼고 `dropped_on_recheck`에 남긴다.")
+    w("7. 재사용 방식: 선택한 step은 모든 층의 attn·mlp 출력을 마지막으로 계산한 step의 출력으로 대신한다. Euler 갱신, adaLN, gate는 계산한다.")
+    w("8. τ는 0.900–0.995를 0.005 간격으로 본다.")
+    w("9. 오프라인 MSE는 맵을 실제로 재사용한 상태에서 잰 값이다(`subset_pi05.py`, `th_subsets.py`).\n")
+    w("## 프로파일 출처와 확인\n")
+    for pair, f in fits.items():
+        chk = f.get("threshold_check") or {}
+        c = "; ".join(f"τ={k}: q10 {v['q10_equal']} 일치, 재사용 칸 {v['plan_cells']} = Threshold {v['threshold_map_cells']}"
+                      for k, v in chk.items())
+        w(f"- {NAME[pair]}: {f['profile']['source']} ({f['profile']['episodes']} 에피소드, {f['profile']['calls']} call)"
+          + (f". Threshold 맵과 비교: {c}" if c else ""))
+    w("")
+    w("## τ 스윕 (D_τ, 규칙 A·B)\n")
+    w("- 표의 값은 명목 절감(재사용 칸 ÷ 전체 칸)과 오프라인 action MSE 중앙값이다.")
+    w("- π0.5 선택 MSE는 exp2 train 140 call, test MSE는 exp2 test 140 call에서 쟀다. GR00T는 보정 call에서 쟀다.")
+    w("- Threshold 열은 같은 τ에서 Threshold 맵이 재사용하는 칸 수다. 전체 칸은 π0.5 360, GR00T 256이다.\n")
+    for pair in fits:
+        rs = [r for r in sweep if r["pair"] == pair and r["map"] == "D_tau"]
+        selk = "train_mse_median" if pair == "pi-libero" else "calib_mse_median"
+        w(f"### {NAME[pair]}\n")
+        w("| τ | 규칙 | C(τ) | D_τ 재사용 step | 재사용 칸 | 절감 | MSE 중앙값(선택) | MSE 중앙값(test) | Threshold 칸 |")
+        w("|---|---|---|---|---|---|---|---|---|")
+        for r in rs:
+            w(f"| {r['tau']} | {r['rule']} | {r['candidates'] or '–'} | {r['reuse_steps'] or '없음(dense)'} | {r['reused_cells']} | "
+              f"{fmt(r['saving_cells'], '{:.0%}')} | {fmt(r.get(selk, ''))} | {fmt(r.get('test_mse_median', ''))} | "
+              f"{TH_CELLS.get(pair, {}).get(r['tau'], '') if r['rule'] == 'A' else ''} |")
+        mc = fits[pair].get("main_condition")
+        if mc:
+            w(f"\nPareto(규칙 A, 비용 = 명목 절감, 정확도 = 선택 MSE 중앙값)에서 절감 40%에 가장 가까운 점이 주 조건이다: "
+              f"재사용 step {mc['steps']}, 절감 {mc['saving_cells']:.0%}, 맵 `{mc['map']}` (같은 맵이 나오는 τ/n: {', '.join(mc['labels'])}).")
+        w("")
+    if success:
+        w("## 폐루프 성공률\n")
+        w("- 조건: 130 에피소드(init 0–9)를 같은 프로세스·같은 GPU에서 dense와 짝지어 돌렸다.")
+        w("- 판정: McNemar exact 양측 검정. 실행은 eager이고, 지연시간은 재지 않았다.\n")
+        w("| 조합 | 맵 | 재사용 step | 성공 | dense | 얻음/잃음 | p | 비고 |")
+        w("|---|---|---|---|---|---|---|---|")
+        for r in success:
+            w(f"| {NAME[r['pair']]} | {r['label']} `{r['map']}` | {r['reuse_steps'] or '–'} | "
+              f"{(r['success'] + '/' + r['episodes']) if r['success'] else '–'} | {r['dense_success'] or '–'} | "
+              f"{('+' + r['gained'] + '/−' + r['lost']) if r['gained'] else '–'} | {fmt(r['mcnemar_exact_p'], '{:.3f}')} | "
+              f"{'' if r['status'] == 'run' else r['status']} |")
+        w("")
+    w("## 원문·계획과 다른 점\n")
+    w("1. Pareto 비용으로 지연시간 대신 명목 절감(재사용 칸 ÷ 전체 칸)을 썼다. π0.5는 tau_sweep.csv에 MAC 기준 절감도 함께 적었다.")
+    w("2. 원문의 \"20 iteration마다 full denoising\"은 생략했다.")
+    w("3. π0.5 보정 에피소드(LIBERO 26)는 관측을 저장하지 않았다.")
+    w("   - 그래서 Pareto 정확도와 선택 MSE는 exp2 저장 관측의 train 140 call로 계산했다.")
+    w("   - test MSE는 exp2 test 140 call로 계산했다.")
+    w("4. GR00T 오프라인 MSE는 보정 call(LIBERO 26, Kitchen 48 에피소드)에서 쟀다. 따로 떼어 둔 test call은 없다.")
+    w("5. 오프라인 MSE는 그 맵의 step들을 실제로 재사용한 상태에서 쟀다.")
+    w("   - 재사용 step에서는 셀을 따로 계산해 코사인을 재고, 그 결과는 버린다.")
+    w("   - 첫 배치(첫 call)에서 기존 재사용 경로와 bit 단위로 같은지 확인했다.")
+    w("6. 칸 P10 프로파일 출처")
+    w("   - π0.5와 GR00T-LIBERO: Threshold 5090 프로파일(같은 보정 에피소드)을 썼다.")
+    w("   - GR00T-RoboCasa: Hinton에서 다시 잰 값을 썼다.")
+    w("   - 단독 생략 MSE와 폐루프는 Hinton에서 쟀다.")
+    w("7. 마지막 step을 강제로 계산하지는 않는다. 계획서와 같다.")
+    return "\n".join(L) + "\n"
+
+
+if __name__ == "__main__":
+    main()
