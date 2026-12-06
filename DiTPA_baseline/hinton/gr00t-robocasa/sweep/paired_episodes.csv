@@ -1,0 +1,241 @@
+suite,task,init_or_seed,gpu,dense,ditpa_d75,initial_state_equal
+kitchen24,CloseDoubleDoor,0,NVIDIA RTX PRO 6000 Blackwell Max-Q Workstation Edition,1,1,1
+kitchen24,CloseDoubleDoor,1,NVIDIA RTX PRO 6000 Blackwell Max-Q Workstation Edition,1,1,1
+kitchen24,CloseDoubleDoor,2,NVIDIA RTX PRO 6000 Blackwell Max-Q Workstation Edition,1,1,1
+kitchen24,CloseDoubleDoor,3,NVIDIA RTX PRO 6000 Blackwell Max-Q Workstation Edition,1,1,1
+kitchen24,CloseDoubleDoor,4,NVIDIA RTX PRO 5000 Blackwell,1,1,1
+kitchen24,CloseDoubleDoor,5,NVIDIA RTX PRO 6000 Blackwell Max-Q Workstation Edition,1,1,1
+kitchen24,CloseDoubleDoor,6,NVIDIA RTX PRO 6000 Blackwell Max-Q Workstation Edition,0,1,1
+kitchen24,CloseDoubleDoor,7,NVIDIA RTX PRO 6000 Blackwell Max-Q Workstation Edition,1,1,1
+kitchen24,CloseDoubleDoor,8,NVIDIA RTX PRO 5000 Blackwell,1,0,1
+kitchen24,CloseDoubleDoor,9,NVIDIA RTX PRO 6000 Blackwell Max-Q Workstation Edition,1,1,1
+kitchen24,CloseDrawer,0,NVIDIA RTX PRO 6000 Blackwell Max-Q Workstation Edition,1,1,1
+kitchen24,CloseDrawer,1,NVIDIA RTX PRO 6000 Blackwell Max-Q Workstation Edition,1,1,1
+kitchen24,CloseDrawer,2,NVIDIA RTX PRO 6000 Blackwell Max-Q Workstation Edition,1,1,1
+kitchen24,CloseDrawer,3,NVIDIA RTX PRO 5000 Blackwell,1,1,1
+kitchen24,CloseDrawer,4,NVIDIA RTX PRO 6000 Blackwell Max-Q Workstation Edition,1,1,1
+kitchen24,CloseDrawer,5,NVIDIA RTX PRO 6000 Blackwell Max-Q Workstation Edition,1,0,1
+kitchen24,CloseDrawer,6,NVIDIA RTX PRO 6000 Blackwell Max-Q Workstation Edition,1,1,1
+kitchen24,CloseDrawer,7,NVIDIA RTX PRO 6000 Blackwell Max-Q Workstation Edition,1,1,1
+kitchen24,CloseDrawer,8,NVIDIA RTX PRO 6000 Blackwell Max-Q Workstation Edition,1,1,1
+kitchen24,CloseDrawer,9,NVIDIA RTX PRO 5000 Blackwell,1,1,1
+kitchen24,CloseSingleDoor,0,NVIDIA RTX PRO 5000 Blackwell,1,1,1
+kitchen24,CloseSingleDoor,1,NVIDIA RTX PRO 6000 Blackwell Max-Q Workstation Edition,1,1,1
+kitchen24,CloseSingleDoor,2,NVIDIA RTX PRO 6000 Blackwell Max-Q Workstation Edition,1,1,1
+kitchen24,CloseSingleDoor,3,NVIDIA RTX PRO 5000 Blackwell,1,1,1
+kitchen24,CloseSingleDoor,4,NVIDIA RTX PRO 6000 Blackwell Max-Q Workstation Edition,1,1,1
+kitchen24,CloseSingleDoor,5,NVIDIA RTX PRO 6000 Blackwell Max-Q Workstation Edition,1,1,1
+kitchen24,CloseSingleDoor,6,NVIDIA RTX PRO 6000 Blackwell Max-Q Workstation Edition,1,0,1
+kitchen24,CloseSingleDoor,7,NVIDIA RTX PRO 6000 Blackwell Max-Q Workstation Edition,1,1,1
+kitchen24,CloseSingleDoor,8,NVIDIA RTX PRO 5000 Blackwell,1,1,1
+kitchen24,CloseSingleDoor,9,NVIDIA RTX PRO 6000 Blackwell Max-Q Workstation Edition,1,1,1
+kitchen24,CoffeePressButton,0,NVIDIA RTX PRO 6000 Blackwell Max-Q Workstation Edition,1,0,1
+kitchen24,CoffeePressButton,1,NVIDIA RTX PRO 6000 Blackwell Max-Q Workstation Edition,1,1,1
+kitchen24,CoffeePressButton,2,NVIDIA RTX PRO 6000 Blackwell Max-Q Workstation Edition,1,1,1
+kitchen24,CoffeePressButton,3,NVIDIA RTX PRO 6000 Blackwell Max-Q Workstation Edition,1,1,1
+kitchen24,CoffeePressButton,4,NVIDIA RTX PRO 5000 Blackwell,1,1,1
+kitchen24,CoffeePressButton,5,NVIDIA RTX PRO 6000 Blackwell Max-Q Workstation Edition,1,1,1
+kitchen24,CoffeePressButton,6,NVIDIA RTX PRO 6000 Blackwell Max-Q Workstation Edition,0,0,1
+kitchen24,CoffeePressButton,7,NVIDIA RTX PRO 6000 Blackwell Max-Q Workstation Edition,1,1,1
+kitchen24,CoffeePressButton,8,NVIDIA RTX PRO 6000 Blackwell Max-Q Workstation Edition,1,1,1
+kitchen24,CoffeePressButton,9,NVIDIA RTX PRO 6000 Blackwell Max-Q Workstation Edition,1,1,1
+kitchen24,CoffeeServeMug,0,NVIDIA RTX PRO 6000 Blackwell Max-Q Workstation Edition,1,1,1
+kitchen24,CoffeeServeMug,1,NVIDIA RTX PRO 6000 Blackwell Max-Q Workstation Edition,1,0,1
+kitchen24,CoffeeServeMug,2,NVIDIA RTX PRO 5000 Blackwell,1,1,1
+kitchen24,CoffeeServeMug,3,NVIDIA RTX PRO 6000 Blackwell Max-Q Workstation Edition,1,1,1
+kitchen24,CoffeeServeMug,4,NVIDIA RTX PRO 6000 Blackwell Max-Q Workstation Edition,0,0,1
+kitchen24,CoffeeServeMug,5,NVIDIA RTX PRO 6000 Blackwell Max-Q Workstation Edition,1,1,1
+kitchen24,CoffeeServeMug,6,NVIDIA RTX PRO 6000 Blackwell Max-Q Workstation Edition,0,0,1
+kitchen24,CoffeeServeMug,7,NVIDIA RTX PRO 5000 Blackwell,0,1,1
+kitchen24,CoffeeServeMug,8,NVIDIA RTX PRO 6000 Blackwell Max-Q Workstation Edition,1,1,1
+kitchen24,CoffeeServeMug,9,NVIDIA RTX PRO 6000 Blackwell Max-Q Workstation Edition,1,1,1
+kitchen24,CoffeeSetupMug,0,NVIDIA RTX PRO 5000 Blackwell,0,1,1
+kitchen24,CoffeeSetupMug,1,NVIDIA RTX PRO 6000 Blackwell Max-Q Workstation Edition,0,0,1
+kitchen24,CoffeeSetupMug,2,NVIDIA RTX PRO 6000 Blackwell Max-Q Workstation Edition,1,1,1
+kitchen24,CoffeeSetupMug,3,NVIDIA RTX PRO 6000 Blackwell Max-Q Workstation Edition,0,1,1
+kitchen24,CoffeeSetupMug,4,NVIDIA RTX PRO 5000 Blackwell,0,0,1
+kitchen24,CoffeeSetupMug,5,NVIDIA RTX PRO 6000 Blackwell Max-Q Workstation Edition,0,1,1
+kitchen24,CoffeeSetupMug,6,NVIDIA RTX PRO 6000 Blackwell Max-Q Workstation Edition,1,0,1
+kitchen24,CoffeeSetupMug,7,NVIDIA RTX PRO 6000 Blackwell Max-Q Workstation Edition,0,0,1
+kitchen24,CoffeeSetupMug,8,NVIDIA RTX PRO 6000 Blackwell Max-Q Workstation Edition,1,0,1
+kitchen24,CoffeeSetupMug,9,NVIDIA RTX PRO 5000 Blackwell,1,0,1
+kitchen24,OpenDoubleDoor,0,NVIDIA RTX PRO 6000 Blackwell Max-Q Workstation Edition,1,1,1
+kitchen24,OpenDoubleDoor,1,NVIDIA RTX PRO 6000 Blackwell Max-Q Workstation Edition,1,1,1
+kitchen24,OpenDoubleDoor,2,NVIDIA RTX PRO 6000 Blackwell Max-Q Workstation Edition,1,1,1
+kitchen24,OpenDoubleDoor,3,NVIDIA RTX PRO 6000 Blackwell Max-Q Workstation Edition,1,1,1
+kitchen24,OpenDoubleDoor,4,NVIDIA RTX PRO 6000 Blackwell Max-Q Workstation Edition,1,1,1
+kitchen24,OpenDoubleDoor,5,NVIDIA RTX PRO 6000 Blackwell Max-Q Workstation Edition,1,1,1
+kitchen24,OpenDoubleDoor,6,NVIDIA RTX PRO 6000 Blackwell Max-Q Workstation Edition,1,1,1
+kitchen24,OpenDoubleDoor,7,NVIDIA RTX PRO 6000 Blackwell Max-Q Workstation Edition,1,1,1
+kitchen24,OpenDoubleDoor,8,NVIDIA RTX PRO 6000 Blackwell Max-Q Workstation Edition,1,1,1
+kitchen24,OpenDoubleDoor,9,NVIDIA RTX PRO 6000 Blackwell Max-Q Workstation Edition,1,1,1
+kitchen24,OpenDrawer,0,NVIDIA RTX PRO 6000 Blackwell Max-Q Workstation Edition,1,1,1
+kitchen24,OpenDrawer,1,NVIDIA RTX PRO 6000 Blackwell Max-Q Workstation Edition,1,1,1
+kitchen24,OpenDrawer,2,NVIDIA RTX PRO 6000 Blackwell Max-Q Workstation Edition,1,1,1
+kitchen24,OpenDrawer,3,NVIDIA RTX PRO 5000 Blackwell,1,1,1
+kitchen24,OpenDrawer,4,NVIDIA RTX PRO 6000 Blackwell Max-Q Workstation Edition,1,1,1
+kitchen24,OpenDrawer,5,NVIDIA RTX PRO 6000 Blackwell Max-Q Workstation Edition,1,1,1
+kitchen24,OpenDrawer,6,NVIDIA RTX PRO 6000 Blackwell Max-Q Workstation Edition,0,0,1
+kitchen24,OpenDrawer,7,NVIDIA RTX PRO 6000 Blackwell Max-Q Workstation Edition,1,1,1
+kitchen24,OpenDrawer,8,NVIDIA RTX PRO 6000 Blackwell Max-Q Workstation Edition,1,0,1
+kitchen24,OpenDrawer,9,NVIDIA RTX PRO 5000 Blackwell,1,1,1
+kitchen24,OpenSingleDoor,0,NVIDIA RTX PRO 6000 Blackwell Max-Q Workstation Edition,1,0,1
+kitchen24,OpenSingleDoor,1,NVIDIA RTX PRO 6000 Blackwell Max-Q Workstation Edition,1,1,1
+kitchen24,OpenSingleDoor,2,NVIDIA RTX PRO 6000 Blackwell Max-Q Workstation Edition,1,1,1
+kitchen24,OpenSingleDoor,3,NVIDIA RTX PRO 6000 Blackwell Max-Q Workstation Edition,1,1,1
+kitchen24,OpenSingleDoor,4,NVIDIA RTX PRO 5000 Blackwell,1,1,1
+kitchen24,OpenSingleDoor,5,NVIDIA RTX PRO 6000 Blackwell Max-Q Workstation Edition,1,1,1
+kitchen24,OpenSingleDoor,6,NVIDIA RTX PRO 6000 Blackwell Max-Q Workstation Edition,0,0,1
+kitchen24,OpenSingleDoor,7,NVIDIA RTX PRO 6000 Blackwell Max-Q Workstation Edition,1,1,1
+kitchen24,OpenSingleDoor,8,NVIDIA RTX PRO 6000 Blackwell Max-Q Workstation Edition,0,0,1
+kitchen24,OpenSingleDoor,9,NVIDIA RTX PRO 6000 Blackwell Max-Q Workstation Edition,1,1,1
+kitchen24,PnPCabToCounter,0,NVIDIA RTX PRO 6000 Blackwell Max-Q Workstation Edition,0,0,1
+kitchen24,PnPCabToCounter,1,NVIDIA RTX PRO 6000 Blackwell Max-Q Workstation Edition,0,1,1
+kitchen24,PnPCabToCounter,2,NVIDIA RTX PRO 6000 Blackwell Max-Q Workstation Edition,0,0,1
+kitchen24,PnPCabToCounter,3,NVIDIA RTX PRO 6000 Blackwell Max-Q Workstation Edition,1,1,1
+kitchen24,PnPCabToCounter,4,NVIDIA RTX PRO 6000 Blackwell Max-Q Workstation Edition,1,1,1
+kitchen24,PnPCabToCounter,5,NVIDIA RTX PRO 5000 Blackwell,0,0,1
+kitchen24,PnPCabToCounter,6,NVIDIA RTX PRO 6000 Blackwell Max-Q Workstation Edition,0,0,1
+kitchen24,PnPCabToCounter,7,NVIDIA RTX PRO 6000 Blackwell Max-Q Workstation Edition,0,1,1
+kitchen24,PnPCabToCounter,8,NVIDIA RTX PRO 6000 Blackwell Max-Q Workstation Edition,1,0,1
+kitchen24,PnPCabToCounter,9,NVIDIA RTX PRO 6000 Blackwell Max-Q Workstation Edition,1,0,1
+kitchen24,PnPCounterToCab,0,NVIDIA RTX PRO 5000 Blackwell,1,1,1
+kitchen24,PnPCounterToCab,1,NVIDIA RTX PRO 6000 Blackwell Max-Q Workstation Edition,0,1,1
+kitchen24,PnPCounterToCab,2,NVIDIA RTX PRO 6000 Blackwell Max-Q Workstation Edition,0,0,1
+kitchen24,PnPCounterToCab,3,NVIDIA RTX PRO 6000 Blackwell Max-Q Workstation Edition,1,1,1
+kitchen24,PnPCounterToCab,4,NVIDIA RTX PRO 6000 Blackwell Max-Q Workstation Edition,0,0,1
+kitchen24,PnPCounterToCab,5,NVIDIA RTX PRO 5000 Blackwell,0,0,1
+kitchen24,PnPCounterToCab,6,NVIDIA RTX PRO 6000 Blackwell Max-Q Workstation Edition,0,0,1
+kitchen24,PnPCounterToCab,7,NVIDIA RTX PRO 6000 Blackwell Max-Q Workstation Edition,0,0,1
+kitchen24,PnPCounterToCab,8,NVIDIA RTX PRO 6000 Blackwell Max-Q Workstation Edition,1,1,1
+kitchen24,PnPCounterToCab,9,NVIDIA RTX PRO 5000 Blackwell,0,0,1
+kitchen24,PnPCounterToMicrowave,0,NVIDIA RTX PRO 6000 Blackwell Max-Q Workstation Edition,0,1,1
+kitchen24,PnPCounterToMicrowave,1,NVIDIA RTX PRO 5000 Blackwell,0,0,1
+kitchen24,PnPCounterToMicrowave,2,NVIDIA RTX PRO 6000 Blackwell Max-Q Workstation Edition,0,0,1
+kitchen24,PnPCounterToMicrowave,3,NVIDIA RTX PRO 6000 Blackwell Max-Q Workstation Edition,0,0,1
+kitchen24,PnPCounterToMicrowave,4,NVIDIA RTX PRO 6000 Blackwell Max-Q Workstation Edition,0,0,1
+kitchen24,PnPCounterToMicrowave,5,NVIDIA RTX PRO 5000 Blackwell,0,0,1
+kitchen24,PnPCounterToMicrowave,6,NVIDIA RTX PRO 6000 Blackwell Max-Q Workstation Edition,0,0,1
+kitchen24,PnPCounterToMicrowave,7,NVIDIA RTX PRO 6000 Blackwell Max-Q Workstation Edition,1,1,1
+kitchen24,PnPCounterToMicrowave,8,NVIDIA RTX PRO 6000 Blackwell Max-Q Workstation Edition,0,0,1
+kitchen24,PnPCounterToMicrowave,9,NVIDIA RTX PRO 6000 Blackwell Max-Q Workstation Edition,0,1,1
+kitchen24,PnPCounterToSink,0,NVIDIA RTX PRO 5000 Blackwell,0,0,1
+kitchen24,PnPCounterToSink,1,NVIDIA RTX PRO 6000 Blackwell Max-Q Workstation Edition,0,0,1
+kitchen24,PnPCounterToSink,2,NVIDIA RTX PRO 6000 Blackwell Max-Q Workstation Edition,0,1,1
+kitchen24,PnPCounterToSink,3,NVIDIA RTX PRO 5000 Blackwell,0,0,1
+kitchen24,PnPCounterToSink,4,NVIDIA RTX PRO 6000 Blackwell Max-Q Workstation Edition,0,0,1
+kitchen24,PnPCounterToSink,5,NVIDIA RTX PRO 5000 Blackwell,1,0,1
+kitchen24,PnPCounterToSink,6,NVIDIA RTX PRO 6000 Blackwell Max-Q Workstation Edition,0,1,1
+kitchen24,PnPCounterToSink,7,NVIDIA RTX PRO 6000 Blackwell Max-Q Workstation Edition,0,1,1
+kitchen24,PnPCounterToSink,8,NVIDIA RTX PRO 6000 Blackwell Max-Q Workstation Edition,1,1,1
+kitchen24,PnPCounterToSink,9,NVIDIA RTX PRO 5000 Blackwell,0,0,1
+kitchen24,PnPCounterToStove,0,NVIDIA RTX PRO 6000 Blackwell Max-Q Workstation Edition,0,0,1
+kitchen24,PnPCounterToStove,1,NVIDIA RTX PRO 5000 Blackwell,1,1,1
+kitchen24,PnPCounterToStove,2,NVIDIA RTX PRO 6000 Blackwell Max-Q Workstation Edition,1,1,1
+kitchen24,PnPCounterToStove,3,NVIDIA RTX PRO 6000 Blackwell Max-Q Workstation Edition,1,0,1
+kitchen24,PnPCounterToStove,4,NVIDIA RTX PRO 6000 Blackwell Max-Q Workstation Edition,1,0,1
+kitchen24,PnPCounterToStove,5,NVIDIA RTX PRO 5000 Blackwell,1,0,1
+kitchen24,PnPCounterToStove,6,NVIDIA RTX PRO 6000 Blackwell Max-Q Workstation Edition,1,0,1
+kitchen24,PnPCounterToStove,7,NVIDIA RTX PRO 6000 Blackwell Max-Q Workstation Edition,0,1,1
+kitchen24,PnPCounterToStove,8,NVIDIA RTX PRO 6000 Blackwell Max-Q Workstation Edition,0,0,1
+kitchen24,PnPCounterToStove,9,NVIDIA RTX PRO 6000 Blackwell Max-Q Workstation Edition,0,1,1
+kitchen24,PnPMicrowaveToCounter,0,NVIDIA RTX PRO 5000 Blackwell,0,0,1
+kitchen24,PnPMicrowaveToCounter,1,NVIDIA RTX PRO 6000 Blackwell Max-Q Workstation Edition,1,1,1
+kitchen24,PnPMicrowaveToCounter,2,NVIDIA RTX PRO 6000 Blackwell Max-Q Workstation Edition,0,1,1
+kitchen24,PnPMicrowaveToCounter,3,NVIDIA RTX PRO 6000 Blackwell Max-Q Workstation Edition,0,0,1
+kitchen24,PnPMicrowaveToCounter,4,NVIDIA RTX PRO 6000 Blackwell Max-Q Workstation Edition,0,0,1
+kitchen24,PnPMicrowaveToCounter,5,NVIDIA RTX PRO 6000 Blackwell Max-Q Workstation Edition,0,0,1
+kitchen24,PnPMicrowaveToCounter,6,NVIDIA RTX PRO 6000 Blackwell Max-Q Workstation Edition,0,1,1
+kitchen24,PnPMicrowaveToCounter,7,NVIDIA RTX PRO 5000 Blackwell,1,0,1
+kitchen24,PnPMicrowaveToCounter,8,NVIDIA RTX PRO 6000 Blackwell Max-Q Workstation Edition,1,0,1
+kitchen24,PnPMicrowaveToCounter,9,NVIDIA RTX PRO 6000 Blackwell Max-Q Workstation Edition,0,0,1
+kitchen24,PnPSinkToCounter,0,NVIDIA RTX PRO 5000 Blackwell,0,1,1
+kitchen24,PnPSinkToCounter,1,NVIDIA RTX PRO 6000 Blackwell Max-Q Workstation Edition,1,1,1
+kitchen24,PnPSinkToCounter,2,NVIDIA RTX PRO 6000 Blackwell Max-Q Workstation Edition,0,1,1
+kitchen24,PnPSinkToCounter,3,NVIDIA RTX PRO 6000 Blackwell Max-Q Workstation Edition,0,0,1
+kitchen24,PnPSinkToCounter,4,NVIDIA RTX PRO 6000 Blackwell Max-Q Workstation Edition,0,0,1
+kitchen24,PnPSinkToCounter,5,NVIDIA RTX PRO 6000 Blackwell Max-Q Workstation Edition,0,0,1
+kitchen24,PnPSinkToCounter,6,NVIDIA RTX PRO 6000 Blackwell Max-Q Workstation Edition,1,0,1
+kitchen24,PnPSinkToCounter,7,NVIDIA RTX PRO 5000 Blackwell,0,1,1
+kitchen24,PnPSinkToCounter,8,NVIDIA RTX PRO 6000 Blackwell Max-Q Workstation Edition,0,0,1
+kitchen24,PnPSinkToCounter,9,NVIDIA RTX PRO 6000 Blackwell Max-Q Workstation Edition,0,1,1
+kitchen24,PnPStoveToCounter,0,NVIDIA RTX PRO 6000 Blackwell Max-Q Workstation Edition,1,1,1
+kitchen24,PnPStoveToCounter,1,NVIDIA RTX PRO 5000 Blackwell,1,1,1
+kitchen24,PnPStoveToCounter,2,NVIDIA RTX PRO 6000 Blackwell Max-Q Workstation Edition,1,0,1
+kitchen24,PnPStoveToCounter,3,NVIDIA RTX PRO 6000 Blackwell Max-Q Workstation Edition,0,0,1
+kitchen24,PnPStoveToCounter,4,NVIDIA RTX PRO 6000 Blackwell Max-Q Workstation Edition,0,0,1
+kitchen24,PnPStoveToCounter,5,NVIDIA RTX PRO 6000 Blackwell Max-Q Workstation Edition,0,1,1
+kitchen24,PnPStoveToCounter,6,NVIDIA RTX PRO 5000 Blackwell,0,0,1
+kitchen24,PnPStoveToCounter,7,NVIDIA RTX PRO 6000 Blackwell Max-Q Workstation Edition,0,0,1
+kitchen24,PnPStoveToCounter,8,NVIDIA RTX PRO 6000 Blackwell Max-Q Workstation Edition,1,1,1
+kitchen24,PnPStoveToCounter,9,NVIDIA RTX PRO 6000 Blackwell Max-Q Workstation Edition,1,1,1
+kitchen24,TurnOffMicrowave,0,NVIDIA RTX PRO 6000 Blackwell Max-Q Workstation Edition,1,1,1
+kitchen24,TurnOffMicrowave,1,NVIDIA RTX PRO 5000 Blackwell,1,1,1
+kitchen24,TurnOffMicrowave,2,NVIDIA RTX PRO 6000 Blackwell Max-Q Workstation Edition,1,1,1
+kitchen24,TurnOffMicrowave,3,NVIDIA RTX PRO 6000 Blackwell Max-Q Workstation Edition,0,1,1
+kitchen24,TurnOffMicrowave,4,NVIDIA RTX PRO 6000 Blackwell Max-Q Workstation Edition,1,0,1
+kitchen24,TurnOffMicrowave,5,NVIDIA RTX PRO 6000 Blackwell Max-Q Workstation Edition,1,1,1
+kitchen24,TurnOffMicrowave,6,NVIDIA RTX PRO 6000 Blackwell Max-Q Workstation Edition,1,1,1
+kitchen24,TurnOffMicrowave,7,NVIDIA RTX PRO 6000 Blackwell Max-Q Workstation Edition,1,1,1
+kitchen24,TurnOffMicrowave,8,NVIDIA RTX PRO 5000 Blackwell,1,1,1
+kitchen24,TurnOffMicrowave,9,NVIDIA RTX PRO 6000 Blackwell Max-Q Workstation Edition,1,1,1
+kitchen24,TurnOffSinkFaucet,0,NVIDIA RTX PRO 6000 Blackwell Max-Q Workstation Edition,1,1,1
+kitchen24,TurnOffSinkFaucet,1,NVIDIA RTX PRO 6000 Blackwell Max-Q Workstation Edition,1,1,1
+kitchen24,TurnOffSinkFaucet,2,NVIDIA RTX PRO 6000 Blackwell Max-Q Workstation Edition,1,1,1
+kitchen24,TurnOffSinkFaucet,3,NVIDIA RTX PRO 5000 Blackwell,1,1,1
+kitchen24,TurnOffSinkFaucet,4,NVIDIA RTX PRO 6000 Blackwell Max-Q Workstation Edition,1,1,1
+kitchen24,TurnOffSinkFaucet,5,NVIDIA RTX PRO 6000 Blackwell Max-Q Workstation Edition,1,1,1
+kitchen24,TurnOffSinkFaucet,6,NVIDIA RTX PRO 6000 Blackwell Max-Q Workstation Edition,1,1,1
+kitchen24,TurnOffSinkFaucet,7,NVIDIA RTX PRO 6000 Blackwell Max-Q Workstation Edition,1,1,1
+kitchen24,TurnOffSinkFaucet,8,NVIDIA RTX PRO 6000 Blackwell Max-Q Workstation Edition,1,1,1
+kitchen24,TurnOffSinkFaucet,9,NVIDIA RTX PRO 5000 Blackwell,1,1,1
+kitchen24,TurnOffStove,0,NVIDIA RTX PRO 6000 Blackwell Max-Q Workstation Edition,0,0,1
+kitchen24,TurnOffStove,1,NVIDIA RTX PRO 5000 Blackwell,1,0,1
+kitchen24,TurnOffStove,2,NVIDIA RTX PRO 6000 Blackwell Max-Q Workstation Edition,0,1,1
+kitchen24,TurnOffStove,3,NVIDIA RTX PRO 6000 Blackwell Max-Q Workstation Edition,0,0,1
+kitchen24,TurnOffStove,4,NVIDIA RTX PRO 6000 Blackwell Max-Q Workstation Edition,0,0,1
+kitchen24,TurnOffStove,5,NVIDIA RTX PRO 6000 Blackwell Max-Q Workstation Edition,0,0,1
+kitchen24,TurnOffStove,6,NVIDIA RTX PRO 5000 Blackwell,0,1,1
+kitchen24,TurnOffStove,7,NVIDIA RTX PRO 6000 Blackwell Max-Q Workstation Edition,1,0,1
+kitchen24,TurnOffStove,8,NVIDIA RTX PRO 6000 Blackwell Max-Q Workstation Edition,0,0,1
+kitchen24,TurnOffStove,9,NVIDIA RTX PRO 6000 Blackwell Max-Q Workstation Edition,0,0,1
+kitchen24,TurnOnMicrowave,0,NVIDIA RTX PRO 6000 Blackwell Max-Q Workstation Edition,1,0,1
+kitchen24,TurnOnMicrowave,1,NVIDIA RTX PRO 6000 Blackwell Max-Q Workstation Edition,1,1,1
+kitchen24,TurnOnMicrowave,2,NVIDIA RTX PRO 6000 Blackwell Max-Q Workstation Edition,1,0,1
+kitchen24,TurnOnMicrowave,3,NVIDIA RTX PRO 6000 Blackwell Max-Q Workstation Edition,1,1,1
+kitchen24,TurnOnMicrowave,4,NVIDIA RTX PRO 6000 Blackwell Max-Q Workstation Edition,1,1,1
+kitchen24,TurnOnMicrowave,5,NVIDIA RTX PRO 5000 Blackwell,1,0,1
+kitchen24,TurnOnMicrowave,6,NVIDIA RTX PRO 6000 Blackwell Max-Q Workstation Edition,1,1,1
+kitchen24,TurnOnMicrowave,7,NVIDIA RTX PRO 6000 Blackwell Max-Q Workstation Edition,1,0,1
+kitchen24,TurnOnMicrowave,8,NVIDIA RTX PRO 6000 Blackwell Max-Q Workstation Edition,1,0,1
+kitchen24,TurnOnMicrowave,9,NVIDIA RTX PRO 6000 Blackwell Max-Q Workstation Edition,1,1,1
+kitchen24,TurnOnSinkFaucet,0,NVIDIA RTX PRO 6000 Blackwell Max-Q Workstation Edition,1,1,1
+kitchen24,TurnOnSinkFaucet,1,NVIDIA RTX PRO 6000 Blackwell Max-Q Workstation Edition,1,1,1
+kitchen24,TurnOnSinkFaucet,2,NVIDIA RTX PRO 6000 Blackwell Max-Q Workstation Edition,1,1,1
+kitchen24,TurnOnSinkFaucet,3,NVIDIA RTX PRO 5000 Blackwell,0,1,1
+kitchen24,TurnOnSinkFaucet,4,NVIDIA RTX PRO 6000 Blackwell Max-Q Workstation Edition,1,1,1
+kitchen24,TurnOnSinkFaucet,5,NVIDIA RTX PRO 6000 Blackwell Max-Q Workstation Edition,1,1,1
+kitchen24,TurnOnSinkFaucet,6,NVIDIA RTX PRO 6000 Blackwell Max-Q Workstation Edition,1,1,1
+kitchen24,TurnOnSinkFaucet,7,NVIDIA RTX PRO 6000 Blackwell Max-Q Workstation Edition,1,1,1
+kitchen24,TurnOnSinkFaucet,8,NVIDIA RTX PRO 6000 Blackwell Max-Q Workstation Edition,1,1,1
+kitchen24,TurnOnSinkFaucet,9,NVIDIA RTX PRO 5000 Blackwell,1,1,1
+kitchen24,TurnOnStove,0,NVIDIA RTX PRO 6000 Blackwell Max-Q Workstation Edition,0,1,1
+kitchen24,TurnOnStove,1,NVIDIA RTX PRO 6000 Blackwell Max-Q Workstation Edition,1,0,1
+kitchen24,TurnOnStove,2,NVIDIA RTX PRO 6000 Blackwell Max-Q Workstation Edition,1,1,1
+kitchen24,TurnOnStove,3,NVIDIA RTX PRO 6000 Blackwell Max-Q Workstation Edition,1,1,1
+kitchen24,TurnOnStove,4,NVIDIA RTX PRO 6000 Blackwell Max-Q Workstation Edition,1,1,1
+kitchen24,TurnOnStove,5,NVIDIA RTX PRO 5000 Blackwell,1,1,1
+kitchen24,TurnOnStove,6,NVIDIA RTX PRO 6000 Blackwell Max-Q Workstation Edition,0,0,1
+kitchen24,TurnOnStove,7,NVIDIA RTX PRO 6000 Blackwell Max-Q Workstation Edition,1,1,1
+kitchen24,TurnOnStove,8,NVIDIA RTX PRO 6000 Blackwell Max-Q Workstation Edition,1,1,1
+kitchen24,TurnOnStove,9,NVIDIA RTX PRO 6000 Blackwell Max-Q Workstation Edition,1,1,1
+kitchen24,TurnSinkSpout,0,NVIDIA RTX PRO 6000 Blackwell Max-Q Workstation Edition,1,0,1
+kitchen24,TurnSinkSpout,1,NVIDIA RTX PRO 6000 Blackwell Max-Q Workstation Edition,1,1,1
+kitchen24,TurnSinkSpout,2,NVIDIA RTX PRO 6000 Blackwell Max-Q Workstation Edition,1,1,1
+kitchen24,TurnSinkSpout,3,NVIDIA RTX PRO 5000 Blackwell,1,1,1
+kitchen24,TurnSinkSpout,4,NVIDIA RTX PRO 6000 Blackwell Max-Q Workstation Edition,1,1,1
+kitchen24,TurnSinkSpout,5,NVIDIA RTX PRO 6000 Blackwell Max-Q Workstation Edition,1,1,1
+kitchen24,TurnSinkSpout,6,NVIDIA RTX PRO 5000 Blackwell,0,0,1
+kitchen24,TurnSinkSpout,7,NVIDIA RTX PRO 6000 Blackwell Max-Q Workstation Edition,1,1,1
+kitchen24,TurnSinkSpout,8,NVIDIA RTX PRO 6000 Blackwell Max-Q Workstation Edition,1,1,1
+kitchen24,TurnSinkSpout,9,NVIDIA RTX PRO 6000 Blackwell Max-Q Workstation Edition,1,1,1

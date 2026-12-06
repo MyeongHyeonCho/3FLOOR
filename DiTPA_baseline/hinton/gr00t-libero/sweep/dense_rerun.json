@@ -1,0 +1,54 @@
+{
+ "pair": "gr00t-libero",
+ "note": "dense of the C run vs dense of the sweep run, same episode; same_gpu = both runs on one GPU",
+ "same_gpu": {
+  "episodes": 67,
+  "success_C": 64,
+  "success_sweep": 64,
+  "gained": 0,
+  "lost": 0,
+  "mcnemar_exact_p": 1.0,
+  "success_equal": 67,
+  "initial_state_equal": 67,
+  "initial_observation_equal": 67,
+  "action_trace_equal": 67
+ },
+ "all": {
+  "episodes": 130,
+  "success_C": 123,
+  "success_sweep": 124,
+  "gained": 2,
+  "lost": 1,
+  "mcnemar_exact_p": 1.0,
+  "success_equal": 127,
+  "initial_state_equal": 130,
+  "initial_observation_equal": 129,
+  "action_trace_equal": 67
+ },
+ "same_gpu_by_gpu": {
+  "NVIDIA RTX PRO 5000 Blackwell": {
+   "episodes": 7,
+   "success_C": 7,
+   "success_sweep": 7,
+   "gained": 0,
+   "lost": 0,
+   "mcnemar_exact_p": 1.0,
+   "success_equal": 7,
+   "initial_state_equal": 7,
+   "initial_observation_equal": 7,
+   "action_trace_equal": 7
+  },
+  "NVIDIA RTX PRO 6000 Blackwell Max-Q Workstation Edition": {
+   "episodes": 60,
+   "success_C": 57,
+   "success_sweep": 57,
+   "gained": 0,
+   "lost": 0,
+   "mcnemar_exact_p": 1.0,
+   "success_equal": 60,
+   "initial_state_equal": 60,
+   "initial_observation_equal": 60,
+   "action_trace_equal": 60
+  }
+ }
+}

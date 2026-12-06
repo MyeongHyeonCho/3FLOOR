@@ -1,0 +1,434 @@
+[12-06 05:26:47] exp5 pi05 A: calibration pool start (26 dense episodes, cos + single-step skip MSE per call)
+[12-06 05:26:47] pool pi05_calib: start, 26/26 units pending, gpus [0, 1], need 12.0 GiB
+[12-06 05:26:47] pool pi05_calib: launch worker 2978354 on GPU0 (free 56432 MiB, 1 on GPU0, 26 units pending)
+[12-06 05:26:47] pool pi05_calib: 0/26 done, workers {0: 1, 1: 0}
+[12-06 05:27:07] pool pi05_calib: launch worker 2978928 on GPU1 (free 17566 MiB, 1 on GPU1, 26 units pending)
+[12-06 05:27:27] pool pi05_calib: launch worker 2979467 on GPU0 (free 55411 MiB, 2 on GPU0, 26 units pending)
+[12-06 05:28:07] pool pi05_calib: launch worker 2980815 on GPU0 (free 46387 MiB, 3 on GPU0, 26 units pending)
+[12-06 05:28:47] pool pi05_calib: launch worker 2981962 on GPU0 (free 38130 MiB, 4 on GPU0, 26 units pending)
+[12-06 05:36:19] pool pi05_calib: DONE (26 units)
+[12-06 05:36:38] THOR_SCHEDULE_READY pi-libero: ${PROJECT_ROOT}/exp5_ditpa/maps/pi-libero/ditpa_d40.json, ${PROJECT_ROOT}/exp5_ditpa/maps/pi-libero/ditpa_d20.json -- ditpa_d40: steps [1, 2, 3, 4] (candidates [1, 2, 3, 4, 5, 6], tau 0.98925), 144 cells, saved 39.7% nominal; ditpa_d20: steps [1, 2] (candidates [1, 2, 3], tau 0.99413), 72 cells, saved 19.9% nominal
+[12-06 05:36:38] exp5 gr00t-libero A: calibration pool start (26 dense profile episodes)
+[12-06 05:36:38] pool gr00t-libero_calib: start, 26/26 units pending, gpus [0, 1], need 10.0 GiB
+[12-06 05:36:38] pool gr00t-libero_calib: launch worker 2998103 on GPU0 (free 45837 MiB, 1 on GPU0, 26 units pending)
+[12-06 05:36:38] pool gr00t-libero_calib: 0/26 done, workers {0: 1, 1: 0}
+[12-06 05:36:48] pool gr00t-libero_calib: launch worker 2998690 on GPU1 (free 15906 MiB, 1 on GPU1, 26 units pending)
+[12-06 05:37:18] exp5 gr00t-robocasa A: calibration pool start (48 dense profile episodes)
+[12-06 05:37:18] pool gr00t-robocasa_calib: start, 48/48 units pending, gpus [0, 1], need 10.0 GiB
+[12-06 05:37:18] pool gr00t-robocasa_calib: launch worker 2999928 on GPU0 (free 47684 MiB, 1 on GPU0, 48 units pending)
+[12-06 05:37:18] pool gr00t-robocasa_calib: 0/48 done, workers {0: 1, 1: 0}
+[12-06 05:37:39] pool gr00t-libero_calib: launch worker 3000824 on GPU0 (free 15023 MiB, 2 on GPU0, 25 units pending)
+[12-06 05:38:03] exp5 pi05: run_pi05.sh stopped at the GPU1 conformance wait (16 GB free on GPU1 not reachable while GR00T pools run); continued by run_pi05_cont.sh
+[12-06 05:38:19] pool gr00t-robocasa_calib: launch worker 3002838 on GPU0 (free 13751 MiB, 2 on GPU0, 48 units pending)
+[12-06 05:38:29] exp5 pi05 B: NOT bit-exact | skipped steps run: ['action_in_proj', 'action_out_proj', 'paligemma_with_expert.gemma_expert.model.layers.*.input_layernorm.dense', 'paligemma_with_expert.gemma_expert.model.layers.*.post_attention_layernorm.dense', 'paligemma_with_expert.gemma_expert.model.norm.dense', 'paligemma_with_expert.gemma_expert.model.rotary_emb', 'time_mlp_in', 'time_mlp_out']
+[12-06 05:38:59] pool gr00t-libero_calib: launch worker 3005194 on GPU0 (free 15717 MiB, 3 on GPU0, 20 units pending)
+[12-06 05:39:12] exp5 pi05 B: first check mixed GPUs (calibration calls from GPU1 replayed on GPU0 differ; same-GPU calls all bit-exact) -> kept as check_b_crossgpu_g0.json; re-run per GPU with same-GPU calls (run_check_b.sh)
+[12-06 05:40:09] pool gr00t-robocasa_calib: launch worker 3012692 on GPU0 (free 15899 MiB, 3 on GPU0, 48 units pending)
+[12-06 05:40:09] pool gr00t-libero_calib: launch worker 3012792 on GPU0 (free 15597 MiB, 4 on GPU0, 7 units pending)
+[12-06 05:40:22] exp5 pi05 conformance (serial, GPU0): 4/4 episodes x dense+ditpa_d40 done; GPU1 serial set moved to the end
+[12-06 05:40:22] exp5 pi05 C: eval pool start (130 episodes x dense/ditpa_d40/ditpa_d20, both GPUs)
+[12-06 05:40:23] pool pi05_eval: start, 130/130 units pending, gpus [0, 1], need 12.0 GiB
+[12-06 05:40:23] pool pi05_eval: 0/130 done, workers {0: 0, 1: 0}
+[12-06 05:40:29] pool gr00t-robocasa_calib: launch worker 3014888 on GPU1 (free 13904 MiB, 1 on GPU1, 46 units pending)
+[12-06 05:40:33] pool pi05_eval: launch worker 3015086 on GPU0 (free 26381 MiB, 1 on GPU0, 130 units pending)
+[12-06 05:40:39] pool gr00t-libero_calib: DONE (26 units)
+[12-06 05:40:40] THOR_SCHEDULE_READY gr00t-libero: ${PROJECT_ROOT}/exp5_ditpa/maps/gr00t-libero/ditpa_d50.json ${PROJECT_ROOT}/exp5_ditpa/maps/gr00t-libero/ditpa_d25.json -- ditpa_d50: steps [1, 2] (candidates [1, 2, 3], tau 0.95557), 128 cells; ditpa_d25: steps [1] (candidates [1, 2], tau 0.96366), 64 cells
+[12-06 05:41:09] pool gr00t-robocasa_calib: launch worker 3016127 on GPU0 (free 20578 MiB, 4 on GPU0, 44 units pending)
+[12-06 05:41:35] exp5 pi05 B (GPU0, same-GPU calls): all bit-exact 12 calls of ['libero_spatial_t00_i21', 'libero_spatial_t02_i20', 'libero_10_t00_i20', 'libero_10_t08_i20']
+[12-06 05:43:20] pool gr00t-robocasa_calib: launch worker 3021014 on GPU0 (free 12977 MiB, 5 on GPU0, 35 units pending)
+[12-06 05:44:00] pool gr00t-robocasa_calib: worker 3021014 on GPU0 OOM -> max 4 on GPU0, retry ['PnPCabToCounter_s101']
+[12-06 05:47:22] pool gr00t-robocasa_calib: 29/48 done, workers {0: 4, 1: 1}
+[12-06 05:48:56] pool pi05_eval: launch worker 3032401 on GPU0 (free 15755 MiB, 2 on GPU0, 122 units pending)
+[12-06 05:49:56] pool pi05_eval: launch worker 3035026 on GPU0 (free 22592 MiB, 3 on GPU0, 121 units pending)
+[12-06 05:50:27] pool pi05_eval: 10/130 done, workers {0: 3, 1: 0}
+[12-06 05:50:37] pool pi05_eval: launch worker 3037373 on GPU1 (free 16806 MiB, 1 on GPU1, 120 units pending)
+[12-06 05:50:47] pool pi05_eval: launch worker 3037969 on GPU0 (free 50849 MiB, 4 on GPU0, 120 units pending)
+[12-06 05:51:04] exp5 xiaomi-robocasa A: calibration pool start (48 dense profile episodes)
+[12-06 05:51:04] pool xiaomi-robocasa_calib: start, 48/48 units pending, gpus [0, 1], need 15.0 GiB
+[12-06 05:51:04] pool xiaomi-robocasa_calib: launch worker 3039084 on GPU0 (free 43664 MiB, 1 on GPU0, 48 units pending)
+[12-06 05:51:04] pool xiaomi-robocasa_calib: 0/48 done, workers {0: 1, 1: 0}
+[12-06 05:51:23] pool gr00t-robocasa_calib: DONE (48 units)
+[12-06 05:51:23] THOR_SCHEDULE_READY gr00t-robocasa: ${PROJECT_ROOT}/exp5_ditpa/maps/gr00t-robocasa/ditpa_d50.json ${PROJECT_ROOT}/exp5_ditpa/maps/gr00t-robocasa/ditpa_d25.json -- ditpa_d50: steps [1, 2] (candidates [1, 2, 3], tau 0.95700), 128 cells; ditpa_d25: steps [1] (candidates [1, 2], tau 0.96829), 64 cells
+[12-06 05:51:24] pool xiaomi-robocasa_calib: launch worker 3039412 on GPU1 (free 18046 MiB, 1 on GPU1, 48 units pending)
+[12-06 05:51:27] pool pi05_eval: launch worker 3039433 on GPU1 (free 17687 MiB, 2 on GPU1, 120 units pending)
+[12-06 05:51:38] pool pi05_eval: launch worker 3040399 on GPU0 (free 53080 MiB, 5 on GPU0, 119 units pending)
+[12-06 05:51:41] exp5 gr00t-libero conformance serial runs done (0+0 of 6 episodes)
+[12-06 05:51:41] exp5 gr00t-libero C: eval pool start (130 episodes x dense ditpa_d50 ditpa_d25 )
+[12-06 05:51:41] pool gr00t-libero_eval: start, 130/130 units pending, gpus [0, 1], need 10.0 GiB
+[12-06 05:51:41] pool gr00t-libero_eval: launch worker 3040888 on GPU0 (free 52199 MiB, 1 on GPU0, 130 units pending)
+[12-06 05:51:41] pool gr00t-libero_eval: 0/130 done, workers {0: 1, 1: 0}
+[12-06 05:51:51] pool gr00t-libero_eval: worker 3040888 on GPU0 failed rc=1 (units []); log ${PROJECT_ROOT}/exp5_ditpa/work/gr00t-libero/eval/logs/gr00t-libero_eval_w001_gpu0.log
+[12-06 05:52:01] exp5: th_ditpa.py map glob fixed (ditpa_fit_*.json was loaded as a map -> conformance workers crashed at start); gr00t-libero g0/g1 and gr00t-robocasa g0 conformance re-run by run_conf_redo.sh
+[12-06 05:52:05] pool xiaomi-robocasa_calib: launch worker 3041439 on GPU0 (free 49669 MiB, 2 on GPU0, 48 units pending)
+[12-06 05:52:26] exp5 pi05 B (GPU1): FAILED (logs/check_b_pi05_g1.log)
+[12-06 05:52:38] pool pi05_eval: worker 3037373 on GPU1 OOM -> max 4 on GPU1, retry []
+[12-06 05:52:41] pool gr00t-libero_eval: launch worker 3042215 on GPU0 (free 21533 MiB, 1 on GPU0, 130 units pending)
+[12-06 05:53:29] pool pi05_eval: worker 3039433 on GPU1 OOM -> max 3 on GPU1, retry []
+[12-06 05:54:25] exp5: worker GPU admission added (per-GPU file lock around model loading + re-check free >= need + 3 GiB; shortfall -> 'out of memory' exit -> pool backs off). Cause: concurrent pools launched on the same GPU at once (OOM 05:52-05:53)
+[12-06 05:56:23] exp5 gr00t-robocasa conformance serial re-run done (GPUs 0: 3 of 3 episodes each)
+[12-06 05:56:23] pool gr00t-libero_eval: launch worker 3054351 on GPU0 (free 18800 MiB, 2 on GPU0, 127 units pending)
+[12-06 05:56:27] pool xiaomi-robocasa_calib: launch worker 3054385 on GPU0 (free 18244 MiB, 3 on GPU0, 48 units pending)
+[12-06 05:57:07] pool xiaomi-robocasa_calib: worker 3054385 on GPU0 OOM -> max 4 on GPU0, retry []
+[12-06 06:00:26] pool gr00t-libero_eval: launch worker 3068190 on GPU0 (free 12241 MiB, 3 on GPU0, 119 units pending)
+[12-06 06:00:36] pool gr00t-libero_eval: worker 3068190 on GPU0 OOM -> max 4 on GPU0, retry []
+[12-06 06:00:36] pool pi05_eval: 17/130 done, workers {0: 5, 1: 0}
+[12-06 06:01:08] pool xiaomi-robocasa_calib: 1/48 done, workers {0: 2, 1: 1}
+[12-06 06:01:47] pool gr00t-libero_eval: 13/130 done, workers {0: 2, 1: 0}
+[12-06 06:02:48] pool gr00t-libero_eval: launch worker 3077420 on GPU0 (free 11908 MiB, 3 on GPU0, 115 units pending)
+[12-06 06:02:58] pool gr00t-libero_eval: worker 3077420 on GPU0 OOM -> max 3 on GPU0, retry []
+[12-06 06:06:41] pool xiaomi-robocasa_calib: launch worker 3095475 on GPU1 (free 34715 MiB, 2 on GPU1, 47 units pending)
+[12-06 06:06:41] pool gr00t-libero_eval: launch worker 3095668 on GPU1 (free 34715 MiB, 1 on GPU1, 106 units pending)
+[12-06 06:06:42] pool pi05_eval: launch worker 3095767 on GPU1 (free 34715 MiB, 1 on GPU1, 103 units pending)
+[12-06 06:07:03] exp5: admission margin 3 -> 6 GiB. other-user's GPU1 job (qm_build.py, 30 GB) ended ~06:03 while GPU1 free memory was momentarily ~0.1 GB (our workers + theirs); unknown whether it finished or hit OOM
+[12-06 06:07:12] pool gr00t-libero_eval: launch worker 3099292 on GPU0 (free 14318 MiB, 3 on GPU0, 105 units pending)
+[12-06 06:07:22] pool gr00t-libero_eval: worker 3099292 on GPU0 OOM -> max 2 on GPU0, retry []
+[12-06 06:07:42] pool gr00t-libero_eval: launch worker 3102369 on GPU1 (free 13534 MiB, 2 on GPU1, 104 units pending)
+[12-06 06:07:52] pool gr00t-libero_eval: worker 3102369 on GPU1 OOM -> max 4 on GPU1, retry []
+[12-06 06:07:53] pool pi05_eval: worker 3095767 on GPU1 OOM -> max 2 on GPU1, retry []
+[12-06 06:07:56] exp5 gr00t-robocasa conformance serial runs done (3+0 of 6 episodes)
+[12-06 06:07:56] exp5 gr00t-robocasa C: eval pool start (240 episodes x dense ditpa_d50 ditpa_d25 )
+[12-06 06:07:56] pool gr00t-robocasa_eval: start, 240/240 units pending, gpus [0, 1], need 10.0 GiB
+[12-06 06:07:56] pool gr00t-robocasa_eval: launch worker 3104950 on GPU1 (free 13404 MiB, 1 on GPU1, 240 units pending)
+[12-06 06:07:56] pool gr00t-robocasa_eval: 0/240 done, workers {0: 0, 1: 1}
+[12-06 06:08:06] pool gr00t-robocasa_eval: worker 3104950 on GPU1 OOM -> max 4 on GPU1, retry []
+[12-06 06:08:06] pool gr00t-robocasa_eval: launch worker 3105852 on GPU0 (free 11842 MiB, 1 on GPU0, 240 units pending)
+[12-06 06:08:16] pool gr00t-robocasa_eval: worker 3105852 on GPU0 OOM -> max 4 on GPU0, retry []
+[12-06 06:08:21] exp5 gr00t-libero conformance serial re-run done (GPUs 0 1: 3 0 of 3 episodes each)
+[12-06 06:09:54] pool gr00t-libero_eval: launch worker 3132808 on GPU1 (free 13276 MiB, 2 on GPU1, 92 units pending)
+[12-06 06:10:04] pool gr00t-libero_eval: worker 3132808 on GPU1 OOM -> max 3 on GPU1, retry []
+[12-06 06:10:07] pool gr00t-robocasa_eval: launch worker 3136322 on GPU1 (free 12830 MiB, 1 on GPU1, 240 units pending)
+[12-06 06:10:17] pool gr00t-robocasa_eval: worker 3136322 on GPU1 OOM -> max 3 on GPU1, retry []
+[12-06 06:10:37] pool gr00t-robocasa_eval: launch worker 3143576 on GPU0 (free 11829 MiB, 1 on GPU0, 240 units pending)
+[12-06 06:10:46] pool pi05_eval: 47/130 done, workers {0: 5, 1: 0}
+[12-06 06:10:47] pool gr00t-robocasa_eval: worker 3143576 on GPU0 OOM -> max 3 on GPU0, retry []
+[12-06 06:11:12] pool xiaomi-robocasa_calib: 4/48 done, workers {0: 2, 1: 2}
+[12-06 06:11:57] pool gr00t-libero_eval: 51/130 done, workers {0: 2, 1: 1}
+[12-06 06:12:07] pool gr00t-libero_eval: launch worker 3164470 on GPU1 (free 13394 MiB, 2 on GPU1, 79 units pending)
+[12-06 06:12:17] pool gr00t-libero_eval: worker 3164470 on GPU1 OOM -> max 2 on GPU1, retry []
+[12-06 06:12:18] pool gr00t-robocasa_eval: launch worker 3167402 on GPU1 (free 12830 MiB, 1 on GPU1, 240 units pending)
+[12-06 06:12:28] pool gr00t-robocasa_eval: worker 3167402 on GPU1 OOM -> max 2 on GPU1, retry []
+[12-06 06:13:08] pool gr00t-robocasa_eval: launch worker 3178703 on GPU0 (free 12378 MiB, 1 on GPU0, 240 units pending)
+[12-06 06:13:18] pool gr00t-robocasa_eval: worker 3178703 on GPU0 OOM -> max 2 on GPU0, retry []
+[12-06 06:14:20] pool gr00t-libero_eval: launch worker 3195753 on GPU1 (free 12830 MiB, 2 on GPU1, 65 units pending)
+[12-06 06:14:28] pool gr00t-robocasa_eval: launch worker 3197139 on GPU1 (free 12830 MiB, 1 on GPU1, 240 units pending)
+[12-06 06:14:30] pool gr00t-libero_eval: worker 3195753 on GPU1 OOM -> max 1 on GPU1, retry []
+[12-06 06:14:38] pool gr00t-robocasa_eval: worker 3197139 on GPU1 OOM -> max 1 on GPU1, retry []
+[12-06 06:15:59] pool gr00t-robocasa_eval: launch worker 3212564 on GPU0 (free 12309 MiB, 1 on GPU0, 240 units pending)
+[12-06 06:16:09] pool gr00t-robocasa_eval: worker 3212564 on GPU0 OOM -> max 1 on GPU0, retry []
+[12-06 06:16:23] pool pi05_eval: launch worker 3215743 on GPU1 (free 15059 MiB, 1 on GPU1, 55 units pending)
+[12-06 06:16:33] pool pi05_eval: worker 3215743 on GPU1 OOM -> max 1 on GPU1, retry []
+[12-06 06:16:39] pool gr00t-robocasa_eval: launch worker 3219644 on GPU1 (free 12930 MiB, 1 on GPU1, 240 units pending)
+[12-06 06:16:49] pool gr00t-robocasa_eval: worker 3219644 on GPU1 OOM -> max 1 on GPU1, retry []
+[12-06 06:18:00] pool gr00t-robocasa_eval: 0/240 done, workers {0: 0, 1: 0}
+[12-06 06:18:50] pool gr00t-robocasa_eval: launch worker 3245029 on GPU1 (free 12404 MiB, 1 on GPU1, 240 units pending)
+[12-06 06:19:00] pool gr00t-robocasa_eval: worker 3245029 on GPU1 OOM -> max 1 on GPU1, retry []
+[12-06 06:19:36] pool pi05_eval: launch worker 3256099 on GPU1 (free 16005 MiB, 1 on GPU1, 37 units pending)
+[12-06 06:19:46] pool pi05_eval: worker 3256099 on GPU1 OOM -> max 1 on GPU1, retry []
+[12-06 06:20:47] pool pi05_eval: 100/130 done, workers {0: 5, 1: 0}
+[12-06 06:21:01] pool gr00t-robocasa_eval: launch worker 3275646 on GPU1 (free 12986 MiB, 1 on GPU1, 240 units pending)
+[12-06 06:21:11] pool gr00t-robocasa_eval: worker 3275646 on GPU1 OOM -> max 1 on GPU1, retry []
+[12-06 06:21:17] pool xiaomi-robocasa_calib: 9/48 done, workers {0: 2, 1: 2}
+[12-06 06:21:58] pool gr00t-libero_eval: 105/130 done, workers {0: 2, 1: 1}
+[12-06 06:23:11] pool gr00t-robocasa_eval: launch worker 3302186 on GPU1 (free 12750 MiB, 1 on GPU1, 240 units pending)
+[12-06 06:23:21] pool gr00t-robocasa_eval: worker 3302186 on GPU1 OOM -> max 1 on GPU1, retry []
+[12-06 06:24:02] pool gr00t-robocasa_eval: launch worker 3313811 on GPU0 (free 12540 MiB, 1 on GPU0, 240 units pending)
+[12-06 06:24:12] pool gr00t-robocasa_eval: worker 3313811 on GPU0 OOM -> max 1 on GPU0, retry []
+[12-06 06:25:22] pool gr00t-robocasa_eval: launch worker 3329783 on GPU1 (free 12750 MiB, 1 on GPU1, 240 units pending)
+[12-06 06:25:29] pool xiaomi-robocasa_calib: launch worker 3330528 on GPU1 (free 16951 MiB, 3 on GPU1, 38 units pending)
+[12-06 06:25:30] pool pi05_eval: launch worker 3331031 on GPU1 (free 16366 MiB, 1 on GPU1, 8 units pending)
+[12-06 06:25:32] pool gr00t-robocasa_eval: worker 3329783 on GPU1 OOM -> max 1 on GPU1, retry []
+[12-06 06:25:39] pool xiaomi-robocasa_calib: worker 3330528 on GPU1 OOM -> max 4 on GPU1, retry []
+[12-06 06:25:40] pool pi05_eval: worker 3331031 on GPU1 OOM -> max 1 on GPU1, retry []
+[12-06 06:26:09] pool xiaomi-robocasa_calib: launch worker 3337651 on GPU0 (free 18777 MiB, 3 on GPU0, 37 units pending)
+[12-06 06:26:11] pool gr00t-libero_eval: DONE (130 units)
+[12-06 06:26:11] exp5 gr00t-libero C: DONE dense 123/130 (+0/-0, p=-) | ditpa_d50 123/130 (+3/-3, p=1.0) | ditpa_d25 124/130 (+4/-3, p=1.0)
+[12-06 06:26:11] exp5 gr00t-libero: ALL DONE
+[12-06 06:26:12] pool gr00t-robocasa_eval: launch worker 3337677 on GPU0 (free 24514 MiB, 1 on GPU0, 240 units pending)
+[12-06 06:26:51] pool pi05_eval: DONE (130 units)
+[12-06 06:26:51] exp5 pi05 C: DONE dense 125/130 (+0/-0, p=-) | ditpa_d40 124/130 (+4/-5, p=1.0) | ditpa_d20 125/130 (+2/-2, p=1.0)
+[12-06 06:27:09] pool xiaomi-robocasa_calib: launch worker 3341169 on GPU0 (free 48094 MiB, 4 on GPU0, 37 units pending)
+[12-06 06:27:33] pool gr00t-robocasa_eval: launch worker 3341789 on GPU1 (free 13007 MiB, 1 on GPU1, 240 units pending)
+[12-06 06:27:37] exp5 gr00t-robocasa C: eval pool restarted (0/240 done)
+[12-06 06:27:37] pool gr00t-robocasa_eval2: start, 240/240 units pending, gpus [0, 1], need 10.0 GiB
+[12-06 06:27:37] pool gr00t-robocasa_eval2: launch worker 3341857 on GPU0 (free 19190 MiB, 1 on GPU0, 240 units pending)
+[12-06 06:27:37] pool gr00t-robocasa_eval2: 0/240 done, workers {0: 1, 1: 0}
+[12-06 06:27:47] pool gr00t-robocasa_eval2: launch worker 3342007 on GPU1 (free 13007 MiB, 1 on GPU1, 240 units pending)
+[12-06 06:27:55] exp5 pi05 B (GPU1, same-GPU calls): all bit-exact 12 calls of ['libero_spatial_t00_i20', 'libero_spatial_t01_i20', 'libero_10_t00_i21', 'libero_10_t09_i20']
+[12-06 06:28:00] pool xiaomi-robocasa_calib: launch worker 3342149 on GPU1 (free 20924 MiB, 3 on GPU1, 37 units pending)
+[12-06 06:28:10] pool xiaomi-robocasa_calib: worker 3342149 on GPU1 OOM -> max 3 on GPU1, retry []
+[12-06 06:28:19] exp5: admission margin = 6 GiB if another user has a process on that GPU, else 2 GiB (only our capped workers)
+[12-06 06:28:32] exp5 pi05 D: ditpa_d20 med 9.17e-06 mean 2.99e-04 p90 7.64e-05 | ditpa_d40 med 1.70e-04 mean 1.11e-03 p90 1.57e-03 | P_40 med 6.66e-05 mean 3.92e-04 p90 3.79e-04 | S6 med 2.09e-04 mean 2.84e-04 p90 3.45e-04 | D40 win {'P_40': 0.0, 'S6': 0.5714285714285714}
+[12-06 06:28:37] pool gr00t-robocasa_eval2: launch worker 3342880 on GPU0 (free 13034 MiB, 2 on GPU0, 240 units pending)
+[12-06 06:29:27] pool gr00t-robocasa_eval2: launch worker 3343426 on GPU1 (free 13341 MiB, 1 on GPU1, 240 units pending)
+[12-06 06:30:18] pool gr00t-robocasa_eval2: launch worker 3344803 on GPU0 (free 13008 MiB, 2 on GPU0, 240 units pending)
+[12-06 06:31:21] pool xiaomi-robocasa_calib: 11/48 done, workers {0: 4, 1: 2}
+[12-06 06:31:54] exp5 pi05 conformance: 16 serial/parallel pairs, 8 on the same GPU: init obs equal 8, success equal 8, action trace equal 7
+[12-06 06:31:54] exp5 pi05: ALL DONE
+[12-06 06:31:59] pool gr00t-robocasa_eval2: launch worker 3348020 on GPU0 (free 12983 MiB, 2 on GPU0, 239 units pending)
+[12-06 06:32:49] pool gr00t-robocasa_eval2: launch worker 3348578 on GPU1 (free 13756 MiB, 2 on GPU1, 237 units pending)
+[12-06 06:33:25] exp5 pi-libero conformance serial GPU1: 4/4 episodes done (retry_conf.sh)
+[12-06 06:33:39] pool gr00t-robocasa_eval2: launch worker 3349272 on GPU0 (free 12317 MiB, 2 on GPU0, 237 units pending)
+[12-06 06:35:20] pool gr00t-robocasa_eval2: launch worker 3350544 on GPU0 (free 12754 MiB, 2 on GPU0, 237 units pending)
+[12-06 06:37:42] pool gr00t-robocasa_eval2: launch worker 3352294 on GPU0 (free 14965 MiB, 2 on GPU0, 232 units pending)
+[12-06 06:37:42] pool gr00t-robocasa_eval2: 8/240 done, workers {0: 2, 1: 2}
+[12-06 06:40:03] pool gr00t-robocasa_eval2: launch worker 3354342 on GPU0 (free 13218 MiB, 2 on GPU0, 231 units pending)
+[12-06 06:41:25] pool xiaomi-robocasa_calib: 15/48 done, workers {0: 4, 1: 2}
+[12-06 06:41:41] pi05 conformance mismatch probe: libero_10_t09_i05 re-run serially on GPU0 (cap 14 -> work/pi05/conf_g0_rep, then cap 12 -> conf_g0_rep12); waits for GPU0 memory
+[12-06 06:42:05] pool gr00t-robocasa_eval2: launch worker 3356601 on GPU0 (free 13221 MiB, 2 on GPU0, 227 units pending)
+[12-06 06:44:04] exp5 gr00t-libero conf_post GPU1: serial run of 3 eval episodes that ran on GPU1 (028_libero_10_t09_i08.json 079_libero_spatial_t04_i09.json 127_libero_spatial_t09_i07.json )
+[12-06 06:44:07] pool gr00t-robocasa_eval2: launch worker 3358560 on GPU0 (free 15415 MiB, 2 on GPU0, 225 units pending)
+[12-06 06:44:41] exp5 xiaomi-robocasa: run_th.sh main shell stopped (calib pool 3039081 keeps running); continued by run_th_post_calib.sh (fit -> eval pool -> report -> conf_post.sh same-GPU conformance after eval)
+[12-06 06:45:49] pool gr00t-robocasa_eval2: launch worker 3360273 on GPU0 (free 13986 MiB, 2 on GPU0, 221 units pending)
+[12-06 06:47:31] pool gr00t-robocasa_eval2: launch worker 3362146 on GPU0 (free 15527 MiB, 2 on GPU0, 220 units pending)
+[12-06 06:47:33] exp5: interim 3FLOOR commit 5feb17d (pi-libero, gr00t-libero, gr00t-robocasa schedule); final_export.sh will export+commit (no push) when all chains finish
+[12-06 06:47:51] pool gr00t-robocasa_eval2: 21/240 done, workers {0: 1, 1: 2}
+[12-06 06:49:13] pool gr00t-robocasa_eval2: launch worker 3364157 on GPU0 (free 11788 MiB, 2 on GPU0, 216 units pending)
+[12-06 06:51:26] pool gr00t-robocasa_eval2: launch worker 3366155 on GPU0 (free 13381 MiB, 2 on GPU0, 212 units pending)
+[12-06 06:51:30] pool xiaomi-robocasa_calib: 20/48 done, workers {0: 4, 1: 2}
+[12-06 06:53:08] pool gr00t-robocasa_eval2: launch worker 3367809 on GPU0 (free 12290 MiB, 2 on GPU0, 210 units pending)
+[12-06 06:54:51] pool gr00t-robocasa_eval2: launch worker 3369633 on GPU0 (free 13184 MiB, 2 on GPU0, 206 units pending)
+[12-06 06:56:44] pool gr00t-robocasa_eval2: launch worker 3371345 on GPU0 (free 13176 MiB, 2 on GPU0, 205 units pending)
+[12-06 06:57:56] pool gr00t-robocasa_eval2: 36/240 done, workers {0: 1, 1: 2}
+[12-06 06:58:47] pool gr00t-robocasa_eval2: launch worker 3373318 on GPU0 (free 12271 MiB, 2 on GPU0, 202 units pending)
+[12-06 07:01:11] pool gr00t-robocasa_eval2: launch worker 3375583 on GPU0 (free 12970 MiB, 2 on GPU0, 198 units pending)
+[12-06 07:01:34] pool xiaomi-robocasa_calib: 21/48 done, workers {0: 4, 1: 2}
+[12-06 07:03:05] pool gr00t-robocasa_eval2: launch worker 3377453 on GPU0 (free 15980 MiB, 2 on GPU0, 194 units pending)
+[12-06 07:05:50] pool gr00t-robocasa_eval2: launch worker 3379947 on GPU0 (free 13657 MiB, 2 on GPU0, 190 units pending)
+[12-06 07:07:33] pool gr00t-robocasa_eval2: launch worker 3381823 on GPU0 (free 15273 MiB, 2 on GPU0, 186 units pending)
+[12-06 07:08:04] pool gr00t-robocasa_eval2: 55/240 done, workers {0: 1, 1: 2}
+[12-06 07:09:17] pool gr00t-robocasa_eval2: launch worker 3383520 on GPU0 (free 12999 MiB, 2 on GPU0, 183 units pending)
+[12-06 07:11:01] pool gr00t-robocasa_eval2: launch worker 3385448 on GPU0 (free 14391 MiB, 2 on GPU0, 179 units pending)
+[12-06 07:11:39] pool xiaomi-robocasa_calib: 24/48 done, workers {0: 4, 1: 2}
+[12-06 07:13:05] pool gr00t-robocasa_eval2: launch worker 3387521 on GPU0 (free 13785 MiB, 2 on GPU0, 176 units pending)
+[12-06 07:15:21] pool gr00t-robocasa_eval2: launch worker 3389814 on GPU0 (free 13456 MiB, 2 on GPU0, 170 units pending)
+[12-06 07:17:15] pool gr00t-robocasa_eval2: launch worker 3391605 on GPU0 (free 14235 MiB, 2 on GPU0, 168 units pending)
+[12-06 07:18:07] pool gr00t-robocasa_eval2: 73/240 done, workers {0: 1, 1: 2}
+[12-06 07:19:41] pool gr00t-robocasa_eval2: launch worker 3394164 on GPU0 (free 11887 MiB, 2 on GPU0, 164 units pending)
+[12-06 07:21:43] pool xiaomi-robocasa_calib: 28/48 done, workers {0: 4, 1: 2}
+[12-06 07:21:46] pool gr00t-robocasa_eval2: launch worker 3396377 on GPU0 (free 12459 MiB, 2 on GPU0, 160 units pending)
+[12-06 07:23:41] pool gr00t-robocasa_eval2: launch worker 3398166 on GPU0 (free 13520 MiB, 2 on GPU0, 157 units pending)
+[12-06 07:26:07] pool gr00t-robocasa_eval2: launch worker 3400639 on GPU0 (free 12062 MiB, 2 on GPU0, 151 units pending)
+[12-06 07:28:12] pool gr00t-robocasa_eval2: launch worker 3402663 on GPU0 (free 12062 MiB, 2 on GPU0, 149 units pending)
+[12-06 07:28:12] pool gr00t-robocasa_eval2: 91/240 done, workers {0: 2, 1: 2}
+[12-06 07:31:00] pool gr00t-robocasa_eval2: launch worker 3405287 on GPU0 (free 13723 MiB, 2 on GPU0, 144 units pending)
+[12-06 07:31:47] pool xiaomi-robocasa_calib: 34/48 done, workers {0: 4, 1: 2}
+[12-06 07:33:16] pool gr00t-robocasa_eval2: launch worker 3407701 on GPU0 (free 13114 MiB, 2 on GPU0, 140 units pending)
+[12-06 07:35:21] pool gr00t-robocasa_eval2: launch worker 3409749 on GPU0 (free 13957 MiB, 2 on GPU0, 136 units pending)
+[12-06 07:37:27] pool gr00t-robocasa_eval2: launch worker 3411809 on GPU0 (free 13044 MiB, 2 on GPU0, 133 units pending)
+[12-06 07:38:19] pool gr00t-robocasa_eval2: 110/240 done, workers {0: 1, 1: 2}
+[12-06 07:39:22] pool gr00t-robocasa_eval2: launch worker 3413994 on GPU0 (free 12748 MiB, 2 on GPU0, 128 units pending)
+[12-06 07:41:52] pool xiaomi-robocasa_calib: 37/48 done, workers {0: 4, 1: 2}
+[12-06 07:42:20] pool gr00t-robocasa_eval2: launch worker 3417610 on GPU0 (free 19304 MiB, 2 on GPU0, 123 units pending)
+[12-06 07:44:57] pool gr00t-robocasa_eval2: launch worker 3421804 on GPU0 (free 12788 MiB, 3 on GPU0, 115 units pending)
+[12-06 07:47:45] pool gr00t-robocasa_eval2: launch worker 3424788 on GPU0 (free 13735 MiB, 3 on GPU0, 106 units pending)
+[12-06 07:48:27] pool gr00t-robocasa_eval2: 136/240 done, workers {0: 3, 1: 2}
+[12-06 07:48:48] pool gr00t-robocasa_eval2: launch worker 3426026 on GPU0 (free 14570 MiB, 4 on GPU0, 103 units pending)
+[12-06 07:50:32] pool gr00t-robocasa_eval2: launch worker 3428426 on GPU1 (free 27934 MiB, 3 on GPU1, 96 units pending)
+[12-06 07:51:35] pool gr00t-robocasa_eval2: launch worker 3430900 on GPU1 (free 13217 MiB, 4 on GPU1, 91 units pending)
+[12-06 07:51:46] pool gr00t-robocasa_eval2: launch worker 3431734 on GPU0 (free 16925 MiB, 5 on GPU0, 89 units pending)
+[12-06 07:51:54] pool xiaomi-robocasa_calib: 46/48 done, workers {0: 2, 1: 0}
+[12-06 07:52:09] exp5 gr00t-libero conformance (same GPU): 12 same-GPU serial/parallel pairs: initial obs equal 12, success equal 12, action trace equal 11 (conf_post.sh)
+[12-06 07:52:38] pool gr00t-robocasa_eval2: launch worker 3434181 on GPU1 (free 15914 MiB, 5 on GPU1, 85 units pending)
+[12-06 07:52:58] pool gr00t-robocasa_eval2: worker 3434181 on GPU1 OOM -> max 4 on GPU1, retry []
+[12-06 07:58:31] pool gr00t-robocasa_eval2: 195/240 done, workers {0: 5, 1: 4}
+[12-06 08:01:34] pool xiaomi-robocasa_calib: DONE (48 units)
+[12-06 08:01:39] exp5 xiaomi-robocasa A: calibration done (48 episodes)
+[12-06 08:01:40] THOR_SCHEDULE_READY xiaomi-robocasa: ${PROJECT_ROOT}/exp5_ditpa/maps/xiaomi-robocasa/ditpa_d40.json ${PROJECT_ROOT}/exp5_ditpa/maps/xiaomi-robocasa/ditpa_d20.json -- ditpa_d40: steps [2, 3] (candidates [2, 3, 4], tau 0.91632), 144 cells; ditpa_d20: steps [3] (candidates [3, 4], tau 0.93034), 72 cells
+[12-06 08:01:40] exp5 xiaomi-robocasa C: eval pool start (240 episodes x dense ditpa_d40 ditpa_d20 )
+[12-06 08:01:40] pool xiaomi-robocasa_eval: start, 240/240 units pending, gpus [0, 1], need 15.0 GiB
+[12-06 08:01:40] pool xiaomi-robocasa_eval: launch worker 3452623 on GPU0 (free 39495 MiB, 1 on GPU0, 240 units pending)
+[12-06 08:01:40] pool xiaomi-robocasa_eval: 0/240 done, workers {0: 1, 1: 0}
+[12-06 08:02:40] pool xiaomi-robocasa_eval: launch worker 3455277 on GPU0 (free 21050 MiB, 2 on GPU0, 240 units pending)
+[12-06 08:03:10] pool xiaomi-robocasa_eval: launch worker 3456894 on GPU1 (free 17556 MiB, 1 on GPU1, 240 units pending)
+[12-06 08:03:41] pool xiaomi-robocasa_eval: launch worker 3457615 on GPU0 (free 58766 MiB, 3 on GPU0, 240 units pending)
+[12-06 08:04:07] pool gr00t-robocasa_eval2: DONE (240 units)
+[12-06 08:04:07] exp5 gr00t-robocasa C: DONE dense 153/240 (+0/-0, p=-) | ditpa_d50 159/240 (+26/-20, p=0.4613911821367651) | ditpa_d25 159/240 (+26/-20, p=0.4613911821367651)
+[12-06 08:04:07] exp5 gr00t-robocasa: ALL DONE
+[12-06 08:04:11] pool xiaomi-robocasa_eval: launch worker 3458440 on GPU1 (free 35268 MiB, 2 on GPU1, 240 units pending)
+[12-06 08:04:41] pool xiaomi-robocasa_eval: launch worker 3459110 on GPU0 (free 43476 MiB, 4 on GPU0, 240 units pending)
+[12-06 08:05:06] exp5 gr00t-robocasa conf_post GPU0: serial run of 3 eval episodes that ran on GPU0 (000_OpenDoubleDoor_s000.json 139_CloseSingleDoor_s009.json 237_CoffeePressButton_s007.json )
+[12-06 08:05:11] pool xiaomi-robocasa_eval: launch worker 3459830 on GPU1 (free 21156 MiB, 3 on GPU1, 240 units pending)
+[12-06 08:05:42] pool xiaomi-robocasa_eval: launch worker 3460303 on GPU0 (free 34310 MiB, 5 on GPU0, 240 units pending)
+[12-06 08:07:14] exp5 pi05 conformance probe: d40 액션 해시 5종 / 7회, dense 2종 / 7회(같은 GPU0, 직렬 재실행 포함). 성공 여부는 모두 같다. 리셋 직후 물리 상태 해시는 같은데 렌더링 이미지 해시가 다른 실행 1회(dense/serial_rep_cap12). 호출별 해시를 남긴 실행끼리 비교한 3쌍 중 3쌍은 관측(렌더링)이 먼저, 0쌍은 같은 관측에서 액션이 먼저 달라졌다. 결론(추정): 직렬·병렬 차이가 아니라 같은 실행 조건에서도 생기는 실행 간 비결정성이다.
+[12-06 08:08:33] pool xiaomi-robocasa_eval: launch worker 3462554 on GPU0 (free 27384 MiB, 5 on GPU0, 240 units pending)
+[12-06 08:11:45] pool xiaomi-robocasa_eval: 0/240 done, workers {0: 5, 1: 3}
+[12-06 08:11:51] exp5 gr00t-robocasa conf_post GPU1: serial run of 3 eval episodes that ran on GPU1 (002_OpenDoubleDoor_s002.json 100_PnPCounterToStove_s000.json 239_CoffeePressButton_s009.json )
+[12-06 08:21:51] pool xiaomi-robocasa_eval: 3/240 done, workers {0: 5, 1: 3}
+[12-06 08:31:59] pool xiaomi-robocasa_eval: 9/240 done, workers {0: 5, 1: 3}
+[12-06 08:41:59] pool xiaomi-robocasa_eval: 15/240 done, workers {0: 5, 1: 3}
+[12-06 08:52:02] pool xiaomi-robocasa_eval: 23/240 done, workers {0: 5, 1: 3}
+[12-06 09:02:07] pool xiaomi-robocasa_eval: 30/240 done, workers {0: 5, 1: 3}
+[12-06 09:12:14] pool xiaomi-robocasa_eval: 34/240 done, workers {0: 5, 1: 3}
+[12-06 09:22:22] pool xiaomi-robocasa_eval: 42/240 done, workers {0: 5, 1: 3}
+[12-06 09:32:32] pool xiaomi-robocasa_eval: 50/240 done, workers {0: 5, 1: 3}
+[12-06 09:42:34] pool xiaomi-robocasa_eval: 58/240 done, workers {0: 5, 1: 3}
+[12-06 09:52:37] pool xiaomi-robocasa_eval: 67/240 done, workers {0: 5, 1: 3}
+[12-06 10:02:42] pool xiaomi-robocasa_eval: 76/240 done, workers {0: 5, 1: 3}
+[12-06 10:12:48] pool xiaomi-robocasa_eval: 82/240 done, workers {0: 5, 1: 3}
+[12-06 10:22:55] pool xiaomi-robocasa_eval: 90/240 done, workers {0: 5, 1: 3}
+[12-06 10:33:03] pool xiaomi-robocasa_eval: 98/240 done, workers {0: 5, 1: 3}
+[12-06 10:43:11] pool xiaomi-robocasa_eval: 108/240 done, workers {0: 5, 1: 3}
+[12-06 10:53:19] pool xiaomi-robocasa_eval: 116/240 done, workers {0: 5, 1: 3}
+[12-06 11:03:27] pool xiaomi-robocasa_eval: 127/240 done, workers {0: 5, 1: 3}
+[12-06 11:13:35] pool xiaomi-robocasa_eval: 139/240 done, workers {0: 5, 1: 3}
+[12-06 11:23:42] pool xiaomi-robocasa_eval: 155/240 done, workers {0: 5, 1: 3}
+[12-06 11:33:47] pool xiaomi-robocasa_eval: 167/240 done, workers {0: 5, 1: 3}
+[12-06 11:43:50] pool xiaomi-robocasa_eval: 172/240 done, workers {0: 5, 1: 3}
+[12-06 11:53:52] pool xiaomi-robocasa_eval: 182/240 done, workers {0: 5, 1: 3}
+[12-06 12:04:03] pool xiaomi-robocasa_eval: 193/240 done, workers {0: 5, 1: 3}
+[12-06 12:14:08] pool xiaomi-robocasa_eval: 211/240 done, workers {0: 5, 1: 3}
+[12-06 12:24:10] pool xiaomi-robocasa_eval: 221/240 done, workers {0: 5, 1: 3}
+[12-06 12:34:15] pool xiaomi-robocasa_eval: 238/240 done, workers {0: 2, 1: 0}
+[12-06 12:34:20] exp5 gr00t-robocasa conformance (same GPU): 14 same-GPU serial/parallel pairs: initial obs equal 14, success equal 14, action trace equal 8 (conf_post.sh)
+[12-06 12:35:05] pool xiaomi-robocasa_eval: DONE (240 units)
+[12-06 12:35:05] exp5 xiaomi-robocasa C: DONE dense 182/240 (+0/-0, p=-) | ditpa_d40 177/240 (+10/-15, p=0.42435622215270996) | ditpa_d20 176/240 (+9/-15, p=0.30745625495910645)
+[12-06 12:35:05] exp5 xiaomi-robocasa: ALL DONE
+[12-06 12:35:05] exp5 xiaomi-robocasa conf_post GPU0: serial run of 3 eval episodes that ran on GPU0 (000_OpenDoubleDoor_s000.json 122_OpenSingleDoor_s002.json 239_CoffeePressButton_s009.json )
+[12-06 12:55:25] exp5 xiaomi-robocasa conf_post GPU1: serial run of 3 eval episodes that ran on GPU1 (002_OpenDoubleDoor_s002.json 116_PnPStoveToCounter_s006.json 238_CoffeePressButton_s008.json )
+[12-06 13:15:01] exp5 xiaomi-robocasa conformance (same GPU): 12 same-GPU serial/parallel pairs: initial obs equal 12, success equal 11, action trace equal 3 (conf_post.sh)
+[12-06 13:15:57] exp5 final export: all chains finished
+[12-06 13:16:01] exp5 final export: committed 0d4c7f7 Update Hinton DiTPA S2 baseline with all finished pairs on ditpa-baseline-hinton (not pushed)
+[12-06 13:19:14] exp5 README update committed 733d2b2 on ditpa-baseline-hinton (not pushed): success-flip note, per-GPU conformance, deterministic tar.gz. exp5 DONE
+[12-06 14:07:39] exp5 sweep: start (order gr00t-libero -> gr00t-robocasa -> pi-libero -> xiaomi-robocasa; fresh dense + new n per episode)
+[12-06 14:07:39] exp5 sweep gr00t-libero: pool start (130 episodes x dense ditpa_d75)
+[12-06 14:07:39] pool gr00t-libero_sweep: start, 130/130 units pending, gpus [0, 1], need 10.0 GiB
+[12-06 14:07:39] pool gr00t-libero_sweep: launch worker 3683887 on GPU0 (free 56436 MiB, 1 on GPU0, 130 units pending)
+[12-06 14:07:39] pool gr00t-libero_sweep: 0/130 done, workers {0: 1, 1: 0}
+[12-06 14:07:49] pool gr00t-libero_sweep: launch worker 3684048 on GPU1 (free 18106 MiB, 1 on GPU1, 130 units pending)
+[12-06 14:08:40] pool gr00t-libero_sweep: launch worker 3685454 on GPU0 (free 48314 MiB, 2 on GPU0, 130 units pending)
+[12-06 14:09:40] pool gr00t-libero_sweep: launch worker 3689723 on GPU0 (free 40199 MiB, 3 on GPU0, 126 units pending)
+[12-06 14:10:40] pool gr00t-libero_sweep: launch worker 3694686 on GPU0 (free 32896 MiB, 4 on GPU0, 120 units pending)
+[12-06 14:11:41] pool gr00t-libero_sweep: launch worker 3699810 on GPU0 (free 25957 MiB, 5 on GPU0, 114 units pending)
+[12-06 14:17:46] pool gr00t-libero_sweep: 95/130 done, workers {0: 5, 1: 1}
+[12-06 14:20:10] exp5 sweep gr00t-robocasa: pool start (240 episodes x dense ditpa_d75)
+[12-06 14:20:10] pool gr00t-robocasa_sweep: start, 240/240 units pending, gpus [0, 1], need 10.0 GiB
+[12-06 14:20:10] pool gr00t-robocasa_sweep: launch worker 3788124 on GPU0 (free 39740 MiB, 1 on GPU0, 240 units pending)
+[12-06 14:20:10] pool gr00t-robocasa_sweep: 0/240 done, workers {0: 1, 1: 0}
+[12-06 14:20:18] pool gr00t-libero_sweep: DONE (130 units)
+[12-06 14:20:18] exp5 sweep gr00t-libero: DONE dense 124/130 (+0/-0, p=-) | ditpa_d75 126/130 (+5/-3, p=0.727)
+[12-06 14:20:20] pool gr00t-robocasa_sweep: launch worker 3788377 on GPU1 (free 14906 MiB, 1 on GPU1, 240 units pending)
+[12-06 14:21:10] pool gr00t-robocasa_sweep: launch worker 3788966 on GPU0 (free 45323 MiB, 2 on GPU0, 240 units pending)
+[12-06 14:22:01] pool gr00t-robocasa_sweep: launch worker 3789530 on GPU1 (free 16564 MiB, 1 on GPU1, 240 units pending)
+[12-06 14:22:11] pool gr00t-robocasa_sweep: launch worker 3789630 on GPU0 (free 35063 MiB, 3 on GPU0, 240 units pending)
+[12-06 14:23:11] pool gr00t-robocasa_sweep: launch worker 3790377 on GPU0 (free 24920 MiB, 4 on GPU0, 240 units pending)
+[12-06 14:23:41] pool gr00t-robocasa_sweep: launch worker 3790769 on GPU1 (free 15944 MiB, 1 on GPU1, 240 units pending)
+[12-06 14:24:12] pool gr00t-robocasa_sweep: launch worker 3791189 on GPU0 (free 13674 MiB, 5 on GPU0, 239 units pending)
+[12-06 14:25:22] pool gr00t-robocasa_sweep: launch worker 3792028 on GPU1 (free 12804 MiB, 1 on GPU1, 238 units pending)
+[12-06 14:25:53] pool gr00t-robocasa_sweep: launch worker 3792504 on GPU0 (free 14554 MiB, 5 on GPU0, 237 units pending)
+[12-06 14:27:03] pool gr00t-robocasa_sweep: launch worker 3793391 on GPU1 (free 18006 MiB, 1 on GPU1, 235 units pending)
+[12-06 14:27:34] pool gr00t-robocasa_sweep: launch worker 3793815 on GPU0 (free 14104 MiB, 5 on GPU0, 234 units pending)
+[12-06 14:29:15] pool gr00t-robocasa_sweep: launch worker 3795212 on GPU0 (free 14024 MiB, 5 on GPU0, 233 units pending)
+[12-06 14:30:16] pool gr00t-robocasa_sweep: 10/240 done, workers {0: 4, 1: 1}
+[12-06 14:30:56] pool gr00t-robocasa_sweep: launch worker 3796726 on GPU0 (free 12776 MiB, 5 on GPU0, 228 units pending)
+[12-06 14:32:38] pool gr00t-robocasa_sweep: launch worker 3798282 on GPU0 (free 14212 MiB, 5 on GPU0, 225 units pending)
+[12-06 14:34:20] pool gr00t-robocasa_sweep: launch worker 3799923 on GPU0 (free 15178 MiB, 5 on GPU0, 220 units pending)
+[12-06 14:36:02] pool gr00t-robocasa_sweep: launch worker 3801730 on GPU0 (free 14920 MiB, 5 on GPU0, 215 units pending)
+[12-06 14:37:44] pool gr00t-robocasa_sweep: launch worker 3803409 on GPU0 (free 20473 MiB, 5 on GPU0, 210 units pending)
+[12-06 14:40:19] pool gr00t-robocasa_sweep: 37/240 done, workers {0: 5, 1: 1}
+[12-06 14:50:21] pool gr00t-robocasa_sweep: 83/240 done, workers {0: 5, 1: 1}
+[12-06 15:00:29] pool gr00t-robocasa_sweep: 143/240 done, workers {0: 5, 1: 1}
+[12-06 15:10:30] pool gr00t-robocasa_sweep: 215/240 done, workers {0: 5, 1: 1}
+[12-06 15:13:14] exp5 sweep pi-libero: pool start (130 episodes x dense ditpa_d10 ditpa_d30 ditpa_d50 ditpa_d60 ditpa_d70 ditpa_d80 ditpa_d90)
+[12-06 15:13:14] pool pi05_sweep: start, 130/130 units pending, gpus [0, 1], need 12.0 GiB
+[12-06 15:13:14] pool pi05_sweep: launch worker 3848581 on GPU0 (free 36308 MiB, 1 on GPU0, 130 units pending)
+[12-06 15:13:14] pool pi05_sweep: 0/130 done, workers {0: 1, 1: 0}
+[12-06 15:13:24] pool pi05_sweep: launch worker 3849101 on GPU1 (free 18246 MiB, 1 on GPU1, 130 units pending)
+[12-06 15:14:02] pool gr00t-robocasa_sweep: DONE (240 units)
+[12-06 15:14:02] exp5 sweep gr00t-robocasa: DONE dense 159/240 (+0/-0, p=-) | ditpa_d75 155/240 (+27/-31, p=0.694)
+[12-06 15:14:04] pool pi05_sweep: launch worker 3849760 on GPU0 (free 71125 MiB, 2 on GPU0, 130 units pending)
+[12-06 15:14:38] exp5 milestone: pushed bf91f17 Add Hinton DiTPA sweep result for GR00T-RoboCasa to origin/ditpa-baseline-hinton
+[12-06 15:14:54] pool pi05_sweep: launch worker 3851295 on GPU0 (free 70100 MiB, 3 on GPU0, 130 units pending)
+[12-06 15:15:05] pool pi05_sweep: launch worker 3851713 on GPU1 (free 18246 MiB, 1 on GPU1, 130 units pending)
+[12-06 15:15:45] pool pi05_sweep: launch worker 3853553 on GPU0 (free 68964 MiB, 4 on GPU0, 130 units pending)
+[12-06 15:16:35] pool pi05_sweep: launch worker 3856438 on GPU0 (free 55797 MiB, 5 on GPU0, 130 units pending)
+[12-06 15:16:45] pool pi05_sweep: launch worker 3856780 on GPU1 (free 18246 MiB, 1 on GPU1, 130 units pending)
+[12-06 15:18:26] pool pi05_sweep: launch worker 3861945 on GPU1 (free 18246 MiB, 1 on GPU1, 129 units pending)
+[12-06 15:20:07] pool pi05_sweep: launch worker 3866097 on GPU1 (free 18246 MiB, 1 on GPU1, 128 units pending)
+[12-06 15:21:48] pool pi05_sweep: launch worker 3870712 on GPU1 (free 18246 MiB, 1 on GPU1, 128 units pending)
+[12-06 15:23:19] pool pi05_sweep: 3/130 done, workers {0: 5, 1: 0}
+[12-06 15:23:29] pool pi05_sweep: launch worker 3874206 on GPU1 (free 15966 MiB, 1 on GPU1, 127 units pending)
+[12-06 15:25:10] pool pi05_sweep: launch worker 3878652 on GPU1 (free 16146 MiB, 1 on GPU1, 126 units pending)
+[12-06 15:26:51] pool pi05_sweep: launch worker 3883074 on GPU1 (free 15346 MiB, 1 on GPU1, 124 units pending)
+[12-06 15:28:32] pool pi05_sweep: launch worker 3887743 on GPU1 (free 15264 MiB, 1 on GPU1, 123 units pending)
+[12-06 15:30:13] pool pi05_sweep: launch worker 3891321 on GPU1 (free 15226 MiB, 1 on GPU1, 123 units pending)
+[12-06 15:31:54] pool pi05_sweep: launch worker 3894823 on GPU1 (free 14764 MiB, 1 on GPU1, 121 units pending)
+[12-06 15:33:25] pool pi05_sweep: 10/130 done, workers {0: 5, 1: 0}
+[12-06 15:33:35] pool pi05_sweep: launch worker 3897590 on GPU1 (free 14604 MiB, 1 on GPU1, 120 units pending)
+[12-06 15:35:26] pool pi05_sweep: launch worker 3900926 on GPU1 (free 16384 MiB, 1 on GPU1, 120 units pending)
+[12-06 15:37:08] pool pi05_sweep: launch worker 3903608 on GPU1 (free 16364 MiB, 1 on GPU1, 120 units pending)
+[12-06 15:38:49] pool pi05_sweep: launch worker 3906540 on GPU1 (free 15704 MiB, 1 on GPU1, 118 units pending)
+[12-06 15:40:31] pool pi05_sweep: launch worker 3909472 on GPU1 (free 15344 MiB, 1 on GPU1, 118 units pending)
+[12-06 15:42:12] pool pi05_sweep: launch worker 3912401 on GPU1 (free 15244 MiB, 1 on GPU1, 118 units pending)
+[12-06 15:43:33] pool pi05_sweep: 12/130 done, workers {0: 5, 1: 0}
+[12-06 15:43:53] pool pi05_sweep: launch worker 3915249 on GPU1 (free 14564 MiB, 1 on GPU1, 118 units pending)
+[12-06 15:45:35] pool pi05_sweep: launch worker 3917978 on GPU1 (free 14244 MiB, 1 on GPU1, 116 units pending)
+[12-06 15:47:16] pool pi05_sweep: launch worker 3920633 on GPU1 (free 13984 MiB, 1 on GPU1, 115 units pending)
+[12-06 15:49:08] pool pi05_sweep: launch worker 3923824 on GPU1 (free 17226 MiB, 1 on GPU1, 115 units pending)
+[12-06 15:50:49] pool pi05_sweep: launch worker 3927036 on GPU1 (free 18006 MiB, 1 on GPU1, 114 units pending)
+[12-06 15:52:30] pool pi05_sweep: launch worker 3930579 on GPU1 (free 18006 MiB, 1 on GPU1, 113 units pending)
+[12-06 15:53:42] pool pi05_sweep: 17/130 done, workers {0: 5, 1: 0}
+[12-06 15:54:12] pool pi05_sweep: launch worker 3933929 on GPU1 (free 17986 MiB, 1 on GPU1, 113 units pending)
+[12-06 15:55:54] pool pi05_sweep: launch worker 3937297 on GPU1 (free 18006 MiB, 1 on GPU1, 112 units pending)
+[12-06 15:57:35] pool pi05_sweep: launch worker 3941172 on GPU1 (free 18006 MiB, 1 on GPU1, 112 units pending)
+[12-06 15:59:17] pool pi05_sweep: launch worker 3945157 on GPU1 (free 18006 MiB, 1 on GPU1, 110 units pending)
+[12-06 16:00:58] pool pi05_sweep: launch worker 3949677 on GPU1 (free 18006 MiB, 1 on GPU1, 108 units pending)
+[12-06 16:02:40] pool pi05_sweep: launch worker 3952738 on GPU1 (free 18006 MiB, 1 on GPU1, 108 units pending)
+[12-06 16:03:51] pool pi05_sweep: 23/130 done, workers {0: 5, 1: 0}
+[12-06 16:04:22] pool pi05_sweep: launch worker 3957874 on GPU1 (free 14764 MiB, 1 on GPU1, 107 units pending)
+[12-06 16:06:03] pool pi05_sweep: launch worker 3963387 on GPU1 (free 14184 MiB, 1 on GPU1, 105 units pending)
+[12-06 16:07:55] pool pi05_sweep: launch worker 3968546 on GPU1 (free 17626 MiB, 1 on GPU1, 103 units pending)
+[12-06 16:09:36] pool pi05_sweep: launch worker 3976162 on GPU1 (free 17486 MiB, 1 on GPU1, 101 units pending)
+[12-06 16:11:18] pool pi05_sweep: launch worker 3985751 on GPU1 (free 17926 MiB, 1 on GPU1, 99 units pending)
+[12-06 16:12:59] pool pi05_sweep: launch worker 3999484 on GPU1 (free 18206 MiB, 1 on GPU1, 95 units pending)
+[12-06 16:14:00] pool pi05_sweep: 39/130 done, workers {0: 5, 1: 0}
+[12-06 16:14:51] pool pi05_sweep: launch worker 4013776 on GPU1 (free 16646 MiB, 1 on GPU1, 90 units pending)
+[12-06 16:16:33] pool pi05_sweep: launch worker 4023126 on GPU1 (free 16766 MiB, 1 on GPU1, 87 units pending)
+[12-06 16:18:14] pool pi05_sweep: launch worker 4033702 on GPU1 (free 16526 MiB, 1 on GPU1, 85 units pending)
+[12-06 16:19:56] pool pi05_sweep: launch worker 4045161 on GPU1 (free 16646 MiB, 1 on GPU1, 80 units pending)
+[12-06 16:21:38] pool pi05_sweep: launch worker 4057911 on GPU1 (free 17666 MiB, 1 on GPU1, 77 units pending)
+[12-06 16:23:20] pool pi05_sweep: launch worker 4071633 on GPU1 (free 17546 MiB, 1 on GPU1, 73 units pending)
+[12-06 16:24:00] pool pi05_sweep: 60/130 done, workers {0: 5, 1: 0}
+[12-06 16:25:02] pool pi05_sweep: launch worker 4085472 on GPU1 (free 17846 MiB, 1 on GPU1, 69 units pending)
+[12-06 16:26:53] pool pi05_sweep: launch worker 4099474 on GPU1 (free 16826 MiB, 1 on GPU1, 65 units pending)
+[12-06 16:28:35] pool pi05_sweep: launch worker 4110815 on GPU1 (free 17046 MiB, 1 on GPU1, 60 units pending)
+[12-06 16:30:17] pool pi05_sweep: launch worker 4121016 on GPU1 (free 18226 MiB, 1 on GPU1, 58 units pending)
+[12-06 16:32:00] pool pi05_sweep: launch worker 4128281 on GPU1 (free 18226 MiB, 1 on GPU1, 55 units pending)
+[12-06 16:33:42] pool pi05_sweep: launch worker 4137059 on GPU1 (free 18246 MiB, 1 on GPU1, 55 units pending)
+[12-06 16:34:02] pool pi05_sweep: 76/130 done, workers {0: 5, 1: 0}
+[12-06 16:35:24] pool pi05_sweep: launch worker 4148980 on GPU1 (free 18226 MiB, 1 on GPU1, 50 units pending)
+[12-06 16:37:05] pool pi05_sweep: launch worker 4157079 on GPU1 (free 18226 MiB, 1 on GPU1, 47 units pending)
+[12-06 16:38:47] pool pi05_sweep: launch worker 4164740 on GPU1 (free 18266 MiB, 1 on GPU1, 45 units pending)
+[12-06 16:40:29] pool pi05_sweep: launch worker 4172842 on GPU1 (free 18266 MiB, 1 on GPU1, 43 units pending)
+[12-06 16:42:10] pool pi05_sweep: launch worker 4184384 on GPU1 (free 18246 MiB, 1 on GPU1, 40 units pending)
+[12-06 16:43:52] pool pi05_sweep: launch worker 2701 on GPU1 (free 15084 MiB, 1 on GPU1, 35 units pending)
+[12-06 16:44:02] pool pi05_sweep: 95/130 done, workers {0: 5, 1: 0}
+[12-06 16:45:34] pool pi05_sweep: launch worker 14099 on GPU1 (free 14844 MiB, 1 on GPU1, 32 units pending)
+[12-06 16:47:15] pool pi05_sweep: launch worker 26488 on GPU1 (free 15106 MiB, 1 on GPU1, 30 units pending)
+[12-06 16:48:56] pool pi05_sweep: launch worker 38141 on GPU1 (free 15424 MiB, 1 on GPU1, 25 units pending)
+[12-06 16:50:37] pool pi05_sweep: launch worker 47849 on GPU1 (free 16004 MiB, 1 on GPU1, 23 units pending)
+[12-06 16:52:19] pool pi05_sweep: launch worker 61386 on GPU1 (free 16646 MiB, 1 on GPU1, 20 units pending)
+[12-06 16:54:00] pool pi05_sweep: launch worker 72257 on GPU1 (free 17006 MiB, 1 on GPU1, 15 units pending)
+[12-06 16:54:10] pool pi05_sweep: 115/130 done, workers {0: 5, 1: 0}
+[12-06 16:55:40] pool pi05_sweep: launch worker 84820 on GPU1 (free 17746 MiB, 1 on GPU1, 11 units pending)
+[12-06 16:57:21] pool pi05_sweep: launch worker 94757 on GPU1 (free 17766 MiB, 1 on GPU1, 10 units pending)
+[12-06 16:58:54] exp5 sweep xiaomi-robocasa: pool start (240 episodes x dense ditpa_d60 ditpa_d80)
+[12-06 16:58:54] pool xiaomi-robocasa_sweep: start, 240/240 units pending, gpus [0, 1], need 15.0 GiB
+[12-06 16:58:54] pool xiaomi-robocasa_sweep: launch worker 101658 on GPU0 (free 24410 MiB, 1 on GPU0, 240 units pending)
+[12-06 16:58:54] pool xiaomi-robocasa_sweep: 0/240 done, workers {0: 1, 1: 0}
+[12-06 16:59:04] pool xiaomi-robocasa_sweep: launch worker 102242 on GPU1 (free 17026 MiB, 1 on GPU1, 240 units pending)
+[12-06 17:00:44] pool xiaomi-robocasa_sweep: launch worker 112173 on GPU0 (free 19904 MiB, 2 on GPU0, 240 units pending)
+[12-06 17:01:04] pool xiaomi-robocasa_sweep: launch worker 113882 on GPU1 (free 16904 MiB, 1 on GPU1, 240 units pending)
+[12-06 17:01:33] pool pi05_sweep: DONE (130 units)
+[12-06 17:01:33] exp5 sweep pi-libero: DONE dense 125/130 (+0/-0, p=-) | ditpa_d10 125/130 (+3/-3, p=1.000) | ditpa_d30 124/130 (+2/-3, p=1.000) | ditpa_d50 125/130 (+4/-4, p=1.000) | ditpa_d60 124/130 (+4/-5, p=1.000) | ditpa_d70 121/130 (+3/-7, p=0.344) | ditpa_d80 114/130 (+1/-12, p=0.003) | ditpa_d90 94/130 (+1/-32, p=0.000)
+[12-06 17:02:25] pool xiaomi-robocasa_sweep: launch worker 115994 on GPU0 (free 46086 MiB, 2 on GPU0, 240 units pending)
+[12-06 17:02:55] pool xiaomi-robocasa_sweep: launch worker 116328 on GPU1 (free 18006 MiB, 1 on GPU1, 240 units pending)
+[12-06 17:03:25] pool xiaomi-robocasa_sweep: launch worker 116669 on GPU0 (free 32289 MiB, 3 on GPU0, 240 units pending)
+[12-06 17:04:26] pool xiaomi-robocasa_sweep: launch worker 117312 on GPU0 (free 18890 MiB, 4 on GPU0, 240 units pending)
+[12-06 17:05:16] pool xiaomi-robocasa_sweep: launch worker 117793 on GPU1 (free 17606 MiB, 1 on GPU1, 240 units pending)
+[12-06 17:06:07] pool xiaomi-robocasa_sweep: launch worker 118265 on GPU0 (free 18890 MiB, 4 on GPU0, 240 units pending)
+[12-06 17:07:19] exp5 sweep pi05 B (GPU0, all maps): all bit-exact 12 calls, 9 maps
+[12-06 17:07:47] pool xiaomi-robocasa_sweep: launch worker 119508 on GPU0 (free 27073 MiB, 4 on GPU0, 240 units pending)
+[12-06 17:08:17] pool xiaomi-robocasa_sweep: launch worker 119797 on GPU1 (free 17586 MiB, 1 on GPU1, 240 units pending)
+[12-06 17:08:48] pool xiaomi-robocasa_sweep: launch worker 120165 on GPU0 (free 32440 MiB, 5 on GPU0, 240 units pending)
+[12-06 17:08:58] pool xiaomi-robocasa_sweep: 0/240 done, workers {0: 5, 1: 0}
+[12-06 17:09:26] exp5 sweep pi05 D: ditpa_d10 med 2.09e-06 | ditpa_d20 med 9.17e-06 | ditpa_d30 med 4.30e-05 | ditpa_d40 med 1.70e-04 | ditpa_d50 med 5.87e-04 | ditpa_d60 med 1.97e-03 | ditpa_d70 med 7.06e-03 | ditpa_d80 med 2.86e-02 | ditpa_d90 med 2.56e-01 | P_40 med 6.66e-05 | S6 med 2.09e-04

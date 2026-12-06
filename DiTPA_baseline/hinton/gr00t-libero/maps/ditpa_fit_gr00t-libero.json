@@ -1,0 +1,75 @@
+{
+ "pair": "gr00t-libero",
+ "calib_episodes": 26,
+ "calib_calls": 424,
+ "step_table": [
+  {
+   "step": 1,
+   "cos_mean": 0.9757054981715817,
+   "cos_min_cell_call": 0.6354525,
+   "mse_skip_median": 1.07641676520604e-05,
+   "mse_skip_mean": 0.0010766195623118356,
+   "mse_skip_p90": 0.0006042690554207891
+  },
+  {
+   "step": 2,
+   "cos_mean": 0.9636560492361651,
+   "cos_min_cell_call": 0.4405664,
+   "mse_skip_median": 5.970988212514875e-05,
+   "mse_skip_mean": 0.0007117640298884857,
+   "mse_skip_p90": 0.000736914302230732
+  },
+  {
+   "step": 3,
+   "cos_mean": 0.9555719197048892,
+   "cos_min_cell_call": 0.5404813,
+   "mse_skip_median": 0.0006995520596413759,
+   "mse_skip_mean": 0.0009764503432266549,
+   "mse_skip_p90": 0.0019517598039447035
+  }
+ ],
+ "maps": {
+  "ditpa_d50": {
+   "path": "maps/gr00t-libero/ditpa_d50.json",
+   "tau": 0.9555719197048892,
+   "candidates": [
+    1,
+    2,
+    3
+   ],
+   "chosen_steps": [
+    1,
+    2
+   ],
+   "reused_cells": 128
+  },
+  "ditpa_d25": {
+   "path": "maps/gr00t-libero/ditpa_d25.json",
+   "tau": 0.9636560492361651,
+   "candidates": [
+    1,
+    2
+   ],
+   "chosen_steps": [
+    1
+   ],
+   "reused_cells": 64
+  },
+  "ditpa_d75": {
+   "path": "maps/gr00t-libero/ditpa_d75.json",
+   "tau": 0.9555719197048892,
+   "candidates": [
+    1,
+    2,
+    3
+   ],
+   "chosen_steps": [
+    1,
+    2,
+    3
+   ],
+   "reused_cells": 192,
+   "saturated": true
+  }
+ }
+}
