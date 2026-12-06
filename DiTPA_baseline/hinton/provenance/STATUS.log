@@ -323,3 +323,16 @@
 [12-06 14:32:38] pool gr00t-robocasa_sweep: launch worker 3798282 on GPU0 (free 14212 MiB, 5 on GPU0, 225 units pending)
 [12-06 14:34:20] pool gr00t-robocasa_sweep: launch worker 3799923 on GPU0 (free 15178 MiB, 5 on GPU0, 220 units pending)
 [12-06 14:36:02] pool gr00t-robocasa_sweep: launch worker 3801730 on GPU0 (free 14920 MiB, 5 on GPU0, 215 units pending)
+[12-06 14:37:44] pool gr00t-robocasa_sweep: launch worker 3803409 on GPU0 (free 20473 MiB, 5 on GPU0, 210 units pending)
+[12-06 14:40:19] pool gr00t-robocasa_sweep: 37/240 done, workers {0: 5, 1: 1}
+[12-06 14:50:21] pool gr00t-robocasa_sweep: 83/240 done, workers {0: 5, 1: 1}
+[12-06 15:00:29] pool gr00t-robocasa_sweep: 143/240 done, workers {0: 5, 1: 1}
+[12-06 15:10:30] pool gr00t-robocasa_sweep: 215/240 done, workers {0: 5, 1: 1}
+[12-06 15:13:14] exp5 sweep pi-libero: pool start (130 episodes x dense ditpa_d10 ditpa_d30 ditpa_d50 ditpa_d60 ditpa_d70 ditpa_d80 ditpa_d90)
+[12-06 15:13:14] pool pi05_sweep: start, 130/130 units pending, gpus [0, 1], need 12.0 GiB
+[12-06 15:13:14] pool pi05_sweep: launch worker 3848581 on GPU0 (free 36308 MiB, 1 on GPU0, 130 units pending)
+[12-06 15:13:14] pool pi05_sweep: 0/130 done, workers {0: 1, 1: 0}
+[12-06 15:13:24] pool pi05_sweep: launch worker 3849101 on GPU1 (free 18246 MiB, 1 on GPU1, 130 units pending)
+[12-06 15:14:02] pool gr00t-robocasa_sweep: DONE (240 units)
+[12-06 15:14:02] exp5 sweep gr00t-robocasa: DONE dense 159/240 (+0/-0, p=-) | ditpa_d75 155/240 (+27/-31, p=0.694)
+[12-06 15:14:04] pool pi05_sweep: launch worker 3849760 on GPU0 (free 71125 MiB, 2 on GPU0, 130 units pending)
