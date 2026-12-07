@@ -1,0 +1,60 @@
+{
+ "hooked_vs_original_maxabs": 0.0,
+ "record_vs_original_maxabs": 0.0,
+ "last_layer_dead_fresh_kv_maxabs": 0.0,
+ "last_layer_count": {
+  "(17, 'attn')": 1,
+  "(17, 'mlp')": 1
+ },
+ "last_layer_attn_stale_kv_mse": [
+  4.704817183665e-05,
+  3.386191019671969e-05,
+  5.3187934099696577e-05,
+  7.726034527877346e-05
+ ],
+ "tok_all_vs_cell_stale_maxabs": 0.0,
+ "layer3_reuse_stale_mse": [
+  0.0073819030076265335,
+  0.0031559087801724672,
+  0.0156240900978446,
+  0.019308200106024742
+ ],
+ "tok_all_vs_cell_fresh_maxabs": 0.0,
+ "layer3_reuse_fresh_mse": [
+  0.004172536078840494,
+  0.002548269694671035,
+  0.014604722149670124,
+  0.00846353080123663
+ ],
+ "n_img": 3,
+ "img_masks": [
+  [
+   1,
+   1,
+   0
+  ],
+  [
+   1,
+   1,
+   0
+  ],
+  [
+   1,
+   1,
+   0
+  ],
+  [
+   1,
+   1,
+   0
+  ]
+ ],
+ "T": 968,
+ "valid_tokens": [
+  662,
+  664,
+  667,
+  660
+ ],
+ "dtype": "torch.bfloat16"
+}

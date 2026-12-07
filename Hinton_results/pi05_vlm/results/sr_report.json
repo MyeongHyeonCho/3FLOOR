@@ -1,0 +1,106 @@
+[
+ {
+  "name": "free_exact",
+  "label": "padding token \uc81c\uac70 (\uc815\ud655)",
+  "gpu": "0",
+  "success": 150,
+  "n": 160,
+  "ci": [
+   0.8887831386074578,
+   0.9657007043237635
+  ],
+  "base_success": 150,
+  "p_vs_base": 1.0,
+  "base_only": 6,
+  "cfg_only": 6,
+  "avg_saving_total": 0.3023380350291871,
+  "suite": {
+   "libero_spatial": [
+    96,
+    100
+   ],
+   "libero_10": [
+    54,
+    60
+   ]
+  }
+ },
+ {
+  "name": "VA_p3",
+  "label": "VLM 16\uce35 \uc7ac\uc0ac\uc6a9, \uc5f0\uc18d 2\ud68c\uae4c\uc9c0",
+  "gpu": "0",
+  "success": 149,
+  "n": 160,
+  "ci": [
+   0.8810959503315197,
+   0.9611809805578271
+  ],
+  "base_success": 150,
+  "p_vs_base": 1.0,
+  "base_only": 5,
+  "cfg_only": 4,
+  "avg_saving_total": 0.02827803617130726,
+  "suite": {
+   "libero_spatial": [
+    98,
+    100
+   ],
+   "libero_10": [
+    51,
+    60
+   ]
+  }
+ },
+ {
+  "name": "VB_p2",
+  "label": "VLM 14\u201316\uce35 \uc7ac\uc0ac\uc6a9, \ud55c \ubc88 \uac78\ub7ec",
+  "gpu": "1",
+  "success": 149,
+  "n": 160,
+  "ci": [
+   0.8810959503315197,
+   0.9611809805578271
+  ],
+  "base_success": 147,
+  "p_vs_base": 0.75390625,
+  "base_only": 4,
+  "cfg_only": 6,
+  "avg_saving_total": 0.05906699336712689,
+  "suite": {
+   "libero_spatial": [
+    99,
+    100
+   ],
+   "libero_10": [
+    50,
+    60
+   ]
+  }
+ },
+ {
+  "name": "skip20",
+  "label": "\ud638\ucd9c \uc808\ubc18 (n_action_steps 20)",
+  "gpu": "0",
+  "success": 152,
+  "n": 160,
+  "ci": [
+   0.904447957015184,
+   0.9744497099997864
+  ],
+  "base_success": 150,
+  "p_vs_base": 0.79052734375,
+  "base_only": 6,
+  "cfg_only": 8,
+  "avg_saving_total": 0.48223019237039455,
+  "suite": {
+   "libero_spatial": [
+    97,
+    100
+   ],
+   "libero_10": [
+    55,
+    60
+   ]
+  }
+ }
+]

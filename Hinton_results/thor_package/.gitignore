@@ -1,0 +1,4 @@
+__pycache__/
+*.pyc
+# per-run stdout; keep the JSON results, table.md and env.txt
+results_thor/*.log
