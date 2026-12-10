@@ -1,0 +1,6 @@
+pair,model,benchmark,n,condition,source,chosen_steps,saturated,reused_cells,saved_nominal,success,episodes,paired_dense_success,gained,lost,mcnemar_exact_p,initial_state_hash_mismatches,gpu
+gr00t-libero,GR00T N1.6,LIBERO,0,dense,C,,,0,,123,130,,,,,,NVIDIA RTX PRO 6000 Blackwell Max-Q Workstation Edition x91 / NVIDIA RTX PRO 5000 Blackwell x39
+gr00t-libero,GR00T N1.6,LIBERO,0,dense,sweep,,,0,,124,130,,,,,,NVIDIA RTX PRO 6000 Blackwell Max-Q Workstation Edition x92 / NVIDIA RTX PRO 5000 Blackwell x38
+gr00t-libero,GR00T N1.6,LIBERO,1,ditpa_d25,C,1,0,64,,124,130,123,4,3,1.0,0,NVIDIA RTX PRO 6000 Blackwell Max-Q Workstation Edition x91 / NVIDIA RTX PRO 5000 Blackwell x39
+gr00t-libero,GR00T N1.6,LIBERO,2,ditpa_d50,C,1 2,0,128,,123,130,123,3,3,1.0,0,NVIDIA RTX PRO 6000 Blackwell Max-Q Workstation Edition x91 / NVIDIA RTX PRO 5000 Blackwell x39
+gr00t-libero,GR00T N1.6,LIBERO,3,ditpa_d75,sweep,1 2 3,1,192,,126,130,124,5,3,0.7265625,0,NVIDIA RTX PRO 6000 Blackwell Max-Q Workstation Edition x92 / NVIDIA RTX PRO 5000 Blackwell x38

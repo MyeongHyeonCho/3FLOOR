@@ -1,0 +1,4 @@
+condition,episodes,success,success_pct,gained,lost,mcnemar_exact_p,kitchen24_success,initial_state_hash_mismatches,initial_observation_hash_mismatches,gpu_mismatched_pairs,timed_calls,median_ms,p90_ms,speedup_vs_dense,reuse_cells,gpu
+dense,240,179,74.58333333333333,0,0,,179/240,0,0,0,,,,,0,NVIDIA RTX PRO 6000 Blackwell Max-Q Workstation Edition x129 / NVIDIA RTX PRO 5000 Blackwell x111
+ditpa_d60,240,182,75.83333333333333,14,11,0.6900379657745361,182/240,0,34,0,,,,,216,NVIDIA RTX PRO 6000 Blackwell Max-Q Workstation Edition x129 / NVIDIA RTX PRO 5000 Blackwell x111
+ditpa_d80,240,171,71.25,10,18,0.1849333420395851,171/240,0,42,0,,,,,288,NVIDIA RTX PRO 6000 Blackwell Max-Q Workstation Edition x129 / NVIDIA RTX PRO 5000 Blackwell x111

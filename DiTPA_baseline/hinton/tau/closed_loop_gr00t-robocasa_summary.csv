@@ -1,0 +1,3 @@
+condition,episodes,success,success_pct,gained,lost,mcnemar_exact_p,kitchen24_success,initial_state_hash_mismatches,initial_observation_hash_mismatches,gpu_mismatched_pairs,timed_calls,median_ms,p90_ms,speedup_vs_dense,reuse_cells,gpu
+dense,240,156,65.0,0,0,,156/240,0,0,0,,,,,0,NVIDIA RTX PRO 6000 Blackwell Max-Q Workstation Edition x142 / NVIDIA RTX PRO 5000 Blackwell x98
+ditpa_dtau0900_A,240,152,63.333333333333336,19,23,0.6439689563703723,152/240,0,32,0,,,,,128,NVIDIA RTX PRO 6000 Blackwell Max-Q Workstation Edition x142 / NVIDIA RTX PRO 5000 Blackwell x98

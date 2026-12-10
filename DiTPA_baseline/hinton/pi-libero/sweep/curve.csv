@@ -1,0 +1,12 @@
+pair,model,benchmark,n,condition,source,chosen_steps,saturated,reused_cells,saved_nominal,success,episodes,paired_dense_success,gained,lost,mcnemar_exact_p,initial_state_hash_mismatches,gpu
+pi-libero,π0.5,LIBERO,0,dense,C,,,0,,125,130,,,,,,NVIDIA RTX PRO 6000 Blackwell Max-Q Workstation Edition x130
+pi-libero,π0.5,LIBERO,0,dense,sweep,,,0,,125,130,,,,,,NVIDIA RTX PRO 6000 Blackwell Max-Q Workstation Edition x130
+pi-libero,π0.5,LIBERO,1,ditpa_d10,sweep,1,0,36,0.09937382149194275,125,130,125,3,3,1.0,0,NVIDIA RTX PRO 6000 Blackwell Max-Q Workstation Edition x130
+pi-libero,π0.5,LIBERO,2,ditpa_d20,C,1 2,0,72,0.1987476429838855,125,130,125,2,2,1.0,0,NVIDIA RTX PRO 6000 Blackwell Max-Q Workstation Edition x130
+pi-libero,π0.5,LIBERO,3,ditpa_d30,sweep,1 2 3,0,108,0.29812146447582827,124,130,125,2,3,1.0,0,NVIDIA RTX PRO 6000 Blackwell Max-Q Workstation Edition x130
+pi-libero,π0.5,LIBERO,4,ditpa_d40,C,1 2 3 4,0,144,0.397495285967771,124,130,125,4,5,1.0,0,NVIDIA RTX PRO 6000 Blackwell Max-Q Workstation Edition x130
+pi-libero,π0.5,LIBERO,5,ditpa_d50,sweep,1 2 3 4 5,0,180,0.49686910745971374,125,130,125,4,4,1.0,0,NVIDIA RTX PRO 6000 Blackwell Max-Q Workstation Edition x130
+pi-libero,π0.5,LIBERO,6,ditpa_d60,sweep,1 2 3 4 5 6,0,216,0.5962429289516565,124,130,125,4,5,1.0,0,NVIDIA RTX PRO 6000 Blackwell Max-Q Workstation Edition x130
+pi-libero,π0.5,LIBERO,7,ditpa_d70,sweep,1 2 3 4 5 6 7,1,252,0.6956167504435993,121,130,125,3,7,0.34375,0,NVIDIA RTX PRO 6000 Blackwell Max-Q Workstation Edition x130
+pi-libero,π0.5,LIBERO,8,ditpa_d80,sweep,1 2 3 4 5 6 7 8,1,288,0.794990571935542,114,130,125,1,12,0.00341796875,0,NVIDIA RTX PRO 6000 Blackwell Max-Q Workstation Edition x130
+pi-libero,π0.5,LIBERO,9,ditpa_d90,sweep,1 2 3 4 5 6 7 8 9,1,324,0.8943643934274847,94,130,125,1,32,7.916241884231567e-09,0,NVIDIA RTX PRO 6000 Blackwell Max-Q Workstation Edition x130

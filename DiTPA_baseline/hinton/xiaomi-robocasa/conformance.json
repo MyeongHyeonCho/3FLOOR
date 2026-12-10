@@ -1,0 +1,182 @@
+[
+ {
+  "condition": "dense",
+  "episode": [
+   "kitchen24",
+   "OpenDoubleDoor",
+   0
+  ],
+  "serial_dir": "conf_post_g0",
+  "serial_gpu": "NVIDIA RTX PRO 6000 Blackwell Max-Q Workstation Edition",
+  "parallel_gpu": "NVIDIA RTX PRO 6000 Blackwell Max-Q Workstation Edition",
+  "same_gpu": true,
+  "initial_observation_equal": true,
+  "success_equal": true,
+  "action_trace_equal": false
+ },
+ {
+  "condition": "dense",
+  "episode": [
+   "kitchen24",
+   "OpenSingleDoor",
+   2
+  ],
+  "serial_dir": "conf_post_g0",
+  "serial_gpu": "NVIDIA RTX PRO 6000 Blackwell Max-Q Workstation Edition",
+  "parallel_gpu": "NVIDIA RTX PRO 6000 Blackwell Max-Q Workstation Edition",
+  "same_gpu": true,
+  "initial_observation_equal": true,
+  "success_equal": true,
+  "action_trace_equal": false
+ },
+ {
+  "condition": "dense",
+  "episode": [
+   "kitchen24",
+   "CoffeePressButton",
+   9
+  ],
+  "serial_dir": "conf_post_g0",
+  "serial_gpu": "NVIDIA RTX PRO 6000 Blackwell Max-Q Workstation Edition",
+  "parallel_gpu": "NVIDIA RTX PRO 6000 Blackwell Max-Q Workstation Edition",
+  "same_gpu": true,
+  "initial_observation_equal": true,
+  "success_equal": true,
+  "action_trace_equal": false
+ },
+ {
+  "condition": "ditpa_d40",
+  "episode": [
+   "kitchen24",
+   "OpenDoubleDoor",
+   0
+  ],
+  "serial_dir": "conf_post_g0",
+  "serial_gpu": "NVIDIA RTX PRO 6000 Blackwell Max-Q Workstation Edition",
+  "parallel_gpu": "NVIDIA RTX PRO 6000 Blackwell Max-Q Workstation Edition",
+  "same_gpu": true,
+  "initial_observation_equal": true,
+  "success_equal": true,
+  "action_trace_equal": false
+ },
+ {
+  "condition": "ditpa_d40",
+  "episode": [
+   "kitchen24",
+   "OpenSingleDoor",
+   2
+  ],
+  "serial_dir": "conf_post_g0",
+  "serial_gpu": "NVIDIA RTX PRO 6000 Blackwell Max-Q Workstation Edition",
+  "parallel_gpu": "NVIDIA RTX PRO 6000 Blackwell Max-Q Workstation Edition",
+  "same_gpu": true,
+  "initial_observation_equal": true,
+  "success_equal": true,
+  "action_trace_equal": false
+ },
+ {
+  "condition": "ditpa_d40",
+  "episode": [
+   "kitchen24",
+   "CoffeePressButton",
+   9
+  ],
+  "serial_dir": "conf_post_g0",
+  "serial_gpu": "NVIDIA RTX PRO 6000 Blackwell Max-Q Workstation Edition",
+  "parallel_gpu": "NVIDIA RTX PRO 6000 Blackwell Max-Q Workstation Edition",
+  "same_gpu": true,
+  "initial_observation_equal": true,
+  "success_equal": true,
+  "action_trace_equal": false
+ },
+ {
+  "condition": "dense",
+  "episode": [
+   "kitchen24",
+   "OpenDoubleDoor",
+   2
+  ],
+  "serial_dir": "conf_post_g1",
+  "serial_gpu": "NVIDIA RTX PRO 5000 Blackwell",
+  "parallel_gpu": "NVIDIA RTX PRO 5000 Blackwell",
+  "same_gpu": true,
+  "initial_observation_equal": true,
+  "success_equal": true,
+  "action_trace_equal": true
+ },
+ {
+  "condition": "dense",
+  "episode": [
+   "kitchen24",
+   "PnPStoveToCounter",
+   6
+  ],
+  "serial_dir": "conf_post_g1",
+  "serial_gpu": "NVIDIA RTX PRO 5000 Blackwell",
+  "parallel_gpu": "NVIDIA RTX PRO 5000 Blackwell",
+  "same_gpu": true,
+  "initial_observation_equal": true,
+  "success_equal": true,
+  "action_trace_equal": false
+ },
+ {
+  "condition": "dense",
+  "episode": [
+   "kitchen24",
+   "CoffeePressButton",
+   8
+  ],
+  "serial_dir": "conf_post_g1",
+  "serial_gpu": "NVIDIA RTX PRO 5000 Blackwell",
+  "parallel_gpu": "NVIDIA RTX PRO 5000 Blackwell",
+  "same_gpu": true,
+  "initial_observation_equal": true,
+  "success_equal": true,
+  "action_trace_equal": false
+ },
+ {
+  "condition": "ditpa_d40",
+  "episode": [
+   "kitchen24",
+   "OpenDoubleDoor",
+   2
+  ],
+  "serial_dir": "conf_post_g1",
+  "serial_gpu": "NVIDIA RTX PRO 5000 Blackwell",
+  "parallel_gpu": "NVIDIA RTX PRO 5000 Blackwell",
+  "same_gpu": true,
+  "initial_observation_equal": true,
+  "success_equal": true,
+  "action_trace_equal": true
+ },
+ {
+  "condition": "ditpa_d40",
+  "episode": [
+   "kitchen24",
+   "PnPStoveToCounter",
+   6
+  ],
+  "serial_dir": "conf_post_g1",
+  "serial_gpu": "NVIDIA RTX PRO 5000 Blackwell",
+  "parallel_gpu": "NVIDIA RTX PRO 5000 Blackwell",
+  "same_gpu": true,
+  "initial_observation_equal": true,
+  "success_equal": true,
+  "action_trace_equal": true
+ },
+ {
+  "condition": "ditpa_d40",
+  "episode": [
+   "kitchen24",
+   "CoffeePressButton",
+   8
+  ],
+  "serial_dir": "conf_post_g1",
+  "serial_gpu": "NVIDIA RTX PRO 5000 Blackwell",
+  "parallel_gpu": "NVIDIA RTX PRO 5000 Blackwell",
+  "same_gpu": true,
+  "initial_observation_equal": true,
+  "success_equal": false,
+  "action_trace_equal": false
+ }
+]

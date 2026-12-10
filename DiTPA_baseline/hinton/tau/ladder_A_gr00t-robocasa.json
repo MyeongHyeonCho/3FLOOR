@@ -1,0 +1,66 @@
+{
+ "pair": "gr00t-robocasa",
+ "rule": "A (cell mean)",
+ "taus": [
+  0.5,
+  0.995
+ ],
+ "ladder": [
+  {
+   "map": "ditpa_dtau0960_A",
+   "steps": [
+    1
+   ],
+   "tau_range": [
+    0.94,
+    0.96
+   ],
+   "saving_cells": 0.25,
+   "sel_mse_median": 1.376844011247158e-06,
+   "contiguous": true
+  },
+  {
+   "map": "ditpa_dtau0935_A",
+   "steps": [
+    1,
+    3
+   ],
+   "tau_range": [
+    0.865,
+    0.935
+   ],
+   "saving_cells": 0.5,
+   "sel_mse_median": 0.0003368352869680772,
+   "contiguous": false
+  },
+  {
+   "map": "ditpa_dtau0860_A",
+   "steps": [
+    1,
+    2
+   ],
+   "tau_range": [
+    0.725,
+    0.86
+   ],
+   "saving_cells": 0.5,
+   "sel_mse_median": 2.0805785122017063e-05,
+   "contiguous": true
+  },
+  {
+   "map": "ditpa_dtau0720_A",
+   "steps": [
+    1,
+    2,
+    3
+   ],
+   "tau_range": [
+    0.5,
+    0.72
+   ],
+   "saving_cells": 0.75,
+   "sel_mse_median": 0.001803404270807126,
+   "contiguous": true
+  }
+ ]
+}

@@ -1,0 +1,54 @@
+{
+ "pair": "xiaomi-robocasa",
+ "note": "dense of the C run vs dense of the sweep run, same episode; same_gpu = both runs on one GPU",
+ "same_gpu": {
+  "episodes": 136,
+  "success_C": 102,
+  "success_sweep": 101,
+  "gained": 2,
+  "lost": 3,
+  "mcnemar_exact_p": 1.0,
+  "success_equal": 131,
+  "initial_state_equal": 136,
+  "initial_observation_equal": 116,
+  "action_trace_equal": 64
+ },
+ "all": {
+  "episodes": 240,
+  "success_C": 182,
+  "success_sweep": 179,
+  "gained": 6,
+  "lost": 9,
+  "mcnemar_exact_p": 0.60723876953125,
+  "success_equal": 225,
+  "initial_state_equal": 240,
+  "initial_observation_equal": 175,
+  "action_trace_equal": 64
+ },
+ "same_gpu_by_gpu": {
+  "NVIDIA RTX PRO 5000 Blackwell": {
+   "episodes": 61,
+   "success_C": 46,
+   "success_sweep": 46,
+   "gained": 2,
+   "lost": 2,
+   "mcnemar_exact_p": 1.0,
+   "success_equal": 57,
+   "initial_state_equal": 61,
+   "initial_observation_equal": 51,
+   "action_trace_equal": 30
+  },
+  "NVIDIA RTX PRO 6000 Blackwell Max-Q Workstation Edition": {
+   "episodes": 75,
+   "success_C": 56,
+   "success_sweep": 55,
+   "gained": 0,
+   "lost": 1,
+   "mcnemar_exact_p": 1.0,
+   "success_equal": 74,
+   "initial_state_equal": 75,
+   "initial_observation_equal": 65,
+   "action_trace_equal": 34
+  }
+ }
+}

@@ -1,0 +1,7 @@
+pair,model,benchmark,n,condition,source,chosen_steps,saturated,reused_cells,saved_nominal,success,episodes,paired_dense_success,gained,lost,mcnemar_exact_p,initial_state_hash_mismatches,gpu
+xiaomi-robocasa,Xiaomi-Robotics-1,RoboCasa Kitchen 24,0,dense,C,,,0,,182,240,,,,,,NVIDIA RTX PRO 6000 Blackwell Max-Q Workstation Edition x125 / NVIDIA RTX PRO 5000 Blackwell x115
+xiaomi-robocasa,Xiaomi-Robotics-1,RoboCasa Kitchen 24,0,dense,sweep,,,0,,179,240,,,,,,NVIDIA RTX PRO 6000 Blackwell Max-Q Workstation Edition x129 / NVIDIA RTX PRO 5000 Blackwell x111
+xiaomi-robocasa,Xiaomi-Robotics-1,RoboCasa Kitchen 24,1,ditpa_d20,C,3,0,72,,176,240,182,9,15,0.30745625495910645,0,NVIDIA RTX PRO 6000 Blackwell Max-Q Workstation Edition x125 / NVIDIA RTX PRO 5000 Blackwell x115
+xiaomi-robocasa,Xiaomi-Robotics-1,RoboCasa Kitchen 24,2,ditpa_d40,C,2 3,0,144,,177,240,182,10,15,0.42435622215270996,0,NVIDIA RTX PRO 6000 Blackwell Max-Q Workstation Edition x125 / NVIDIA RTX PRO 5000 Blackwell x115
+xiaomi-robocasa,Xiaomi-Robotics-1,RoboCasa Kitchen 24,3,ditpa_d60,sweep,1 2 3,1,216,,182,240,179,14,11,0.6900379657745361,0,NVIDIA RTX PRO 6000 Blackwell Max-Q Workstation Edition x129 / NVIDIA RTX PRO 5000 Blackwell x111
+xiaomi-robocasa,Xiaomi-Robotics-1,RoboCasa Kitchen 24,4,ditpa_d80,sweep,1 2 3 4,1,288,,171,240,179,10,18,0.1849333420395851,0,NVIDIA RTX PRO 6000 Blackwell Max-Q Workstation Edition x129 / NVIDIA RTX PRO 5000 Blackwell x111

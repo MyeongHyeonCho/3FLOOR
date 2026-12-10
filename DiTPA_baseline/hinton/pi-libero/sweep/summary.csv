@@ -1,0 +1,9 @@
+condition,episodes,success,success_pct,gained,lost,mcnemar_exact_p,libero_10_success,libero_spatial_success,initial_state_hash_mismatches,initial_observation_hash_mismatches,gpu_mismatched_pairs,timed_calls,median_ms,p90_ms,speedup_vs_dense,reuse_cells,gpu
+dense,130,125,96.15384615384616,0,0,,25/30,100/100,0,0,0,,,,,0,NVIDIA RTX PRO 6000 Blackwell Max-Q Workstation Edition x130
+ditpa_d10,130,125,96.15384615384616,3,3,1.0,26/30,99/100,0,0,0,,,,,36,NVIDIA RTX PRO 6000 Blackwell Max-Q Workstation Edition x130
+ditpa_d30,130,124,95.38461538461539,2,3,1.0,27/30,97/100,0,0,0,,,,,108,NVIDIA RTX PRO 6000 Blackwell Max-Q Workstation Edition x130
+ditpa_d50,130,125,96.15384615384616,4,4,1.0,27/30,98/100,0,0,0,,,,,180,NVIDIA RTX PRO 6000 Blackwell Max-Q Workstation Edition x130
+ditpa_d60,130,124,95.38461538461539,4,5,1.0,25/30,99/100,0,0,0,,,,,216,NVIDIA RTX PRO 6000 Blackwell Max-Q Workstation Edition x130
+ditpa_d70,130,121,93.07692307692308,3,7,0.34375,26/30,95/100,0,0,0,,,,,252,NVIDIA RTX PRO 6000 Blackwell Max-Q Workstation Edition x130
+ditpa_d80,130,114,87.6923076923077,1,12,0.00341796875,23/30,91/100,0,0,0,,,,,288,NVIDIA RTX PRO 6000 Blackwell Max-Q Workstation Edition x130
+ditpa_d90,130,94,72.3076923076923,1,32,7.916241884231567e-09,14/30,80/100,0,0,0,,,,,324,NVIDIA RTX PRO 6000 Blackwell Max-Q Workstation Edition x130

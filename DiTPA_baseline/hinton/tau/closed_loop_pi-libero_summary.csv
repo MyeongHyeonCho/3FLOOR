@@ -1,0 +1,6 @@
+condition,episodes,success,success_pct,gained,lost,mcnemar_exact_p,libero_10_success,libero_spatial_success,initial_state_hash_mismatches,initial_observation_hash_mismatches,gpu_mismatched_pairs,timed_calls,median_ms,p90_ms,speedup_vs_dense,reuse_cells,gpu
+dense,130,124,95.38461538461539,0,0,,25/30,99/100,0,0,0,,,,,0,NVIDIA RTX PRO 6000 Blackwell Max-Q Workstation Edition x99 / NVIDIA RTX PRO 5000 Blackwell x31
+ditpa_dtau0980_A,130,126,96.92307692307692,4,2,0.6875,27/30,99/100,0,1,0,,,,,144,NVIDIA RTX PRO 6000 Blackwell Max-Q Workstation Edition x99 / NVIDIA RTX PRO 5000 Blackwell x31
+ditpa_dtau0960_A,130,125,96.15384615384616,4,3,1.0,28/30,97/100,0,0,0,,,,,180,NVIDIA RTX PRO 6000 Blackwell Max-Q Workstation Edition x99 / NVIDIA RTX PRO 5000 Blackwell x31
+ditpa_dtau0940_A,130,123,94.61538461538461,3,4,1.0,26/30,97/100,0,1,0,,,,,216,NVIDIA RTX PRO 6000 Blackwell Max-Q Workstation Edition x99 / NVIDIA RTX PRO 5000 Blackwell x31
+ditpa_dtau0960_A_n4,130,124,95.38461538461539,3,3,1.0,27/30,97/100,0,1,0,,,,,144,NVIDIA RTX PRO 6000 Blackwell Max-Q Workstation Edition x99 / NVIDIA RTX PRO 5000 Blackwell x31

@@ -1,0 +1,4 @@
+model,condition,n,gained,lost,delta_percentage_points,mcnemar_exact_two_sided
+Xiaomi-Robotics-1,dense,240,0,0,0.0,1.0
+Xiaomi-Robotics-1,ditpa_d60,240,14,11,1.25,0.6900379657745361
+Xiaomi-Robotics-1,ditpa_d80,240,10,18,-3.3333333333333335,0.1849333420395851

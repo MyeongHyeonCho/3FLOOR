@@ -1,0 +1,7 @@
+model,condition,n,gained,lost,delta_percentage_points,mcnemar_exact_two_sided
+π0.5,dense,130,0,0,0.0,1.0
+π0.5,ditpa_dtau0990_A,130,3,5,-1.5384615384615385,0.7265625
+π0.5,ditpa_dtau0985_A,130,3,1,1.5384615384615385,0.625
+π0.5,ditpa_dtau0905_A,130,3,3,0.0,1.0
+π0.5,ditpa_dtau0830_A,130,2,5,-2.3076923076923075,0.453125
+π0.5,ditpa_dtau0535_A,130,1,31,-23.076923076923077,1.5366822481155396e-08

@@ -1,0 +1,42 @@
+{
+ "pair": "pi-libero",
+ "note": "dense of the C run vs dense of the sweep run, same episode; same_gpu = both runs on one GPU",
+ "same_gpu": {
+  "episodes": 130,
+  "success_C": 125,
+  "success_sweep": 125,
+  "gained": 0,
+  "lost": 0,
+  "mcnemar_exact_p": 1.0,
+  "success_equal": 130,
+  "initial_state_equal": 130,
+  "initial_observation_equal": 130,
+  "action_trace_equal": 128
+ },
+ "all": {
+  "episodes": 130,
+  "success_C": 125,
+  "success_sweep": 125,
+  "gained": 0,
+  "lost": 0,
+  "mcnemar_exact_p": 1.0,
+  "success_equal": 130,
+  "initial_state_equal": 130,
+  "initial_observation_equal": 130,
+  "action_trace_equal": 128
+ },
+ "same_gpu_by_gpu": {
+  "NVIDIA RTX PRO 6000 Blackwell Max-Q Workstation Edition": {
+   "episodes": 130,
+   "success_C": 125,
+   "success_sweep": 125,
+   "gained": 0,
+   "lost": 0,
+   "mcnemar_exact_p": 1.0,
+   "success_equal": 130,
+   "initial_state_equal": 130,
+   "initial_observation_equal": 130,
+   "action_trace_equal": 128
+  }
+ }
+}
