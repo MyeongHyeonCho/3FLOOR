@@ -1,0 +1,266 @@
+{
+  "model": "GR00T N1.7",
+  "source_repository": "https://github.com/NVIDIA/Isaac-GR00T",
+  "source_revision": "944fe70c4fd54e3fcb80a7d7258a328f9c061176",
+  "checkpoint_repository": "nvidia/GR00T-N1.7-3B",
+  "checkpoint_revision": "2fc962b973bccdd5d8ce4f67cc63b264d6886495",
+  "cosmos_revision": "9ce19a195e423419c349abfc86fd07178b230561",
+  "sources": {
+    "checkpoint_config": "https://huggingface.co/nvidia/GR00T-N1.7-3B/blob/2fc962b973bccdd5d8ce4f67cc63b264d6886495/config.json",
+    "checkpoint_weight_index": "https://huggingface.co/nvidia/GR00T-N1.7-3B/blob/2fc962b973bccdd5d8ce4f67cc63b264d6886495/model.safetensors.index.json",
+    "checkpoint_processor": "https://huggingface.co/nvidia/GR00T-N1.7-3B/blob/2fc962b973bccdd5d8ce4f67cc63b264d6886495/processor_config.json",
+    "inference": "https://github.com/NVIDIA/Isaac-GR00T/blob/944fe70c4fd54e3fcb80a7d7258a328f9c061176/gr00t/model/gr00t_n1d7/gr00t_n1d7.py",
+    "backbone": "https://github.com/NVIDIA/Isaac-GR00T/blob/944fe70c4fd54e3fcb80a7d7258a328f9c061176/gr00t/model/modules/qwen3_backbone.py",
+    "dit": "https://github.com/NVIDIA/Isaac-GR00T/blob/944fe70c4fd54e3fcb80a7d7258a328f9c061176/gr00t/model/modules/dit.py",
+    "processor": "https://github.com/NVIDIA/Isaac-GR00T/blob/944fe70c4fd54e3fcb80a7d7258a328f9c061176/gr00t/model/gr00t_n1d7/processing_gr00t_n1d7.py",
+    "configuration_defaults": "https://github.com/NVIDIA/Isaac-GR00T/blob/944fe70c4fd54e3fcb80a7d7258a328f9c061176/gr00t/configs/model/gr00t_n1d7.py"
+  },
+  "actual_checkpoint": {
+    "action_horizon": 40,
+    "add_pos_embed": true,
+    "apply_sincos_state_encoding": false,
+    "architectures": [
+      "Gr00tN1d7"
+    ],
+    "attn_dropout": 0.2,
+    "backbone_embedding_dim": 2048,
+    "color_jitter_params": {
+      "brightness": 0.3,
+      "contrast": 0.4,
+      "hue": 0.08,
+      "saturation": 0.5
+    },
+    "crop_fraction": 0.95,
+    "diffusion_model_cfg": {
+      "attention_head_dim": 48,
+      "dropout": 0.2,
+      "final_dropout": true,
+      "interleave_self_attention": true,
+      "norm_type": "ada_norm",
+      "num_attention_heads": 32,
+      "num_layers": 32,
+      "output_dim": 1024,
+      "positional_embeddings": null
+    },
+    "dtype": "bfloat16",
+    "exclude_state": false,
+    "formalize_language": true,
+    "hidden_size": 1024,
+    "image_crop_size": [
+      230,
+      230
+    ],
+    "image_target_size": [
+      256,
+      256
+    ],
+    "letter_box_transform": false,
+    "load_bf16": true,
+    "max_action_dim": 132,
+    "max_num_embodiments": 32,
+    "max_seq_len": 1024,
+    "max_state_dim": 132,
+    "model_dtype": "bfloat16",
+    "model_type": "Gr00tN1d7",
+    "noise_beta_alpha": 1.5,
+    "noise_beta_beta": 1.0,
+    "noise_s": 0.999,
+    "num_inference_timesteps": 4,
+    "num_timestep_buckets": 1000,
+    "random_history_crop": true,
+    "random_rotation_angle": 0,
+    "reproject_vision": false,
+    "rtc_ramp_rate": 6.0,
+    "select_layer": 16,
+    "shortest_image_edge": 256,
+    "state_dropout_prob": 0.2,
+    "state_gaussian_noise_std": 0.0,
+    "transformers_version": "4.57.1",
+    "tune_diffusion_model": true,
+    "tune_linear": true,
+    "tune_llm": true,
+    "tune_projector": true,
+    "tune_top_llm_layers": 0,
+    "tune_visual": true,
+    "tune_vlln": true,
+    "use_albumentations": true,
+    "use_alternate_vl_dit": true,
+    "use_flash_attention": true,
+    "use_future_tokens": false,
+    "use_mean_std": false,
+    "use_percentiles": true,
+    "use_vl_self_attention": true,
+    "use_vlln": true,
+    "vl_self_attention_cfg": {
+      "attention_head_dim": 64,
+      "dropout": 0.2,
+      "final_dropout": true,
+      "num_attention_heads": 32,
+      "num_layers": 4,
+      "positional_embeddings": null
+    },
+    "model_name": "nvidia/Cosmos-Reason2-2B"
+  },
+  "important_default_mismatches": [
+    {
+      "field": "select_layer",
+      "source_default": 12,
+      "actual_checkpoint": 16
+    },
+    {
+      "field": "diffusion_model_cfg.num_layers",
+      "source_default": 16,
+      "actual_checkpoint": 32
+    },
+    {
+      "field": "load_bf16",
+      "source_default": false,
+      "actual_checkpoint": true
+    }
+  ],
+  "backbone_config": {
+    "architectures": [
+      "Qwen3VLForConditionalGeneration"
+    ],
+    "image_token_id": 151655,
+    "model_type": "qwen3_vl",
+    "text_config": {
+      "attention_bias": false,
+      "attention_dropout": 0.0,
+      "bos_token_id": 151643,
+      "dtype": "bfloat16",
+      "eos_token_id": 151645,
+      "head_dim": 128,
+      "hidden_act": "silu",
+      "hidden_size": 2048,
+      "initializer_range": 0.02,
+      "intermediate_size": 6144,
+      "max_position_embeddings": 262144,
+      "model_type": "qwen3_vl_text",
+      "num_attention_heads": 16,
+      "num_hidden_layers": 28,
+      "num_key_value_heads": 8,
+      "rms_norm_eps": 1e-06,
+      "rope_scaling": {
+        "mrope_interleaved": true,
+        "mrope_section": [
+          24,
+          20,
+          20
+        ],
+        "rope_type": "default"
+      },
+      "rope_theta": 5000000,
+      "tie_word_embeddings": true,
+      "use_cache": true,
+      "vocab_size": 151936
+    },
+    "tie_word_embeddings": true,
+    "transformers_version": "4.57.0.dev0",
+    "video_token_id": 151656,
+    "vision_config": {
+      "deepstack_visual_indexes": [
+        5,
+        11,
+        17
+      ],
+      "depth": 24,
+      "hidden_act": "gelu_pytorch_tanh",
+      "hidden_size": 1024,
+      "in_channels": 3,
+      "initializer_range": 0.02,
+      "intermediate_size": 4096,
+      "model_type": "qwen3_vl",
+      "num_heads": 16,
+      "num_position_embeddings": 2304,
+      "out_hidden_size": 2048,
+      "patch_size": 16,
+      "spatial_merge_size": 2,
+      "temporal_patch_size": 2
+    },
+    "vision_end_token_id": 151653,
+    "vision_start_token_id": 151652
+  },
+  "primary_workload": {
+    "embodiment": "real_g1_relative_eef_relative_joints",
+    "projector_id": 25,
+    "batch_size": 1,
+    "cameras": 1,
+    "history_frames": 2,
+    "image_temporal_delta_indices": [
+      -20,
+      0
+    ],
+    "raw_image_size": [
+      256,
+      256
+    ],
+    "input_type": "synthetic RGB uint8, checkpoint mean state, fixed instruction",
+    "steps": 4,
+    "precision": "bfloat16",
+    "attention": "PyTorch SDPA",
+    "compilation": false
+  },
+  "flow_hierarchy": {
+    "preprocessing": [
+      "state percentile normalization and zero padding to132",
+      "image transform: native checkpoint eval path",
+      "chat template and image+text tokenizer"
+    ],
+    "input_transfer": [
+      "move all floating tensors to BF16 on target device",
+      "move integer inputs to target device"
+    ],
+    "backbone": [
+      "Qwen vision patch Conv3D;24 transformer blocks; spatial merger plus3 deep-stack mergers",
+      "Qwen language embeddings;16 retained decoder blocks; final RMSNorm",
+      "LM head vocabulary projection (official code computes logits even though action policy reads hidden states)"
+    ],
+    "conditioning": [
+      "vision-language LayerNorm",
+      "4 VL self-attention transformer blocks",
+      "embodiment-indexed state MLP:132\u21921024\u21921536"
+    ],
+    "denoising_loop": {
+      "repeat": 4,
+      "children": [
+        "embodiment action+time encoder:132\u21921536",
+        "learned action position embeddings",
+        "concatenate1 state token+40 action tokens",
+        "DiT timestep encoder",
+        "32 DiT blocks, alternating masked cross-attention and self-attention",
+        "DiT output normalization/modulation/projection1536\u21921024",
+        "embodiment action decoder1024\u21921024\u2192132",
+        "Euler action update"
+      ]
+    },
+    "postprocessing": [
+      "GPU\u2192CPU float32 copy of40\u00d7132 normalized action",
+      "split native joint groups",
+      "percentile denormalization and relative\u2192absolute robot action conversion"
+    ]
+  },
+  "dit_block_schedule": {
+    "query_tokens": 41,
+    "hidden_width": 1536,
+    "attention_heads": 32,
+    "head_dim": 48,
+    "feed_forward_inner_dim": 6144,
+    "per_step": {
+      "self_attention_blocks": 16,
+      "text_cross_attention_blocks": 8,
+      "image_cross_attention_blocks": 8
+    },
+    "primary_total_block_calls": 128,
+    "cross_attention_does_not_physically_prune_tokens": true,
+    "cross_attention_kv_cached_across_steps": false
+  },
+  "interpretation": [
+    "Chunk latency is observation-to-full40-action prediction; dividing by40 does not give robot control-loop response latency.",
+    "Native comparison with pi0.5 differs in image count/history, action horizon, state/action dimensions and denoising steps. Do not label latency ratio architectural speedup.",
+    "Synthetic inputs test runtime and execution shapes, not task success.",
+    "Increasing camera count is an explicitly synthetic modality extension, not a trained embodiment guarantee.",
+    "Changing denoising steps changes computation and potentially policy quality; no quality conclusions follow from latency.",
+    "Reference PyTorch eager SDPA result is not TensorRT, FlashAttention2, torch.compile or NVIDIA published headline performance."
+  ]
+}

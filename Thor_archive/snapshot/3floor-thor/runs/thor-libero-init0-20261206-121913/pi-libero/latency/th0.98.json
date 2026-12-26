@@ -1,0 +1,155 @@
+{
+  "pair": "pi-libero",
+  "condition": "th0.98",
+  "map_sha256": "0dda6385e644e17be700ee16277377e419a10221e9610bc48bc73f5a0dba5241",
+  "reused_cells_per_call": 157,
+  "steps": 10,
+  "n": 13,
+  "warmups": 3,
+  "batch_size": 1,
+  "input_manifest_sha256": "4e30a52676de3ce99a8825ba42652a4cd9fac6f667bc6ab4c0eff3443736dbaa",
+  "gpu": "NVIDIA Thor",
+  "gpu_uuid": "a7c66ad2-6dbb-0ab8-c1a2-37ba6dba3600",
+  "hostname": "coco-jetson-thor",
+  "torch_version": "2.10.0+cu130",
+  "cuda_version": "13.0",
+  "matmul_precision": "highest",
+  "sample_unit": "one first dense request per episode",
+  "warmup_case": "libero_spatial_t00_i00",
+  "pi_stock_empty_bitwise_verified": true,
+  "timing_boundary": "Synchronized wall time from the start of the runner's LIBERO predict() through its action array on CPU. Includes policy preprocessing, noise or GR00T controller setup, GPU inference and postprocessing of the executed ten-action chunk. Excludes simulator, sample file I/O, policy reset, and first-input stock/empty equivalence check.",
+  "median_ms": 326.467397,
+  "p90_ms": 341.4968156,
+  "samples": [
+    {
+      "episode_id": "libero_spatial_t00_i00",
+      "suite": "libero_spatial",
+      "task": 0,
+      "init": 0,
+      "noise_seed": 1000000,
+      "initial_observation_sha256": "a7a6f169adae4cc8392b50e1231ff097b9f13761964a3505ed73b2a38c720add",
+      "policy_ms": 343.005759,
+      "action_sha256": "93139b00486fd8113364c1bae471b6e7ea031c58178146f7b18271825bdd4819"
+    },
+    {
+      "episode_id": "libero_spatial_t01_i00",
+      "suite": "libero_spatial",
+      "task": 1,
+      "init": 0,
+      "noise_seed": 1100000,
+      "initial_observation_sha256": "1e7b2d92155ed18566a0c5414f141a60735b443945a651ba3b7dbf4a7583ef8b",
+      "policy_ms": 321.254758,
+      "action_sha256": "c94d418a478af676470570a106010290d5091841b93a6b4551f216ac91d3b549"
+    },
+    {
+      "episode_id": "libero_spatial_t02_i00",
+      "suite": "libero_spatial",
+      "task": 2,
+      "init": 0,
+      "noise_seed": 1200000,
+      "initial_observation_sha256": "4b0e0f264c57377551355a78b18fea8be197cab081e78238d23a2f0bdfcde387",
+      "policy_ms": 326.467397,
+      "action_sha256": "dd54911e056ea12b56224c160614a0e52fa8be8d491ccbc700874c1e87b967c0"
+    },
+    {
+      "episode_id": "libero_spatial_t03_i00",
+      "suite": "libero_spatial",
+      "task": 3,
+      "init": 0,
+      "noise_seed": 1300000,
+      "initial_observation_sha256": "51021c64b5f85bc3873ab8dd13b28f58feab0ce00a37cd582df78fefae85879e",
+      "policy_ms": 333.352929,
+      "action_sha256": "b6c1a63032e42a2486439fd76786e7918367366d16e76c884d30513cff4bcae5"
+    },
+    {
+      "episode_id": "libero_spatial_t04_i00",
+      "suite": "libero_spatial",
+      "task": 4,
+      "init": 0,
+      "noise_seed": 1400000,
+      "initial_observation_sha256": "7c1af5087f97607633238e5af33701b851ede2a06d930d8ff030dc707d32a798",
+      "policy_ms": 325.872895,
+      "action_sha256": "f4c31680158e7767982785bb2b7eccb9498dfc31b7e7ea643d2c10fadb028ad2"
+    },
+    {
+      "episode_id": "libero_spatial_t05_i00",
+      "suite": "libero_spatial",
+      "task": 5,
+      "init": 0,
+      "noise_seed": 1500000,
+      "initial_observation_sha256": "a8bfe19aeecff89e0e584f493652aedbf3e4a95a9dd925618e9e6122341a424a",
+      "policy_ms": 334.632033,
+      "action_sha256": "745d252e24867d6c3e68ce120cfcadfd1ae5bb4ff858d4f01a1bb2afa2d97e2f"
+    },
+    {
+      "episode_id": "libero_spatial_t06_i00",
+      "suite": "libero_spatial",
+      "task": 6,
+      "init": 0,
+      "noise_seed": 1600000,
+      "initial_observation_sha256": "fd996aa54c8f611a36338d4eb3e01210c3327e93b6ee79aa9d3f362f486d3f74",
+      "policy_ms": 338.465758,
+      "action_sha256": "3813c676fffb7d4c70ec6a8b04a63aa194a9e6e1c75ca7c5adff0db54399990d"
+    },
+    {
+      "episode_id": "libero_spatial_t07_i00",
+      "suite": "libero_spatial",
+      "task": 7,
+      "init": 0,
+      "noise_seed": 1700000,
+      "initial_observation_sha256": "bd9c259525ec080c26981a55b64ea5736a757678f7b28ac83408404d26f217dd",
+      "policy_ms": 329.143079,
+      "action_sha256": "23412a2519844c49c3dd29280463d1fd1080ece768cf2f31ad886f1276b0b76c"
+    },
+    {
+      "episode_id": "libero_spatial_t08_i00",
+      "suite": "libero_spatial",
+      "task": 8,
+      "init": 0,
+      "noise_seed": 1800000,
+      "initial_observation_sha256": "7fab8a03bbf678bbc3928c3d83bf0ab72137cfeea0b89c2da4c0399225195f1f",
+      "policy_ms": 342.25458,
+      "action_sha256": "edd2e492d224fe0f53438bc9c9111e97b1195564ef12b56e9c19d0776600a1c1"
+    },
+    {
+      "episode_id": "libero_spatial_t09_i00",
+      "suite": "libero_spatial",
+      "task": 9,
+      "init": 0,
+      "noise_seed": 1900000,
+      "initial_observation_sha256": "e0a82fab7066646fbdc560c844e08edfa9c9ff997d5b5056dd3ef0e6b2cd71a2",
+      "policy_ms": 322.61901,
+      "action_sha256": "36b96e2c202c9614141c8c8b2b16244cd432cb543c4333565507528073af9163"
+    },
+    {
+      "episode_id": "libero_10_t00_i00",
+      "suite": "libero_10",
+      "task": 0,
+      "init": 0,
+      "noise_seed": 5000000,
+      "initial_observation_sha256": "e8e5b8080eb4188f7e4817979bc207b70d1028eb37ebbe3ac7552c4d00fa5265",
+      "policy_ms": 321.428341,
+      "action_sha256": "2c3aa662043ef3bbdbb06e471c5a5b01a70c6ff2625394f088057d5519c7d162"
+    },
+    {
+      "episode_id": "libero_10_t08_i00",
+      "suite": "libero_10",
+      "task": 8,
+      "init": 0,
+      "noise_seed": 5800000,
+      "initial_observation_sha256": "f2dc556cfc69b50cf473fe9c6de3397ec5b4e985df057b25e258f0ca347d53bb",
+      "policy_ms": 322.127962,
+      "action_sha256": "43ae093f369c5e14f552978cc279ce2f5484ee6a6c16c1605830b69c5c40ef31"
+    },
+    {
+      "episode_id": "libero_10_t09_i00",
+      "suite": "libero_10",
+      "task": 9,
+      "init": 0,
+      "noise_seed": 5900000,
+      "initial_observation_sha256": "7a82684c9a8b6845436efb696fcd05ed9a40affc1cdc517fd3079bd6c47e57c9",
+      "policy_ms": 321.284437,
+      "action_sha256": "bc2e1f90c849c4c15e98c0aa09e7cdd4975e8e153a39aeae5afffd9c6ae35192"
+    }
+  ]
+}

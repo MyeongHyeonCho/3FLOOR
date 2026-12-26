@@ -1,0 +1,83 @@
+{
+  "formal-start": {
+    "recorded_at": "2026-12-06T12:30:32+09:00",
+    "host": "thor-run-host",
+    "gpu_alias": "thor-run-gpu",
+    "gpu_name": "NVIDIA Thor",
+    "nvpmodel_mode": "120W",
+    "nvpmodel_mode_index": 1,
+    "devfreq_hz": {
+      "/sys/class/devfreq/gpu-gpc-0/cur_freq": 576000000,
+      "/sys/class/devfreq/gpu-gpc-0/min_freq": 315000000,
+      "/sys/class/devfreq/gpu-gpc-0/max_freq": 1386000000,
+      "/sys/class/devfreq/bwmgr/cur_freq": 2750000000,
+      "/sys/class/devfreq/bwmgr/min_freq": 665600000,
+      "/sys/class/devfreq/bwmgr/max_freq": 4266000000
+    },
+    "driver_version": "595.78",
+    "driver_reported_cuda_version": "13.2",
+    "gpu_temperature": "37 C",
+    "gpu_power": {
+      "instant_power_draw": "2.76 W",
+      "average_power_draw": "N/A",
+      "current_power_limit": "N/A"
+    },
+    "gpu_clocks": {
+      "graphics_clock": "567 MHz",
+      "sm_clock": "N/A",
+      "mem_clock": "N/A",
+      "video_clock": "315 MHz"
+    },
+    "gpu_max_clocks": {
+      "graphics_clock": "N/A",
+      "sm_clock": "N/A",
+      "mem_clock": "N/A",
+      "video_clock": "N/A"
+    },
+    "gpu_utilization": "0 %"
+  },
+  "run-end": {
+    "recorded_at": "2026-12-06T13:38:32+09:00",
+    "host": "thor-run-host",
+    "gpu_alias": "thor-run-gpu",
+    "gpu_name": "NVIDIA Thor",
+    "nvpmodel_mode": "120W",
+    "nvpmodel_mode_index": 1,
+    "devfreq_hz": {
+      "/sys/class/devfreq/gpu-gpc-0/cur_freq": 315000000,
+      "/sys/class/devfreq/gpu-gpc-0/min_freq": 315000000,
+      "/sys/class/devfreq/gpu-gpc-0/max_freq": 1386000000,
+      "/sys/class/devfreq/bwmgr/cur_freq": 2750000000,
+      "/sys/class/devfreq/bwmgr/min_freq": 665600000,
+      "/sys/class/devfreq/bwmgr/max_freq": 4266000000
+    },
+    "driver_version": "595.78",
+    "driver_reported_cuda_version": "13.2",
+    "gpu_temperature": "41 C",
+    "gpu_power": {
+      "instant_power_draw": "2.37 W",
+      "average_power_draw": "N/A",
+      "current_power_limit": "N/A"
+    },
+    "gpu_clocks": {
+      "graphics_clock": "315 MHz",
+      "sm_clock": "N/A",
+      "mem_clock": "N/A",
+      "video_clock": "315 MHz"
+    },
+    "gpu_max_clocks": {
+      "graphics_clock": "N/A",
+      "sm_clock": "N/A",
+      "mem_clock": "N/A",
+      "video_clock": "N/A"
+    },
+    "gpu_utilization": "0 %"
+  },
+  "telemetry": {
+    "sampling_interval_ms": 1000,
+    "gpu_temperature_samples": 4156,
+    "gpu_temperature_min_c": 36.843,
+    "gpu_temperature_max_c": 49.812,
+    "log": "tegrastats.log.gz"
+  }
+}

@@ -1,0 +1,343 @@
+{
+  "creation": {
+    "home": "${WORKSPACE}/.local/share/uv/python/cpython-3.10-linux-aarch64-gnu/bin",
+    "implementation": "CPython",
+    "include-system-site-packages": "false",
+    "uv": "0.12.5",
+    "version_info": "3.10"
+  },
+  "external_links": {},
+  "packages": [
+    {
+      "name": "Farama-Notifications",
+      "record_sha256": "67cc9eb48f6c50702040362d93b232685ca223637cc8c7d9d3d581000cd87e82",
+      "version": "0.0.4"
+    },
+    {
+      "name": "absl-py",
+      "record_sha256": "69fb18c2c16358b5c34259a46a891000fcd175ddde9938fc8202c86be2a3963f",
+      "version": "2.5.1"
+    },
+    {
+      "name": "certifi",
+      "record_sha256": "fbcdea6ad41d5b47929700292094404e208ffc707b7f59d318e9a1cdcfb0c0d0",
+      "version": "2026.11.20"
+    },
+    {
+      "name": "charset-normalizer",
+      "record_sha256": "3c7c7109d5ae58d04ff0858d6683205854ad718dae1519883548bb3ef48779e7",
+      "version": "3.5.3"
+    },
+    {
+      "name": "cloudpickle",
+      "record_sha256": "33d9baacc2dfa1fb89c523db7b7de82fc0ab11baccd908cd198952d0c5d0ca68",
+      "version": "3.1.3"
+    },
+    {
+      "name": "contourpy",
+      "record_sha256": "2d10c416120e1408ede5c0696e8b3055e2156430e0bf1606d136d7de161f0fc9",
+      "version": "1.3.2"
+    },
+    {
+      "name": "cycler",
+      "record_sha256": "cbcbee5f18d75bd4935199b135aa33c3ed62df14991110a35c428883798d7979",
+      "version": "0.12.1"
+    },
+    {
+      "name": "docstring_parser",
+      "record_sha256": "ed0a3538437bb77b4efc7e9b93ed802ac99acf1dedd7b1c5b36d0b0ef0f11398",
+      "version": "0.18.0"
+    },
+    {
+      "name": "etils",
+      "record_sha256": "544d67f241c95b06617f848c981d64506190c042c35f66fd965e1385dc25dcc3",
+      "version": "1.13.0"
+    },
+    {
+      "name": "filelock",
+      "record_sha256": "acb5ce807620c96c1e2e05bf5494f48aae0e75f66fe5722ba57b235b4bf1a951",
+      "version": "4.1.0"
+    },
+    {
+      "name": "fonttools",
+      "record_sha256": "356e8fe91cfc2fe26ffba000b9453131f4329aadba1b03580194cb7b2c539290",
+      "version": "4.65.0"
+    },
+    {
+      "name": "fsspec",
+      "record_sha256": "f7b3713c1750221155b0601147f3b68a24f11e342dca818b5fd551f5ef88a74b",
+      "version": "2026.9.0"
+    },
+    {
+      "name": "glfw",
+      "record_sha256": "b873ffe2b1bd38fba14dc9c813572d6e71c3445a4fc7d31eb264aaeefc7a4457",
+      "version": "2.11.0"
+    },
+    {
+      "name": "gymnasium",
+      "record_sha256": "a739b5488aaccbeddb2f019de240bb28e7c62ffcf7a9a7283531b85ce8d3da41",
+      "version": "0.29.1"
+    },
+    {
+      "name": "h5py",
+      "record_sha256": "249bea8c7b9a25d2a49a1fa462352f498c8ec006abeaaefc99df0d6867d46639",
+      "version": "3.10.0"
+    },
+    {
+      "name": "hf-xet",
+      "record_sha256": "72fd989df676bfc8641fddbb11b7168431546e4d2b95ab0f3b9c8f6009bad30e",
+      "version": "1.8.0"
+    },
+    {
+      "name": "huggingface_hub",
+      "record_sha256": "a1d6c520e1b7a527c877bc92eb1efb3c42802c909e5bb945120a09418552372f",
+      "version": "0.36.2"
+    },
+    {
+      "name": "idna",
+      "record_sha256": "0088077a8a46e40ca9a4ec12db46481f5464c9442dc270d63fa82886f23b7f3a",
+      "version": "3.21"
+    },
+    {
+      "name": "ImageIO",
+      "record_sha256": "e5996b98b3a4b6a163a16cf7667d37b5a9ad717f8bad060523a5ac2840488352",
+      "version": "2.37.2"
+    },
+    {
+      "name": "imageio-ffmpeg",
+      "record_sha256": "b3d11a422e3ebd62ac172df2a618e251ee003f6cb3062406358483512295fe99",
+      "version": "0.6.0"
+    },
+    {
+      "name": "importlib_resources",
+      "record_sha256": "ab0783febcbebbe9b4899c816f4b9e334cd49189c15b2f5e6968deda62b14c82",
+      "version": "7.1.0"
+    },
+    {
+      "name": "Jinja2",
+      "record_sha256": "4551b3fb657b85a9f01e961c0f8a235da65d758149b619400211964b3ac02bdc",
+      "version": "3.1.6"
+    },
+    {
+      "name": "joblib",
+      "record_sha256": "2490ed932522c65ac0d3019185a80e3aacfe0ca44d54b0ff8f451d5ea1874538",
+      "version": "1.4.2"
+    },
+    {
+      "name": "kiwisolver",
+      "record_sha256": "429f5de91dffc8df5aea0e0a09d51162c753277b2b86d2266fdfe497f5c108ca",
+      "version": "1.5.1"
+    },
+    {
+      "name": "llvmlite",
+      "record_sha256": "2a7978ce435c6905d2a59e13ebdd3f1a01cae7d7dbbe63bb71a0a114780d3d18",
+      "version": "0.39.1"
+    },
+    {
+      "name": "lxml",
+      "record_sha256": "91175f6d5dd92ebbf3b07cf69fdab9a75358dfed09f4f40c4d7b045278bea6c8",
+      "version": "6.1.2"
+    },
+    {
+      "name": "MarkupSafe",
+      "record_sha256": "c9aa340f617786fd55cf36fc191f0e55ecf9abda822e035d4c216700850df9f7",
+      "version": "3.0.4"
+    },
+    {
+      "name": "matplotlib",
+      "record_sha256": "ca7d684500e7df9af9e7c0651c0d69ac0a4c94481a457acb0d24aa0ce8d95648",
+      "version": "3.7.5"
+    },
+    {
+      "name": "mpmath",
+      "record_sha256": "09cbd04e87d0c5ab64aab08291b31883e4ea27e8d2c640710e0beb1995e86b9b",
+      "version": "1.3.0"
+    },
+    {
+      "name": "mujoco",
+      "record_sha256": "25b74d5a79c0539248091cd266f3b97cddab99afa8a3ae6c1769bfd77a4b2e51",
+      "version": "3.2.6"
+    },
+    {
+      "name": "networkx",
+      "record_sha256": "221ae0a94c75acd963f62b9909b58a2827a8cdfba8f0adcfb4141b598b201779",
+      "version": "3.4.2"
+    },
+    {
+      "name": "numba",
+      "record_sha256": "6a1385f9acce3576045c515add0f70302931752f1d276ba70c74dca21efc2577",
+      "version": "0.56.4"
+    },
+    {
+      "name": "numpy",
+      "record_sha256": "ed12d45d24a5f84be730bce095f992add6387e97c32f9d64197accde3016dc87",
+      "version": "1.23.5"
+    },
+    {
+      "name": "opencv-python-headless",
+      "record_sha256": "f84e5a1252b82ee252d5f46a0c1c0ef74a304d3eaaa88eef3e76b23a38c0c655",
+      "version": "4.9.0.80"
+    },
+    {
+      "name": "packaging",
+      "record_sha256": "f126cfa5a988ba4ff9640e4bf3fd39c0f42fc05a83924b1cbd8e0e81fc2b0a55",
+      "version": "26.4"
+    },
+    {
+      "name": "pillow",
+      "record_sha256": "ed35dcfe478b052c989e8d2cd6bd5a74106dd356536ed7c14af349c7cffe82a7",
+      "version": "12.0.0"
+    },
+    {
+      "name": "PyOpenGL",
+      "record_sha256": "272d2da2b0e48fc99572459d394b1731c210dd956f3e39a934f3bc289f8794df",
+      "version": "3.1.10"
+    },
+    {
+      "name": "pyparsing",
+      "record_sha256": "dbc82867d6a4a3b935f9a9f3f2c876e3056dfffb104e1c8b3a3117d90aa21ad3",
+      "version": "3.3.3"
+    },
+    {
+      "name": "python-dateutil",
+      "record_sha256": "a17d86766c46a890c3d8b1c4ccfa5bb1c6014919f3a3a9da4b8c597f47bf5b33",
+      "version": "3.0.0"
+    },
+    {
+      "name": "PyYAML",
+      "record_sha256": "c14dc8b3b5e8c82c6579d2b36727b95a1b2aa402b94301da7b737e4f63eb64cb",
+      "version": "6.0.3"
+    },
+    {
+      "name": "qpsolvers",
+      "record_sha256": "ee9049b085c3d48238086535ef90d4354cae2ae0cb15d71e552165e6801bfab7",
+      "version": "4.8.2"
+    },
+    {
+      "name": "regex",
+      "record_sha256": "22cf03636608c7dac800a82b0c97fef895bbcff5c1732d3f0d49171c7c92a8b4",
+      "version": "2026.9.29"
+    },
+    {
+      "name": "requests",
+      "record_sha256": "fc8c5216d0e865d815bd04cc240b5adc5d56f6c3dbe9aef3b4ea3b83d735bdfe",
+      "version": "2.34.2"
+    },
+    {
+      "name": "safetensors",
+      "record_sha256": "9592d8bfcc4a9097caddcf2c5d94aeaf974ad063ad52ab82c900c846c7e42857",
+      "version": "0.8.0"
+    },
+    {
+      "name": "scikit-learn",
+      "record_sha256": "f64524c0c55241f68526d045a14bbb17ce047c90d1d6df57122510ea2f59762f",
+      "version": "1.3.2"
+    },
+    {
+      "name": "scipy",
+      "record_sha256": "9df96b351c0569e999a4a987839e04163cf4c5003b8761bcdb9d2d5b4e73339f",
+      "version": "1.11.4"
+    },
+    {
+      "name": "setuptools",
+      "record_sha256": "03f770e022ed5af62052917e3441590b97d7f58ee66e514c343861cc38866d47",
+      "version": "84.2.1"
+    },
+    {
+      "name": "six",
+      "record_sha256": "d16e50f347969b1e1919fb0c88bac4b9c644f5305bcfcfb00f72b646dbd4065d",
+      "version": "1.17.0"
+    },
+    {
+      "name": "sympy",
+      "record_sha256": "1a753cc9a0d75317b31a182685801a3cf0b8d0d1368a574f6b8bbf36a9327fe3",
+      "version": "1.14.0"
+    },
+    {
+      "name": "termcolor",
+      "record_sha256": "c048e77e85e384ecfff84b29d61b71dc985847f1bd3db58c2b2c42ce949dad90",
+      "version": "3.2.0"
+    },
+    {
+      "name": "threadpoolctl",
+      "record_sha256": "617955fc5d2ed883091a76ac01d45b45b7ba071f85289d734889febea57fcc90",
+      "version": "3.5.0"
+    },
+    {
+      "name": "tokenizers",
+      "record_sha256": "7c6dcc4efa10879468557f4d109b8ca3af93e45597e1dfaac1b613ed15377ee5",
+      "version": "0.22.2"
+    },
+    {
+      "direct_url": "https://download-r2.pytorch.org/whl/cpu/torch-2.7.0%2Bcpu-cp310-cp310-manylinux_2_28_aarch64.whl",
+      "name": "torch",
+      "record_sha256": "1e6a94441d470685c823401d25614db177f186969778659b41ad6196128ebcea",
+      "version": "2.7.0+cpu"
+    },
+    {
+      "direct_url": "https://download-r2.pytorch.org/whl/cpu/torchvision-0.22.0-cp310-cp310-manylinux_2_28_aarch64.whl",
+      "name": "torchvision",
+      "record_sha256": "26df0f0894560215ef3bf08daf97bb875de648fc11662c8ef0fd3da6223c9b62",
+      "version": "0.22.0"
+    },
+    {
+      "name": "tqdm",
+      "record_sha256": "a7d38fb86758e29b1819278b07f607f022160946eee6871335fb72da35b37804",
+      "version": "4.67.1"
+    },
+    {
+      "name": "transformers",
+      "record_sha256": "f26b1cebbc46f72e4bf0690302e0074af51d602758959d72f354a2cd9b9077c6",
+      "version": "4.57.1"
+    },
+    {
+      "name": "typeguard",
+      "record_sha256": "09fe9ee964c2d5d736945165aa14a060741b701cc48059f12736dbdef3f4d218",
+      "version": "4.6.1"
+    },
+    {
+      "name": "typing_extensions",
+      "record_sha256": "9e07fea845cac76293d927afa7157a14ecba39b318bc8af236b8de530b7656c1",
+      "version": "4.16.0"
+    },
+    {
+      "name": "tyro",
+      "record_sha256": "45a2a9f59e351a376d9c6c46acd30dcc7ebb281c0c3fd933877ec975b97e0708",
+      "version": "1.0.1"
+    },
+    {
+      "name": "tzdata",
+      "record_sha256": "7264b3a15cf0a62ca4fe8429e35ae78fe380d58878647cefc95c42f19210ad1e",
+      "version": "2026.6"
+    },
+    {
+      "name": "urllib3",
+      "record_sha256": "1753d325c8936a612ecdc947e686ade56b21f591fbb7518330cb0f2f7619c330",
+      "version": "2.8.0"
+    },
+    {
+      "name": "zipp",
+      "record_sha256": "a20f0343c48c6776c03fdb6394f826a6a97f8aff95858cf553a88d3e320572a7",
+      "version": "4.1.2"
+    }
+  ],
+  "pth_files": {
+    "_virtualenv.pth": "import _virtualenv",
+    "distutils-precedence.pth": "import os; var = 'SETUPTOOLS_USE_DISTUTILS'; enabled = os.environ.get(var, 'local') == 'local'; enabled and __import__('_distutils_hack').add_shim(); \n",
+    "matplotlib-3.7.5-py3.10-nspkg.pth": "import sys, types, os;p = os.path.join(sys._getframe(1).f_locals['sitedir'], *('mpl_toolkits',));importlib = __import__('importlib.util');__import__('importlib.machinery');m = sys.modules.setdefault('mpl_toolkits', importlib.util.module_from_spec(importlib.machinery.PathFinder.find_spec('mpl_toolkits', [os.path.dirname(p)])));m = m or sys.modules.setdefault('mpl_toolkits', types.ModuleType('mpl_toolkits'));mp = (m or []) and m.__dict__.setdefault('__path__',[]);(p not in mp) and mp.append(p)\n"
+  },
+  "python": {
+    "implementation": "cpython",
+    "machine": "aarch64",
+    "platform": "linux",
+    "version": "3.10.21"
+  },
+  "python_executable": "${WORKSPACE}/.local/share/uv/python/cpython-3.10.21-linux-aarch64-gnu/bin/python3.10",
+  "record_audit": {
+    "checked_hashed_files": 26387,
+    "different_files": 0,
+    "missing_files": 0
+  },
+  "site_packages": "lib/python3.10/site-packages",
+  "workspace_path": "3floor-thor-robocasa/env-robocasa"
+}

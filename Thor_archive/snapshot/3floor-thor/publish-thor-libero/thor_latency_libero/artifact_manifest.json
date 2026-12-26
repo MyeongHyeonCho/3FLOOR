@@ -1,0 +1,257 @@
+{
+  "run_id": "thor-libero-init0-20261206-121913",
+  "files": {
+    "README.md": {
+      "bytes": 3255,
+      "sha256": "2a1bbc86779e8b8fb471576af951b9dd7d1d17afe63787752cbc0b2c300b963b"
+    },
+    "environment/README.md": {
+      "bytes": 1115,
+      "sha256": "87b9cfc11af26157b546285912053d489fba7fa1621a413459f910b953501387"
+    },
+    "environment/measurement-settings.json": {
+      "bytes": 806,
+      "sha256": "c895043c9f353a87f820d988715ba46732caebe739b6bc4184115acda80167e2"
+    },
+    "environment/platform.txt": {
+      "bytes": 1032,
+      "sha256": "b4b865a026b48abb221f4323504fe5c71bdf7f30b5e973f10ccf54667753f7fc"
+    },
+    "environment/power-and-clocks.json": {
+      "bytes": 2484,
+      "sha256": "04a9dc15c6be9812874f96c13c456f0b60dee16b8a7244a25e113d7dc6515b4f"
+    },
+    "environment/smoke/egl-device-discovery.log": {
+      "bytes": 3548,
+      "sha256": "2efb6567a1f829bec25e9e278d2dda5e6cdb609c8cfd4560e5a91e0c8d787333"
+    },
+    "environment/smoke/gr00t-libero-cuda-smoke.json": {
+      "bytes": 305,
+      "sha256": "a5e17502e02850fd22fc7dbc7c95fdc29a0c9ceca75bc2b02f274df1ea4b9de4"
+    },
+    "environment/smoke/gr00t-libero-model-smoke.json": {
+      "bytes": 626,
+      "sha256": "88712f12b98e8d0357542098614e8a65377e22fa9162f67688149ff6d15447e7"
+    },
+    "environment/smoke/pi-libero-cuda-smoke.json": {
+      "bytes": 288,
+      "sha256": "b89b37d5ae64c795438032990a6a5c1ed1b0fb62e71ef39ee49ae06d29d83660"
+    },
+    "environment/smoke/pi-libero-model-smoke.json": {
+      "bytes": 623,
+      "sha256": "6aea857a420930b5e3b3255765b3a645f5960e07843054376ba6e0b0f10db853"
+    },
+    "environment/smoke/simulator-egl-smoke.log": {
+      "bytes": 12925,
+      "sha256": "fb9ce3ab3f1725d5565bed9c5b7d06537593a0990041ebef2bb6445baf3c74ed"
+    },
+    "environment/smoke/verification.log": {
+      "bytes": 78,
+      "sha256": "3c25516c08cecaa6e887cd68ae40e848e0c40970208a8e601a5b58f5bdd82276"
+    },
+    "environment/software/gr00t-cuda-libraries-install.log": {
+      "bytes": 2281,
+      "sha256": "f8e8530744637de2b74cd38d7d2404292eb65431dec9f9f19b512ee5cc27c43e"
+    },
+    "environment/software/gr00t-libero-packages.txt": {
+      "bytes": 3681,
+      "sha256": "518456a6bca65f3cf7f96a95ff6ff3bb0070730ea43670001b1574ccaef46a6a"
+    },
+    "environment/software/gr00t-native-library-sha256.txt": {
+      "bytes": 514,
+      "sha256": "a35c9fa42e7f1bbe27a07ced5a59a08514a7264a735fc088bfae01e105e9f7db"
+    },
+    "environment/software/gr00t-native-library-source.txt": {
+      "bytes": 121,
+      "sha256": "e51e0456649d105a99595c37c7feaf71bdbf73eaf90d3218de1ac6d5640ef637"
+    },
+    "environment/software/gr00t-runtime-requirements.txt": {
+      "bytes": 1296,
+      "sha256": "7211ea06a3e0f2316e4769c89ed899465eb855e64ad42aa7bbb26b71e71a279b"
+    },
+    "environment/software/pi-libero-packages.txt": {
+      "bytes": 544,
+      "sha256": "f1bae8c97a1a16bbc51ceca376ac9ce9742ec356dac6e0bf657f107cf6e7aa67"
+    },
+    "environment/software/pi-libero-visible-packages.txt": {
+      "bytes": 2744,
+      "sha256": "ae0c5c371e38a92f0fb24d805f324b497749ac30fdd6b78f629a549fed6f9fec"
+    },
+    "environment/software/sim-packages.txt": {
+      "bytes": 2116,
+      "sha256": "8f293e7433eb617c8af84160769a38e2b0305d0edc9536a91333088872f0ad39"
+    },
+    "environment/software/simulator-assets.log": {
+      "bytes": 3023,
+      "sha256": "0908a2e54dfe76903232d3edef4e5951f93d779f650eda6503d7c2ec696c144c"
+    },
+    "environment/software/simulator-imports.log": {
+      "bytes": 3325,
+      "sha256": "b9befd2a0022c9b2155e55c600f63df01b9156c3b72989307d5cc9d6e603c3ac"
+    },
+    "environment/software/simulator-install.log": {
+      "bytes": 30808,
+      "sha256": "dd123aaeae73d4389c3e2a24c3e4cb2b67ccc8dc385f386cef9ea0b49cb73d7c"
+    },
+    "environment/software/simulator-port-sha256.txt": {
+      "bytes": 268,
+      "sha256": "77581a1e148917f656d4f9b5fab343ba6d6876a1a3159613f917094d683e2ce6"
+    },
+    "environment/tegrastats.log.gz": {
+      "bytes": 227208,
+      "sha256": "8a69e72e9bfbf8c5b8e4bca8cc8f992191a40b3f43e236b6d9357fc247113d4e"
+    },
+    "figures/action_latency.pdf": {
+      "bytes": 21824,
+      "sha256": "b7078e6bbc704ab7ac3582393b15a5b19e7553996da24d643b7f7404b245ef04"
+    },
+    "figures/action_latency.png": {
+      "bytes": 328953,
+      "sha256": "f7c676b6a2f71de4cb44cbc87a2bfac5179d267bb096901193d1eaa0a4124f70"
+    },
+    "figures/action_paired_task_difference.pdf": {
+      "bytes": 33309,
+      "sha256": "5d261fe9cd2d37636ad068e2f1c38fb8fb5831510c370559b5273729e7d1399d"
+    },
+    "figures/action_paired_task_difference.png": {
+      "bytes": 413469,
+      "sha256": "7dcbdaed0355d9cce04db8a5c508f04612c549417b54e42ff07de7d8dc156934"
+    },
+    "figures/e2e_latency.pdf": {
+      "bytes": 21514,
+      "sha256": "4600bf7e8186d64375671011cbe525d8ce6a39c2623912419c4dbd2b445fc453"
+    },
+    "figures/e2e_latency.png": {
+      "bytes": 310883,
+      "sha256": "f968ea19d3703d6cdae09b36050e310b516dd564a04920d81a8825a4767bddd0"
+    },
+    "figures/e2e_paired_task_difference.pdf": {
+      "bytes": 33498,
+      "sha256": "08eb0b32edaadeb3749628023005d87c4a3c6a2eca1d55e3062e4dad361a672e"
+    },
+    "figures/e2e_paired_task_difference.png": {
+      "bytes": 436705,
+      "sha256": "eb0abf2405f188f38e2f1ed930db1f6dcd68a6a98d54ad1a2e82f008264a0d72"
+    },
+    "figures/rollout_success.pdf": {
+      "bytes": 18867,
+      "sha256": "e72f06c0b229c2f24ca0a02cbc0608949901093215f7ab205d522af597bb7d4e"
+    },
+    "figures/rollout_success.png": {
+      "bytes": 207153,
+      "sha256": "d559a2afaf6478eaf6568d91f0e86ceb1a83b51dfffbbe7ffd0761d91ebab1b1"
+    },
+    "figures/speedup_vs_dense.pdf": {
+      "bytes": 23724,
+      "sha256": "cd73d221b261c2672eba394c7520fe428ba9eb75bfe0ad173361ad0a0369501e"
+    },
+    "figures/speedup_vs_dense.png": {
+      "bytes": 368979,
+      "sha256": "cf329fed6dde06650bc7dd60c79b4eb5872b796597ef3ad769b45545616fc1b4"
+    },
+    "figures/style-verification.json": {
+      "bytes": 4718,
+      "sha256": "b92fc8512da188008b21c5332895de00144f6ca655e1986291211e9db9877333"
+    },
+    "provenance/Isaac-GR00T.patch": {
+      "bytes": 2199,
+      "sha256": "d45aab96890a727664463f0990feec83a481943a0ec1cb68e05d09be16ea902e"
+    },
+    "provenance/archive-verification.txt": {
+      "bytes": 55,
+      "sha256": "cbd2feed3c3c675df75ba44f7d795867aff4878b3eb37a53a4be1737e0c65cff"
+    },
+    "provenance/checkpoint-download.log": {
+      "bytes": 2348,
+      "sha256": "9c30bb8ba4c2ee94581f0256c95e89b2407b687a4539a778b1c18fbe75747a34"
+    },
+    "provenance/checkpoint-verification.json": {
+      "bytes": 4050,
+      "sha256": "4fd2258e53e950be8a7dcceeb295a62d0e6f75c64900d1af6d7319b2142393e6"
+    },
+    "provenance/dense-input-sha256.json": {
+      "bytes": 12195,
+      "sha256": "fd7072759d0641197cfbcbff9305fcdf741c683890af295a1036c82b869fd36e"
+    },
+    "provenance/expected_eval.json": {
+      "bytes": 4018,
+      "sha256": "e0ece4e611c4a7013f6d056e4684e7e93ae97e7fc974864bb154db254bcde34f"
+    },
+    "provenance/map-index.json": {
+      "bytes": 5055,
+      "sha256": "161aaff96b351f52f002817ca861c999a83f08ffdfd006b5d7509739461d6d73"
+    },
+    "provenance/paired-noise.published.patch": {
+      "bytes": 2199,
+      "sha256": "d45aab96890a727664463f0990feec83a481943a0ec1cb68e05d09be16ea902e"
+    },
+    "provenance/plan.json": {
+      "bytes": 13704,
+      "sha256": "3d8de33480362488e04573bba4869688d09ed8a01cb482b768979ad64d45f1d9"
+    },
+    "provenance/runner-port.patch": {
+      "bytes": 16176,
+      "sha256": "0946e8f2054b7bb209a806a08f1611828854a64cae670ae618b81983d37d6d48"
+    },
+    "provenance/simulator-robosuite-log-path.patch": {
+      "bytes": 749,
+      "sha256": "9024bfed3c182ce802d779eaa7360b3f561808d0a5112d6fffe7cae4ba12e2fe"
+    },
+    "provenance/source-commit.txt": {
+      "bytes": 41,
+      "sha256": "fbb37224a46cc063e40e424e139873d2ed6cc77f02d4e96888c97fefa11454cd"
+    },
+    "provenance/source-revisions.json": {
+      "bytes": 1257,
+      "sha256": "c7cf2124a5112881dfd840bc62247b6515cf4f053e4ca4225f78e1cbb902601e"
+    },
+    "provenance/verification.json": {
+      "bytes": 654,
+      "sha256": "16273df44ca054dda0d1b8147ad9a43d0185bb0f9be7b01e0517bb0b0ef69676"
+    },
+    "raw/gr00t-libero/action.tar.gz": {
+      "bytes": 18086,
+      "sha256": "d54f126868e576dab1f505e54db276dfcf3b77ad1493fcf72ac72284cdd71701"
+    },
+    "raw/gr00t-libero/e2e.tar.gz": {
+      "bytes": 10497,
+      "sha256": "07bcd2303f2565476941cfdd377dde5bcdf43e24f474ea3e1abd18eda0f9355e"
+    },
+    "raw/gr00t-libero/maps.tar.gz": {
+      "bytes": 54389,
+      "sha256": "c60ba32047661df0eccdc9a9892a6fdf04f6aa6bf87f617b5d343539d5961578"
+    },
+    "raw/gr00t-libero/rollouts.tar.gz": {
+      "bytes": 45264,
+      "sha256": "2f77d83662287a1bba630ed547e1b5adccb358b82977c3f1185561737e585060"
+    },
+    "raw/pi-libero/action.tar.gz": {
+      "bytes": 26800,
+      "sha256": "472a7fdde545d9da9979b28971c697dea95056199b5ea59cafc60a134689d354"
+    },
+    "raw/pi-libero/e2e.tar.gz": {
+      "bytes": 10475,
+      "sha256": "6c71fab1ccd0a172c9e4c4de7957812a720034a32f8675ea7ebf938d53726473"
+    },
+    "raw/pi-libero/maps.tar.gz": {
+      "bytes": 78757,
+      "sha256": "4592cf5350cd6b2638a12bc0b82c23a6e5e99e58ec79faaaddfd03a2b470e01a"
+    },
+    "raw/pi-libero/rollouts.tar.gz": {
+      "bytes": 46167,
+      "sha256": "1cb234833562e575ce525a6af976fd6fa60fde0d3a5bb105f1ff2feca14e9d94"
+    },
+    "summary/component_by_step.csv": {
+      "bytes": 10197,
+      "sha256": "ea2b21f01028e737f3f3b982071429e22a53eb9622444057ae50182da5b0aa40"
+    },
+    "summary/paired_task_latency.csv": {
+      "bytes": 42114,
+      "sha256": "b67cfcf78fde3b7033eaa791e9854c8247c32674937ddc12f027b94e30c926c1"
+    },
+    "summary/summary.csv": {
+      "bytes": 4068,
+      "sha256": "6a67e1c868893b53b4d5289c826a69e7d5fe2af46c3314ed4f8e0e58c3f4152b"
+    }
+  }
+}

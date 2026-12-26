@@ -1,0 +1,776 @@
+Using CPython 3.12.3 interpreter at: /usr/bin/python3.12
+Creating virtual environment at: 3floor-thor/env-sim
+Activate with: source 3floor-thor/env-sim/bin/activate
+Using Python 3.12.3 environment at: 3floor-thor/env-sim
+Resolved 138 packages in 1.37s
+   Building hf-libero==0.1.3
+Downloading transformers (13.3MiB)
+Downloading hf-xet (3.9MiB)
+Downloading pydantic-core (2.0MiB)
+Downloading networkx (2.0MiB)
+Downloading robosuite (184.5MiB)
+Downloading tokenizers (3.4MiB)
+Downloading nvidia-cusolver (238.8MiB)
+Downloading nvidia-cuda-nvrtc (42.7MiB)
+Downloading nvidia-cufft (208.1MiB)
+Downloading nvidia-cuda-cccl (3.9MiB)
+Downloading nvidia-cufile (1.2MiB)
+Downloading nvidia-cudnn-cu13 (567.8MiB)
+Downloading nvidia-nvshmem-cu13 (128.9MiB)
+Downloading nvidia-nccl-cu13 (206.0MiB)
+Downloading imageio-ffmpeg (58.1MiB)
+Downloading numba (3.4MiB)
+Downloading kernels (2.1MiB)
+Downloading pillow (6.2MiB)
+Downloading triton (251.1MiB)
+Downloading mujoco (6.0MiB)
+Downloading fonttools (6.5MiB)
+Downloading grpcio (6.8MiB)
+Downloading cuda-bindings (7.0MiB)
+Downloading nvidia-cuda-runtime (2.2MiB)
+Downloading nvidia-cusparse (161.2MiB)
+Downloading nvidia-cuda-cupti (11.2MiB)
+Downloading wandb (18.2MiB)
+Downloading matplotlib (10.2MiB)
+Downloading tensorboard (5.3MiB)
+Downloading torchvision (7.4MiB)
+Downloading torch (461.3MiB)
+Downloading nvidia-nvjitlink (43.2MiB)
+Downloading nvidia-cublas (489.3MiB)
+Downloading scipy (31.4MiB)
+Downloading h5py (5.0MiB)
+Downloading llvmlite (55.6MiB)
+   Building hf-egl-probe==1.0.1
+   Building egl-probe==1.0.2
+ Downloaded nvidia-cufile
+ Downloaded pydantic-core
+  × Failed to build `hf-egl-probe==1.0.1`
+  ├─▶ The build backend returned an error
+  ╰─▶ Call to `setuptools.build_meta:__legacy__.build_wheel` failed (exit
+      status: 1)
+
+      [stdout]
+      running bdist_wheel
+      running build
+      running build_py
+      creating build/lib.linux-aarch64-cpython-312/egl_probe
+      copying egl_probe/__init__.py ->
+      build/lib.linux-aarch64-cpython-312/egl_probe
+      copying egl_probe/get_available_devices.py ->
+      build/lib.linux-aarch64-cpython-312/egl_probe
+      running egg_info
+      writing hf_egl_probe.egg-info/PKG-INFO
+      writing dependency_links to hf_egl_probe.egg-info/dependency_links.txt
+      writing top-level names to hf_egl_probe.egg-info/top_level.txt
+      reading manifest file 'hf_egl_probe.egg-info/SOURCES.txt'
+      reading manifest template 'MANIFEST.in'
+      adding license file 'LICENSE'
+      writing manifest file 'hf_egl_probe.egg-info/SOURCES.txt'
+      copying egl_probe/CMakeLists.txt ->
+      build/lib.linux-aarch64-cpython-312/egl_probe
+      copying egl_probe/query_devices.cpp ->
+      build/lib.linux-aarch64-cpython-312/egl_probe
+      copying egl_probe/test_device.cpp ->
+      build/lib.linux-aarch64-cpython-312/egl_probe
+      creating build/lib.linux-aarch64-cpython-312/egl_probe/glad
+      copying egl_probe/glad/egl.cpp ->
+      build/lib.linux-aarch64-cpython-312/egl_probe/glad
+      copying egl_probe/glad/gl.cpp ->
+      build/lib.linux-aarch64-cpython-312/egl_probe/glad
+      copying egl_probe/glad/glx_dyn.cpp ->
+      build/lib.linux-aarch64-cpython-312/egl_probe/glad
+      copying egl_probe/glad/linmath.h ->
+      build/lib.linux-aarch64-cpython-312/egl_probe/glad
+      creating build/lib.linux-aarch64-cpython-312/egl_probe/glad/EGL
+      copying egl_probe/glad/EGL/eglplatform.h ->
+      build/lib.linux-aarch64-cpython-312/egl_probe/glad/EGL
+      creating build/lib.linux-aarch64-cpython-312/egl_probe/glad/KHR
+      copying egl_probe/glad/KHR/khrplatform.h ->
+      build/lib.linux-aarch64-cpython-312/egl_probe/glad/KHR
+      creating build/lib.linux-aarch64-cpython-312/egl_probe/glad/X11
+      copying egl_probe/glad/X11/X.h ->
+      build/lib.linux-aarch64-cpython-312/egl_probe/glad/X11
+      copying egl_probe/glad/X11/XKBlib.h ->
+      build/lib.linux-aarch64-cpython-312/egl_probe/glad/X11
+      copying egl_probe/glad/X11/Xatom.h ->
+      build/lib.linux-aarch64-cpython-312/egl_probe/glad/X11
+      copying egl_probe/glad/X11/Xfuncproto.h ->
+      build/lib.linux-aarch64-cpython-312/egl_probe/glad/X11
+      copying egl_probe/glad/X11/Xfuncs.h ->
+      build/lib.linux-aarch64-cpython-312/egl_probe/glad/X11
+      copying egl_probe/glad/X11/Xlib.h ->
+      build/lib.linux-aarch64-cpython-312/egl_probe/glad/X11
+      copying egl_probe/glad/X11/XlibConf.h ->
+      build/lib.linux-aarch64-cpython-312/egl_probe/glad/X11
+      copying egl_probe/glad/X11/Xlibint.h ->
+      build/lib.linux-aarch64-cpython-312/egl_probe/glad/X11
+      copying egl_probe/glad/X11/Xmd.h ->
+      build/lib.linux-aarch64-cpython-312/egl_probe/glad/X11
+      copying egl_probe/glad/X11/Xosdefs.h ->
+      build/lib.linux-aarch64-cpython-312/egl_probe/glad/X11
+      copying egl_probe/glad/X11/Xproto.h ->
+      build/lib.linux-aarch64-cpython-312/egl_probe/glad/X11
+      copying egl_probe/glad/X11/Xprotostr.h ->
+      build/lib.linux-aarch64-cpython-312/egl_probe/glad/X11
+      copying egl_probe/glad/X11/Xutil.h ->
+      build/lib.linux-aarch64-cpython-312/egl_probe/glad/X11
+      copying egl_probe/glad/X11/cursorfont.h ->
+      build/lib.linux-aarch64-cpython-312/egl_probe/glad/X11
+      copying egl_probe/glad/X11/keysym.h ->
+      build/lib.linux-aarch64-cpython-312/egl_probe/glad/X11
+      copying egl_probe/glad/X11/keysymdef.h ->
+      build/lib.linux-aarch64-cpython-312/egl_probe/glad/X11
+      creating build/lib.linux-aarch64-cpython-312/egl_probe/glad/X11/extensions
+      copying egl_probe/glad/X11/extensions/XKB.h ->
+      build/lib.linux-aarch64-cpython-312/egl_probe/glad/X11/extensions
+      copying egl_probe/glad/X11/extensions/XKBstr.h ->
+      build/lib.linux-aarch64-cpython-312/egl_probe/glad/X11/extensions
+      copying egl_probe/glad/X11/extensions/XShm.h ->
+      build/lib.linux-aarch64-cpython-312/egl_probe/glad/X11/extensions
+      copying egl_probe/glad/X11/extensions/Xext.h ->
+      build/lib.linux-aarch64-cpython-312/egl_probe/glad/X11/extensions
+      copying egl_probe/glad/X11/extensions/extutil.h ->
+      build/lib.linux-aarch64-cpython-312/egl_probe/glad/X11/extensions
+      copying egl_probe/glad/X11/extensions/shape.h ->
+      build/lib.linux-aarch64-cpython-312/egl_probe/glad/X11/extensions
+      copying egl_probe/glad/X11/extensions/shapeconst.h ->
+      build/lib.linux-aarch64-cpython-312/egl_probe/glad/X11/extensions
+      copying egl_probe/glad/X11/extensions/shm.h ->
+      build/lib.linux-aarch64-cpython-312/egl_probe/glad/X11/extensions
+      creating build/lib.linux-aarch64-cpython-312/egl_probe/glad/glad
+      copying egl_probe/glad/glad/egl.h ->
+      build/lib.linux-aarch64-cpython-312/egl_probe/glad/glad
+      copying egl_probe/glad/glad/gl.h ->
+      build/lib.linux-aarch64-cpython-312/egl_probe/glad/glad
+      copying egl_probe/glad/glad/glx.h ->
+      build/lib.linux-aarch64-cpython-312/egl_probe/glad/glad
+      running build_ext
+
+      [stderr]
+      ${HOME}/.cache/uv/builds-v0/.tmpKLcE46/lib/python3.12/site-packages/setuptools/_distutils/dist.py:318:
+      UserWarning: Unknown distribution option: 'tests_require'
+        warnings.warn(msg)
+      ${HOME}/.cache/uv/builds-v0/.tmpKLcE46/lib/python3.12/site-packages/setuptools/command/build_py.py:215:
+      _Warning: Package 'egl_probe.glad' is absent from the `packages`
+      configuration.
+      !!
+
+      
+      ********************************************************************************
+              ############################
+              # Package would be ignored #
+              ############################
+              Python recognizes 'egl_probe.glad' as an importable package[^1],
+              but it is absent from setuptools' `packages` configuration.
+
+              This leads to an ambiguous overall configuration. If you want to
+      distribute this
+              package, please make sure that 'egl_probe.glad' is explicitly
+      added
+              to the `packages` configuration field.
+
+              Alternatively, you can also rely on setuptools' discovery
+      methods
+              (for example by using
+      `find_namespace_packages(...)`/`find_namespace:`
+              instead of `find_packages(...)`/`find:`).
+
+              You can read more about "package discovery" on setuptools
+      documentation page:
+
+              -
+      https://setuptools.pypa.io/en/latest/userguide/package_discovery.html
+
+              If you don't want 'egl_probe.glad' to be distributed and are
+              already explicitly excluding 'egl_probe.glad' via
+              `find_namespace_packages(...)/find_namespace` or
+      `find_packages(...)/find`,
+              you can try to use `exclude_package_data`, or
+      `include-package-data=False` in
+              combination with a more fine grained `package-data`
+      configuration.
+
+              You can read more about "package data files" on setuptools
+      documentation page:
+
+              - https://setuptools.pypa.io/en/latest/userguide/datafiles.html
+
+
+              [^1]: For Python, any directory (with suitable naming) can be
+      imported,
+                    even if it does not contain any `.py` files.
+                    On the other hand, currently there is no concept of
+      package data
+                    directory, all directories are treated like packages.
+      
+      ********************************************************************************
+
+      !!
+        check.warn(importable)
+      ${HOME}/.cache/uv/builds-v0/.tmpKLcE46/lib/python3.12/site-packages/setuptools/command/build_py.py:215:
+      _Warning: Package 'egl_probe.glad.EGL' is absent from the `packages`
+      configuration.
+      !!
+
+      
+      ********************************************************************************
+              ############################
+              # Package would be ignored #
+              ############################
+              Python recognizes 'egl_probe.glad.EGL' as an importable
+      package[^1],
+              but it is absent from setuptools' `packages` configuration.
+
+              This leads to an ambiguous overall configuration. If you want to
+      distribute this
+              package, please make sure that 'egl_probe.glad.EGL' is
+      explicitly added
+              to the `packages` configuration field.
+
+              Alternatively, you can also rely on setuptools' discovery
+      methods
+              (for example by using
+      `find_namespace_packages(...)`/`find_namespace:`
+              instead of `find_packages(...)`/`find:`).
+
+              You can read more about "package discovery" on setuptools
+      documentation page:
+
+              -
+      https://setuptools.pypa.io/en/latest/userguide/package_discovery.html
+
+              If you don't want 'egl_probe.glad.EGL' to be distributed and are
+              already explicitly excluding 'egl_probe.glad.EGL' via
+              `find_namespace_packages(...)/find_namespace` or
+      `find_packages(...)/find`,
+              you can try to use `exclude_package_data`, or
+      `include-package-data=False` in
+              combination with a more fine grained `package-data`
+      configuration.
+
+              You can read more about "package data files" on setuptools
+      documentation page:
+
+              - https://setuptools.pypa.io/en/latest/userguide/datafiles.html
+
+
+              [^1]: For Python, any directory (with suitable naming) can be
+      imported,
+                    even if it does not contain any `.py` files.
+                    On the other hand, currently there is no concept of
+      package data
+                    directory, all directories are treated like packages.
+      
+      ********************************************************************************
+
+      !!
+        check.warn(importable)
+      ${HOME}/.cache/uv/builds-v0/.tmpKLcE46/lib/python3.12/site-packages/setuptools/command/build_py.py:215:
+      _Warning: Package 'egl_probe.glad.KHR' is absent from the `packages`
+      configuration.
+      !!
+
+      
+      ********************************************************************************
+              ############################
+              # Package would be ignored #
+              ############################
+              Python recognizes 'egl_probe.glad.KHR' as an importable
+      package[^1],
+              but it is absent from setuptools' `packages` configuration.
+
+              This leads to an ambiguous overall configuration. If you want to
+      distribute this
+              package, please make sure that 'egl_probe.glad.KHR' is
+      explicitly added
+              to the `packages` configuration field.
+
+              Alternatively, you can also rely on setuptools' discovery
+      methods
+              (for example by using
+      `find_namespace_packages(...)`/`find_namespace:`
+              instead of `find_packages(...)`/`find:`).
+
+              You can read more about "package discovery" on setuptools
+      documentation page:
+
+              -
+      https://setuptools.pypa.io/en/latest/userguide/package_discovery.html
+
+              If you don't want 'egl_probe.glad.KHR' to be distributed and are
+              already explicitly excluding 'egl_probe.glad.KHR' via
+              `find_namespace_packages(...)/find_namespace` or
+      `find_packages(...)/find`,
+              you can try to use `exclude_package_data`, or
+      `include-package-data=False` in
+              combination with a more fine grained `package-data`
+      configuration.
+
+              You can read more about "package data files" on setuptools
+      documentation page:
+
+              - https://setuptools.pypa.io/en/latest/userguide/datafiles.html
+
+
+              [^1]: For Python, any directory (with suitable naming) can be
+      imported,
+                    even if it does not contain any `.py` files.
+                    On the other hand, currently there is no concept of
+      package data
+                    directory, all directories are treated like packages.
+      
+      ********************************************************************************
+
+      !!
+        check.warn(importable)
+      ${HOME}/.cache/uv/builds-v0/.tmpKLcE46/lib/python3.12/site-packages/setuptools/command/build_py.py:215:
+      _Warning: Package 'egl_probe.glad.X11' is absent from the `packages`
+      configuration.
+      !!
+
+      
+      ********************************************************************************
+              ############################
+              # Package would be ignored #
+              ############################
+              Python recognizes 'egl_probe.glad.X11' as an importable
+      package[^1],
+              but it is absent from setuptools' `packages` configuration.
+
+              This leads to an ambiguous overall configuration. If you want to
+      distribute this
+              package, please make sure that 'egl_probe.glad.X11' is
+      explicitly added
+              to the `packages` configuration field.
+
+              Alternatively, you can also rely on setuptools' discovery
+      methods
+              (for example by using
+      `find_namespace_packages(...)`/`find_namespace:`
+              instead of `find_packages(...)`/`find:`).
+
+              You can read more about "package discovery" on setuptools
+      documentation page:
+
+              -
+      https://setuptools.pypa.io/en/latest/userguide/package_discovery.html
+
+              If you don't want 'egl_probe.glad.X11' to be distributed and are
+              already explicitly excluding 'egl_probe.glad.X11' via
+              `find_namespace_packages(...)/find_namespace` or
+      `find_packages(...)/find`,
+              you can try to use `exclude_package_data`, or
+      `include-package-data=False` in
+              combination with a more fine grained `package-data`
+      configuration.
+
+              You can read more about "package data files" on setuptools
+      documentation page:
+
+              - https://setuptools.pypa.io/en/latest/userguide/datafiles.html
+
+
+              [^1]: For Python, any directory (with suitable naming) can be
+      imported,
+                    even if it does not contain any `.py` files.
+                    On the other hand, currently there is no concept of
+      package data
+                    directory, all directories are treated like packages.
+      
+      ********************************************************************************
+
+      !!
+        check.warn(importable)
+      ${HOME}/.cache/uv/builds-v0/.tmpKLcE46/lib/python3.12/site-packages/setuptools/command/build_py.py:215:
+      _Warning: Package 'egl_probe.glad.X11.extensions' is absent from the
+      `packages` configuration.
+      !!
+
+      
+      ********************************************************************************
+              ############################
+              # Package would be ignored #
+              ############################
+              Python recognizes 'egl_probe.glad.X11.extensions' as an
+      importable package[^1],
+              but it is absent from setuptools' `packages` configuration.
+
+              This leads to an ambiguous overall configuration. If you want to
+      distribute this
+              package, please make sure that 'egl_probe.glad.X11.extensions'
+      is explicitly added
+              to the `packages` configuration field.
+
+              Alternatively, you can also rely on setuptools' discovery
+      methods
+              (for example by using
+      `find_namespace_packages(...)`/`find_namespace:`
+              instead of `find_packages(...)`/`find:`).
+
+              You can read more about "package discovery" on setuptools
+      documentation page:
+
+              -
+      https://setuptools.pypa.io/en/latest/userguide/package_discovery.html
+
+              If you don't want 'egl_probe.glad.X11.extensions' to be
+      distributed and are
+              already explicitly excluding 'egl_probe.glad.X11.extensions' via
+              `find_namespace_packages(...)/find_namespace` or
+      `find_packages(...)/find`,
+              you can try to use `exclude_package_data`, or
+      `include-package-data=False` in
+              combination with a more fine grained `package-data`
+      configuration.
+
+              You can read more about "package data files" on setuptools
+      documentation page:
+
+              - https://setuptools.pypa.io/en/latest/userguide/datafiles.html
+
+
+              [^1]: For Python, any directory (with suitable naming) can be
+      imported,
+                    even if it does not contain any `.py` files.
+                    On the other hand, currently there is no concept of
+      package data
+                    directory, all directories are treated like packages.
+      
+      ********************************************************************************
+
+      !!
+        check.warn(importable)
+      ${HOME}/.cache/uv/builds-v0/.tmpKLcE46/lib/python3.12/site-packages/setuptools/command/build_py.py:215:
+      _Warning: Package 'egl_probe.glad.glad' is absent from the `packages`
+      configuration.
+      !!
+
+      
+      ********************************************************************************
+              ############################
+              # Package would be ignored #
+              ############################
+              Python recognizes 'egl_probe.glad.glad' as an importable
+      package[^1],
+              but it is absent from setuptools' `packages` configuration.
+
+              This leads to an ambiguous overall configuration. If you want to
+      distribute this
+              package, please make sure that 'egl_probe.glad.glad' is
+      explicitly added
+              to the `packages` configuration field.
+
+              Alternatively, you can also rely on setuptools' discovery
+      methods
+              (for example by using
+      `find_namespace_packages(...)`/`find_namespace:`
+              instead of `find_packages(...)`/`find:`).
+
+              You can read more about "package discovery" on setuptools
+      documentation page:
+
+              -
+      https://setuptools.pypa.io/en/latest/userguide/package_discovery.html
+
+              If you don't want 'egl_probe.glad.glad' to be distributed and
+      are
+              already explicitly excluding 'egl_probe.glad.glad' via
+              `find_namespace_packages(...)/find_namespace` or
+      `find_packages(...)/find`,
+              you can try to use `exclude_package_data`, or
+      `include-package-data=False` in
+              combination with a more fine grained `package-data`
+      configuration.
+
+              You can read more about "package data files" on setuptools
+      documentation page:
+
+              - https://setuptools.pypa.io/en/latest/userguide/datafiles.html
+
+
+              [^1]: For Python, any directory (with suitable naming) can be
+      imported,
+                    even if it does not contain any `.py` files.
+                    On the other hand, currently there is no concept of
+      package data
+                    directory, all directories are treated like packages.
+      
+      ********************************************************************************
+
+      !!
+        check.warn(importable)
+      Traceback (most recent call last):
+        File "<string>", line 21, in run
+        File "/usr/lib/python3.12/subprocess.py", line 466, in check_output
+          return run(*popenargs, stdout=PIPE, timeout=timeout, check=True,
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        File "/usr/lib/python3.12/subprocess.py", line 548, in run
+          with Popen(*popenargs, **kwargs) as process:
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        File "/usr/lib/python3.12/subprocess.py", line 1026, in __init__
+          self._execute_child(args, executable, preexec_fn, close_fds,
+        File "/usr/lib/python3.12/subprocess.py", line 1955, in _execute_child
+          raise child_exception_type(errno_num, err_msg, err_filename)
+      FileNotFoundError: [Errno 2] No such file or directory: 'cmake'
+
+      During handling of the above exception, another exception occurred:
+
+      Traceback (most recent call last):
+        File "<string>", line 11, in <module>
+        File
+      "${HOME}/.cache/uv/builds-v0/.tmpKLcE46/lib/python3.12/site-packages/setuptools/build_meta.py",
+      line 438, in build_wheel
+          return _build(['bdist_wheel'])
+                 ^^^^^^^^^^^^^^^^^^^^^^^
+        File
+      "${HOME}/.cache/uv/builds-v0/.tmpKLcE46/lib/python3.12/site-packages/setuptools/build_meta.py",
+      line 429, in _build
+          return self._build_with_temp_dir(
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^
+        File
+      "${HOME}/.cache/uv/builds-v0/.tmpKLcE46/lib/python3.12/site-packages/setuptools/build_meta.py",
+      line 410, in _build_with_temp_dir
+          self.run_setup()
+        File
+      "${HOME}/.cache/uv/builds-v0/.tmpKLcE46/lib/python3.12/site-packages/setuptools/build_meta.py",
+      line 520, in run_setup
+          super().run_setup(setup_script=setup_script)
+        File
+      "${HOME}/.cache/uv/builds-v0/.tmpKLcE46/lib/python3.12/site-packages/setuptools/build_meta.py",
+      line 317, in run_setup
+          exec(code, locals())  # noqa: S102 # exec is intentional here
+          ^^^^^^^^^^^^^^^^^^^^
+        File "<string>", line 50, in <module>
+        File
+      "${HOME}/.cache/uv/builds-v0/.tmpKLcE46/lib/python3.12/site-packages/setuptools/__init__.py",
+      line 117, in setup
+          return distutils.core.setup(**attrs)  # type: ignore[return-value]
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        File
+      "${HOME}/.cache/uv/builds-v0/.tmpKLcE46/lib/python3.12/site-packages/setuptools/_distutils/core.py",
+      line 168, in setup
+          return run_commands(dist)
+                 ^^^^^^^^^^^^^^^^^^
+        File
+      "${HOME}/.cache/uv/builds-v0/.tmpKLcE46/lib/python3.12/site-packages/setuptools/_distutils/core.py",
+      line 184, in run_commands
+          dist.run_commands()
+        File
+      "${HOME}/.cache/uv/builds-v0/.tmpKLcE46/lib/python3.12/site-packages/setuptools/_distutils/dist.py",
+      line 1028, in run_commands
+          self.run_command(cmd)
+        File
+      "${HOME}/.cache/uv/builds-v0/.tmpKLcE46/lib/python3.12/site-packages/setuptools/dist.py",
+      line 1106, in run_command
+          super().run_command(command)
+        File
+      "${HOME}/.cache/uv/builds-v0/.tmpKLcE46/lib/python3.12/site-packages/setuptools/_distutils/dist.py",
+      line 1047, in run_command
+          cmd_obj.run()
+        File
+      "${HOME}/.cache/uv/builds-v0/.tmpKLcE46/lib/python3.12/site-packages/setuptools/command/bdist_wheel.py",
+      line 454, in run
+          self.run_command("build")
+        File
+      "${HOME}/.cache/uv/builds-v0/.tmpKLcE46/lib/python3.12/site-packages/setuptools/_distutils/cmd.py",
+      line 342, in run_command
+          self.distribution.run_command(command)
+        File
+      "${HOME}/.cache/uv/builds-v0/.tmpKLcE46/lib/python3.12/site-packages/setuptools/dist.py",
+      line 1106, in run_command
+          super().run_command(command)
+        File
+      "${HOME}/.cache/uv/builds-v0/.tmpKLcE46/lib/python3.12/site-packages/setuptools/_distutils/dist.py",
+      line 1047, in run_command
+          cmd_obj.run()
+        File
+      "${HOME}/.cache/uv/builds-v0/.tmpKLcE46/lib/python3.12/site-packages/setuptools/_distutils/command/build.py",
+      line 137, in run
+          self.run_command(cmd_name)
+        File
+      "${HOME}/.cache/uv/builds-v0/.tmpKLcE46/lib/python3.12/site-packages/setuptools/_distutils/cmd.py",
+      line 342, in run_command
+          self.distribution.run_command(command)
+        File
+      "${HOME}/.cache/uv/builds-v0/.tmpKLcE46/lib/python3.12/site-packages/setuptools/dist.py",
+      line 1106, in run_command
+          super().run_command(command)
+        File
+      "${HOME}/.cache/uv/builds-v0/.tmpKLcE46/lib/python3.12/site-packages/setuptools/_distutils/dist.py",
+      line 1047, in run_command
+          cmd_obj.run()
+        File "<string>", line 23, in run
+      RuntimeError: CMake must be installed.
+
+
+hint: Build failures usually indicate a problem with the package or the build environment
+2026-12-06T12:21:04+09:00
+cmake version 3.31.8
+
+CMake suite maintained and supported by Kitware (kitware.com/cmake).
+aarch64-conda-linux-gnu-g++ (conda-forge gcc 13.4.0-20) 13.4.0
+Copyright (C) 2023 Free Software Foundation, Inc.
+This is free software; see the source for copying conditions.  There is NO
+warranty; not even for MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.
+
+Using Python 3.12.3 environment at: 3floor-thor/env-sim
+  × No solution found when resolving dependencies:
+  ╰─▶ Because torchvision==0.24.1+cpu has no wheels with a matching
+      platform tag (e.g., `manylinux_2_39_aarch64`) and you require
+      torchvision==0.24.1+cpu, we can conclude that your requirements are
+      unsatisfiable.
+
+hint: Wheels are available for `torchvision` (v0.24.1+cpu) on the following platforms: `manylinux_2_28_x86_64`, `win_amd64`
+2026-12-06T12:21:28+09:00
+Using Python 3.12.3 environment at: 3floor-thor/env-sim
+Resolved 110 packages in 5.65s
+   Building hf-libero==0.1.3
+   Building egl-probe==1.0.2
+   Building hf-egl-probe==1.0.1
+Downloading pillow (6.2MiB)
+Downloading mujoco (6.0MiB)
+Downloading torchvision (2.3MiB)
+Downloading llvmlite (55.6MiB)
+Downloading scipy (31.4MiB)
+Downloading tensorboard (5.3MiB)
+Downloading networkx (2.0MiB)
+Downloading fonttools (6.5MiB)
+Downloading robosuite (184.5MiB)
+Downloading grpcio (6.8MiB)
+Downloading hf-xet (3.9MiB)
+Downloading imageio-ffmpeg (58.1MiB)
+Downloading h5py (5.0MiB)
+Downloading matplotlib (10.2MiB)
+Downloading numba (3.4MiB)
+Downloading wandb (18.2MiB)
+ Downloaded torchvision
+      Built hf-libero==0.1.3
+      Built hf-egl-probe==1.0.1
+      Built egl-probe==1.0.2
+ Downloaded networkx
+ Downloaded numba
+ Downloaded hf-xet
+ Downloaded h5py
+ Downloaded tensorboard
+ Downloaded mujoco
+ Downloaded pillow
+ Downloaded fonttools
+ Downloaded grpcio
+ Downloaded matplotlib
+ Downloaded wandb
+ Downloaded scipy
+ Downloaded llvmlite
+ Downloaded imageio-ffmpeg
+ Downloaded robosuite
+Prepared 20 packages in 1m 16s
+Installed 110 packages in 1.11s
+ + absl-py==2.5.1
+ + annotated-types==0.8.0
+ + antlr4-python3-runtime==4.9.3
+ + anyio==4.16.0
+ + attrs==26.1.0
+ + bddl==1.0.1
+ + certifi==2026.11.20
+ + charset-normalizer==3.5.3
+ + click==8.5.1
+ + cloudpickle==3.1.3
+ + contourpy==1.3.3
+ + cwevals==0.0.1b3
+ + cycler==0.12.1
+ + distro==1.9.0
+ + easydict==1.15
+ + egl-probe==1.0.2
+ + einops==0.8.2
+ + etils==1.15.0
+ + farama-notifications==0.0.6
+ + fastjsonschema==2.22.3
+ + filelock==4.3.3
+ + fonttools==4.69.1
+ + fsspec==2026.9.0
+ + future==1.0.0
+ + glfw==2.11.0
+ + grpcio==1.86.0
+ + gymnasium==0.29.1
+ + h11==0.16.0
+ + h5py==3.16.0
+ + hf-egl-probe==1.0.1
+ + hf-libero==0.1.3
+ + hf-xet==1.8.0
+ + httpcore==1.0.9
+ + httpx==0.29.0
+ + huggingface-hub==0.36.2
+ + hydra-core==1.3.8
+ + idna==3.21
+ + imageio==2.38.2
+ + imageio-ffmpeg==0.8.2
+ + iniconfig==2.3.1
+ + jinja2==3.1.6
+ + jsonschema==4.26.0
+ + jsonschema-specifications==2025.9.1
+ + jupyter-core==5.9.1
+ + jupytext==1.19.7
+ + kiwisolver==1.5.1
+ + llvmlite==0.50.0
+ + markdown==3.11.4
+ + markdown-it-py==4.3.0
+ + markupsafe==3.0.4
+ + matplotlib==3.11.2
+ + mdit-py-plugins==0.7.0
+ + mdurl==0.1.2
+ + mpmath==1.3.0
+ + mujoco==3.3.1
+ + nbformat==5.11.1
+ + networkx==3.7
+ + numba==0.68.1
+ + numpy==1.26.4
+ + omegaconf==2.3.1
+ + opencv-python==4.11.0.86
+ + opentelemetry-api==1.46.1
+ + opentelemetry-exporter-otlp-proto-common==1.46.1
+ + opentelemetry-proto==1.46.1
+ + opentelemetry-sdk==1.46.1
+ + opentelemetry-semantic-conventions==0.67b1
+ + packaging==26.4
+ + pillow==13.0.0
+ + platformdirs==4.14.9
+ + pluggy==1.7.0
+ + protobuf==7.36.2
+ + psutil==7.2.2
+ + pydantic==2.14.4
+ + pydantic-core==2.50.5
+ + pygments==2.21.0
+ + pyopengl==3.1.10
+ + pyparsing==3.3.3
+ + pytest==9.2.0
+ + python-dateutil==4.0.0
+ + pyyaml==6.0.4
+ + referencing==0.37.0
+ + regex==2026.12.2
+ + requests==2.34.2
+ + robomimic==0.2.0
+ + robosuite==1.4.0
+ + rpds-py==2026.9.1
+ + safetensors==0.8.0
+ + scipy==1.17.1
+ + setuptools==84.2.1
+ + sniffio==1.3.1
+ + sympy==1.14.0
+ + tensorboard==2.22.0
+ + tensorboard-data-server==0.7.2
+ + tensorboardx==2.6.5
+ + termcolor==3.3.0
+ + thop==0.1.1.post2209072238
+ + tokenizers==0.22.2
+ + torch==2.9.1+cpu
+ + torchvision==0.24.1 (from https://download-r2.pytorch.org/whl/cpu/torchvision-0.24.1-cp312-cp312-manylinux_2_28_aarch64.whl#sha256=28157649758fb97491de0db478d5d6e73c23b508e54de20adbc35e6b3aa72443)
+ + tqdm==4.70.1
+ + traitlets==5.16.1
+ + transformers==4.57.6
+ + typing-extensions==4.16.0
+ + typing-inspection==0.4.5
+ + tzdata==2026.6
+ + urllib3==2.8.0
+ + wandb==0.31.3
+ + werkzeug==3.1.9
+ + xxhash==4.1.0
+ + zipp==4.1.2

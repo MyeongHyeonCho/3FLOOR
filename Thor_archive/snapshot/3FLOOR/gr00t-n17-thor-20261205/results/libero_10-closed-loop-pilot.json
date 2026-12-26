@@ -1,0 +1,78 @@
+{
+  "scope": "Paired simulation pilot, one held-out init per task",
+  "action_steps_per_query": 8,
+  "episodes": [
+    {
+      "suite": "libero_10",
+      "task_id": 0,
+      "init_index": 1,
+      "task": "LIVING_ROOM_SCENE2_put_both_the_alphabet_soup_and_the_tomato_sauce_in_the_basket",
+      "seed": 5001,
+      "config": "naive_vla",
+      "success": true,
+      "environment_steps": 257,
+      "queries": 33,
+      "settled_state_sha256": "95fc4b678ff6d6d036b71b834dfcd60fb3db3950d5249f33c3a0e17232ffe3e7"
+    },
+    {
+      "suite": "libero_10",
+      "task_id": 0,
+      "init_index": 1,
+      "task": "LIVING_ROOM_SCENE2_put_both_the_alphabet_soup_and_the_tomato_sauce_in_the_basket",
+      "seed": 5001,
+      "config": "reuse_const_time",
+      "success": true,
+      "environment_steps": 260,
+      "queries": 33,
+      "settled_state_sha256": "95fc4b678ff6d6d036b71b834dfcd60fb3db3950d5249f33c3a0e17232ffe3e7"
+    },
+    {
+      "suite": "libero_10",
+      "task_id": 8,
+      "init_index": 1,
+      "task": "KITCHEN_SCENE8_put_both_moka_pots_on_the_stove",
+      "seed": 5801,
+      "config": "naive_vla",
+      "success": true,
+      "environment_steps": 472,
+      "queries": 59,
+      "settled_state_sha256": "41fec8f0304de8480d3a5b5c32c93cdb2c681abf58dd54167a6347bfee419dfb"
+    },
+    {
+      "suite": "libero_10",
+      "task_id": 8,
+      "init_index": 1,
+      "task": "KITCHEN_SCENE8_put_both_moka_pots_on_the_stove",
+      "seed": 5801,
+      "config": "reuse_const_time",
+      "success": false,
+      "environment_steps": 520,
+      "queries": 65,
+      "settled_state_sha256": "41fec8f0304de8480d3a5b5c32c93cdb2c681abf58dd54167a6347bfee419dfb"
+    },
+    {
+      "suite": "libero_10",
+      "task_id": 9,
+      "init_index": 1,
+      "task": "KITCHEN_SCENE6_put_the_yellow_and_white_mug_in_the_microwave_and_close_it",
+      "seed": 5901,
+      "config": "naive_vla",
+      "success": true,
+      "environment_steps": 257,
+      "queries": 33,
+      "settled_state_sha256": "3e59bdb0373b47445a0f2e14523e3cd3c6370027a06c79e37867bfd58441d344"
+    },
+    {
+      "suite": "libero_10",
+      "task_id": 9,
+      "init_index": 1,
+      "task": "KITCHEN_SCENE6_put_the_yellow_and_white_mug_in_the_microwave_and_close_it",
+      "seed": 5901,
+      "config": "reuse_const_time",
+      "success": true,
+      "environment_steps": 255,
+      "queries": 32,
+      "settled_state_sha256": "3e59bdb0373b47445a0f2e14523e3cd3c6370027a06c79e37867bfd58441d344"
+    }
+  ]
+}

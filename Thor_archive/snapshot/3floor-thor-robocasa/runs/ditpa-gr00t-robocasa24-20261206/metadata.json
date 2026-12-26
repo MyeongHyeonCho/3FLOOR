@@ -1,0 +1,139 @@
+{
+  "pair": "gr00t-robocasa",
+  "source_run": "robocasa-round2-seed0-20261206-180253",
+  "tasks": [
+    "PnPCounterToCab",
+    "OpenSingleDoor",
+    "OpenDrawer",
+    "TurnOnStove",
+    "CoffeePressButton"
+  ],
+  "batch_size": 1,
+  "native_steps": 4,
+  "layers": 32,
+  "anchor_step": 0,
+  "reused_steps": [
+    1,
+    2
+  ],
+  "warmups_per_condition": 3,
+  "repeats": 3,
+  "order_seed": 20261206,
+  "active_clock_limits": {
+    "gpc_hz": {
+      "min": 1386000000,
+      "max": 1386000000
+    },
+    "emc_hz": {
+      "min": 4266000000,
+      "max": 4266000000
+    },
+    "policy0_khz": {
+      "min": 2601000,
+      "max": 2601000
+    },
+    "policy10_khz": {
+      "min": 2601000,
+      "max": 2601000
+    },
+    "policy12_khz": {
+      "min": 2601000,
+      "max": 2601000
+    },
+    "policy2_khz": {
+      "min": 2601000,
+      "max": 2601000
+    },
+    "policy4_khz": {
+      "min": 2601000,
+      "max": 2601000
+    },
+    "policy6_khz": {
+      "min": 2601000,
+      "max": 2601000
+    },
+    "policy8_khz": {
+      "min": 2601000,
+      "max": 2601000
+    }
+  },
+  "device": {
+    "pair": "gr00t-robocasa",
+    "arch": "aarch64",
+    "gpu": "NVIDIA Thor",
+    "capability": [
+      11,
+      0
+    ],
+    "memory_bytes": 131856928768,
+    "torch_version": "2.10.0",
+    "cuda_version": "13.0",
+    "transformers_version": "4.51.3",
+    "flash_attn_version": "2.8.4"
+  },
+  "power_mode": "NV Power Mode: 120W\n1",
+  "checkpoint_reference": [
+    {
+      "name": "model-00001-of-00002.safetensors",
+      "sha256": "9710d31d331b79cfa229fd23605ba9ad47e207cb0f4c7722fe0bacdc666c8326",
+      "bytes": 4991091456
+    },
+    {
+      "name": "model-00002-of-00002.safetensors",
+      "sha256": "eb79bbd7893068897cda18c86ed91064e92e20e356dea97bc398bf9c8bf2fa35",
+      "bytes": 1582283096
+    }
+  ],
+  "inputs": {
+    "PnPCounterToCab_s000": {
+      "snapshot_sha256": "a61f5063cca694b9bf5305d90c02903b1e73ae468979468b9026c572533810ed",
+      "initial_observation": "0eb5981e91bfea43b2fa4fb20724ddf150e4e31400d8c4e4e9dff23ddd051344",
+      "initial_state": "0b9f4171691e603896d9836dcf36332bed7485eccfcbcc0864c147d19523ec61",
+      "instruction": "pick the sweet potato from the counter and place it in the cabinet",
+      "task": "PnPCounterToCab",
+      "seed": 0,
+      "noise_seed": 0,
+      "dense_action_sha256": "1bcc2fa0afc2a2d0494cd554c05cc5290d59d70f0a54e43d3b772cf6823ee643"
+    },
+    "OpenSingleDoor_s000": {
+      "snapshot_sha256": "cf97ee82bbc8f12de7dc29776a660877b9a5cc784424db4d66700e2347a12698",
+      "initial_observation": "85558864148ac9369fb27c61a2321be67fcdf1f0c0417935d1ee44194636918e",
+      "initial_state": "9c8eaf7568eebb3e99789c51a22a67f8abf167518884915a2d408d5e65920576",
+      "instruction": "open the microwave door",
+      "task": "OpenSingleDoor",
+      "seed": 0,
+      "noise_seed": 8000,
+      "dense_action_sha256": "3edeebc35f8625cf7126bad25b167eaefe0416e39501afdd8540b2418dbe73e7"
+    },
+    "OpenDrawer_s000": {
+      "snapshot_sha256": "ddf98425670a667ff55d14fad1df705c9c41f915cb655aba64fe5ee251c8d764",
+      "initial_observation": "2f2b44829aa45c90f7527abaeed051bd39bebb2647c415f5146792315c4fb605",
+      "initial_state": "40f25c6985121e944bdfc3fa7eb5d894a86fd5d24f5f339987b289813aaf6903",
+      "instruction": "open the left drawer",
+      "task": "OpenDrawer",
+      "seed": 0,
+      "noise_seed": 12000,
+      "dense_action_sha256": "0b1d449cb564f55d0ce1f36d3223187be5edfe7a89a41d9b2a6acbb121850dd5"
+    },
+    "TurnOnStove_s000": {
+      "snapshot_sha256": "d568a57ad8fed3fd60fbf7596d27af7ab7e16c56ddf81e5dfebc0087b50e5f5f",
+      "initial_observation": "83e003b66abd687ea4722407e81ea292912d316c80d0b6f31beef7428685dffa",
+      "initial_state": "ae5e10aca72b0ebbd1fb5e53dfaf6a870c6bdbee2dce71b3dadddce8de91948f",
+      "instruction": "turn on the rear left burner of the stove",
+      "task": "TurnOnStove",
+      "seed": 0,
+      "noise_seed": 14000,
+      "dense_action_sha256": "5a8ae93b570f52239c127928bda8a12a5f7caaaa45adcad34a778eeebf215f98"
+    },
+    "CoffeePressButton_s000": {
+      "snapshot_sha256": "bfee6c6cf1f7fa102eb0e0873e5ba099d068df9e3e48b46c47c702138fa4d154",
+      "initial_observation": "c40cabeea10cb10d516719d92db243a47827532aa8ba842a4cd81889210eaa52",
+      "initial_state": "dcd5585a5ad938694e2158d0df28d8d56f89e8968a921f9f64cb68ba1e6fb285",
+      "instruction": "press the button on the coffee machine to serve coffee",
+      "task": "CoffeePressButton",
+      "seed": 0,
+      "noise_seed": 21000,
+      "dense_action_sha256": "7299fd287b6b83ab978f2bc9fc76258496e3672faa09c63414e27f53ebdb17d9"
+    }
+  }
+}

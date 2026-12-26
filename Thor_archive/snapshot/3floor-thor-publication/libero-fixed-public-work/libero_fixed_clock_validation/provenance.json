@@ -1,0 +1,32 @@
+{
+  "fixed_run": "thor-libero-fixed-recheck-20261206-205003",
+  "original_source_sha256": {
+    "clock-coverage-by-call.csv": "a92822cad4ece6e9e3784ffb3e9710f851b133c0ac6bbc43151d0719ce5532f2",
+    "clock-verification.json": "aa6c9a3f57575c633a824088628f870343dd6152ace693f9f1804c881f000a52",
+    "logs/clock-limits-end.json": "8733a5c2ce7e48c099b7fa80fd305bda3861f8a303bd8ee6c422f3d4a33eaa63",
+    "logs/clock-limits-start.json": "8733a5c2ce7e48c099b7fa80fd305bda3861f8a303bd8ee6c422f3d4a33eaa63",
+    "logs/clocks.csv": "2fad4964f54c8d16783eb186eb7ba180dd26aa3f8515a94bb8fa99fc1dff1b06",
+    "logs/code-sha256.txt": "4232cd4d8e092896f4f9f81bf2459756851eefe7aa092584c384eaed36543c05",
+    "logs/host-start.txt": "3743ca0f09050317c4bf1a83be8253216e48fc9b5c2c2e91908b4de2e8ac5ee3",
+    "logs/run.log": "896f9e7c6f174e27b8fddf061b58033dd13d201aefbf9a5d3d8b7771dc4ae3f2",
+    "logs/tegrastats.log": "3a624df64716737092ced05e002255394ccf430f02e462ed7a05efb22a322475",
+    "source-result-files.sha256": "5d6aa6921a0fa40e03b018e57b328d8d01af992bd64c255990f91bfa20d1ec56",
+    "verification-latency.json": "268ad689d10e502f2ba22f6870baea9155eadd862ec3c1427a656acb91a3778d"
+  },
+  "published_member_sha256": {
+    "clock-coverage-by-call.csv": "a92822cad4ece6e9e3784ffb3e9710f851b133c0ac6bbc43151d0719ce5532f2",
+    "clock-verification.json": "aa6c9a3f57575c633a824088628f870343dd6152ace693f9f1804c881f000a52",
+    "logs/clock-limits-end.json": "8733a5c2ce7e48c099b7fa80fd305bda3861f8a303bd8ee6c422f3d4a33eaa63",
+    "logs/clock-limits-start.json": "8733a5c2ce7e48c099b7fa80fd305bda3861f8a303bd8ee6c422f3d4a33eaa63",
+    "logs/clocks.csv": "2fad4964f54c8d16783eb186eb7ba180dd26aa3f8515a94bb8fa99fc1dff1b06",
+    "logs/code-sha256.txt": "e0a1211afcb6bbd198efcd0b32b2009c0b2925c294c9e2a6ee6b15817f814787",
+    "logs/host-start.txt": "26e82de83e8096c7d1181550932fd29492083822940a135c23dd3e2a26c50499",
+    "logs/run.log": "58857fb5007bbdfb01b132bf88470425abcf15a235d44fa8f5c738f16743e8b1",
+    "logs/tegrastats.log": "3a624df64716737092ced05e002255394ccf430f02e462ed7a05efb22a322475",
+    "source-result-files.sha256": "5d6aa6921a0fa40e03b018e57b328d8d01af992bd64c255990f91bfa20d1ec56",
+    "verification-latency.json": "268ad689d10e502f2ba22f6870baea9155eadd862ec3c1427a656acb91a3778d"
+  },
+  "published_archive_sha256": "6124f10cdd9fe92d40dcf571456be9a781d2d1d62d2248c09ab675c9c677bda6",
+  "redaction": "Host name, GPU UUID, and absolute home paths use publication placeholders.",
+  "source_run": "thor-libero-init0-20261206-121913"
+}

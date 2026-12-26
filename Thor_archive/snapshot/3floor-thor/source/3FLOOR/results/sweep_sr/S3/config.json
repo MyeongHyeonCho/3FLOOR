@@ -1,0 +1,25 @@
+{
+ "name": "S3",
+ "family": "S",
+ "steps": 3,
+ "saved_nominal": 0.7,
+ "mode": "eager",
+ "gpu_state_at_start": {
+  "gpu": 1,
+  "util": 0,
+  "own_sm": 0,
+  "util_excl_self": 0,
+  "used_mb": 25988,
+  "total_mb": 48935,
+  "free_mb": 22416,
+  "free_incl_self_mb": 22416,
+  "other_procs": [
+   {
+    "pid": 3764909,
+    "mem_mb": 25978,
+    "user": "sbkim"
+   }
+  ],
+  "time": "2026-12-04T16:51:15"
+ }
+}

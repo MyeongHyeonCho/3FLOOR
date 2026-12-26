@@ -1,0 +1,13 @@
+[
+  {
+    "model": "pi05",
+    "baseline_samples": 50,
+    "hierarchy_nodes": {
+      "hierarchy": 863,
+      "coarse_hierarchy": 16
+    },
+    "denoise_steps": 10,
+    "sweep_cases": 11,
+    "valid": true
+  }
+]

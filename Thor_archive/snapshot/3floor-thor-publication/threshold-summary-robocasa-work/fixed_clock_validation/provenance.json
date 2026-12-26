@@ -1,0 +1,31 @@
+{
+  "fixed_run": "robocasa-fixed-recheck-20261206-195935",
+  "source_run": "robocasa-round2-seed0-20261206-180253",
+  "original_source_sha256": {
+    "clock-coverage-by-call.csv": "acf4fa0f693986c20d5ffcc12c0af939bc87f14cba21b3499040962df99637a9",
+    "clock-verification.json": "28ff79b63bdd50b866388a1efbc4b8a4e3d5e72ee2b49372c14e7a0bd052c2a3",
+    "logs/clock-limits-end.json": "8733a5c2ce7e48c099b7fa80fd305bda3861f8a303bd8ee6c422f3d4a33eaa63",
+    "logs/clock-limits-start.json": "8733a5c2ce7e48c099b7fa80fd305bda3861f8a303bd8ee6c422f3d4a33eaa63",
+    "logs/clocks.csv": "bf3453602fa1a2a754b32f1ba63968bf8c61f33fde77f97e4fb7c39640263834",
+    "logs/code-sha256.txt": "7ca2a5c3d42ac099dd5172e7640521304e157cf6ad37b53a9b85926582bfb168",
+    "logs/host-start.txt": "54cda71ba97aeaf8ea2e93fe51be0181dc530461b11ab580154a0e4c0e9b5aad",
+    "logs/run.log": "163c62cc944fb527f7f03ca56b0f31f046d4d3535a8c2e09d5cd390d6ad78e0e",
+    "logs/tegrastats.log": "1ea5882165c1a4735d8fe673cd3432d2953fa6f66a4fe16ce3b561f4b3fda4b3",
+    "verification-latency.json": "6e6b1398e2f43316f1a1f77590fc4ce1176cf4b15eb704f25e9acb1bb64279c0"
+  },
+  "original_source_manifest_sha256": "d709a3d809fadec9264902dbb614be30b9d4f884bfc1d98a43cae4047b11b9ff",
+  "published_member_sha256": {
+    "clock-coverage-by-call.csv": "acf4fa0f693986c20d5ffcc12c0af939bc87f14cba21b3499040962df99637a9",
+    "clock-verification.json": "28ff79b63bdd50b866388a1efbc4b8a4e3d5e72ee2b49372c14e7a0bd052c2a3",
+    "logs/clock-limits-end.json": "8733a5c2ce7e48c099b7fa80fd305bda3861f8a303bd8ee6c422f3d4a33eaa63",
+    "logs/clock-limits-start.json": "8733a5c2ce7e48c099b7fa80fd305bda3861f8a303bd8ee6c422f3d4a33eaa63",
+    "logs/clocks.csv": "bf3453602fa1a2a754b32f1ba63968bf8c61f33fde77f97e4fb7c39640263834",
+    "logs/code-sha256.txt": "6742c69b5b228c810428ae72d1676522337f0eaa236463e7c9146b63be49b552",
+    "logs/host-start.txt": "fc4a8d5232ce43d9873100d53b92abac297ed76cb25d7d0207734e694fb11a34",
+    "logs/run.log": "e6d5616ed5c4a3242b43a7f4df5563b3255f39b8fc7d9b0efc5d3634eb5eba08",
+    "logs/tegrastats.log": "1ea5882165c1a4735d8fe673cd3432d2953fa6f66a4fe16ce3b561f4b3fda4b3",
+    "verification-latency.json": "6e6b1398e2f43316f1a1f77590fc4ce1176cf4b15eb704f25e9acb1bb64279c0"
+  },
+  "published_telemetry_archive_sha256": "238b25a99fd8d2c6eec14f39bf40c099e4878c81a191288b221d6e97d48d365f",
+  "redaction": "Host name, GPU UUID, and absolute home paths use publication placeholders."
+}

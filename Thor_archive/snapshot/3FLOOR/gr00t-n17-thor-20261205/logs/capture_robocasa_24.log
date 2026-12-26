@@ -1,0 +1,80 @@
+[robosuite WARNING] No private macro file found! (macros.py:53)
+[robosuite WARNING] It is recommended to use a private macro file (macros.py:54)
+[robosuite WARNING] To setup, run: python /home/myeonghyeon_cho/cosmos-policy-runtime/robocasa-venv-drifted-20260826T1650KST/lib/python3.10/site-packages/robosuite/scripts/setup_macros.py (macros.py:55)
+[robosuite WARNING] Could not import robosuite_models. Some robots may not be available. If you want to use these robots, please install robosuite_models from source (https://github.com/ARISE-Initiative/robosuite_models) or through pip install. (__init__.py:30)
+[robosuite WARNING] Could not load the mink-based whole-body IK. Make sure you install related import properly, otherwise you will not be able to use the default IK controller setting for GR1 robot. (__init__.py:40)
+WARNING: mimicgen environments not imported since mimicgen is not installed!
+[robosuite WARNING] No private macro file found! (macros.py:53)
+[robosuite WARNING] It is recommended to use a private macro file (macros.py:54)
+[robosuite WARNING] To setup, run: python /home/myeonghyeon_cho/cosmos-policy-runtime/robocasa-venv-drifted-20260826T1650KST/lib/python3.10/site-packages/robosuite/scripts/setup_macros.py (macros.py:55)
+[robosuite WARNING] No private macro file found! (macros.py:53)
+[robosuite WARNING] It is recommended to use a private macro file (macros.py:54)
+[robosuite WARNING] To setup, run: python /home/myeonghyeon_cho/cosmos-policy-runtime/robocasa-venv-drifted-20260826T1650KST/lib/python3.10/site-packages/robosuite/scripts/setup_macros.py (macros.py:55)
+[robosuite WARNING] No private macro file found! (macros.py:53)
+[robosuite WARNING] It is recommended to use a private macro file (macros.py:54)
+[robosuite WARNING] To setup, run: python /home/myeonghyeon_cho/cosmos-policy-runtime/robocasa-venv-drifted-20260826T1650KST/lib/python3.10/site-packages/robosuite/scripts/setup_macros.py (macros.py:55)
+[robosuite WARNING] Could not import robosuite_models. Some robots may not be available. If you want to use these robots, please install robosuite_models from source (https://github.com/ARISE-Initiative/robosuite_models) or through pip install. (__init__.py:30)
+[robosuite WARNING] Could not load the mink-based whole-body IK. Make sure you install related import properly, otherwise you will not be able to use the default IK controller setting for GR1 robot. (__init__.py:40)
+[robosuite WARNING] Could not import robosuite_models. Some robots may not be available. If you want to use these robots, please install robosuite_models from source (https://github.com/ARISE-Initiative/robosuite_models) or through pip install. (__init__.py:30)
+[robosuite WARNING] Could not load the mink-based whole-body IK. Make sure you install related import properly, otherwise you will not be able to use the default IK controller setting for GR1 robot. (__init__.py:40)
+[robosuite WARNING] Could not import robosuite_models. Some robots may not be available. If you want to use these robots, please install robosuite_models from source (https://github.com/ARISE-Initiative/robosuite_models) or through pip install. (__init__.py:30)
+[robosuite WARNING] Could not load the mink-based whole-body IK. Make sure you install related import properly, otherwise you will not be able to use the default IK controller setting for GR1 robot. (__init__.py:40)
+[robosuite INFO] Loading controller configuration from: /home/myeonghyeon_cho/cosmos-policy-runtime/robocasa-venv-drifted-20260826T1650KST/lib/python3.10/site-packages/robosuite/controllers/config/robots/default_pandaomron.json (composite_controller_factory.py:121)
+[robosuite INFO] Loading controller configuration from: /home/myeonghyeon_cho/cosmos-policy-runtime/robocasa-venv-drifted-20260826T1650KST/lib/python3.10/site-packages/robosuite/controllers/config/robots/default_pandaomron.json (composite_controller_factory.py:121)
+[robosuite INFO] Loading controller configuration from: /home/myeonghyeon_cho/cosmos-policy-runtime/robocasa-venv-drifted-20260826T1650KST/lib/python3.10/site-packages/robosuite/controllers/config/robots/default_pandaomron.json (composite_controller_factory.py:121)
+[robosuite INFO] Loading controller configuration from: /home/myeonghyeon_cho/cosmos-policy-runtime/robocasa-venv-drifted-20260826T1650KST/lib/python3.10/site-packages/robosuite/controllers/config/robots/default_pandaomron.json (composite_controller_factory.py:121)
+1/28 calibration PnPCounterToMicrowave seed 20004
+[robosuite INFO] Loading controller configuration from: /home/myeonghyeon_cho/cosmos-policy-runtime/robocasa-venv-drifted-20260826T1650KST/lib/python3.10/site-packages/robosuite/controllers/config/robots/default_pandaomron.json (composite_controller_factory.py:121)
+2/28 calibration PnPMicrowaveToCounter seed 20005
+3/28 calibration TurnOffStove seed 20015
+[robosuite INFO] Loading controller configuration from: /home/myeonghyeon_cho/cosmos-policy-runtime/robocasa-venv-drifted-20260826T1650KST/lib/python3.10/site-packages/robosuite/controllers/config/robots/default_pandaomron.json (composite_controller_factory.py:121)
+4/28 calibration CoffeeSetupMug seed 20019
+[robosuite INFO] Loading controller configuration from: /home/myeonghyeon_cho/cosmos-policy-runtime/robocasa-venv-drifted-20260826T1650KST/lib/python3.10/site-packages/robosuite/controllers/config/robots/default_pandaomron.json (composite_controller_factory.py:121)
+5/28 evaluation PnPCounterToCab seed 10000
+[robosuite INFO] Loading controller configuration from: /home/myeonghyeon_cho/cosmos-policy-runtime/robocasa-venv-drifted-20260826T1650KST/lib/python3.10/site-packages/robosuite/controllers/config/robots/default_pandaomron.json (composite_controller_factory.py:121)
+6/28 evaluation PnPCabToCounter seed 10001
+[robosuite INFO] Loading controller configuration from: /home/myeonghyeon_cho/cosmos-policy-runtime/robocasa-venv-drifted-20260826T1650KST/lib/python3.10/site-packages/robosuite/controllers/config/robots/default_pandaomron.json (composite_controller_factory.py:121)
+7/28 evaluation PnPCounterToSink seed 10002
+[robosuite INFO] Loading controller configuration from: /home/myeonghyeon_cho/cosmos-policy-runtime/robocasa-venv-drifted-20260826T1650KST/lib/python3.10/site-packages/robosuite/controllers/config/robots/default_pandaomron.json (composite_controller_factory.py:121)
+8/28 evaluation PnPSinkToCounter seed 10003
+[robosuite INFO] Loading controller configuration from: /home/myeonghyeon_cho/cosmos-policy-runtime/robocasa-venv-drifted-20260826T1650KST/lib/python3.10/site-packages/robosuite/controllers/config/robots/default_pandaomron.json (composite_controller_factory.py:121)
+[robosuite INFO] Loading controller configuration from: /home/myeonghyeon_cho/cosmos-policy-runtime/robocasa-venv-drifted-20260826T1650KST/lib/python3.10/site-packages/robosuite/controllers/config/robots/default_pandaomron.json (composite_controller_factory.py:121)
+9/28 evaluation PnPCounterToMicrowave seed 10004
+10/28 evaluation PnPMicrowaveToCounter seed 10005
+[robosuite INFO] Loading controller configuration from: /home/myeonghyeon_cho/cosmos-policy-runtime/robocasa-venv-drifted-20260826T1650KST/lib/python3.10/site-packages/robosuite/controllers/config/robots/default_pandaomron.json (composite_controller_factory.py:121)
+11/28 evaluation PnPCounterToStove seed 10006
+[robosuite INFO] Loading controller configuration from: /home/myeonghyeon_cho/cosmos-policy-runtime/robocasa-venv-drifted-20260826T1650KST/lib/python3.10/site-packages/robosuite/controllers/config/robots/default_pandaomron.json (composite_controller_factory.py:121)
+[robosuite INFO] Loading controller configuration from: /home/myeonghyeon_cho/cosmos-policy-runtime/robocasa-venv-drifted-20260826T1650KST/lib/python3.10/site-packages/robosuite/controllers/config/robots/default_pandaomron.json (composite_controller_factory.py:121)
+12/28 evaluation PnPStoveToCounter seed 10007
+[robosuite INFO] Loading controller configuration from: /home/myeonghyeon_cho/cosmos-policy-runtime/robocasa-venv-drifted-20260826T1650KST/lib/python3.10/site-packages/robosuite/controllers/config/robots/default_pandaomron.json (composite_controller_factory.py:121)
+13/28 evaluation OpenSingleDoor seed 10008
+14/28 evaluation CloseSingleDoor seed 10009
+[robosuite INFO] Loading controller configuration from: /home/myeonghyeon_cho/cosmos-policy-runtime/robocasa-venv-drifted-20260826T1650KST/lib/python3.10/site-packages/robosuite/controllers/config/robots/default_pandaomron.json (composite_controller_factory.py:121)
+[robosuite INFO] Loading controller configuration from: /home/myeonghyeon_cho/cosmos-policy-runtime/robocasa-venv-drifted-20260826T1650KST/lib/python3.10/site-packages/robosuite/controllers/config/robots/default_pandaomron.json (composite_controller_factory.py:121)
+15/28 evaluation OpenDoubleDoor seed 10010
+[robosuite INFO] Loading controller configuration from: /home/myeonghyeon_cho/cosmos-policy-runtime/robocasa-venv-drifted-20260826T1650KST/lib/python3.10/site-packages/robosuite/controllers/config/robots/default_pandaomron.json (composite_controller_factory.py:121)
+[robosuite INFO] Loading controller configuration from: /home/myeonghyeon_cho/cosmos-policy-runtime/robocasa-venv-drifted-20260826T1650KST/lib/python3.10/site-packages/robosuite/controllers/config/robots/default_pandaomron.json (composite_controller_factory.py:121)
+16/28 evaluation CloseDoubleDoor seed 10011
+17/28 evaluation OpenDrawer seed 10012
+18/28 evaluation CloseDrawer seed 10013
+[robosuite INFO] Loading controller configuration from: /home/myeonghyeon_cho/cosmos-policy-runtime/robocasa-venv-drifted-20260826T1650KST/lib/python3.10/site-packages/robosuite/controllers/config/robots/default_pandaomron.json (composite_controller_factory.py:121)
+19/28 evaluation TurnOnStove seed 10014
+[robosuite INFO] Loading controller configuration from: /home/myeonghyeon_cho/cosmos-policy-runtime/robocasa-venv-drifted-20260826T1650KST/lib/python3.10/site-packages/robosuite/controllers/config/robots/default_pandaomron.json (composite_controller_factory.py:121)
+20/28 evaluation TurnOffStove seed 10015
+[robosuite INFO] Loading controller configuration from: /home/myeonghyeon_cho/cosmos-policy-runtime/robocasa-venv-drifted-20260826T1650KST/lib/python3.10/site-packages/robosuite/controllers/config/robots/default_pandaomron.json (composite_controller_factory.py:121)
+21/28 evaluation TurnOnSinkFaucet seed 10016
+[robosuite INFO] Loading controller configuration from: /home/myeonghyeon_cho/cosmos-policy-runtime/robocasa-venv-drifted-20260826T1650KST/lib/python3.10/site-packages/robosuite/controllers/config/robots/default_pandaomron.json (composite_controller_factory.py:121)
+22/28 evaluation TurnOffSinkFaucet seed 10017
+[robosuite INFO] Loading controller configuration from: /home/myeonghyeon_cho/cosmos-policy-runtime/robocasa-venv-drifted-20260826T1650KST/lib/python3.10/site-packages/robosuite/controllers/config/robots/default_pandaomron.json (composite_controller_factory.py:121)
+23/28 evaluation TurnSinkSpout seed 10018
+[robosuite INFO] Loading controller configuration from: /home/myeonghyeon_cho/cosmos-policy-runtime/robocasa-venv-drifted-20260826T1650KST/lib/python3.10/site-packages/robosuite/controllers/config/robots/default_pandaomron.json (composite_controller_factory.py:121)
+[robosuite INFO] Loading controller configuration from: /home/myeonghyeon_cho/cosmos-policy-runtime/robocasa-venv-drifted-20260826T1650KST/lib/python3.10/site-packages/robosuite/controllers/config/robots/default_pandaomron.json (composite_controller_factory.py:121)
+24/28 evaluation CoffeeSetupMug seed 10019
+25/28 evaluation CoffeeServeMug seed 10020
+[robosuite INFO] Loading controller configuration from: /home/myeonghyeon_cho/cosmos-policy-runtime/robocasa-venv-drifted-20260826T1650KST/lib/python3.10/site-packages/robosuite/controllers/config/robots/default_pandaomron.json (composite_controller_factory.py:121)
+26/28 evaluation CoffeePressButton seed 10021
+27/28 evaluation TurnOnMicrowave seed 10022
+28/28 evaluation TurnOffMicrowave seed 10023
+WARNING: mimicgen environments not imported since mimicgen is not installed!
+WARNING: mimicgen environments not imported since mimicgen is not installed!
+WARNING: mimicgen environments not imported since mimicgen is not installed!

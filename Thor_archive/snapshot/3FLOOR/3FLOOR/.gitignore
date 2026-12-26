@@ -1,0 +1,19 @@
+# 대용량 관측/롤아웃 데이터 (Hinton 전용, Thor에 불필요)
+obs/
+obs_pool/
+# 실패 케이스 액션 덤프, GIF
+*.npz
+*.gif
+# 실행 로그/상태/캐시
+logs/
+STATUS
+__pycache__/
+*.pyc
+# Thor 패키지에 필요한 샘플 관측만 예외로 포함
+!thor/sample_obs.pt
+# 실행 중 작업 claim 파일
+*.claim
+# 설치 산출물
+third_party/
+thor/.venv/
+thor/results_thor/

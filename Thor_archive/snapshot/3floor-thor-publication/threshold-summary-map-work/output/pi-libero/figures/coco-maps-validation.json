@@ -1,0 +1,350 @@
+{
+  "style": "CoCo Style Figure v1.6",
+  "requested_font": "Calibri",
+  "actual_font": "Liberation Sans",
+  "font_size_pt": 24,
+  "palette": [
+    "#000000",
+    "#FF0000",
+    "#FFC000",
+    "#92D050",
+    "#0070C0"
+  ],
+  "plot_border_pt": 1.2,
+  "legend_border_pt": 1.2,
+  "major_grid_pt": 0.6,
+  "reference_line_pt": 2.0,
+  "default_data_line_pt": 2.6,
+  "png_dpi": 300,
+  "legend_plot_gap_in": 0.18,
+  "figures": {
+    "01_threshold_maps_098_096": {
+      "size_cm": [
+        74.83,
+        13.130000000000003
+      ],
+      "axes": [
+        {
+          "y_scale": "linear",
+          "major_y_ticks": [
+            0.0,
+            5.0,
+            10.0,
+            17.0
+          ],
+          "y_limits": [
+            -0.5,
+            17.5
+          ]
+        },
+        {
+          "y_scale": "linear",
+          "major_y_ticks": [
+            0.0,
+            5.0,
+            10.0,
+            17.0
+          ],
+          "y_limits": [
+            -0.5,
+            17.5
+          ]
+        }
+      ],
+      "legend_gaps_pt": [
+        [
+          257.1222,
+          257.1222,
+          257.1222,
+          257.1222,
+          257.1222
+        ]
+      ]
+    },
+    "01_threshold_maps_094_092": {
+      "size_cm": [
+        74.83,
+        13.130000000000003
+      ],
+      "axes": [
+        {
+          "y_scale": "linear",
+          "major_y_ticks": [
+            0.0,
+            5.0,
+            10.0,
+            17.0
+          ],
+          "y_limits": [
+            -0.5,
+            17.5
+          ]
+        },
+        {
+          "y_scale": "linear",
+          "major_y_ticks": [
+            0.0,
+            5.0,
+            10.0,
+            17.0
+          ],
+          "y_limits": [
+            -0.5,
+            17.5
+          ]
+        }
+      ],
+      "legend_gaps_pt": [
+        [
+          257.1222,
+          257.1222,
+          257.1222,
+          257.1222,
+          257.1222
+        ]
+      ]
+    },
+    "01_threshold_maps_090_088": {
+      "size_cm": [
+        74.83,
+        13.130000000000003
+      ],
+      "axes": [
+        {
+          "y_scale": "linear",
+          "major_y_ticks": [
+            0.0,
+            5.0,
+            10.0,
+            17.0
+          ],
+          "y_limits": [
+            -0.5,
+            17.5
+          ]
+        },
+        {
+          "y_scale": "linear",
+          "major_y_ticks": [
+            0.0,
+            5.0,
+            10.0,
+            17.0
+          ],
+          "y_limits": [
+            -0.5,
+            17.5
+          ]
+        }
+      ],
+      "legend_gaps_pt": [
+        [
+          257.1222,
+          257.1222,
+          257.1222,
+          257.1222,
+          257.1222
+        ]
+      ]
+    },
+    "01_threshold_maps_086_084": {
+      "size_cm": [
+        74.83,
+        13.130000000000003
+      ],
+      "axes": [
+        {
+          "y_scale": "linear",
+          "major_y_ticks": [
+            0.0,
+            5.0,
+            10.0,
+            17.0
+          ],
+          "y_limits": [
+            -0.5,
+            17.5
+          ]
+        },
+        {
+          "y_scale": "linear",
+          "major_y_ticks": [
+            0.0,
+            5.0,
+            10.0,
+            17.0
+          ],
+          "y_limits": [
+            -0.5,
+            17.5
+          ]
+        }
+      ],
+      "legend_gaps_pt": [
+        [
+          257.1222,
+          257.1222,
+          257.1222,
+          257.1222,
+          257.1222
+        ]
+      ]
+    },
+    "01_threshold_maps_082_080": {
+      "size_cm": [
+        74.83,
+        13.130000000000003
+      ],
+      "axes": [
+        {
+          "y_scale": "linear",
+          "major_y_ticks": [
+            0.0,
+            5.0,
+            10.0,
+            17.0
+          ],
+          "y_limits": [
+            -0.5,
+            17.5
+          ]
+        },
+        {
+          "y_scale": "linear",
+          "major_y_ticks": [
+            0.0,
+            5.0,
+            10.0,
+            17.0
+          ],
+          "y_limits": [
+            -0.5,
+            17.5
+          ]
+        }
+      ],
+      "legend_gaps_pt": [
+        [
+          257.1222,
+          257.1222,
+          257.1222,
+          257.1222,
+          257.1222
+        ]
+      ]
+    },
+    "01_threshold_maps_078": {
+      "size_cm": [
+        37.41,
+        12.42
+      ],
+      "axes": [
+        {
+          "y_scale": "linear",
+          "major_y_ticks": [
+            0.0,
+            5.0,
+            10.0,
+            17.0
+          ],
+          "y_limits": [
+            -0.5,
+            17.5
+          ]
+        }
+      ],
+      "legend_gaps_pt": [
+        [
+          50.9204,
+          50.9204,
+          50.9204,
+          50.9204,
+          50.9204
+        ]
+      ]
+    },
+    "02_branch_reuse": {
+      "size_cm": [
+        74.83,
+        13.130000000000003
+      ],
+      "axes": [
+        {
+          "y_scale": "linear",
+          "major_y_ticks": [
+            0.0,
+            2.0,
+            4.0,
+            6.0,
+            8.0,
+            10.0
+          ],
+          "y_limits": [
+            10.5,
+            -0.5
+          ]
+        },
+        {
+          "y_scale": "linear",
+          "major_y_ticks": [
+            0.0,
+            2.0,
+            4.0,
+            6.0,
+            8.0,
+            10.0
+          ],
+          "y_limits": [
+            10.5,
+            -0.5
+          ]
+        }
+      ],
+      "legend_gaps_pt": [
+        [
+          231.4387,
+          231.4387,
+          231.4387,
+          231.4387,
+          231.4387,
+          231.4387
+        ]
+      ]
+    },
+    "02b_map_changes": {
+      "size_cm": [
+        74.83,
+        13.130000000000003
+      ],
+      "axes": [
+        {
+          "y_scale": "linear",
+          "major_y_ticks": [
+            0.0,
+            50.0,
+            100.0,
+            150.0
+          ],
+          "y_limits": [
+            0.0,
+            150.0
+          ]
+        },
+        {
+          "y_scale": "linear",
+          "major_y_ticks": [
+            0.0,
+            50.0,
+            100.0,
+            150.0
+          ],
+          "y_limits": [
+            0.0,
+            150.0
+          ]
+        }
+      ],
+      "legend_gaps_pt": []
+    }
+  }
+}

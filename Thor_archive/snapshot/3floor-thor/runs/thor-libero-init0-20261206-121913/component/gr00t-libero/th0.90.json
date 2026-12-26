@@ -1,0 +1,232 @@
+{
+  "pair": "gr00t-libero",
+  "condition": "th0.90",
+  "map_sha256": "366069e0cc60be6c43cab4dd7493af76facbcf494f4f017909b29ab502db656e",
+  "steps": 4,
+  "reused_cells_per_call": 130,
+  "batch_size": 1,
+  "warmups": 3,
+  "n": 13,
+  "input_manifest_sha256": "4e30a52676de3ce99a8825ba42652a4cd9fac6f667bc6ab4c0eff3443736dbaa",
+  "gpu": "NVIDIA Thor",
+  "gpu_uuid": "a7c66ad2-6dbb-0ab8-c1a2-37ba6dba3600",
+  "hostname": "coco-jetson-thor",
+  "torch_version": "2.10.0",
+  "cuda_version": "13.0",
+  "matmul_precision": "high",
+  "timing_boundary": "GR00T N1.6 action head's AlternateVLDiT.forward, summed over four calls; includes DiT timestep encoding, 32 transformer blocks and internal output modulation/normalization/projection; excludes backbone, action encoder, external action decoder, Euler update and policy processing.",
+  "measurement": "sum of same-stream CUDA event spans, one span per denoising forward",
+  "verified_matching_action_hashes": 13,
+  "median_ms": 93.84428787231445,
+  "p90_ms": 97.27122077941894,
+  "samples": [
+    {
+      "episode_id": "libero_spatial_t00_i00",
+      "suite": "libero_spatial",
+      "task": 0,
+      "init": 0,
+      "noise_seed": 1000000,
+      "initial_observation_sha256": "a7a6f169adae4cc8392b50e1231ff097b9f13761964a3505ed73b2a38c720add",
+      "action_sha256": "2cfbfdd98bdcb7ffe4ff87eebcd71e53f2e5a489c6a17e9895e97a44778b23c5",
+      "component_ms": 89.10092735290527,
+      "step_ms": [
+        36.42591857910156,
+        10.444831848144531,
+        21.22742462158203,
+        21.00275230407715
+      ]
+    },
+    {
+      "episode_id": "libero_spatial_t01_i00",
+      "suite": "libero_spatial",
+      "task": 1,
+      "init": 0,
+      "noise_seed": 1100000,
+      "initial_observation_sha256": "1e7b2d92155ed18566a0c5414f141a60735b443945a651ba3b7dbf4a7583ef8b",
+      "action_sha256": "8de40012471633df64045888fb6f9d48ec7afe5a86d09d810faf805f90740d54",
+      "component_ms": 88.17747497558594,
+      "step_ms": [
+        36.359649658203125,
+        10.241888046264648,
+        20.950944900512695,
+        20.62499237060547
+      ]
+    },
+    {
+      "episode_id": "libero_spatial_t02_i00",
+      "suite": "libero_spatial",
+      "task": 2,
+      "init": 0,
+      "noise_seed": 1200000,
+      "initial_observation_sha256": "4b0e0f264c57377551355a78b18fea8be197cab081e78238d23a2f0bdfcde387",
+      "action_sha256": "409c9fc7027aa007a4807c3bf5b20353fba6be09cf073f86b3956d0357eea96c",
+      "component_ms": 94.84246349334717,
+      "step_ms": [
+        42.410560607910156,
+        10.684767723083496,
+        20.803071975708008,
+        20.944063186645508
+      ]
+    },
+    {
+      "episode_id": "libero_spatial_t03_i00",
+      "suite": "libero_spatial",
+      "task": 3,
+      "init": 0,
+      "noise_seed": 1300000,
+      "initial_observation_sha256": "51021c64b5f85bc3873ab8dd13b28f58feab0ce00a37cd582df78fefae85879e",
+      "action_sha256": "6aa022f9acd082bdda2eca84763a60c113bd501f27c574e647aabd8f4b6179f3",
+      "component_ms": 90.97590446472168,
+      "step_ms": [
+        38.75564956665039,
+        10.509056091308594,
+        21.035263061523438,
+        20.675935745239258
+      ]
+    },
+    {
+      "episode_id": "libero_spatial_t04_i00",
+      "suite": "libero_spatial",
+      "task": 4,
+      "init": 0,
+      "noise_seed": 1400000,
+      "initial_observation_sha256": "7c1af5087f97607633238e5af33701b851ede2a06d930d8ff030dc707d32a798",
+      "action_sha256": "d5bcc3a0ece54f5f85354fece6bf87ce6cbd7f2b21f31e70aaf7825d9e7c0308",
+      "component_ms": 93.78255939483643,
+      "step_ms": [
+        40.10054397583008,
+        11.54918384552002,
+        21.46963119506836,
+        20.66320037841797
+      ]
+    },
+    {
+      "episode_id": "libero_spatial_t05_i00",
+      "suite": "libero_spatial",
+      "task": 5,
+      "init": 0,
+      "noise_seed": 1500000,
+      "initial_observation_sha256": "a8bfe19aeecff89e0e584f493652aedbf3e4a95a9dd925618e9e6122341a424a",
+      "action_sha256": "79dde17f4ce64a33af7c42c715557670f23b4c96ef441db521c17d71337f158f",
+      "component_ms": 91.50124740600586,
+      "step_ms": [
+        38.720096588134766,
+        10.396415710449219,
+        21.18297576904297,
+        21.201759338378906
+      ]
+    },
+    {
+      "episode_id": "libero_spatial_t06_i00",
+      "suite": "libero_spatial",
+      "task": 6,
+      "init": 0,
+      "noise_seed": 1600000,
+      "initial_observation_sha256": "fd996aa54c8f611a36338d4eb3e01210c3327e93b6ee79aa9d3f362f486d3f74",
+      "action_sha256": "92ac5cdcf7237c7edcebc4bf4f4a2752213679820f0acedf77322668c33ba524",
+      "component_ms": 96.80307197570801,
+      "step_ms": [
+        44.2869758605957,
+        11.221599578857422,
+        20.909408569335938,
+        20.385087966918945
+      ]
+    },
+    {
+      "episode_id": "libero_spatial_t07_i00",
+      "suite": "libero_spatial",
+      "task": 7,
+      "init": 0,
+      "noise_seed": 1700000,
+      "initial_observation_sha256": "bd9c259525ec080c26981a55b64ea5736a757678f7b28ac83408404d26f217dd",
+      "action_sha256": "a67cb903d87c690e05066eaf2f98352703048723ffed1bfb92091c2ba8a570aa",
+      "component_ms": 102.55772495269775,
+      "step_ms": [
+        47.55833435058594,
+        11.63811206817627,
+        21.996639251708984,
+        21.364639282226562
+      ]
+    },
+    {
+      "episode_id": "libero_spatial_t08_i00",
+      "suite": "libero_spatial",
+      "task": 8,
+      "init": 0,
+      "noise_seed": 1800000,
+      "initial_observation_sha256": "7fab8a03bbf678bbc3928c3d83bf0ab72137cfeea0b89c2da4c0399225195f1f",
+      "action_sha256": "0edb626af11fe51e5d760cedcc306def1ad2ef57df8a1aad922ed6cb4e525d11",
+      "component_ms": 97.38825798034668,
+      "step_ms": [
+        43.603553771972656,
+        11.026111602783203,
+        21.736064910888672,
+        21.02252769470215
+      ]
+    },
+    {
+      "episode_id": "libero_spatial_t09_i00",
+      "suite": "libero_spatial",
+      "task": 9,
+      "init": 0,
+      "noise_seed": 1900000,
+      "initial_observation_sha256": "e0a82fab7066646fbdc560c844e08edfa9c9ff997d5b5056dd3ef0e6b2cd71a2",
+      "action_sha256": "f6f4423f2b41914f949a63b73addcd0449842c82fbcaca97080fa2fada35b5e6",
+      "component_ms": 92.65020942687988,
+      "step_ms": [
+        39.29401779174805,
+        10.31884765625,
+        21.847583770751953,
+        21.189760208129883
+      ]
+    },
+    {
+      "episode_id": "libero_10_t00_i00",
+      "suite": "libero_10",
+      "task": 0,
+      "init": 0,
+      "noise_seed": 5000000,
+      "initial_observation_sha256": "e8e5b8080eb4188f7e4817979bc207b70d1028eb37ebbe3ac7552c4d00fa5265",
+      "action_sha256": "e2a7de9496ae04aafb06a8be0577c6664f3b36af447294185aaccb6006ac9087",
+      "component_ms": 94.27494239807129,
+      "step_ms": [
+        41.78627014160156,
+        10.62063980102539,
+        20.89971160888672,
+        20.968320846557617
+      ]
+    },
+    {
+      "episode_id": "libero_10_t08_i00",
+      "suite": "libero_10",
+      "task": 8,
+      "init": 0,
+      "noise_seed": 5800000,
+      "initial_observation_sha256": "f2dc556cfc69b50cf473fe9c6de3397ec5b4e985df057b25e258f0ca347d53bb",
+      "action_sha256": "f2ba385a469233fab6638c6de6d41dc6128de2db17edc3393a7dec7b2ef3a607",
+      "component_ms": 93.84428787231445,
+      "step_ms": [
+        41.51286315917969,
+        10.575296401977539,
+        20.749248504638672,
+        21.006879806518555
+      ]
+    },
+    {
+      "episode_id": "libero_10_t09_i00",
+      "suite": "libero_10",
+      "task": 9,
+      "init": 0,
+      "noise_seed": 5900000,
+      "initial_observation_sha256": "7a82684c9a8b6845436efb696fcd05ed9a40affc1cdc517fd3079bd6c47e57c9",
+      "action_sha256": "b64bd12d596971fc0e7293e443c3b5482b8948e371fdec9d9ef29022862aaecb",
+      "component_ms": 95.23372650146484,
+      "step_ms": [
+        43.05372619628906,
+        10.874719619750977,
+        20.791648864746094,
+        20.51363182067871
+      ]
+    }
+  ]
+}

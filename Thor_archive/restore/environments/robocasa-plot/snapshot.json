@@ -1,0 +1,84 @@
+{
+  "creation": {
+    "home": "/usr/bin",
+    "implementation": "CPython",
+    "include-system-site-packages": "false",
+    "uv": "0.12.5",
+    "version_info": "3.12.3"
+  },
+  "external_links": {},
+  "packages": [
+    {
+      "name": "contourpy",
+      "record_sha256": "e20dca748f341e5f911f48e14f26d23efdee5b6855d9ab8b86d6ddef4cfdaac4",
+      "version": "1.4.0"
+    },
+    {
+      "name": "cycler",
+      "record_sha256": "cbcbee5f18d75bd4935199b135aa33c3ed62df14991110a35c428883798d7979",
+      "version": "0.12.1"
+    },
+    {
+      "name": "fonttools",
+      "record_sha256": "b6055f44d14f9d6478424402980f5822bccbfdf9413daa8043fbd6b3d2a1ee66",
+      "version": "4.69.1"
+    },
+    {
+      "name": "kiwisolver",
+      "record_sha256": "1c387be47aa34f7a1ed99a4ea70911b73521dd14b2764e5ef430cd9e6ebf46e8",
+      "version": "1.5.1"
+    },
+    {
+      "name": "matplotlib",
+      "record_sha256": "54f5b7f67865e4c80b9f22f90f6d372cb90394cea84e8f75c2d02910017b18d3",
+      "version": "3.10.8"
+    },
+    {
+      "name": "numpy",
+      "record_sha256": "2f75abc6f335b52feca6ebd1406b4918eb5fcd837da2d3c031f1e758423188a9",
+      "version": "2.5.5"
+    },
+    {
+      "name": "packaging",
+      "record_sha256": "f126cfa5a988ba4ff9640e4bf3fd39c0f42fc05a83924b1cbd8e0e81fc2b0a55",
+      "version": "26.4"
+    },
+    {
+      "name": "pillow",
+      "record_sha256": "3238b5ee72eb0b2f9c1cd58a92e942439af5d487c5ccc52719436ffae0ea82b4",
+      "version": "13.0.0"
+    },
+    {
+      "name": "pyparsing",
+      "record_sha256": "dbc82867d6a4a3b935f9a9f3f2c876e3056dfffb104e1c8b3a3117d90aa21ad3",
+      "version": "3.3.3"
+    },
+    {
+      "name": "python-dateutil",
+      "record_sha256": "8eb8af9b580133411716fcc5be769bb547e537bc127a4a6ebf2d92e182e80cfd",
+      "version": "4.0.0"
+    },
+    {
+      "name": "tzdata",
+      "record_sha256": "7264b3a15cf0a62ca4fe8429e35ae78fe380d58878647cefc95c42f19210ad1e",
+      "version": "2026.6"
+    }
+  ],
+  "pth_files": {
+    "_virtualenv.pth": "import _virtualenv"
+  },
+  "python": {
+    "implementation": "cpython",
+    "machine": "aarch64",
+    "platform": "linux",
+    "version": "3.12.3"
+  },
+  "python_executable": "/usr/bin/python3.12",
+  "record_audit": {
+    "checked_hashed_files": 2810,
+    "different_files": 0,
+    "missing_files": 0
+  },
+  "site_packages": "lib/python3.12/site-packages",
+  "workspace_path": "3floor-thor-robocasa/env-plot"
+}

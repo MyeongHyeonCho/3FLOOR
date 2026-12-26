@@ -1,0 +1,408 @@
+{
+  "report": "/home/myeonghyeon_cho/deeplearning_cse/final_project/reports/index.html",
+  "model_count": 2,
+  "measured_model_count": 2,
+  "completed_model_count": 2,
+  "figures": [
+    {
+      "key": "overview_wall_distribution_ecdf",
+      "title": "실측 latency 분포와 ECDF",
+      "caption": "기준 측정의 동기화된 host wall time. 점 하나는 inference 한 번이며 ECDF는 실측 관측의 누적 비율입니다. 모델별 입력·정밀도·denoising 설정이 다르면 순수 모델 속도 순위로 해석할 수 없습니다. Box는 Q1–Q3, 중앙선은 median, whisker는 1.5×IQR 범위 내 관측입니다.",
+      "model_id": "overview",
+      "files": {
+        "png": "plots/overview_wall_distribution_ecdf.png",
+        "svg": "plots/overview_wall_distribution_ecdf.svg",
+        "pdf": "plots/overview_wall_distribution_ecdf.pdf"
+      }
+    },
+    {
+      "key": "overview_baseline_comparison",
+      "title": "기준 latency 비교",
+      "caption": "막대는 median, 검은 구간은 관측 minimum–p95입니다. 신뢰구간이 아닙니다. p95·p99는 NumPy 선형 보간의 표본 분위수이며 작은 표본에서는 tail 추정이 불안정합니다.",
+      "model_id": "overview",
+      "files": {
+        "png": "plots/overview_baseline_comparison.png",
+        "svg": "plots/overview_baseline_comparison.svg",
+        "pdf": "plots/overview_baseline_comparison.pdf"
+      }
+    },
+    {
+      "key": "overview_static_parameter_storage",
+      "title": "실제 로딩된 파라미터와 dtype 기반 저장량 (latency 아님)",
+      "caption": "CPU에서 실제 checkpoint를 strict-load한 모델의 parameter element 수입니다. 오른쪽은 dtype별 원소 수×원소 byte 크기로 계산한 파라미터 저장량이며 GPU peak memory, KV cache, activation, allocator reserve, checkpoint 파일 크기와 다릅니다. 파라미터 수만으로 실행 속도를 추정할 수 없습니다.",
+      "model_id": "overview",
+      "files": {
+        "png": "plots/overview_static_parameter_storage.png",
+        "svg": "plots/overview_static_parameter_storage.svg",
+        "pdf": "plots/overview_static_parameter_storage.pdf"
+      }
+    },
+    {
+      "key": "pi05_static_architecture",
+      "title": "소스·CPU 검증 기반 실행 구조 (latency 아님)",
+      "caption": "공식 소스·checkpoint 설정과 CPU strict-load/전처리 검증에서 확인한 구조입니다. 박스 크기와 화살표 길이는 시간이나 비중을 나타내지 않습니다. GPU latency 관측이 없는 상태에서도 검증 가능한 구조 정보이며 실제 inference latency는 별도 GPU 측정 후에만 표시합니다.",
+      "model_id": "pi05",
+      "files": {
+        "png": "plots/pi05_static_architecture.png",
+        "svg": "plots/pi05_static_architecture.svg",
+        "pdf": "plots/pi05_static_architecture.pdf"
+      }
+    },
+    {
+      "key": "pi05_request_sequence",
+      "title": "반복 측정 안정성",
+      "caption": "실행 순서대로 표시한 기준 측정입니다. CUDA event span에는 stream의 launch gap이 포함될 수 있으며 순수 GPU kernel 실행시간과 다릅니다. host/device 차이는 host 전용 작업만을 정확히 분리한 값이 아닙니다.",
+      "model_id": "pi05",
+      "files": {
+        "png": "plots/pi05_request_sequence.png",
+        "svg": "plots/pi05_request_sequence.svg",
+        "pdf": "plots/pi05_request_sequence.pdf"
+      }
+    },
+    {
+      "key": "pi05_stage_partition",
+      "title": "상위 단계별 가산 분해",
+      "caption": "Coarse method instrumentation root 평균 247.568 ms를 직접 자식 구간과 parent residual로 분해했습니다. 분모는 기준 wall latency나 다른 계측 pass가 아닙니다. Residual은 부모 span−직접 자식 span 합이며 host launch gap·계측 경계·계측되지 않은 실행이 포함될 수 있습니다.",
+      "model_id": "pi05",
+      "files": {
+        "png": "plots/pi05_stage_partition.png",
+        "svg": "plots/pi05_stage_partition.svg",
+        "pdf": "plots/pi05_stage_partition.pdf"
+      }
+    },
+    {
+      "key": "pi05_hierarchy_icicle",
+      "title": "계층별 비례 면적 지도",
+      "caption": "가로 폭은 instrumented CUDA-stream span에 비례합니다. 각 깊이에서 자식과 residual을 부모 폭 안에 배치했으며 x축 배치는 실제 실행 timestamp를 나타내지 않습니다. 서로 다른 깊이의 값을 합산하지 마세요. 작은 구간의 정확한 이름과 값은 아래 확장 가능한 계층에서 확인할 수 있습니다.",
+      "model_id": "pi05",
+      "files": {
+        "png": "plots/pi05_hierarchy_icicle.png",
+        "svg": "plots/pi05_hierarchy_icicle.svg",
+        "pdf": "plots/pi05_hierarchy_icicle.pdf"
+      }
+    },
+    {
+      "key": "pi05_denoising_steps",
+      "title": "Denoising 반복별 비용",
+      "caption": "계측된 각 반복 구간의 평균입니다. GR00T의 step 계측은 DiT transformer만 포함하며 action encoder/decoder와 Euler update는 제외합니다. π0.5는 denoise_step 함수이며 바깥 Euler update는 제외합니다. 따라서 두 모델의 step 계측 범위가 다릅니다. 누적 곡선은 기록된 순차 구간만 합하며 VLM prefix·입출력 처리 등을 포함하지 않습니다.",
+      "model_id": "pi05",
+      "files": {
+        "png": "plots/pi05_denoising_steps.png",
+        "svg": "plots/pi05_denoising_steps.svg",
+        "pdf": "plots/pi05_denoising_steps.pdf"
+      }
+    },
+    {
+      "key": "pi05_denoise_layer_heatmap",
+      "title": "Denoising step × layer heatmap",
+      "caption": "같은 색 척도로 반복 step과 layer의 instrumented stream span을 비교합니다. 회색은 관측 누락이며 0이 아닙니다. nested layer가 포함되면 셀 전체의 합은 end-to-end latency가 아닙니다.",
+      "model_id": "pi05",
+      "files": {
+        "png": "plots/pi05_denoise_layer_heatmap.png",
+        "svg": "plots/pi05_denoise_layer_heatmap.svg",
+        "pdf": "plots/pi05_denoise_layer_heatmap.pdf"
+      }
+    },
+    {
+      "key": "pi05_top_inclusive_layers",
+      "title": "Inclusive layer 비용 순위",
+      "caption": "상위 24개 이하의 계측된 layer span을 내림차순으로 표시합니다. 호출이 여러 번 발생한 layer는 기록된 inference당 합산값입니다. 부모와 자식 layer를 동시에 포함할 수 있으므로 막대들을 합산하거나 전체 latency 비율로 해석하지 마세요.",
+      "model_id": "pi05",
+      "files": {
+        "png": "plots/pi05_top_inclusive_layers.png",
+        "svg": "plots/pi05_top_inclusive_layers.svg",
+        "pdf": "plots/pi05_top_inclusive_layers.pdf"
+      }
+    },
+    {
+      "key": "pi05_operator_pareto",
+      "title": "Operator kernel 비용과 Pareto",
+      "caption": "torch.profiler의 self CUDA kernel duration을 사용하며 같은 operator 이름의 서로 다른 input shape 기록은 합쳤습니다. 포착된 전체 profiler 실행의 합계이며 기준 inference 한 번의 wall latency가 아닙니다. 누적 비율의 분모는 입력 operator 목록의 self CUDA 합입니다. kernel 간 overlap 또는 불완전한 operator 목록이 있으면 wall latency의 가산 분해가 되지 않습니다.",
+      "model_id": "pi05",
+      "files": {
+        "png": "plots/pi05_operator_pareto.png",
+        "svg": "plots/pi05_operator_pareto.svg",
+        "pdf": "plots/pi05_operator_pareto.pdf"
+      }
+    },
+    {
+      "key": "pi05_sweep_denoise_steps",
+      "title": "denoise_steps sweep",
+      "caption": "각 설정에서 실제 측정된 기준 wall latency의 median과 p10–p90입니다. 오류 막대는 표본 분위수 범위이며 신뢰구간이 아닙니다. 오른쪽은 1000/median(ms)로 계산한 순차 inference 호출 처리율입니다. 한 호출은 한 batch이며 batch 안의 sample 수를 곱하지 않았습니다. 로봇 제어 주파수나 action horizon을 곱한 유효 처리량을 뜻하지 않습니다. 설정 변경에 따른 행동 품질은 이 실험으로 평가하지 않았습니다.",
+      "model_id": "pi05",
+      "files": {
+        "png": "plots/pi05_sweep_denoise_steps.png",
+        "svg": "plots/pi05_sweep_denoise_steps.svg",
+        "pdf": "plots/pi05_sweep_denoise_steps.pdf"
+      }
+    },
+    {
+      "key": "pi05_sweep_batch_size",
+      "title": "batch_size sweep",
+      "caption": "각 설정에서 실제 측정된 기준 wall latency의 median과 p10–p90입니다. 오류 막대는 표본 분위수 범위이며 신뢰구간이 아닙니다. 오른쪽은 1000/median(ms)로 계산한 순차 inference 호출 처리율입니다. 한 호출은 한 batch이며 batch 안의 sample 수를 곱하지 않았습니다. 로봇 제어 주파수나 action horizon을 곱한 유효 처리량을 뜻하지 않습니다. 설정 변경에 따른 행동 품질은 이 실험으로 평가하지 않았습니다.",
+      "model_id": "pi05",
+      "files": {
+        "png": "plots/pi05_sweep_batch_size.png",
+        "svg": "plots/pi05_sweep_batch_size.svg",
+        "pdf": "plots/pi05_sweep_batch_size.pdf"
+      }
+    },
+    {
+      "key": "pi05_sweep_active_camera_masks",
+      "title": "active_camera_masks sweep",
+      "caption": "각 설정에서 실제 측정된 기준 wall latency의 median과 p10–p90입니다. 오류 막대는 표본 분위수 범위이며 신뢰구간이 아닙니다. 오른쪽은 1000/median(ms)로 계산한 순차 inference 호출 처리율입니다. 한 호출은 한 batch이며 batch 안의 sample 수를 곱하지 않았습니다. 로봇 제어 주파수나 action horizon을 곱한 유효 처리량을 뜻하지 않습니다. 설정 변경에 따른 행동 품질은 이 실험으로 평가하지 않았습니다.",
+      "model_id": "pi05",
+      "files": {
+        "png": "plots/pi05_sweep_active_camera_masks.png",
+        "svg": "plots/pi05_sweep_active_camera_masks.svg",
+        "pdf": "plots/pi05_sweep_active_camera_masks.pdf"
+      }
+    },
+    {
+      "key": "pi05_instrumentation_overhead",
+      "title": "계측에 따른 latency 변화",
+      "caption": "기준 실행, coarse method 계측, detailed method+module 계측의 별도 실행 wall latency를 비교합니다. 막대는 median, 점은 원본 관측입니다. 서로 다른 반복에서 얻은 값이며 차이를 instrumentation만의 인과적 overhead로 단정하지 않습니다. torch.profiler의 별도 CUPTI capture overhead는 이 그래프에 포함되지 않습니다.",
+      "model_id": "pi05",
+      "files": {
+        "png": "plots/pi05_instrumentation_overhead.png",
+        "svg": "plots/pi05_instrumentation_overhead.svg",
+        "pdf": "plots/pi05_instrumentation_overhead.pdf"
+      }
+    },
+    {
+      "key": "pi05_baseline_repeat",
+      "title": "실험 전후 baseline 재측정",
+      "caption": "최초 baseline과 sweep 이후 같은 native 설정으로 복원한 baseline을 표시합니다. x축은 각 pass 안의 반복 번호이며 두 선은 동시 측정이 아닙니다. 온도·clock·캐시·시간 경과에 따른 drift 가능성을 확인하는 자료입니다.",
+      "model_id": "pi05",
+      "files": {
+        "png": "plots/pi05_baseline_repeat.png",
+        "svg": "plots/pi05_baseline_repeat.svg",
+        "pdf": "plots/pi05_baseline_repeat.pdf"
+      }
+    },
+    {
+      "key": "groot_n17_static_architecture",
+      "title": "소스·CPU 검증 기반 실행 구조 (latency 아님)",
+      "caption": "공식 소스·checkpoint 설정과 CPU strict-load/전처리 검증에서 확인한 구조입니다. 박스 크기와 화살표 길이는 시간이나 비중을 나타내지 않습니다. GPU latency 관측이 없는 상태에서도 검증 가능한 구조 정보이며 실제 inference latency는 별도 GPU 측정 후에만 표시합니다.",
+      "model_id": "groot_n17",
+      "files": {
+        "png": "plots/groot_n17_static_architecture.png",
+        "svg": "plots/groot_n17_static_architecture.svg",
+        "pdf": "plots/groot_n17_static_architecture.pdf"
+      }
+    },
+    {
+      "key": "groot_n17_request_sequence",
+      "title": "반복 측정 안정성",
+      "caption": "실행 순서대로 표시한 기준 측정입니다. CUDA event span에는 stream의 launch gap이 포함될 수 있으며 순수 GPU kernel 실행시간과 다릅니다. host/device 차이는 host 전용 작업만을 정확히 분리한 값이 아닙니다.",
+      "model_id": "groot_n17",
+      "files": {
+        "png": "plots/groot_n17_request_sequence.png",
+        "svg": "plots/groot_n17_request_sequence.svg",
+        "pdf": "plots/groot_n17_request_sequence.pdf"
+      }
+    },
+    {
+      "key": "groot_n17_stage_partition",
+      "title": "상위 단계별 가산 분해",
+      "caption": "Coarse method instrumentation root 평균 124.863 ms를 직접 자식 구간과 parent residual로 분해했습니다. 분모는 기준 wall latency나 다른 계측 pass가 아닙니다. Residual은 부모 span−직접 자식 span 합이며 host launch gap·계측 경계·계측되지 않은 실행이 포함될 수 있습니다.",
+      "model_id": "groot_n17",
+      "files": {
+        "png": "plots/groot_n17_stage_partition.png",
+        "svg": "plots/groot_n17_stage_partition.svg",
+        "pdf": "plots/groot_n17_stage_partition.pdf"
+      }
+    },
+    {
+      "key": "groot_n17_hierarchy_icicle",
+      "title": "계층별 비례 면적 지도",
+      "caption": "가로 폭은 instrumented CUDA-stream span에 비례합니다. 각 깊이에서 자식과 residual을 부모 폭 안에 배치했으며 x축 배치는 실제 실행 timestamp를 나타내지 않습니다. 서로 다른 깊이의 값을 합산하지 마세요. 작은 구간의 정확한 이름과 값은 아래 확장 가능한 계층에서 확인할 수 있습니다.",
+      "model_id": "groot_n17",
+      "files": {
+        "png": "plots/groot_n17_hierarchy_icicle.png",
+        "svg": "plots/groot_n17_hierarchy_icicle.svg",
+        "pdf": "plots/groot_n17_hierarchy_icicle.pdf"
+      }
+    },
+    {
+      "key": "groot_n17_denoising_steps",
+      "title": "Denoising 반복별 비용",
+      "caption": "계측된 각 반복 구간의 평균입니다. GR00T의 step 계측은 DiT transformer만 포함하며 action encoder/decoder와 Euler update는 제외합니다. π0.5는 denoise_step 함수이며 바깥 Euler update는 제외합니다. 따라서 두 모델의 step 계측 범위가 다릅니다. 누적 곡선은 기록된 순차 구간만 합하며 VLM prefix·입출력 처리 등을 포함하지 않습니다.",
+      "model_id": "groot_n17",
+      "files": {
+        "png": "plots/groot_n17_denoising_steps.png",
+        "svg": "plots/groot_n17_denoising_steps.svg",
+        "pdf": "plots/groot_n17_denoising_steps.pdf"
+      }
+    },
+    {
+      "key": "groot_n17_denoise_layer_heatmap",
+      "title": "Denoising step × layer heatmap",
+      "caption": "같은 색 척도로 반복 step과 layer의 instrumented stream span을 비교합니다. 회색은 관측 누락이며 0이 아닙니다. nested layer가 포함되면 셀 전체의 합은 end-to-end latency가 아닙니다.",
+      "model_id": "groot_n17",
+      "files": {
+        "png": "plots/groot_n17_denoise_layer_heatmap.png",
+        "svg": "plots/groot_n17_denoise_layer_heatmap.svg",
+        "pdf": "plots/groot_n17_denoise_layer_heatmap.pdf"
+      }
+    },
+    {
+      "key": "groot_n17_top_inclusive_layers",
+      "title": "Inclusive layer 비용 순위",
+      "caption": "상위 24개 이하의 계측된 layer span을 내림차순으로 표시합니다. 호출이 여러 번 발생한 layer는 기록된 inference당 합산값입니다. 부모와 자식 layer를 동시에 포함할 수 있으므로 막대들을 합산하거나 전체 latency 비율로 해석하지 마세요.",
+      "model_id": "groot_n17",
+      "files": {
+        "png": "plots/groot_n17_top_inclusive_layers.png",
+        "svg": "plots/groot_n17_top_inclusive_layers.svg",
+        "pdf": "plots/groot_n17_top_inclusive_layers.pdf"
+      }
+    },
+    {
+      "key": "groot_n17_operator_pareto",
+      "title": "Operator kernel 비용과 Pareto",
+      "caption": "torch.profiler의 self CUDA kernel duration을 사용하며 같은 operator 이름의 서로 다른 input shape 기록은 합쳤습니다. 포착된 전체 profiler 실행의 합계이며 기준 inference 한 번의 wall latency가 아닙니다. 누적 비율의 분모는 입력 operator 목록의 self CUDA 합입니다. kernel 간 overlap 또는 불완전한 operator 목록이 있으면 wall latency의 가산 분해가 되지 않습니다.",
+      "model_id": "groot_n17",
+      "files": {
+        "png": "plots/groot_n17_operator_pareto.png",
+        "svg": "plots/groot_n17_operator_pareto.svg",
+        "pdf": "plots/groot_n17_operator_pareto.pdf"
+      }
+    },
+    {
+      "key": "groot_n17_sweep_denoise_steps",
+      "title": "denoise_steps sweep",
+      "caption": "각 설정에서 실제 측정된 기준 wall latency의 median과 p10–p90입니다. 오류 막대는 표본 분위수 범위이며 신뢰구간이 아닙니다. 오른쪽은 1000/median(ms)로 계산한 순차 inference 호출 처리율입니다. 한 호출은 한 batch이며 batch 안의 sample 수를 곱하지 않았습니다. 로봇 제어 주파수나 action horizon을 곱한 유효 처리량을 뜻하지 않습니다. 설정 변경에 따른 행동 품질은 이 실험으로 평가하지 않았습니다.",
+      "model_id": "groot_n17",
+      "files": {
+        "png": "plots/groot_n17_sweep_denoise_steps.png",
+        "svg": "plots/groot_n17_sweep_denoise_steps.svg",
+        "pdf": "plots/groot_n17_sweep_denoise_steps.pdf"
+      }
+    },
+    {
+      "key": "groot_n17_sweep_batch_size",
+      "title": "batch_size sweep",
+      "caption": "각 설정에서 실제 측정된 기준 wall latency의 median과 p10–p90입니다. 오류 막대는 표본 분위수 범위이며 신뢰구간이 아닙니다. 오른쪽은 1000/median(ms)로 계산한 순차 inference 호출 처리율입니다. 한 호출은 한 batch이며 batch 안의 sample 수를 곱하지 않았습니다. 로봇 제어 주파수나 action horizon을 곱한 유효 처리량을 뜻하지 않습니다. 설정 변경에 따른 행동 품질은 이 실험으로 평가하지 않았습니다.",
+      "model_id": "groot_n17",
+      "files": {
+        "png": "plots/groot_n17_sweep_batch_size.png",
+        "svg": "plots/groot_n17_sweep_batch_size.svg",
+        "pdf": "plots/groot_n17_sweep_batch_size.pdf"
+      }
+    },
+    {
+      "key": "groot_n17_sweep_camera_count",
+      "title": "camera_count sweep",
+      "caption": "각 설정에서 실제 측정된 기준 wall latency의 median과 p10–p90입니다. 오류 막대는 표본 분위수 범위이며 신뢰구간이 아닙니다. 오른쪽은 1000/median(ms)로 계산한 순차 inference 호출 처리율입니다. 한 호출은 한 batch이며 batch 안의 sample 수를 곱하지 않았습니다. 로봇 제어 주파수나 action horizon을 곱한 유효 처리량을 뜻하지 않습니다. 설정 변경에 따른 행동 품질은 이 실험으로 평가하지 않았습니다.",
+      "model_id": "groot_n17",
+      "files": {
+        "png": "plots/groot_n17_sweep_camera_count.png",
+        "svg": "plots/groot_n17_sweep_camera_count.svg",
+        "pdf": "plots/groot_n17_sweep_camera_count.pdf"
+      }
+    },
+    {
+      "key": "groot_n17_sweep_history_frames",
+      "title": "history_frames sweep",
+      "caption": "각 설정에서 실제 측정된 기준 wall latency의 median과 p10–p90입니다. 오류 막대는 표본 분위수 범위이며 신뢰구간이 아닙니다. 오른쪽은 1000/median(ms)로 계산한 순차 inference 호출 처리율입니다. 한 호출은 한 batch이며 batch 안의 sample 수를 곱하지 않았습니다. 로봇 제어 주파수나 action horizon을 곱한 유효 처리량을 뜻하지 않습니다. 설정 변경에 따른 행동 품질은 이 실험으로 평가하지 않았습니다.",
+      "model_id": "groot_n17",
+      "files": {
+        "png": "plots/groot_n17_sweep_history_frames.png",
+        "svg": "plots/groot_n17_sweep_history_frames.svg",
+        "pdf": "plots/groot_n17_sweep_history_frames.pdf"
+      }
+    },
+    {
+      "key": "groot_n17_instrumentation_overhead",
+      "title": "계측에 따른 latency 변화",
+      "caption": "기준 실행, coarse method 계측, detailed method+module 계측의 별도 실행 wall latency를 비교합니다. 막대는 median, 점은 원본 관측입니다. 서로 다른 반복에서 얻은 값이며 차이를 instrumentation만의 인과적 overhead로 단정하지 않습니다. torch.profiler의 별도 CUPTI capture overhead는 이 그래프에 포함되지 않습니다.",
+      "model_id": "groot_n17",
+      "files": {
+        "png": "plots/groot_n17_instrumentation_overhead.png",
+        "svg": "plots/groot_n17_instrumentation_overhead.svg",
+        "pdf": "plots/groot_n17_instrumentation_overhead.pdf"
+      }
+    },
+    {
+      "key": "groot_n17_baseline_repeat",
+      "title": "실험 전후 baseline 재측정",
+      "caption": "최초 baseline과 sweep 이후 같은 native 설정으로 복원한 baseline을 표시합니다. x축은 각 pass 안의 반복 번호이며 두 선은 동시 측정이 아닙니다. 온도·clock·캐시·시간 경과에 따른 drift 가능성을 확인하는 자료입니다.",
+      "model_id": "groot_n17",
+      "files": {
+        "png": "plots/groot_n17_baseline_repeat.png",
+        "svg": "plots/groot_n17_baseline_repeat.svg",
+        "pdf": "plots/groot_n17_baseline_repeat.pdf"
+      }
+    }
+  ],
+  "statistics": {
+    "pi05": {
+      "wall_ms": {
+        "n": 50,
+        "mean": 247.20406626351178,
+        "median": 243.97344840690494,
+        "p90": 260.8575406484306,
+        "p95": 263.06001991033554,
+        "p99": 264.44373296108097,
+        "minimum": 242.36554000526667,
+        "maximum": 264.50116094201803,
+        "std": 7.171089274661507,
+        "median_ci95": [
+          243.6533560976386,
+          244.2810561042279
+        ]
+      },
+      "device_ms": {
+        "n": 50,
+        "mean": 247.14356842041016,
+        "median": 243.92274475097656,
+        "p90": 260.7530120849609,
+        "p95": 262.95989379882815,
+        "p99": 264.3419107055664,
+        "minimum": 242.31532287597656,
+        "maximum": 264.403564453125,
+        "std": 7.15116175932268,
+        "median_ci95": [
+          243.60169982910156,
+          244.23086547851562
+        ]
+      }
+    },
+    "groot_n17": {
+      "wall_ms": {
+        "n": 50,
+        "mean": 126.24855383299291,
+        "median": 124.2351639084518,
+        "p90": 135.2403732482344,
+        "p95": 136.23585933819413,
+        "p99": 138.87606665492058,
+        "minimum": 122.7751886472106,
+        "maximum": 139.03554296121,
+        "std": 4.6890265983106945,
+        "median_ci95": [
+          123.9351755939424,
+          124.42109058611095
+        ]
+      },
+      "device_ms": {
+        "n": 50,
+        "mean": 126.18409927368164,
+        "median": 124.17982482910156,
+        "p90": 135.14403381347657,
+        "p95": 136.13654327392578,
+        "p99": 138.77271331787108,
+        "minimum": 122.72000122070312,
+        "maximum": 138.93312072753906,
+        "std": 4.671798580116105,
+        "median_ci95": [
+          123.88140869140625,
+          124.36532592773438
+        ]
+      }
+    }
+  },
+  "warnings": {
+    "pi05": [],
+    "groot_n17": []
+  }
+}

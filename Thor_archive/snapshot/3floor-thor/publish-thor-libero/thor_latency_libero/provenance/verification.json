@@ -1,0 +1,27 @@
+{
+  "rollouts": 312,
+  "e2e_samples": 312,
+  "action_samples": 312,
+  "maps_verified": 22,
+  "saved_dense_inputs": 26,
+  "e2e_warmups_excluded": 72,
+  "action_warmups_excluded": 72,
+  "replay_rollouts": 0,
+  "runtime_by_model": {
+    "pi-libero": {
+      "hostname": "thor-run-host",
+      "gpu": "NVIDIA Thor",
+      "gpu_uuid": "thor-run-gpu",
+      "torch_version": "2.10.0+cu130",
+      "cuda_version": "13.0"
+    },
+    "gr00t-libero": {
+      "hostname": "thor-run-host",
+      "gpu": "NVIDIA Thor",
+      "gpu_uuid": "thor-run-gpu",
+      "torch_version": "2.10.0",
+      "cuda_version": "13.0"
+    }
+  },
+  "initial_observation_mismatches": []
+}

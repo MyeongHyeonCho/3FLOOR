@@ -1,0 +1,22 @@
+{
+ "name": "dry_D",
+ "delta": 0.05,
+ "mode": "eager",
+ "gpu_state_at_start": {
+  "gpu": 1,
+  "util": 2,
+  "used_mb": 39960,
+  "total_mb": 48935,
+  "free_mb": 8444,
+  "free_incl_self_mb": 16338,
+  "other_procs": [
+   {
+    "pid": 3005137,
+    "mem_mb": 32088,
+    "user": "sbkim"
+   }
+  ],
+  "time": "2026-12-04T03:06:37"
+ },
+ "saved_nominal": null
+}

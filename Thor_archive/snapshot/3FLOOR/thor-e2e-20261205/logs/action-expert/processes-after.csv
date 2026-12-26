@@ -1,0 +1,3 @@
+pid, process_name, used_gpu_memory [MiB]
+2817130, /home/myeonghyeon_cho/codex_prompt/xwam-NFE5-profiling-20260909/environment/xwam-torch210-cu130/bin/python, 40309 MiB
+2778764, /home/myeonghyeon_cho/.local/share/robotwin-thor/cuenv/bin/python, 5341 MiB

@@ -1,0 +1,15 @@
+WARNING:root:Vision embedding key might need handling: model.paligemma_with_expert.paligemma.model.vision_tower.vision_model.embeddings.patch_embedding.bias
+WARNING:root:Vision embedding key might need handling: model.paligemma_with_expert.paligemma.model.vision_tower.vision_model.embeddings.patch_embedding.weight
+Strictly loaded 813 checkpoint tensors
+pi-libero dense n=13 p50=210.8168 ms p90=211.8128 ms
+pi-libero th0.98 n=13 p50=147.1583 ms p90=157.0953 ms
+pi-libero th0.96 n=13 p50=124.7508 ms p90=125.1844 ms
+pi-libero th0.94 n=13 p50=116.6483 ms p90=116.9597 ms
+pi-libero th0.92 n=13 p50=111.1825 ms p90=111.9878 ms
+pi-libero th0.90 n=13 p50=106.5969 ms p90=107.5223 ms
+pi-libero th0.88 n=13 p50=103.2490 ms p90=104.0905 ms
+pi-libero th0.86 n=13 p50=103.8156 ms p90=104.6144 ms
+pi-libero th0.84 n=13 p50=98.5233 ms p90=99.5148 ms
+pi-libero th0.82 n=13 p50=97.6287 ms p90=98.6822 ms
+pi-libero th0.80 n=13 p50=95.8786 ms p90=96.8663 ms
+pi-libero th0.78 n=13 p50=94.0776 ms p90=95.4899 ms

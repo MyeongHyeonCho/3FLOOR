@@ -1,0 +1,797 @@
+[
+  {
+    "path": "3FLOOR/thor-e2e-20261205/assets/checkpoint/config.json",
+    "bytes": 2170,
+    "sha256": "2f6d4b96b032593e1de65b391ee7252a70227bff398ef1b94658fea17818142f",
+    "url": "https://huggingface.co/lerobot/pi05_libero_finetuned/resolve/7152f13e34c6c115d808aea0e5d08aca74eac14b/config.json"
+  },
+  {
+    "path": "3FLOOR/thor-e2e-20261205/assets/checkpoint/model.safetensors",
+    "bytes": 7473096344,
+    "sha256": "877b3ec1130548b69af7f8aeef3ec9d3fc7738040f0b9beb490857ec970997ae",
+    "url": "https://huggingface.co/lerobot/pi05_libero_finetuned/resolve/7152f13e34c6c115d808aea0e5d08aca74eac14b/model.safetensors"
+  },
+  {
+    "path": "3FLOOR/thor-e2e-20261205/assets/checkpoint/policy_postprocessor.json",
+    "bytes": 660,
+    "sha256": "37d719a6584600988e6c343306d2eaee0575109f235ad500313577f73e47e8a1",
+    "url": "https://huggingface.co/lerobot/pi05_libero_finetuned/resolve/7152f13e34c6c115d808aea0e5d08aca74eac14b/policy_postprocessor.json"
+  },
+  {
+    "path": "3FLOOR/thor-e2e-20261205/assets/checkpoint/policy_postprocessor_step_0_unnormalizer_processor.safetensors",
+    "bytes": 7668,
+    "sha256": "a002c0df7f79c5b169c5a899ad151d4ea1bed246c7d82bd93ed1556558d517a9",
+    "url": "https://huggingface.co/lerobot/pi05_libero_finetuned/resolve/7152f13e34c6c115d808aea0e5d08aca74eac14b/policy_postprocessor_step_0_unnormalizer_processor.safetensors"
+  },
+  {
+    "path": "3FLOOR/thor-e2e-20261205/assets/checkpoint/policy_preprocessor.json",
+    "bytes": 1903,
+    "sha256": "3d669ffc18d0364536735d8203076dcc69d3a6523aa5956ccaada3f9e1e6b748",
+    "url": "https://huggingface.co/lerobot/pi05_libero_finetuned/resolve/7152f13e34c6c115d808aea0e5d08aca74eac14b/policy_preprocessor.json"
+  },
+  {
+    "path": "3FLOOR/thor-e2e-20261205/assets/checkpoint/policy_preprocessor_step_2_normalizer_processor.safetensors",
+    "bytes": 7668,
+    "sha256": "a002c0df7f79c5b169c5a899ad151d4ea1bed246c7d82bd93ed1556558d517a9",
+    "url": "https://huggingface.co/lerobot/pi05_libero_finetuned/resolve/7152f13e34c6c115d808aea0e5d08aca74eac14b/policy_preprocessor_step_2_normalizer_processor.safetensors"
+  },
+  {
+    "path": "3floor-thor/cosine-pilot/pi05-libero/runtime/checkpoint/.gitattributes",
+    "bytes": 1519,
+    "sha256": "11ad7efa24975ee4b0c3c3a38ed18737f0658a5f75a0a96787b576a78a023361",
+    "url": "https://huggingface.co/lerobot/pi05_libero_finetuned/resolve/7152f13e34c6c115d808aea0e5d08aca74eac14b/.gitattributes"
+  },
+  {
+    "path": "3floor-thor/cosine-pilot/pi05-libero/runtime/checkpoint/README.md",
+    "bytes": 4390,
+    "sha256": "b1ba487d27f8dfdb873e4bab1856aaecfd4b297035a829942eeda43691c71f71",
+    "url": "https://huggingface.co/lerobot/pi05_libero_finetuned/resolve/7152f13e34c6c115d808aea0e5d08aca74eac14b/README.md"
+  },
+  {
+    "path": "3floor-thor/cosine-pilot/pi05-libero/runtime/checkpoint/config.json",
+    "bytes": 2170,
+    "sha256": "2f6d4b96b032593e1de65b391ee7252a70227bff398ef1b94658fea17818142f",
+    "url": "https://huggingface.co/lerobot/pi05_libero_finetuned/resolve/7152f13e34c6c115d808aea0e5d08aca74eac14b/config.json"
+  },
+  {
+    "path": "3floor-thor/cosine-pilot/pi05-libero/runtime/checkpoint/model.safetensors",
+    "bytes": 7473096344,
+    "sha256": "877b3ec1130548b69af7f8aeef3ec9d3fc7738040f0b9beb490857ec970997ae",
+    "url": "https://huggingface.co/lerobot/pi05_libero_finetuned/resolve/7152f13e34c6c115d808aea0e5d08aca74eac14b/model.safetensors"
+  },
+  {
+    "path": "3floor-thor/cosine-pilot/pi05-libero/runtime/checkpoint/policy_postprocessor.json",
+    "bytes": 660,
+    "sha256": "37d719a6584600988e6c343306d2eaee0575109f235ad500313577f73e47e8a1",
+    "url": "https://huggingface.co/lerobot/pi05_libero_finetuned/resolve/7152f13e34c6c115d808aea0e5d08aca74eac14b/policy_postprocessor.json"
+  },
+  {
+    "path": "3floor-thor/cosine-pilot/pi05-libero/runtime/checkpoint/policy_postprocessor_step_0_unnormalizer_processor.safetensors",
+    "bytes": 7668,
+    "sha256": "a002c0df7f79c5b169c5a899ad151d4ea1bed246c7d82bd93ed1556558d517a9",
+    "url": "https://huggingface.co/lerobot/pi05_libero_finetuned/resolve/7152f13e34c6c115d808aea0e5d08aca74eac14b/policy_postprocessor_step_0_unnormalizer_processor.safetensors"
+  },
+  {
+    "path": "3floor-thor/cosine-pilot/pi05-libero/runtime/checkpoint/policy_preprocessor.json",
+    "bytes": 1903,
+    "sha256": "3d669ffc18d0364536735d8203076dcc69d3a6523aa5956ccaada3f9e1e6b748",
+    "url": "https://huggingface.co/lerobot/pi05_libero_finetuned/resolve/7152f13e34c6c115d808aea0e5d08aca74eac14b/policy_preprocessor.json"
+  },
+  {
+    "path": "3floor-thor/cosine-pilot/pi05-libero/runtime/checkpoint/policy_preprocessor_step_2_normalizer_processor.safetensors",
+    "bytes": 7668,
+    "sha256": "a002c0df7f79c5b169c5a899ad151d4ea1bed246c7d82bd93ed1556558d517a9",
+    "url": "https://huggingface.co/lerobot/pi05_libero_finetuned/resolve/7152f13e34c6c115d808aea0e5d08aca74eac14b/policy_preprocessor_step_2_normalizer_processor.safetensors"
+  },
+  {
+    "path": "3floor-thor/cosine-pilot/pi05-libero/runtime/checkpoint/train_config.json",
+    "bytes": 5621,
+    "sha256": "199518b79faeaef0877e9a1eb5f2df6884902476a7d4491c7f865142c3fe90fd",
+    "url": "https://huggingface.co/lerobot/pi05_libero_finetuned/resolve/7152f13e34c6c115d808aea0e5d08aca74eac14b/train_config.json"
+  },
+  {
+    "path": "3floor-thor/groot/n16/checkpoints/libero/.gitattributes",
+    "bytes": 1519,
+    "sha256": "11ad7efa24975ee4b0c3c3a38ed18737f0658a5f75a0a96787b576a78a023361",
+    "url": "https://huggingface.co/0xAnkitSingh/GR00T-N1.6-LIBERO/resolve/d690a226ad06e81736786f56cf879d2ed1dd3f0f/.gitattributes"
+  },
+  {
+    "path": "3floor-thor/groot/n16/checkpoints/libero/README.md",
+    "bytes": 2359,
+    "sha256": "dbd32fef4c3bb382870fb539c3744fd3871b47c396a12d70be39ffa704de9b48",
+    "url": "https://huggingface.co/0xAnkitSingh/GR00T-N1.6-LIBERO/resolve/d690a226ad06e81736786f56cf879d2ed1dd3f0f/README.md"
+  },
+  {
+    "path": "3floor-thor/groot/n16/checkpoints/libero/config.json",
+    "bytes": 1839,
+    "sha256": "190329a8205954372a042b132303280043a142fd0b12702225fb8ec6d764f57b",
+    "url": "https://huggingface.co/0xAnkitSingh/GR00T-N1.6-LIBERO/resolve/d690a226ad06e81736786f56cf879d2ed1dd3f0f/config.json"
+  },
+  {
+    "path": "3floor-thor/groot/n16/checkpoints/libero/embodiment_id.json",
+    "bytes": 172,
+    "sha256": "c6d8153e98bf568a9770ce8c439f959272a7ee555b77a5666200641da14fc128",
+    "url": "https://huggingface.co/0xAnkitSingh/GR00T-N1.6-LIBERO/resolve/d690a226ad06e81736786f56cf879d2ed1dd3f0f/embodiment_id.json"
+  },
+  {
+    "path": "3floor-thor/groot/n16/checkpoints/libero/experiment_cfg/conf.yaml",
+    "bytes": 6149,
+    "sha256": "a36fb2549955dd5f622a08529362ea16e1b1a0844eb31e77a86c273f118f7a54",
+    "url": "https://huggingface.co/0xAnkitSingh/GR00T-N1.6-LIBERO/resolve/d690a226ad06e81736786f56cf879d2ed1dd3f0f/experiment_cfg/conf.yaml"
+  },
+  {
+    "path": "3floor-thor/groot/n16/checkpoints/libero/experiment_cfg/config.yaml",
+    "bytes": 7178,
+    "sha256": "8a484bb8c1e01cea5edec9dc5a89af7df86de12555c0939396827be6e89da1a8",
+    "url": "https://huggingface.co/0xAnkitSingh/GR00T-N1.6-LIBERO/resolve/d690a226ad06e81736786f56cf879d2ed1dd3f0f/experiment_cfg/config.yaml"
+  },
+  {
+    "path": "3floor-thor/groot/n16/checkpoints/libero/experiment_cfg/dataset_statistics.json",
+    "bytes": 5262,
+    "sha256": "8d047961bac5dc64a414a23c36aa18221cdfb1802457f015c9e76d3190b63f45",
+    "url": "https://huggingface.co/0xAnkitSingh/GR00T-N1.6-LIBERO/resolve/d690a226ad06e81736786f56cf879d2ed1dd3f0f/experiment_cfg/dataset_statistics.json"
+  },
+  {
+    "path": "3floor-thor/groot/n16/checkpoints/libero/experiment_cfg/final_model_config.json",
+    "bytes": 1442,
+    "sha256": "71e08c051639ce5a93db31c901ccc48017d4fea4494c0efe567209692ee905db",
+    "url": "https://huggingface.co/0xAnkitSingh/GR00T-N1.6-LIBERO/resolve/d690a226ad06e81736786f56cf879d2ed1dd3f0f/experiment_cfg/final_model_config.json"
+  },
+  {
+    "path": "3floor-thor/groot/n16/checkpoints/libero/experiment_cfg/final_processor_config.json",
+    "bytes": 175866,
+    "sha256": "88c20e5bf5061cce9110192b4d05a3e78c113908c3927114863e447c98c14570",
+    "url": "https://huggingface.co/0xAnkitSingh/GR00T-N1.6-LIBERO/resolve/d690a226ad06e81736786f56cf879d2ed1dd3f0f/experiment_cfg/final_processor_config.json"
+  },
+  {
+    "path": "3floor-thor/groot/n16/checkpoints/libero/model-00001-of-00002.safetensors",
+    "bytes": 4990126416,
+    "sha256": "9485595f1d670a7f1993c33b2c56b8b0a198aa3f36bf97b97f80ee3841c8f92b",
+    "url": "https://huggingface.co/0xAnkitSingh/GR00T-N1.6-LIBERO/resolve/d690a226ad06e81736786f56cf879d2ed1dd3f0f/model-00001-of-00002.safetensors"
+  },
+  {
+    "path": "3floor-thor/groot/n16/checkpoints/libero/model-00002-of-00002.safetensors",
+    "bytes": 4823190320,
+    "sha256": "0b4bb656e342e4a4906482c353a3f735ebb41be2c4257ce58d0a169df05b7d0e",
+    "url": "https://huggingface.co/0xAnkitSingh/GR00T-N1.6-LIBERO/resolve/d690a226ad06e81736786f56cf879d2ed1dd3f0f/model-00002-of-00002.safetensors"
+  },
+  {
+    "path": "3floor-thor/groot/n16/checkpoints/libero/model.safetensors.index.json",
+    "bytes": 121886,
+    "sha256": "a2b05ff031e7f1c01688552cdd463af2832ad2ea9086e57e27c7282676c69580",
+    "url": "https://huggingface.co/0xAnkitSingh/GR00T-N1.6-LIBERO/resolve/d690a226ad06e81736786f56cf879d2ed1dd3f0f/model.safetensors.index.json"
+  },
+  {
+    "path": "3floor-thor/groot/n16/checkpoints/libero/processor_config.json",
+    "bytes": 12079,
+    "sha256": "c258bc678c131451dba4c303c0d95818bc5b43e12844f8cfc639aa3e487790be",
+    "url": "https://huggingface.co/0xAnkitSingh/GR00T-N1.6-LIBERO/resolve/d690a226ad06e81736786f56cf879d2ed1dd3f0f/processor_config.json"
+  },
+  {
+    "path": "3floor-thor/groot/n16/checkpoints/libero/statistics.json",
+    "bytes": 268109,
+    "sha256": "5e8b610717512458091da996e3365d59e9c51d2e9699d368e74290643ee076de",
+    "url": "https://huggingface.co/0xAnkitSingh/GR00T-N1.6-LIBERO/resolve/d690a226ad06e81736786f56cf879d2ed1dd3f0f/statistics.json"
+  },
+  {
+    "path": "3FLOOR/gr00t-n17-thor-20261205/checkpoints/libero_10/config.json",
+    "bytes": 2266,
+    "sha256": "ce763f74ad1cda2ca9e67491229cbc5810d83cae675cb4dad839a69a9731fd97",
+    "url": "https://huggingface.co/nvidia/GR00T-N1.7-LIBERO/resolve/658540327860f93dd2cb9c1ed3e3b10fb792a0eb/libero_10/config.json"
+  },
+  {
+    "path": "3FLOOR/gr00t-n17-thor-20261205/checkpoints/libero_10/embodiment_id.json",
+    "bytes": 2145,
+    "sha256": "abc4a749389837416a102d9455a8c089336f2e417afb18565703b9944974bc35",
+    "url": "https://huggingface.co/nvidia/GR00T-N1.7-LIBERO/resolve/658540327860f93dd2cb9c1ed3e3b10fb792a0eb/libero_10/embodiment_id.json"
+  },
+  {
+    "path": "3FLOOR/gr00t-n17-thor-20261205/checkpoints/libero_10/model-00001-of-00002.safetensors",
+    "bytes": 4990519232,
+    "sha256": "39b7beaadd9a06c87502f2b741a36f939b84941f37fef757c6177e54e34a5eff",
+    "url": "https://huggingface.co/nvidia/GR00T-N1.7-LIBERO/resolve/658540327860f93dd2cb9c1ed3e3b10fb792a0eb/libero_10/model-00001-of-00002.safetensors"
+  },
+  {
+    "path": "3FLOOR/gr00t-n17-thor-20261205/checkpoints/libero_10/model-00002-of-00002.safetensors",
+    "bytes": 1919980184,
+    "sha256": "8c4fa56f1b4f25a1a842c811e8a12d2bf6d77d73942f9a04f5b876a11bd6d703",
+    "url": "https://huggingface.co/nvidia/GR00T-N1.7-LIBERO/resolve/658540327860f93dd2cb9c1ed3e3b10fb792a0eb/libero_10/model-00002-of-00002.safetensors"
+  },
+  {
+    "path": "3FLOOR/gr00t-n17-thor-20261205/checkpoints/libero_10/model.safetensors.index.json",
+    "bytes": 104985,
+    "sha256": "407804ea5a62f4f8823f48811ae0edbb82fac101e9cf4d7273e6e2f692bb4d59",
+    "url": "https://huggingface.co/nvidia/GR00T-N1.7-LIBERO/resolve/658540327860f93dd2cb9c1ed3e3b10fb792a0eb/libero_10/model.safetensors.index.json"
+  },
+  {
+    "path": "3FLOOR/gr00t-n17-thor-20261205/checkpoints/libero_10/processor_config.json",
+    "bytes": 26935,
+    "sha256": "545bb44c7d8caaf5ac82df55b90831271a1469a4e48adcc9a5f469f064f4e121",
+    "url": "https://huggingface.co/nvidia/GR00T-N1.7-LIBERO/resolve/658540327860f93dd2cb9c1ed3e3b10fb792a0eb/libero_10/processor_config.json"
+  },
+  {
+    "path": "3FLOOR/gr00t-n17-thor-20261205/checkpoints/libero_10/statistics.json",
+    "bytes": 4298413,
+    "sha256": "cbd3765acaec31fb65109304fa0c2ebd637732ddbe1b3cab0cc11bf244a498e1",
+    "url": "https://huggingface.co/nvidia/GR00T-N1.7-LIBERO/resolve/658540327860f93dd2cb9c1ed3e3b10fb792a0eb/libero_10/statistics.json"
+  },
+  {
+    "path": "3FLOOR/gr00t-n17-thor-20261205/checkpoints/libero_spatial/config.json",
+    "bytes": 2266,
+    "sha256": "ce763f74ad1cda2ca9e67491229cbc5810d83cae675cb4dad839a69a9731fd97",
+    "url": "https://huggingface.co/nvidia/GR00T-N1.7-LIBERO/resolve/658540327860f93dd2cb9c1ed3e3b10fb792a0eb/libero_spatial/config.json"
+  },
+  {
+    "path": "3FLOOR/gr00t-n17-thor-20261205/checkpoints/libero_spatial/embodiment_id.json",
+    "bytes": 2145,
+    "sha256": "abc4a749389837416a102d9455a8c089336f2e417afb18565703b9944974bc35",
+    "url": "https://huggingface.co/nvidia/GR00T-N1.7-LIBERO/resolve/658540327860f93dd2cb9c1ed3e3b10fb792a0eb/libero_spatial/embodiment_id.json"
+  },
+  {
+    "path": "3FLOOR/gr00t-n17-thor-20261205/checkpoints/libero_spatial/model-00001-of-00002.safetensors",
+    "bytes": 4990519232,
+    "sha256": "b7c7314a989ae3b577e3265e3f25c42a018ab4a476ab99e4d0fa61266d38a878",
+    "url": "https://huggingface.co/nvidia/GR00T-N1.7-LIBERO/resolve/658540327860f93dd2cb9c1ed3e3b10fb792a0eb/libero_spatial/model-00001-of-00002.safetensors"
+  },
+  {
+    "path": "3FLOOR/gr00t-n17-thor-20261205/checkpoints/libero_spatial/model-00002-of-00002.safetensors",
+    "bytes": 1919980184,
+    "sha256": "ac70555aee124ef20d23473c85dbcfda42dc8d9f859384822e8aef19fd2d45dd",
+    "url": "https://huggingface.co/nvidia/GR00T-N1.7-LIBERO/resolve/658540327860f93dd2cb9c1ed3e3b10fb792a0eb/libero_spatial/model-00002-of-00002.safetensors"
+  },
+  {
+    "path": "3FLOOR/gr00t-n17-thor-20261205/checkpoints/libero_spatial/model.safetensors.index.json",
+    "bytes": 104985,
+    "sha256": "407804ea5a62f4f8823f48811ae0edbb82fac101e9cf4d7273e6e2f692bb4d59",
+    "url": "https://huggingface.co/nvidia/GR00T-N1.7-LIBERO/resolve/658540327860f93dd2cb9c1ed3e3b10fb792a0eb/libero_spatial/model.safetensors.index.json"
+  },
+  {
+    "path": "3FLOOR/gr00t-n17-thor-20261205/checkpoints/libero_spatial/processor_config.json",
+    "bytes": 26935,
+    "sha256": "545bb44c7d8caaf5ac82df55b90831271a1469a4e48adcc9a5f469f064f4e121",
+    "url": "https://huggingface.co/nvidia/GR00T-N1.7-LIBERO/resolve/658540327860f93dd2cb9c1ed3e3b10fb792a0eb/libero_spatial/processor_config.json"
+  },
+  {
+    "path": "3FLOOR/gr00t-n17-thor-20261205/checkpoints/libero_spatial/statistics.json",
+    "bytes": 4298385,
+    "sha256": "853bd068c7a5be4c7657fae634b654de38ea3e64c5e57409cbd3f4b57b6461c2",
+    "url": "https://huggingface.co/nvidia/GR00T-N1.7-LIBERO/resolve/658540327860f93dd2cb9c1ed3e3b10fb792a0eb/libero_spatial/statistics.json"
+  },
+  {
+    "path": "3FLOOR/gr00t-n17-thor-20261205/checkpoints/robocasa_24/README.md",
+    "bytes": 852,
+    "sha256": "e2fdcbd36fcd627c681f96c48dc5fefad545936143425128485f400853ac56ac",
+    "url": "https://huggingface.co/RLobot-jun/gr00t-n1.7-robocasa-bc2-30k/resolve/f072a0da13692fe4b80ead524d742e142cafcdd6/README.md"
+  },
+  {
+    "path": "3FLOOR/gr00t-n17-thor-20261205/checkpoints/robocasa_24/config.json",
+    "bytes": 2239,
+    "sha256": "09c88959a5837c4ca1162c6f965f8f532847c69ac5a577144136aeb31c186ea3",
+    "url": "https://huggingface.co/RLobot-jun/gr00t-n1.7-robocasa-bc2-30k/resolve/f072a0da13692fe4b80ead524d742e142cafcdd6/config.json"
+  },
+  {
+    "path": "3FLOOR/gr00t-n17-thor-20261205/checkpoints/robocasa_24/embodiment_id.json",
+    "bytes": 2226,
+    "sha256": "5e8611697dc90b7b7a92cf2a8da926275c16f5966c5eb109e0216c3c51af15a1",
+    "url": "https://huggingface.co/RLobot-jun/gr00t-n1.7-robocasa-bc2-30k/resolve/f072a0da13692fe4b80ead524d742e142cafcdd6/processor/embodiment_id.json"
+  },
+  {
+    "path": "3FLOOR/gr00t-n17-thor-20261205/checkpoints/robocasa_24/model-00001-of-00002.safetensors",
+    "bytes": 4993709288,
+    "sha256": "0c0d4edc8aa88363d4aa274d95271b500c25b1fa3bd97b5a00151a27065d8f0a",
+    "url": "https://huggingface.co/RLobot-jun/gr00t-n1.7-robocasa-bc2-30k/resolve/f072a0da13692fe4b80ead524d742e142cafcdd6/model-00001-of-00002.safetensors"
+  },
+  {
+    "path": "3FLOOR/gr00t-n17-thor-20261205/checkpoints/robocasa_24/model-00002-of-00002.safetensors",
+    "bytes": 4535492016,
+    "sha256": "8acd1b8add660c68e3883d97df1613bd00d018a2d8c6986750a4422a4a539537",
+    "url": "https://huggingface.co/RLobot-jun/gr00t-n1.7-robocasa-bc2-30k/resolve/f072a0da13692fe4b80ead524d742e142cafcdd6/model-00002-of-00002.safetensors"
+  },
+  {
+    "path": "3FLOOR/gr00t-n17-thor-20261205/checkpoints/robocasa_24/model.safetensors.index.json",
+    "bytes": 104912,
+    "sha256": "ff5a9ac57951658b775ef7e958a3469900f767cec60cbf487b3c8d0a3d787bc7",
+    "url": "https://huggingface.co/RLobot-jun/gr00t-n1.7-robocasa-bc2-30k/resolve/f072a0da13692fe4b80ead524d742e142cafcdd6/model.safetensors.index.json"
+  },
+  {
+    "path": "3FLOOR/gr00t-n17-thor-20261205/checkpoints/robocasa_24/processor_config.json",
+    "bytes": 27654,
+    "sha256": "d38fefc74a82a21de6d5221a2cd3e7252b3bc3ba8be69fdb7b6ef91d9e4c1641",
+    "url": "https://huggingface.co/RLobot-jun/gr00t-n1.7-robocasa-bc2-30k/resolve/f072a0da13692fe4b80ead524d742e142cafcdd6/processor/processor_config.json"
+  },
+  {
+    "path": "3FLOOR/gr00t-n17-thor-20261205/checkpoints/robocasa_24/statistics.json",
+    "bytes": 4307264,
+    "sha256": "e4170c46a99563a706592731685fad3a364bc9a013f3f7ea7b68061195e86cfd",
+    "url": "https://huggingface.co/RLobot-jun/gr00t-n1.7-robocasa-bc2-30k/resolve/f072a0da13692fe4b80ead524d742e142cafcdd6/processor/statistics.json"
+  },
+  {
+    "path": "3FLOOR/gr00t-n17-thor-20261205/checkpoints/robocasa_24/training_summary.json",
+    "bytes": 114,
+    "sha256": "b6b2f92fa77848e4c64c6e4a70142caffadb84b737c5b6b8b00b667c622c0f00",
+    "url": "https://huggingface.co/RLobot-jun/gr00t-n1.7-robocasa-bc2-30k/resolve/f072a0da13692fe4b80ead524d742e142cafcdd6/training_summary.json"
+  },
+  {
+    "path": "deeplearning_cse/final_project/checkpoints/groot_n17/README.md",
+    "bytes": 13111,
+    "sha256": "7d0a4423a5a5bc7ac35f9ab4c1f64eb3f74f7592418a8dc5c80702b48455c788",
+    "url": "https://huggingface.co/nvidia/GR00T-N1.7-3B/resolve/2fc962b973bccdd5d8ce4f67cc63b264d6886495/README.md"
+  },
+  {
+    "path": "deeplearning_cse/final_project/checkpoints/groot_n17/config.json",
+    "bytes": 2071,
+    "sha256": "54c0367060cd310d0b3343fe72a589860a8b6e8173810164a4ffd6253f52e689",
+    "url": "https://huggingface.co/nvidia/GR00T-N1.7-3B/resolve/2fc962b973bccdd5d8ce4f67cc63b264d6886495/config.json"
+  },
+  {
+    "path": "deeplearning_cse/final_project/checkpoints/groot_n17/embodiment_id.json",
+    "bytes": 2145,
+    "sha256": "abc4a749389837416a102d9455a8c089336f2e417afb18565703b9944974bc35",
+    "url": "https://huggingface.co/nvidia/GR00T-N1.7-3B/resolve/2fc962b973bccdd5d8ce4f67cc63b264d6886495/embodiment_id.json"
+  },
+  {
+    "path": "deeplearning_cse/final_project/checkpoints/groot_n17/experiment_cfg/config.yaml",
+    "bytes": 34988,
+    "sha256": "6b1f4cbe5df4dbf23e5bccba02d4986e52d7ff43a84ea370bf2d6e30001cb8cd",
+    "url": "https://huggingface.co/nvidia/GR00T-N1.7-3B/resolve/2fc962b973bccdd5d8ce4f67cc63b264d6886495/experiment_cfg/config.yaml"
+  },
+  {
+    "path": "deeplearning_cse/final_project/checkpoints/groot_n17/experiment_cfg/dataset_statistics.json",
+    "bytes": 4293095,
+    "sha256": "c3316e2e4adb98a7068047405541096983a5414215d71bdf27573f6afc88d150",
+    "url": "https://huggingface.co/nvidia/GR00T-N1.7-3B/resolve/2fc962b973bccdd5d8ce4f67cc63b264d6886495/experiment_cfg/dataset_statistics.json"
+  },
+  {
+    "path": "deeplearning_cse/final_project/checkpoints/groot_n17/experiment_cfg/final_model_config.json",
+    "bytes": 1523,
+    "sha256": "eff2c474e71e86810b8532202cfa3eed23876af652acb7df0a0d24a721ec0976",
+    "url": "https://huggingface.co/nvidia/GR00T-N1.7-3B/resolve/2fc962b973bccdd5d8ce4f67cc63b264d6886495/experiment_cfg/final_model_config.json"
+  },
+  {
+    "path": "deeplearning_cse/final_project/checkpoints/groot_n17/experiment_cfg/final_processor_config.json",
+    "bytes": 43389,
+    "sha256": "042302b825045f52175253121872ce46437a45b59a61bfae07ea21a568590a0a",
+    "url": "https://huggingface.co/nvidia/GR00T-N1.7-3B/resolve/2fc962b973bccdd5d8ce4f67cc63b264d6886495/experiment_cfg/final_processor_config.json"
+  },
+  {
+    "path": "deeplearning_cse/final_project/checkpoints/groot_n17/model-00001-of-00002.safetensors",
+    "bytes": 4990519232,
+    "sha256": "8a1a1d8a33c99103c7c80c136073c5bb8bfe9ca8f7a970c93c033ea89742906d",
+    "url": "https://huggingface.co/nvidia/GR00T-N1.7-3B/resolve/2fc962b973bccdd5d8ce4f67cc63b264d6886495/model-00001-of-00002.safetensors"
+  },
+  {
+    "path": "deeplearning_cse/final_project/checkpoints/groot_n17/model-00002-of-00002.safetensors",
+    "bytes": 1919980184,
+    "sha256": "c3f61940deb2007ba1ad7743013b57f0f8462356151db9655175d7aca2d40661",
+    "url": "https://huggingface.co/nvidia/GR00T-N1.7-3B/resolve/2fc962b973bccdd5d8ce4f67cc63b264d6886495/model-00002-of-00002.safetensors"
+  },
+  {
+    "path": "deeplearning_cse/final_project/checkpoints/groot_n17/model.safetensors.index.json",
+    "bytes": 104985,
+    "sha256": "407804ea5a62f4f8823f48811ae0edbb82fac101e9cf4d7273e6e2f692bb4d59",
+    "url": "https://huggingface.co/nvidia/GR00T-N1.7-3B/resolve/2fc962b973bccdd5d8ce4f67cc63b264d6886495/model.safetensors.index.json"
+  },
+  {
+    "path": "deeplearning_cse/final_project/checkpoints/groot_n17/processor_config.json",
+    "bytes": 21137,
+    "sha256": "85c1b4690ae090559e79a45193e598b65d6146eedf14750884da65e6d31032be",
+    "url": "https://huggingface.co/nvidia/GR00T-N1.7-3B/resolve/2fc962b973bccdd5d8ce4f67cc63b264d6886495/processor_config.json"
+  },
+  {
+    "path": "deeplearning_cse/final_project/checkpoints/groot_n17/statistics.json",
+    "bytes": 4293096,
+    "sha256": "c97b1b07a82a8a8858771d56d278732d97dd8eae506032c146c77eb53828afc9",
+    "url": "https://huggingface.co/nvidia/GR00T-N1.7-3B/resolve/2fc962b973bccdd5d8ce4f67cc63b264d6886495/statistics.json"
+  },
+  {
+    "path": "deeplearning_cse/final_project/checkpoints/groot_n17/trainer_state.json",
+    "bytes": 3228995,
+    "sha256": "81effe8b866d8ce0971a75f201ae3f56421ab6fc9fb79097d0e5549eb96c684e",
+    "url": "https://huggingface.co/nvidia/GR00T-N1.7-3B/resolve/2fc962b973bccdd5d8ce4f67cc63b264d6886495/trainer_state.json"
+  },
+  {
+    "path": "deeplearning_cse/final_project/checkpoints/groot_n17/wandb_config.json",
+    "bytes": 200,
+    "sha256": "477dbe1fef39a622c1724f3d7b271f90e3891799e9e0949f934da1f1a4165f59",
+    "url": "https://huggingface.co/nvidia/GR00T-N1.7-3B/resolve/2fc962b973bccdd5d8ce4f67cc63b264d6886495/wandb_config.json"
+  },
+  {
+    "path": "deeplearning_cse/final_project/checkpoints/cosmos_reason2_processor/chat_template.json",
+    "bytes": 5502,
+    "sha256": "6f8a6a55027e3da5160105556cda5dd69f6423f1c32645f6730d32de7773d0c4",
+    "url": "https://huggingface.co/nvidia/Cosmos-Reason2-2B/resolve/9ce19a195e423419c349abfc86fd07178b230561/chat_template.json",
+    "hf_auth": true
+  },
+  {
+    "path": "deeplearning_cse/final_project/checkpoints/cosmos_reason2_processor/config.json",
+    "bytes": 1505,
+    "sha256": "bec4b3d446efa05807365c9e1cec03ac590836879d02f3a6da879971154bdd3b",
+    "url": "https://huggingface.co/nvidia/Cosmos-Reason2-2B/resolve/9ce19a195e423419c349abfc86fd07178b230561/config.json",
+    "hf_auth": true
+  },
+  {
+    "path": "deeplearning_cse/final_project/checkpoints/cosmos_reason2_processor/generation_config.json",
+    "bytes": 269,
+    "sha256": "1e241830b48b397cb0900101421df5450baddc7adf01e5fc86b5615865f3bae4",
+    "url": "https://huggingface.co/nvidia/Cosmos-Reason2-2B/resolve/9ce19a195e423419c349abfc86fd07178b230561/generation_config.json",
+    "hf_auth": true
+  },
+  {
+    "path": "deeplearning_cse/final_project/checkpoints/cosmos_reason2_processor/merges.txt",
+    "bytes": 1671839,
+    "sha256": "599bab54075088774b1733fde865d5bd747cbcc7a547c5bc12610e874e26f5e3",
+    "url": "https://huggingface.co/nvidia/Cosmos-Reason2-2B/resolve/9ce19a195e423419c349abfc86fd07178b230561/merges.txt",
+    "hf_auth": true
+  },
+  {
+    "path": "deeplearning_cse/final_project/checkpoints/cosmos_reason2_processor/preprocessor_config.json",
+    "bytes": 390,
+    "sha256": "27225450ac9c6529872ee1924fcb0962ff5634834f817040f444118116f4e516",
+    "url": "https://huggingface.co/nvidia/Cosmos-Reason2-2B/resolve/9ce19a195e423419c349abfc86fd07178b230561/preprocessor_config.json",
+    "hf_auth": true
+  },
+  {
+    "path": "deeplearning_cse/final_project/checkpoints/cosmos_reason2_processor/tokenizer.json",
+    "bytes": 7032403,
+    "sha256": "a5d85b6dcc535e6b93115a9ef287e6132fdbf30270da6218194ba742261173c7",
+    "url": "https://huggingface.co/nvidia/Cosmos-Reason2-2B/resolve/9ce19a195e423419c349abfc86fd07178b230561/tokenizer.json",
+    "hf_auth": true
+  },
+  {
+    "path": "deeplearning_cse/final_project/checkpoints/cosmos_reason2_processor/tokenizer_config.json",
+    "bytes": 10868,
+    "sha256": "c2da771801886ad9ae98181793ffd3dfb7f1af30f6f7c6a4e15d7dbba52e2399",
+    "url": "https://huggingface.co/nvidia/Cosmos-Reason2-2B/resolve/9ce19a195e423419c349abfc86fd07178b230561/tokenizer_config.json",
+    "hf_auth": true
+  },
+  {
+    "path": "deeplearning_cse/final_project/checkpoints/cosmos_reason2_processor/video_preprocessor_config.json",
+    "bytes": 385,
+    "sha256": "7768af27c1fafa9cc9011c1dc20067e03f8915e03b63504550e11d5066986d13",
+    "url": "https://huggingface.co/nvidia/Cosmos-Reason2-2B/resolve/9ce19a195e423419c349abfc86fd07178b230561/video_preprocessor_config.json",
+    "hf_auth": true
+  },
+  {
+    "path": "deeplearning_cse/final_project/checkpoints/cosmos_reason2_processor/vocab.json",
+    "bytes": 2776833,
+    "sha256": "ca10d7e9fb3ed18575dd1e277a2579c16d108e32f27439684afa0e10b1440910",
+    "url": "https://huggingface.co/nvidia/Cosmos-Reason2-2B/resolve/9ce19a195e423419c349abfc86fd07178b230561/vocab.json",
+    "hf_auth": true
+  },
+  {
+    "path": "3floor-thor-robocasa/groot16-robocasa/checkpoints/GR00T-N1.6-3B/config.json",
+    "bytes": 1818,
+    "sha256": "f2702d11bbde7ebf250b81f28bbef606bf1aa2acdb5ce4f5304a2a29054c3c7b",
+    "url": "https://huggingface.co/nvidia/GR00T-N1.6-3B/resolve/d0814e7ecb19202e7c8468b46098b0b7ef3a6d61/config.json"
+  },
+  {
+    "path": "3floor-thor-robocasa/groot16-robocasa/checkpoints/GR00T-N1.6-3B/embodiment_id.json",
+    "bytes": 148,
+    "sha256": "d30b5175fdf87b6b40f6b62f8f0e131fcd4b59759a666956190e8110ac61629f",
+    "url": "https://huggingface.co/nvidia/GR00T-N1.6-3B/resolve/d0814e7ecb19202e7c8468b46098b0b7ef3a6d61/embodiment_id.json"
+  },
+  {
+    "path": "3floor-thor-robocasa/groot16-robocasa/checkpoints/GR00T-N1.6-3B/model-00001-of-00002.safetensors",
+    "bytes": 4991091456,
+    "sha256": "9710d31d331b79cfa229fd23605ba9ad47e207cb0f4c7722fe0bacdc666c8326",
+    "url": "https://huggingface.co/nvidia/GR00T-N1.6-3B/resolve/d0814e7ecb19202e7c8468b46098b0b7ef3a6d61/model-00001-of-00002.safetensors"
+  },
+  {
+    "path": "3floor-thor-robocasa/groot16-robocasa/checkpoints/GR00T-N1.6-3B/model-00002-of-00002.safetensors",
+    "bytes": 1582283096,
+    "sha256": "eb79bbd7893068897cda18c86ed91064e92e20e356dea97bc398bf9c8bf2fa35",
+    "url": "https://huggingface.co/nvidia/GR00T-N1.6-3B/resolve/d0814e7ecb19202e7c8468b46098b0b7ef3a6d61/model-00002-of-00002.safetensors"
+  },
+  {
+    "path": "3floor-thor-robocasa/groot16-robocasa/checkpoints/GR00T-N1.6-3B/model.safetensors.index.json",
+    "bytes": 121820,
+    "sha256": "4baab54d48f5492daeea0a18d29bf8956661367820d6a19feb0dab10848ef5ab",
+    "url": "https://huggingface.co/nvidia/GR00T-N1.6-3B/resolve/d0814e7ecb19202e7c8468b46098b0b7ef3a6d61/model.safetensors.index.json"
+  },
+  {
+    "path": "3floor-thor-robocasa/groot16-robocasa/checkpoints/GR00T-N1.6-3B/processor_config.json",
+    "bytes": 9318,
+    "sha256": "3c38bc24a9bbb333a567f9093abb959c1205a04acdb0a0229f86262ada4e0274",
+    "url": "https://huggingface.co/nvidia/GR00T-N1.6-3B/resolve/d0814e7ecb19202e7c8468b46098b0b7ef3a6d61/processor_config.json"
+  },
+  {
+    "path": "3floor-thor-robocasa/groot16-robocasa/checkpoints/GR00T-N1.6-3B/statistics.json",
+    "bytes": 262849,
+    "sha256": "cefa9f4c612a350a4d406a501c6640d0a2371004d63d7b7e3c9703aac41a455b",
+    "url": "https://huggingface.co/nvidia/GR00T-N1.6-3B/resolve/d0814e7ecb19202e7c8468b46098b0b7ef3a6d61/statistics.json"
+  },
+  {
+    "path": "3floor-thor-robocasa/xiaomi/ckpt/added_tokens.json",
+    "bytes": 707,
+    "sha256": "c0284b582e14987fbd3d5a2cb2bd139084371ed9acbae488829a1c900833c680",
+    "url": "https://huggingface.co/XiaomiRobotics/Xiaomi-Robotics-1-RoboCasa/resolve/82b7c2210c1a39fca4a87e681cffbbed134ccde0/added_tokens.json"
+  },
+  {
+    "path": "3floor-thor-robocasa/xiaomi/ckpt/chat_template.jinja",
+    "bytes": 5292,
+    "sha256": "3636d0f0bd6bef02654cdffdc447b79cb2cef8ab02cc75267345946291a489e4",
+    "url": "https://huggingface.co/XiaomiRobotics/Xiaomi-Robotics-1-RoboCasa/resolve/82b7c2210c1a39fca4a87e681cffbbed134ccde0/chat_template.jinja"
+  },
+  {
+    "path": "3floor-thor-robocasa/xiaomi/ckpt/config.json",
+    "bytes": 5580,
+    "sha256": "73a00f2dab6fb727942ec2256d78ec964332bc9a7a098e75ba580ab06040d1f0",
+    "url": "https://huggingface.co/XiaomiRobotics/Xiaomi-Robotics-1-RoboCasa/resolve/82b7c2210c1a39fca4a87e681cffbbed134ccde0/config.json"
+  },
+  {
+    "path": "3floor-thor-robocasa/xiaomi/ckpt/configuration_mibot.py",
+    "bytes": 17645,
+    "sha256": "5297e5e4b750ada89618629b793f23a4c9f86205cadc4b59e81019b2326b40c0",
+    "url": "https://huggingface.co/XiaomiRobotics/Xiaomi-Robotics-1-RoboCasa/resolve/82b7c2210c1a39fca4a87e681cffbbed134ccde0/configuration_mibot.py"
+  },
+  {
+    "path": "3floor-thor-robocasa/xiaomi/ckpt/merges.txt",
+    "bytes": 1671853,
+    "sha256": "8831e4f1a044471340f7c0a83d7bd71306a5b867e95fd870f74d0c5308a904d5",
+    "url": "https://huggingface.co/XiaomiRobotics/Xiaomi-Robotics-1-RoboCasa/resolve/82b7c2210c1a39fca4a87e681cffbbed134ccde0/merges.txt"
+  },
+  {
+    "path": "3floor-thor-robocasa/xiaomi/ckpt/model-00001-of-00003.safetensors",
+    "bytes": 4990499880,
+    "sha256": "ae78351b0612ab4d9b22bb8f9e05e22f8ea444ee6a8e27c284bc78531848fc40",
+    "url": "https://huggingface.co/XiaomiRobotics/Xiaomi-Robotics-1-RoboCasa/resolve/82b7c2210c1a39fca4a87e681cffbbed134ccde0/model-00001-of-00003.safetensors"
+  },
+  {
+    "path": "3floor-thor-robocasa/xiaomi/ckpt/model-00002-of-00003.safetensors",
+    "bytes": 4999627848,
+    "sha256": "c71009db51ea59a376085bc8940d79708dccbcff41ac79ba955b87c733147619",
+    "url": "https://huggingface.co/XiaomiRobotics/Xiaomi-Robotics-1-RoboCasa/resolve/82b7c2210c1a39fca4a87e681cffbbed134ccde0/model-00002-of-00003.safetensors"
+  },
+  {
+    "path": "3floor-thor-robocasa/xiaomi/ckpt/model-00003-of-00003.safetensors",
+    "bytes": 116305608,
+    "sha256": "cb67483e9e0b9ddf98c66961fc1ee38d73084cc5f2c065166db382d20b6a8197",
+    "url": "https://huggingface.co/XiaomiRobotics/Xiaomi-Robotics-1-RoboCasa/resolve/82b7c2210c1a39fca4a87e681cffbbed134ccde0/model-00003-of-00003.safetensors"
+  },
+  {
+    "path": "3floor-thor-robocasa/xiaomi/ckpt/model.safetensors.index.json",
+    "bytes": 98622,
+    "sha256": "9663e68cab7d296c4b41f3a1885afb1f6f2722828825ad4ba6bb7768c29ae396",
+    "url": "https://huggingface.co/XiaomiRobotics/Xiaomi-Robotics-1-RoboCasa/resolve/82b7c2210c1a39fca4a87e681cffbbed134ccde0/model.safetensors.index.json"
+  },
+  {
+    "path": "3floor-thor-robocasa/xiaomi/ckpt/modeling_mibot.py",
+    "bytes": 82265,
+    "sha256": "214effa075d42f1f938984afcac3b17fa16c08f726c5bf7049b5bd82cd26a4a2",
+    "url": "https://huggingface.co/XiaomiRobotics/Xiaomi-Robotics-1-RoboCasa/resolve/82b7c2210c1a39fca4a87e681cffbbed134ccde0/modeling_mibot.py"
+  },
+  {
+    "path": "3floor-thor-robocasa/xiaomi/ckpt/preprocessor_config.json",
+    "bytes": 30028,
+    "sha256": "cf2a1df1f3d4351fac24d0e5d057dc4d762f028349c543c1ac726395b098ca8f",
+    "url": "https://huggingface.co/XiaomiRobotics/Xiaomi-Robotics-1-RoboCasa/resolve/82b7c2210c1a39fca4a87e681cffbbed134ccde0/preprocessor_config.json"
+  },
+  {
+    "path": "3floor-thor-robocasa/xiaomi/ckpt/processing_mibot.py",
+    "bytes": 19815,
+    "sha256": "45c618e4d852d4948cec32f56fc55fb24548d4a15855e2ae2d7313db4b4d3389",
+    "url": "https://huggingface.co/XiaomiRobotics/Xiaomi-Robotics-1-RoboCasa/resolve/82b7c2210c1a39fca4a87e681cffbbed134ccde0/processing_mibot.py"
+  },
+  {
+    "path": "3floor-thor-robocasa/xiaomi/ckpt/processor_config.json",
+    "bytes": 118,
+    "sha256": "6a526f4eba58413920d4d68b5c3044181ad71244e2b78d66a1d05de2687b387b",
+    "url": "https://huggingface.co/XiaomiRobotics/Xiaomi-Robotics-1-RoboCasa/resolve/82b7c2210c1a39fca4a87e681cffbbed134ccde0/processor_config.json"
+  },
+  {
+    "path": "3floor-thor-robocasa/xiaomi/ckpt/special_tokens_map.json",
+    "bytes": 613,
+    "sha256": "76862e765266b85aa9459767e33cbaf13970f327a0e88d1c65846c2ddd3a1ecd",
+    "url": "https://huggingface.co/XiaomiRobotics/Xiaomi-Robotics-1-RoboCasa/resolve/82b7c2210c1a39fca4a87e681cffbbed134ccde0/special_tokens_map.json"
+  },
+  {
+    "path": "3floor-thor-robocasa/xiaomi/ckpt/tokenizer.json",
+    "bytes": 11422654,
+    "sha256": "aeb13307a71acd8fe81861d94ad54ab689df773318809eed3cbe794b4492dae4",
+    "url": "https://huggingface.co/XiaomiRobotics/Xiaomi-Robotics-1-RoboCasa/resolve/82b7c2210c1a39fca4a87e681cffbbed134ccde0/tokenizer.json"
+  },
+  {
+    "path": "3floor-thor-robocasa/xiaomi/ckpt/tokenizer_config.json",
+    "bytes": 5519,
+    "sha256": "c12d8db5bd1973f5cfc377a4bfb1565a4055d52441e0f014cc7daa2e30cc3ae9",
+    "url": "https://huggingface.co/XiaomiRobotics/Xiaomi-Robotics-1-RoboCasa/resolve/82b7c2210c1a39fca4a87e681cffbbed134ccde0/tokenizer_config.json"
+  },
+  {
+    "path": "3floor-thor-robocasa/xiaomi/ckpt/video_preprocessor_config.json",
+    "bytes": 891,
+    "sha256": "7d70cb4441c7358d5d3209dcb557e1d872defeab59067eba73c04a438736d012",
+    "url": "https://huggingface.co/XiaomiRobotics/Xiaomi-Robotics-1-RoboCasa/resolve/82b7c2210c1a39fca4a87e681cffbbed134ccde0/video_preprocessor_config.json"
+  },
+  {
+    "path": "3floor-thor-robocasa/xiaomi/ckpt/vocab.json",
+    "bytes": 2776833,
+    "sha256": "ca10d7e9fb3ed18575dd1e277a2579c16d108e32f27439684afa0e10b1440910",
+    "url": "https://huggingface.co/XiaomiRobotics/Xiaomi-Robotics-1-RoboCasa/resolve/82b7c2210c1a39fca4a87e681cffbbed134ccde0/vocab.json"
+  },
+  {
+    "path": "deeplearning_cse/final_project/checkpoints/pi05_base/assets/arx/norm_stats.json",
+    "bytes": 3476,
+    "sha256": "aeafc86107ab3acfa8ac166760ad2753e5f9be1cd9d516b144d7455e5bec5d00",
+    "url": "https://storage.googleapis.com/openpi-assets/checkpoints/pi05_base/assets/arx/norm_stats.json?generation=1757354310096104"
+  },
+  {
+    "path": "deeplearning_cse/final_project/checkpoints/pi05_base/assets/arx_mobile/norm_stats.json",
+    "bytes": 3677,
+    "sha256": "771a37e201d4ea74f478a5df11219cd9bcef9ce69a80f196d2b23625a04a3444",
+    "url": "https://storage.googleapis.com/openpi-assets/checkpoints/pi05_base/assets/arx_mobile/norm_stats.json?generation=1757354310086315"
+  },
+  {
+    "path": "deeplearning_cse/final_project/checkpoints/pi05_base/assets/droid/norm_stats.json",
+    "bytes": 2062,
+    "sha256": "508e75bb8f28f86ad8998a2254d2076fdd42caf26d8a89baecd5de0f628e2280",
+    "url": "https://storage.googleapis.com/openpi-assets/checkpoints/pi05_base/assets/droid/norm_stats.json?generation=1757354310090122"
+  },
+  {
+    "path": "deeplearning_cse/final_project/checkpoints/pi05_base/assets/fibocom_mobile/norm_stats.json",
+    "bytes": 3951,
+    "sha256": "25b4853b10da8546bdaa8c4a18836d3ab41637679c7b1797636d29585284660f",
+    "url": "https://storage.googleapis.com/openpi-assets/checkpoints/pi05_base/assets/fibocom_mobile/norm_stats.json?generation=1757354310088094"
+  },
+  {
+    "path": "deeplearning_cse/final_project/checkpoints/pi05_base/assets/franka/norm_stats.json",
+    "bytes": 2081,
+    "sha256": "ddb8b0dcb9d869b7a152310ded9848c27857471d2999f70fd145ce7017b8d84f",
+    "url": "https://storage.googleapis.com/openpi-assets/checkpoints/pi05_base/assets/franka/norm_stats.json?generation=1757354310090331"
+  },
+  {
+    "path": "deeplearning_cse/final_project/checkpoints/pi05_base/assets/trossen/norm_stats.json",
+    "bytes": 3394,
+    "sha256": "417c7dc8ee9598b28dc2f0b545e371338be9f4611b255975ba7ea07eb21e46c1",
+    "url": "https://storage.googleapis.com/openpi-assets/checkpoints/pi05_base/assets/trossen/norm_stats.json?generation=1757354310095901"
+  },
+  {
+    "path": "deeplearning_cse/final_project/checkpoints/pi05_base/assets/trossen_mobile/norm_stats.json",
+    "bytes": 3699,
+    "sha256": "3d817ca5af76f70a6eac6cee5963e521554a36558f627582f6edde389bb316c5",
+    "url": "https://storage.googleapis.com/openpi-assets/checkpoints/pi05_base/assets/trossen_mobile/norm_stats.json?generation=1757354310090749"
+  },
+  {
+    "path": "deeplearning_cse/final_project/checkpoints/pi05_base/assets/ur5e/norm_stats.json",
+    "bytes": 1851,
+    "sha256": "dd8529da1dd320da9a0d40bebe16f6763f8f8dc99d6b8a60b698689b2ad08902",
+    "url": "https://storage.googleapis.com/openpi-assets/checkpoints/pi05_base/assets/ur5e/norm_stats.json?generation=1757354310089361"
+  },
+  {
+    "path": "deeplearning_cse/final_project/checkpoints/pi05_base/assets/ur5e_dual/norm_stats.json",
+    "bytes": 3459,
+    "sha256": "fe4b05d20e30066f9818e080bdfabaee2146046c69bd546e2384cf4eb1dd96e4",
+    "url": "https://storage.googleapis.com/openpi-assets/checkpoints/pi05_base/assets/ur5e_dual/norm_stats.json?generation=1757354310089903"
+  },
+  {
+    "path": "deeplearning_cse/final_project/checkpoints/pi05_base/params/_CHECKPOINT_METADATA",
+    "bytes": 258,
+    "sha256": "7674d497b452e8336840e6d21eaa85725d68c53fc011a648121f2b29b1ce5a8a",
+    "url": "https://storage.googleapis.com/openpi-assets/checkpoints/pi05_base/params/_CHECKPOINT_METADATA?generation=1757354310086279"
+  },
+  {
+    "path": "deeplearning_cse/final_project/checkpoints/pi05_base/params/_METADATA",
+    "bytes": 21402,
+    "sha256": "250d0ad0f6540a5e4bdd70442d6864cef729724f2d23e2dd2cc669563a668d70",
+    "url": "https://storage.googleapis.com/openpi-assets/checkpoints/pi05_base/params/_METADATA?generation=1757354310086139"
+  },
+  {
+    "path": "deeplearning_cse/final_project/checkpoints/pi05_base/params/_sharding",
+    "bytes": 11420,
+    "sha256": "38efd4f20bfc656b138c3009fa6156b1199c29a3ccf020769e3726605f1c51ca",
+    "url": "https://storage.googleapis.com/openpi-assets/checkpoints/pi05_base/params/_sharding?generation=1757354310089508"
+  },
+  {
+    "path": "deeplearning_cse/final_project/checkpoints/pi05_base/params/array_metadatas/process_0",
+    "bytes": 8856,
+    "sha256": "e040d148bdfcb5f8060b212ee63993eaf01fed05088dd89cf491f456fade0ceb",
+    "url": "https://storage.googleapis.com/openpi-assets/checkpoints/pi05_base/params/array_metadatas/process_0?generation=1757354310090622"
+  },
+  {
+    "path": "deeplearning_cse/final_project/checkpoints/pi05_base/params/commit_success.txt",
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "url": "https://storage.googleapis.com/openpi-assets/checkpoints/pi05_base/params/commit_success.txt?generation=1757354310089792"
+  },
+  {
+    "path": "deeplearning_cse/final_project/checkpoints/pi05_base/params/d/1c4302d2d2000b5f3eb4fa1350fdef9a",
+    "bytes": 2132,
+    "sha256": "c5021863f3efdb49a332f4cae944de55651dcf8ce4e526a762ed053f195e5a34",
+    "url": "https://storage.googleapis.com/openpi-assets/checkpoints/pi05_base/params/d/1c4302d2d2000b5f3eb4fa1350fdef9a?generation=1757354310119002"
+  },
+  {
+    "path": "deeplearning_cse/final_project/checkpoints/pi05_base/params/manifest.ocdbt",
+    "bytes": 117,
+    "sha256": "78b6898ea1f8897a0225022b0ab799455cff0e15158a9ca349d8efbbe044aa55",
+    "url": "https://storage.googleapis.com/openpi-assets/checkpoints/pi05_base/params/manifest.ocdbt?generation=1757354310086335"
+  },
+  {
+    "path": "deeplearning_cse/final_project/checkpoints/pi05_base/params/ocdbt.process_0/d/0832cad6c37f82d4eedd897dcbb8da9d",
+    "bytes": 2240590484,
+    "sha256": "b2c08d8f1d83ef842fcb2be1518fb2309648380b61202515f9a0678cf28ce751",
+    "url": "https://storage.googleapis.com/openpi-assets/checkpoints/pi05_base/params/ocdbt.process_0/d/0832cad6c37f82d4eedd897dcbb8da9d?generation=1757354310220587"
+  },
+  {
+    "path": "deeplearning_cse/final_project/checkpoints/pi05_base/params/ocdbt.process_0/d/247d4b7c814d8b1a23fa8a20f36a88f7",
+    "bytes": 34945019,
+    "sha256": "c04c95d8b587705c36e45bfb74ffbca92f699e910cbb3da44bab99e8e37a5fed",
+    "url": "https://storage.googleapis.com/openpi-assets/checkpoints/pi05_base/params/ocdbt.process_0/d/247d4b7c814d8b1a23fa8a20f36a88f7?generation=1757354310092980"
+  },
+  {
+    "path": "deeplearning_cse/final_project/checkpoints/pi05_base/params/ocdbt.process_0/d/35a545f74995e511808d4f94dfbef3b6",
+    "bytes": 70041571,
+    "sha256": "a3fd9934c60f9bac41445d196a353a2ae8a7d9fafabee5496f24ed21fe11ab32",
+    "url": "https://storage.googleapis.com/openpi-assets/checkpoints/pi05_base/params/ocdbt.process_0/d/35a545f74995e511808d4f94dfbef3b6?generation=1757354310090576"
+  },
+  {
+    "path": "deeplearning_cse/final_project/checkpoints/pi05_base/params/ocdbt.process_0/d/73bbae8a4deba6498bf07d96b215a574",
+    "bytes": 2935855,
+    "sha256": "ef0910f6e572ab84e8e6dd5f91bbc3d6fb35cd18d8c885fc524e7eb30c67d17f",
+    "url": "https://storage.googleapis.com/openpi-assets/checkpoints/pi05_base/params/ocdbt.process_0/d/73bbae8a4deba6498bf07d96b215a574?generation=1757354310087457"
+  },
+  {
+    "path": "deeplearning_cse/final_project/checkpoints/pi05_base/params/ocdbt.process_0/d/7bc9d3296d23a6fb83a6b3778ac6e964",
+    "bytes": 2240315383,
+    "sha256": "0be2d8e4bfb6c5bce4a05a442ce5bd6138ce4c036145d8fa792479198de105b8",
+    "url": "https://storage.googleapis.com/openpi-assets/checkpoints/pi05_base/params/ocdbt.process_0/d/7bc9d3296d23a6fb83a6b3778ac6e964?generation=1757354310232242"
+  },
+  {
+    "path": "deeplearning_cse/final_project/checkpoints/pi05_base/params/ocdbt.process_0/d/7d78f38c5d8be1eea31406644dde9bd6",
+    "bytes": 133821,
+    "sha256": "4a84f8371fc9d951fb0448ed0c929d356d2cd4a81d13d0b82b251c59d3683151",
+    "url": "https://storage.googleapis.com/openpi-assets/checkpoints/pi05_base/params/ocdbt.process_0/d/7d78f38c5d8be1eea31406644dde9bd6?generation=1757354310097613"
+  },
+  {
+    "path": "deeplearning_cse/final_project/checkpoints/pi05_base/params/ocdbt.process_0/d/828bee85475e37c61e1cc19e32d1c5ef",
+    "bytes": 929,
+    "sha256": "ae242dcb83de657ef72e779e435ae3d75cf991f15d996807b9566562a2a47a6f",
+    "url": "https://storage.googleapis.com/openpi-assets/checkpoints/pi05_base/params/ocdbt.process_0/d/828bee85475e37c61e1cc19e32d1c5ef?generation=1757354310090811"
+  },
+  {
+    "path": "deeplearning_cse/final_project/checkpoints/pi05_base/params/ocdbt.process_0/d/8c5d7070ea57bdce2f0a19f95b8a21b4",
+    "bytes": 3077149148,
+    "sha256": "75799900494cb9bdbd12acafd86858add78fb95946be564d28a8401a5baee764",
+    "url": "https://storage.googleapis.com/openpi-assets/checkpoints/pi05_base/params/ocdbt.process_0/d/8c5d7070ea57bdce2f0a19f95b8a21b4?generation=1757354310234847"
+  },
+  {
+    "path": "deeplearning_cse/final_project/checkpoints/pi05_base/params/ocdbt.process_0/d/b4349aaadb7dfa45c3a53fc67c04b8f6",
+    "bytes": 1120156687,
+    "sha256": "306be49ac582f312d901d3ec41a38bc06d582dfb1e6f2d0e8160b9f7d517e535",
+    "url": "https://storage.googleapis.com/openpi-assets/checkpoints/pi05_base/params/ocdbt.process_0/d/b4349aaadb7dfa45c3a53fc67c04b8f6?generation=1757354310188883"
+  },
+  {
+    "path": "deeplearning_cse/final_project/checkpoints/pi05_base/params/ocdbt.process_0/d/caf01a82962cbd4651563d2ac1063e0b",
+    "bytes": 27445152,
+    "sha256": "f2a18128db3a56347f223f53a4ae85c658a3cf5f6bc5f01af53f5871185c08f7",
+    "url": "https://storage.googleapis.com/openpi-assets/checkpoints/pi05_base/params/ocdbt.process_0/d/caf01a82962cbd4651563d2ac1063e0b?generation=1757354310098105"
+  },
+  {
+    "path": "deeplearning_cse/final_project/checkpoints/pi05_base/params/ocdbt.process_0/d/deefd3c43390a50472cbcd317b0fff58",
+    "bytes": 2393670849,
+    "sha256": "9dfb1737f7640313fd74bcd9a9b0c858abe0a088313bd2d2782f562cccb5f069",
+    "url": "https://storage.googleapis.com/openpi-assets/checkpoints/pi05_base/params/ocdbt.process_0/d/deefd3c43390a50472cbcd317b0fff58?generation=1757354310196805"
+  },
+  {
+    "path": "deeplearning_cse/final_project/checkpoints/pi05_base/params/ocdbt.process_0/d/ec484cf8f02dcf59e1892180f0862e40",
+    "bytes": 1234292390,
+    "sha256": "6fc7cdad578faaa7fcd7c6805216396416e3daac637304c0d57454f62719663c",
+    "url": "https://storage.googleapis.com/openpi-assets/checkpoints/pi05_base/params/ocdbt.process_0/d/ec484cf8f02dcf59e1892180f0862e40?generation=1757354310192419"
+  },
+  {
+    "path": "deeplearning_cse/final_project/checkpoints/pi05_base/params/ocdbt.process_0/manifest.ocdbt",
+    "bytes": 458,
+    "sha256": "667bd6f7f89374732f6bfe10dd446218efa5cdc99eca2af1006ba40f95ee29d0",
+    "url": "https://storage.googleapis.com/openpi-assets/checkpoints/pi05_base/params/ocdbt.process_0/manifest.ocdbt?generation=1757354310097331"
+  },
+  {
+    "path": "deeplearning_cse/final_project/checkpoints/paligemma_tokenizer.model",
+    "bytes": 4264023,
+    "sha256": "8986bb4f423f07f8c7f70d0dbe3526fb2316056c17bae71b1ea975e77a168fc6",
+    "url": "https://storage.googleapis.com/big_vision/paligemma_tokenizer.model"
+  },
+  {
+    "path": "3floor-thor/cache/tokenizer/paligemma.model",
+    "bytes": 4264023,
+    "sha256": "8986bb4f423f07f8c7f70d0dbe3526fb2316056c17bae71b1ea975e77a168fc6",
+    "url": "https://storage.googleapis.com/big_vision/paligemma_tokenizer.model"
+  }
+]

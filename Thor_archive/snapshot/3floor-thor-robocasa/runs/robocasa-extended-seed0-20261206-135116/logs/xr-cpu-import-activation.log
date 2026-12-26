@@ -1,0 +1,6 @@
+WARNING: ptxas not found. torch.compile may fail.
+  Install CUDA toolkit or set TRITON_PTXAS_PATH manually.
+Thor environment configured.
+  TRITON_PTXAS_PATH=<not set>
+  CUDA_HOME=<not set>
+  LD_LIBRARY_PATH=/home/myeonghyeon_cho/3floor-thor-robocasa/env-xr/lib/python3.12/site-packages/nvidia/cu13/lib:/home/myeonghyeon_cho/3floor-thor-robocasa/env-xr/lib/python3.12/site-packages/nvidia/cudnn/lib::/home/myeonghyeon_cho/3floor-thor-robocasa/env-xr/lib/python3.12/site-packages/torch/lib:

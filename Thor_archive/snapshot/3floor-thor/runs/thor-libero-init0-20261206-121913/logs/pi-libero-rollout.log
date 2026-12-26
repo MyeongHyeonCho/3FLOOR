@@ -1,0 +1,320 @@
+/home/myeonghyeon_cho/3floor-thor/env-sim/lib/python3.12/site-packages/robosuite/__init__.py:30: SyntaxWarning: invalid escape sequence '\ '
+  __logo__ = """
+[robosuite WARNING] No private macro file found! (__init__.py:7)
+[robosuite WARNING] It is recommended to use a private macro file (__init__.py:8)
+[robosuite WARNING] To setup, run: python /home/myeonghyeon_cho/3floor-thor/env-sim/lib/python3.12/site-packages/robosuite/scripts/setup_macros.py (__init__.py:9)
+WARNING:root:Vision embedding key might need handling: model.paligemma_with_expert.paligemma.model.vision_tower.vision_model.embeddings.patch_embedding.bias
+WARNING:root:Vision embedding key might need handling: model.paligemma_with_expert.paligemma.model.vision_tower.vision_model.embeddings.patch_embedding.weight
+Strictly loaded 813 checkpoint tensors
+pi-libero dense libero_spatial_t00_i00 True 9
+pi-libero dense libero_spatial_t01_i00 True 11
+pi-libero dense libero_spatial_t02_i00 True 11
+pi-libero dense libero_spatial_t03_i00 True 9
+pi-libero dense libero_spatial_t04_i00 True 13
+pi-libero dense libero_spatial_t05_i00 True 10
+pi-libero dense libero_spatial_t06_i00 True 12
+pi-libero dense libero_spatial_t07_i00 True 11
+pi-libero dense libero_spatial_t08_i00 True 10
+pi-libero dense libero_spatial_t09_i00 True 12
+pi-libero dense libero_10_t00_i00 True 26
+pi-libero dense libero_10_t08_i00 True 35
+pi-libero dense libero_10_t09_i00 True 25
+pi-libero th0.98 libero_spatial_t00_i00 True 8
+pi-libero th0.98 libero_spatial_t01_i00 True 11
+pi-libero th0.98 libero_spatial_t02_i00 True 10
+pi-libero th0.98 libero_spatial_t03_i00 True 9
+pi-libero th0.98 libero_spatial_t04_i00 True 13
+pi-libero th0.98 libero_spatial_t05_i00 True 10
+pi-libero th0.98 libero_spatial_t06_i00 True 12
+pi-libero th0.98 libero_spatial_t07_i00 True 13
+pi-libero th0.98 libero_spatial_t08_i00 True 10
+pi-libero th0.98 libero_spatial_t09_i00 True 12
+pi-libero th0.98 libero_10_t00_i00 True 26
+pi-libero th0.98 libero_10_t08_i00 True 35
+pi-libero th0.98 libero_10_t09_i00 True 25
+pi-libero th0.96 libero_spatial_t00_i00 True 8
+pi-libero th0.96 libero_spatial_t01_i00 True 12
+pi-libero th0.96 libero_spatial_t02_i00 True 10
+pi-libero th0.96 libero_spatial_t03_i00 True 9
+pi-libero th0.96 libero_spatial_t04_i00 True 13
+pi-libero th0.96 libero_spatial_t05_i00 True 10
+pi-libero th0.96 libero_spatial_t06_i00 True 12
+pi-libero th0.96 libero_spatial_t07_i00 True 13
+pi-libero th0.96 libero_spatial_t08_i00 True 10
+pi-libero th0.96 libero_spatial_t09_i00 True 11
+pi-libero th0.96 libero_10_t00_i00 True 25
+pi-libero th0.96 libero_10_t08_i00 True 44
+pi-libero th0.96 libero_10_t09_i00 True 23
+pi-libero th0.94 libero_spatial_t00_i00 True 8
+pi-libero th0.94 libero_spatial_t01_i00 True 16
+pi-libero th0.94 libero_spatial_t02_i00 True 10
+pi-libero th0.94 libero_spatial_t03_i00 True 9
+pi-libero th0.94 libero_spatial_t04_i00 True 13
+pi-libero th0.94 libero_spatial_t05_i00 True 9
+pi-libero th0.94 libero_spatial_t06_i00 True 11
+pi-libero th0.94 libero_spatial_t07_i00 True 13
+pi-libero th0.94 libero_spatial_t08_i00 True 9
+pi-libero th0.94 libero_spatial_t09_i00 True 11
+pi-libero th0.94 libero_10_t00_i00 True 25
+pi-libero th0.94 libero_10_t08_i00 True 33
+pi-libero th0.94 libero_10_t09_i00 True 33
+pi-libero th0.92 libero_spatial_t00_i00 True 8
+pi-libero th0.92 libero_spatial_t01_i00 True 11
+pi-libero th0.92 libero_spatial_t02_i00 True 10
+pi-libero th0.92 libero_spatial_t03_i00 True 9
+pi-libero th0.92 libero_spatial_t04_i00 True 13
+pi-libero th0.92 libero_spatial_t05_i00 True 10
+pi-libero th0.92 libero_spatial_t06_i00 True 12
+pi-libero th0.92 libero_spatial_t07_i00 True 13
+pi-libero th0.92 libero_spatial_t08_i00 True 10
+pi-libero th0.92 libero_spatial_t09_i00 True 12
+pi-libero th0.92 libero_10_t00_i00 True 26
+pi-libero th0.92 libero_10_t08_i00 True 36
+pi-libero th0.92 libero_10_t09_i00 False 52
+pi-libero th0.90 libero_spatial_t00_i00 True 8
+pi-libero th0.90 libero_spatial_t01_i00 True 11
+pi-libero th0.90 libero_spatial_t02_i00 True 10
+pi-libero th0.90 libero_spatial_t03_i00 True 9
+pi-libero th0.90 libero_spatial_t04_i00 True 13
+pi-libero th0.90 libero_spatial_t05_i00 True 10
+pi-libero th0.90 libero_spatial_t06_i00 True 12
+pi-libero th0.90 libero_spatial_t07_i00 True 13
+pi-libero th0.90 libero_spatial_t08_i00 True 10
+pi-libero th0.90 libero_spatial_t09_i00 True 12
+pi-libero th0.90 libero_10_t00_i00 True 25
+pi-libero th0.90 libero_10_t08_i00 True 36
+pi-libero th0.90 libero_10_t09_i00 True 23
+pi-libero th0.88 libero_spatial_t00_i00 True 9
+pi-libero th0.88 libero_spatial_t01_i00 True 15
+pi-libero th0.88 libero_spatial_t02_i00 True 10
+pi-libero th0.88 libero_spatial_t03_i00 True 9
+pi-libero th0.88 libero_spatial_t04_i00 True 13
+pi-libero th0.88 libero_spatial_t05_i00 True 10
+pi-libero th0.88 libero_spatial_t06_i00 True 12
+pi-libero th0.88 libero_spatial_t07_i00 True 14
+pi-libero th0.88 libero_spatial_t08_i00 True 10
+pi-libero th0.88 libero_spatial_t09_i00 True 11
+pi-libero th0.88 libero_10_t00_i00 True 27
+pi-libero th0.88 libero_10_t08_i00 True 36
+pi-libero th0.88 libero_10_t09_i00 False 52
+pi-libero th0.86 libero_spatial_t00_i00 True 8
+pi-libero th0.86 libero_spatial_t01_i00 True 11
+pi-libero th0.86 libero_spatial_t02_i00 True 10
+pi-libero th0.86 libero_spatial_t03_i00 True 9
+pi-libero th0.86 libero_spatial_t04_i00 True 13
+pi-libero th0.86 libero_spatial_t05_i00 True 9
+pi-libero th0.86 libero_spatial_t06_i00 True 11
+pi-libero th0.86 libero_spatial_t07_i00 True 14
+pi-libero th0.86 libero_spatial_t08_i00 True 10
+pi-libero th0.86 libero_spatial_t09_i00 True 12
+pi-libero th0.86 libero_10_t00_i00 True 25
+pi-libero th0.86 libero_10_t08_i00 True 35
+pi-libero th0.86 libero_10_t09_i00 True 30
+pi-libero th0.84 libero_spatial_t00_i00 True 8
+pi-libero th0.84 libero_spatial_t01_i00 True 10
+pi-libero th0.84 libero_spatial_t02_i00 True 10
+pi-libero th0.84 libero_spatial_t03_i00 True 9
+pi-libero th0.84 libero_spatial_t04_i00 True 13
+pi-libero th0.84 libero_spatial_t05_i00 True 9
+pi-libero th0.84 libero_spatial_t06_i00 True 11
+pi-libero th0.84 libero_spatial_t07_i00 True 12
+pi-libero th0.84 libero_spatial_t08_i00 True 9
+pi-libero th0.84 libero_spatial_t09_i00 True 12
+pi-libero th0.84 libero_10_t00_i00 True 25
+pi-libero th0.84 libero_10_t08_i00 True 34
+pi-libero th0.84 libero_10_t09_i00 True 34
+pi-libero th0.82 libero_spatial_t00_i00 True 8
+pi-libero th0.82 libero_spatial_t01_i00 True 10
+pi-libero th0.82 libero_spatial_t02_i00 True 9
+pi-libero th0.82 libero_spatial_t03_i00 True 8
+pi-libero th0.82 libero_spatial_t04_i00 True 13
+pi-libero th0.82 libero_spatial_t05_i00 True 9
+pi-libero th0.82 libero_spatial_t06_i00 True 11
+pi-libero th0.82 libero_spatial_t07_i00 True 12
+pi-libero th0.82 libero_spatial_t08_i00 True 9
+pi-libero th0.82 libero_spatial_t09_i00 True 12
+pi-libero th0.82 libero_10_t00_i00 True 25
+pi-libero th0.82 libero_10_t08_i00 True 34
+pi-libero th0.82 libero_10_t09_i00 False 52
+pi-libero th0.80 libero_spatial_t00_i00 True 8
+pi-libero th0.80 libero_spatial_t01_i00 True 10
+pi-libero th0.80 libero_spatial_t02_i00 True 10
+pi-libero th0.80 libero_spatial_t03_i00 True 9
+pi-libero th0.80 libero_spatial_t04_i00 True 13
+pi-libero th0.80 libero_spatial_t05_i00 True 10
+pi-libero th0.80 libero_spatial_t06_i00 True 11
+pi-libero th0.80 libero_spatial_t07_i00 True 12
+pi-libero th0.80 libero_spatial_t08_i00 True 9
+pi-libero th0.80 libero_spatial_t09_i00 True 11
+pi-libero th0.80 libero_10_t00_i00 True 26
+pi-libero th0.80 libero_10_t08_i00 True 34
+pi-libero th0.80 libero_10_t09_i00 True 29
+pi-libero th0.78 libero_spatial_t00_i00 True 9
+pi-libero th0.78 libero_spatial_t01_i00 True 11
+pi-libero th0.78 libero_spatial_t02_i00 True 10
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]pi-libero th0.78 libero_spatial_t03_i00 True 9
+pi-libero th0.78 libero_spatial_t04_i00 True 13
+pi-libero th0.78 libero_spatial_t05_i00 True 10
+pi-libero th0.78 libero_spatial_t06_i00 True 12
+pi-libero th0.78 libero_spatial_t07_i00 True 13
+pi-libero th0.78 libero_spatial_t08_i00 True 10
+pi-libero th0.78 libero_spatial_t09_i00 True 12
+pi-libero th0.78 libero_10_t00_i00 True 25
+pi-libero th0.78 libero_10_t08_i00 True 38
+pi-libero th0.78 libero_10_t09_i00 True 24
+
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]

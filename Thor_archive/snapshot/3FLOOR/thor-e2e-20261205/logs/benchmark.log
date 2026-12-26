@@ -1,0 +1,16 @@
+Fixture verified: [{"input_index": 0, "token_count": 153, "images_tokens_mask_exact": true, "state_max_abs_delta": 0.0}, {"input_index": 1, "token_count": 154, "images_tokens_mask_exact": true, "state_max_abs_delta": 0.0}, {"input_index": 2, "token_count": 156, "images_tokens_mask_exact": true, "state_max_abs_delta": 0.0}]
+Loading checkpoint with strict state-dict checks
+WARNING:root:Vision embedding key might need handling: model.paligemma_with_expert.paligemma.model.vision_tower.vision_model.embeddings.patch_embedding.bias
+WARNING:root:Vision embedding key might need handling: model.paligemma_with_expert.paligemma.model.vision_tower.vision_model.embeddings.patch_embedding.weight
+Starting 12 warm-ups and 60 interleaved requests per configuration
+Warm-up complete; recording requests
+Measured 10/60 requests per configuration
+Measured 20/60 requests per configuration
+Measured 30/60 requests per configuration
+Measured 40/60 requests per configuration
+Measured 50/60 requests per configuration
+Measured 60/60 requests per configuration
+naive_vla {"mean": 360.86546711666665, "median": 361.60110149999997, "p90": 363.6771402, "p95": 364.0652358, "min": 349.463389, "max": 365.908285}
+dense_const_time {"mean": 319.53291886666665, "median": 319.77279350000003, "p90": 321.39580409999996, "p95": 322.07841519999994, "min": 311.03961799999996, "max": 323.675208}
+m40_reuse {"mean": 304.65105258333335, "median": 305.10188700000003, "p90": 306.4307135, "p95": 307.2091167, "min": 295.713863, "max": 309.482324}
+m40_const_time {"mean": 266.39389201666665, "median": 266.7588705, "p90": 268.3189078, "p95": 268.44249479999996, "min": 259.327198, "max": 271.935185}

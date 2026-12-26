@@ -1,0 +1,76 @@
+{
+  "source_run": "thor-libero-init0-20261206-121913",
+  "counts": {
+    "plain": 936,
+    "profiled": 936
+  },
+  "models": {
+    "pi-libero": {
+      "condition_count": 12,
+      "tasks": 13,
+      "repeats": 3,
+      "plain": 468,
+      "profiled": 468,
+      "original_hash_matched": 936
+    },
+    "gr00t-libero": {
+      "condition_count": 12,
+      "tasks": 13,
+      "repeats": 3,
+      "plain": 468,
+      "profiled": 468,
+      "original_hash_matched": 936
+    }
+  },
+  "fixed_clock_setpoints": {
+    "gpc_hz": {
+      "min": 1386000000,
+      "max": 1386000000
+    },
+    "emc_hz": {
+      "min": 4266000000,
+      "max": 4266000000
+    },
+    "policy0_khz": {
+      "min": 2601000,
+      "max": 2601000
+    },
+    "policy10_khz": {
+      "min": 2601000,
+      "max": 2601000
+    },
+    "policy12_khz": {
+      "min": 2601000,
+      "max": 2601000
+    },
+    "policy2_khz": {
+      "min": 2601000,
+      "max": 2601000
+    },
+    "policy4_khz": {
+      "min": 2601000,
+      "max": 2601000
+    },
+    "policy6_khz": {
+      "min": 2601000,
+      "max": 2601000
+    },
+    "policy8_khz": {
+      "min": 2601000,
+      "max": 2601000
+    }
+  },
+  "bootstrap": {
+    "draws": 5000,
+    "seed": 20261206,
+    "unit": "task",
+    "estimator": "Median of 13 within-task medians of three paired repeat deltas"
+  },
+  "timing": {
+    "e2e": "Uninstrumented CUDA-synchronized policy wall time",
+    "vlm": "Same-call CUDA prefix (pi-libero) or backbone (gr00t-libero) interval",
+    "dit": "Same-call sum of native Gemma expert (pi-libero) or action DiT (gr00t-libero) intervals",
+    "profiled_remainder": "Instrumented E2E wall time minus same-call VLM and Action intervals"
+  },
+  "direction": "Lower threshold minus previous higher threshold in milliseconds. Negative means faster."
+}

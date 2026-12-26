@@ -1,0 +1,26 @@
+albumentations==1.4.18
+av==16.1.0
+click==8.1.8
+datasets==3.6.0
+diffusers @ https://pypi.jetson-ai-lab.io/sbsa/cu130/+f/c46/66317287eb28a/diffusers-0.36.0.dev0-py3-none-any.whl#sha256=c4666317287eb28a37ceada2518597875d56a028086407383905f6fa109bb66a
+dm-tree==0.1.8
+einops==0.8.1
+flash-attn @ https://pypi.jetson-ai-lab.io/sbsa/cu130/+f/621/0324cfd00b9e4/flash_attn-2.8.4-cp312-cp312-linux_aarch64.whl#sha256=6210324cfd00b9e4b92f852f8f97a4c5a96705447125b71f4aa423ee18f39315
+gymnasium==1.2.2
+lmdb==1.7.5
+msgpack==1.1.0
+msgpack-numpy==0.4.8
+numpy==1.26.4
+nvidia-cudnn-cu13==9.19.1.2
+nvidia-cudss-cu13==0.7.1.6
+omegaconf==2.3.0
+pandas==2.2.3
+peft==0.17.1
+pyzmq==27.0.1
+scipy==1.15.3
+termcolor==3.2.0
+torch @ https://pypi.jetson-ai-lab.io/sbsa/cu130/+f/c59/7ddc0c1f8de6c/torch-2.10.0-cp312-cp312-linux_aarch64.whl#sha256=c597ddc0c1f8de6c54fc7c7c09bfe5f70e04a5024383740e99a02eb13498ced5
+torchvision @ https://pypi.jetson-ai-lab.io/sbsa/cu130/+f/62e/2fd4aaade43f3/torchvision-0.25.0-cp312-cp312-linux_aarch64.whl#sha256=62e2fd4aaade43f398d7ab31515b4a05c4cc8428d54ab248caa526c155ffc88e
+transformers==4.51.3
+triton @ https://pypi.jetson-ai-lab.io/sbsa/cu130/+f/968/29c4f038c9bbd/triton-3.5.0-cp312-cp312-linux_aarch64.whl#sha256=96829c4f038c9bbd90e240c877c124477625775236b796ba508b8bec9dde2902
+tyro==0.9.17

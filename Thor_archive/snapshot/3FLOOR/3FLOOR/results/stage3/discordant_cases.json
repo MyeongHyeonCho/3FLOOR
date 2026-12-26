@@ -1,0 +1,473 @@
+{
+ "gpu_state_at_start": {
+  "gpu": 1,
+  "util": 2,
+  "own_sm": 0,
+  "util_excl_self": 2,
+  "used_mb": 30318,
+  "total_mb": 48935,
+  "free_mb": 18086,
+  "free_incl_self_mb": 18086,
+  "other_procs": [
+   {
+    "pid": 3460275,
+    "mem_mb": 30308,
+    "user": "sbkim"
+   }
+  ],
+  "time": "2026-12-04T10:31:16"
+ },
+ "cases": [
+  {
+   "episode": "libero_10_t0_i18",
+   "base10": {
+    "success": true,
+    "env_steps": 324,
+    "n_calls": 33,
+    "reproduces_logged_outcome": true,
+    "final_xyz_cumsum": [
+     0.8220000267028809,
+     18.094999313354492,
+     -14.791000366210938
+    ],
+    "gripper_sign_changes": 6,
+    "action_abs_mean": [
+     0.13600000739097595,
+     0.24899999797344208,
+     0.32600000500679016,
+     0.013000000268220901,
+     0.024000000208616257,
+     0.014000000432133675,
+     0.9959999918937683
+    ],
+    "gif": "fail_libero_10_t0_i18.gif",
+    "gif_dir": "M_40/discordant/base10_same_episode"
+   },
+   "config_result": {
+    "success": false,
+    "env_steps": 520,
+    "n_calls": 52,
+    "reproduces_logged_outcome": true,
+    "final_xyz_cumsum": [
+     -65.26000213623047,
+     -17.857999801635742,
+     -113.90899658203125
+    ],
+    "gripper_sign_changes": 17,
+    "action_abs_mean": [
+     0.16300000250339508,
+     0.06400000303983688,
+     0.3310000002384186,
+     0.00800000037997961,
+     0.008999999612569809,
+     0.004999999888241291,
+     0.9959999918937683
+    ],
+    "gif": "fail_libero_10_t0_i18.gif",
+    "gif_dir": "M_40/discordant"
+   },
+   "config": "M_40"
+  },
+  {
+   "episode": "libero_10_t0_i18",
+   "base10": {
+    "success": true,
+    "env_steps": 324,
+    "n_calls": 33,
+    "reproduces_logged_outcome": true,
+    "final_xyz_cumsum": [
+     0.8220000267028809,
+     18.094999313354492,
+     -14.791000366210938
+    ],
+    "gripper_sign_changes": 6,
+    "action_abs_mean": [
+     0.13600000739097595,
+     0.24899999797344208,
+     0.32600000500679016,
+     0.013000000268220901,
+     0.024000000208616257,
+     0.014000000432133675,
+     0.9959999918937683
+    ],
+    "gif": "fail_libero_10_t0_i18.gif",
+    "gif_dir": "M_60/discordant/base10_same_episode"
+   },
+   "config_result": {
+    "success": false,
+    "env_steps": 520,
+    "n_calls": 52,
+    "reproduces_logged_outcome": true,
+    "final_xyz_cumsum": [
+     -66.37699890136719,
+     -27.832000732421875,
+     -116.64099884033203
+    ],
+    "gripper_sign_changes": 10,
+    "action_abs_mean": [
+     0.15399999916553497,
+     0.06400000303983688,
+     0.2930000126361847,
+     0.00800000037997961,
+     0.006000000052154064,
+     0.0020000000949949026,
+     0.9980000257492065
+    ],
+    "gif": "fail_libero_10_t0_i18.gif",
+    "gif_dir": "M_60/discordant"
+   },
+   "config": "M_60"
+  },
+  {
+   "episode": "libero_10_t9_i7",
+   "base10": {
+    "success": true,
+    "env_steps": 237,
+    "n_calls": 24,
+    "reproduces_logged_outcome": true,
+    "final_xyz_cumsum": [
+     8.86400032043457,
+     22.924999237060547,
+     -9.711000442504883
+    ],
+    "gripper_sign_changes": 2,
+    "action_abs_mean": [
+     0.29100000858306885,
+     0.24500000476837158,
+     0.17599999904632568,
+     0.04100000113248825,
+     0.04899999871850014,
+     0.08900000154972076,
+     1.0
+    ],
+    "gif": "fail_libero_10_t9_i7.gif",
+    "gif_dir": "M_60/discordant/base10_same_episode"
+   },
+   "config_result": {
+    "success": false,
+    "env_steps": 520,
+    "n_calls": 52,
+    "reproduces_logged_outcome": true,
+    "final_xyz_cumsum": [
+     22.885000228881836,
+     98.4800033569336,
+     -26.45199966430664
+    ],
+    "gripper_sign_changes": 4,
+    "action_abs_mean": [
+     0.19900000095367432,
+     0.26100000739097595,
+     0.12800000607967377,
+     0.02199999988079071,
+     0.039000000804662704,
+     0.09200000017881393,
+     1.0019999742507935
+    ],
+    "gif": "fail_libero_10_t9_i7.gif",
+    "gif_dir": "M_60/discordant"
+   },
+   "config": "M_60"
+  },
+  {
+   "episode": "libero_10_t0_i18",
+   "base10": {
+    "success": true,
+    "env_steps": 324,
+    "n_calls": 33,
+    "reproduces_logged_outcome": true,
+    "final_xyz_cumsum": [
+     0.8220000267028809,
+     18.094999313354492,
+     -14.791000366210938
+    ],
+    "gripper_sign_changes": 6,
+    "action_abs_mean": [
+     0.13600000739097595,
+     0.24899999797344208,
+     0.32600000500679016,
+     0.013000000268220901,
+     0.024000000208616257,
+     0.014000000432133675,
+     0.9959999918937683
+    ],
+    "gif": "fail_libero_10_t0_i18.gif",
+    "gif_dir": "S4/discordant/base10_same_episode"
+   },
+   "config_result": {
+    "success": false,
+    "env_steps": 520,
+    "n_calls": 52,
+    "reproduces_logged_outcome": true,
+    "final_xyz_cumsum": [
+     -57.165000915527344,
+     -24.82900047302246,
+     -110.33799743652344
+    ],
+    "gripper_sign_changes": 8,
+    "action_abs_mean": [
+     0.15000000596046448,
+     0.07500000298023224,
+     0.31299999356269836,
+     0.00800000037997961,
+     0.00800000037997961,
+     0.004000000189989805,
+     0.9900000095367432
+    ],
+    "gif": "fail_libero_10_t0_i18.gif",
+    "gif_dir": "S4/discordant"
+   },
+   "config": "S4"
+  },
+  {
+   "episode": "libero_10_t8_i10",
+   "base10": {
+    "success": true,
+    "env_steps": 383,
+    "n_calls": 39,
+    "reproduces_logged_outcome": true,
+    "final_xyz_cumsum": [
+     14.045000076293945,
+     -13.748000144958496,
+     -12.737000465393066
+    ],
+    "gripper_sign_changes": 3,
+    "action_abs_mean": [
+     0.12800000607967377,
+     0.2529999911785126,
+     0.19699999690055847,
+     0.01899999938905239,
+     0.017000000923871994,
+     0.05299999937415123,
+     0.996999979019165
+    ],
+    "gif": "fail_libero_10_t8_i10.gif",
+    "gif_dir": "S4/discordant/base10_same_episode"
+   },
+   "config_result": {
+    "success": false,
+    "env_steps": 520,
+    "n_calls": 52,
+    "reproduces_logged_outcome": true,
+    "final_xyz_cumsum": [
+     -34.67100143432617,
+     45.35200119018555,
+     -69.66100311279297
+    ],
+    "gripper_sign_changes": 2,
+    "action_abs_mean": [
+     0.1509999930858612,
+     0.17399999499320984,
+     0.20600000023841858,
+     0.008999999612569809,
+     0.012000000104308128,
+     0.029999999329447746,
+     0.9919999837875366
+    ],
+    "gif": "fail_libero_10_t8_i10.gif",
+    "gif_dir": "S4/discordant"
+   },
+   "config": "S4"
+  },
+  {
+   "episode": "libero_10_t0_i18",
+   "base10": {
+    "success": true,
+    "env_steps": 324,
+    "n_calls": 33,
+    "reproduces_logged_outcome": true,
+    "final_xyz_cumsum": [
+     0.8220000267028809,
+     18.094999313354492,
+     -14.791000366210938
+    ],
+    "gripper_sign_changes": 6,
+    "action_abs_mean": [
+     0.13600000739097595,
+     0.24899999797344208,
+     0.32600000500679016,
+     0.013000000268220901,
+     0.024000000208616257,
+     0.014000000432133675,
+     0.9959999918937683
+    ],
+    "gif": "fail_libero_10_t0_i18.gif",
+    "gif_dir": "S6/discordant/base10_same_episode"
+   },
+   "config_result": {
+    "success": false,
+    "env_steps": 520,
+    "n_calls": 52,
+    "reproduces_logged_outcome": true,
+    "final_xyz_cumsum": [
+     -44.89699935913086,
+     -19.36199951171875,
+     -75.90599822998047
+    ],
+    "gripper_sign_changes": 21,
+    "action_abs_mean": [
+     0.1459999978542328,
+     0.06199999898672104,
+     0.328000009059906,
+     0.012000000104308128,
+     0.009999999776482582,
+     0.009999999776482582,
+     0.9929999709129333
+    ],
+    "gif": "fail_libero_10_t0_i18.gif",
+    "gif_dir": "S6/discordant"
+   },
+   "config": "S6"
+  },
+  {
+   "episode": "libero_10_t8_i8",
+   "base10": {
+    "success": true,
+    "env_steps": 409,
+    "n_calls": 41,
+    "reproduces_logged_outcome": true,
+    "final_xyz_cumsum": [
+     15.159000396728516,
+     -12.493000030517578,
+     -14.958999633789062
+    ],
+    "gripper_sign_changes": 4,
+    "action_abs_mean": [
+     0.16200000047683716,
+     0.25099998712539673,
+     0.19599999487400055,
+     0.010999999940395355,
+     0.02800000086426735,
+     0.0560000017285347,
+     0.9959999918937683
+    ],
+    "gif": "fail_libero_10_t8_i8.gif",
+    "gif_dir": "S6/discordant/base10_same_episode"
+   },
+   "config_result": {
+    "success": false,
+    "env_steps": 520,
+    "n_calls": 52,
+    "reproduces_logged_outcome": true,
+    "final_xyz_cumsum": [
+     24.475000381469727,
+     -11.121000289916992,
+     -4.176000118255615
+    ],
+    "gripper_sign_changes": 4,
+    "action_abs_mean": [
+     0.1379999965429306,
+     0.19900000095367432,
+     0.17399999499320984,
+     0.013000000268220901,
+     0.02500000037252903,
+     0.04800000041723251,
+     0.9940000176429749
+    ],
+    "gif": "fail_libero_10_t8_i8.gif",
+    "gif_dir": "S6/discordant"
+   },
+   "config": "S6"
+  },
+  {
+   "episode": "libero_10_t0_i18",
+   "base10": {
+    "success": true,
+    "env_steps": 324,
+    "n_calls": 33,
+    "reproduces_logged_outcome": true,
+    "final_xyz_cumsum": [
+     0.8220000267028809,
+     18.094999313354492,
+     -14.791000366210938
+    ],
+    "gripper_sign_changes": 6,
+    "action_abs_mean": [
+     0.13600000739097595,
+     0.24899999797344208,
+     0.32600000500679016,
+     0.013000000268220901,
+     0.024000000208616257,
+     0.014000000432133675,
+     0.9959999918937683
+    ],
+    "gif": "fail_libero_10_t0_i18.gif",
+    "gif_dir": "U_r4/discordant/base10_same_episode"
+   },
+   "config_result": {
+    "success": false,
+    "env_steps": 520,
+    "n_calls": 52,
+    "reproduces_logged_outcome": true,
+    "final_xyz_cumsum": [
+     -47.69599914550781,
+     -14.020999908447266,
+     -102.2750015258789
+    ],
+    "gripper_sign_changes": 4,
+    "action_abs_mean": [
+     0.14900000393390656,
+     0.164000004529953,
+     0.3149999976158142,
+     0.007000000216066837,
+     0.014999999664723873,
+     0.008999999612569809,
+     0.9980000257492065
+    ],
+    "gif": "fail_libero_10_t0_i18.gif",
+    "gif_dir": "U_r4/discordant"
+   },
+   "config": "U_r4"
+  },
+  {
+   "episode": "libero_10_t8_i8",
+   "base10": {
+    "success": true,
+    "env_steps": 409,
+    "n_calls": 41,
+    "reproduces_logged_outcome": true,
+    "final_xyz_cumsum": [
+     15.159000396728516,
+     -12.493000030517578,
+     -14.958999633789062
+    ],
+    "gripper_sign_changes": 4,
+    "action_abs_mean": [
+     0.16200000047683716,
+     0.25099998712539673,
+     0.19599999487400055,
+     0.010999999940395355,
+     0.02800000086426735,
+     0.0560000017285347,
+     0.9959999918937683
+    ],
+    "gif": "fail_libero_10_t8_i8.gif",
+    "gif_dir": "U_r4/discordant/base10_same_episode"
+   },
+   "config_result": {
+    "success": false,
+    "env_steps": 520,
+    "n_calls": 52,
+    "reproduces_logged_outcome": true,
+    "final_xyz_cumsum": [
+     10.109000205993652,
+     -12.019000053405762,
+     -11.505999565124512
+    ],
+    "gripper_sign_changes": 6,
+    "action_abs_mean": [
+     0.1379999965429306,
+     0.20999999344348907,
+     0.16699999570846558,
+     0.013000000268220901,
+     0.023000000044703484,
+     0.03999999910593033,
+     0.996999979019165
+    ],
+    "gif": "fail_libero_10_t8_i8.gif",
+    "gif_dir": "U_r4/discordant"
+   },
+   "config": "U_r4"
+  }
+ ],
+ "note": "config names restored from STATUS order (fail_cases.py v1 overwrote the 'config' key with the replay result)"
+}

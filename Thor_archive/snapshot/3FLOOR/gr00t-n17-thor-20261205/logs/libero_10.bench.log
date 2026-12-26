@@ -1,0 +1,23 @@
+Loading /home/myeonghyeon_cho/3FLOOR/gr00t-n17-thor-20261205/checkpoints/libero_10 with 3 calibration and 3 evaluation observations
+No backbone trainable parameters found.
+/home/myeonghyeon_cho/deeplearning_cse/final_project/vendor/Isaac-GR00T/gr00t/model/modules/dit.py:255: FutureWarning: Accessing config attribute `compute_dtype` directly via 'AlternateVLDiT' object attribute is deprecated. Please access 'compute_dtype' over 'AlternateVLDiT's config object instead, e.g. 'unet.config.compute_dtype'.
+  embedding_dim=self.inner_dim, compute_dtype=self.compute_dtype
+/home/myeonghyeon_cho/deeplearning_cse/final_project/vendor/Isaac-GR00T/gr00t/model/modules/dit.py:286: FutureWarning: Accessing config attribute `output_dim` directly via 'AlternateVLDiT' object attribute is deprecated. Please access 'output_dim' over 'AlternateVLDiT's config object instead, e.g. 'unet.config.output_dim'.
+  self.proj_out_2 = nn.Linear(self.inner_dim, self.output_dim)
+Total number of DiT parameters:  1091722240
+Total number of SelfAttentionTransformer parameters:  201433088
+Calibration 1/3: 128 single-cell interventions
+Calibration 2/3: 128 single-cell interventions
+Calibration 3/3: 128 single-cell interventions
+Plan: 89 cells, 39.95% branch MAC saving
+Replay pass 1/7
+Replay pass 2/7
+Replay pass 3/7
+Replay pass 4/7
+Replay pass 5/7
+Replay pass 6/7
+Replay pass 7/7
+naive_vla {'median': 118.1663865, 'mean': 118.3643292777778, 'p90': 119.1581655, 'min': 117.344106, 'max': 119.736264} {'median': 68.11732864379883, 'mean': 68.25265460544162, 'p90': 68.76318817138672, 'min': 67.51622772216797, 'max': 69.48684692382812}
+dense_const_time {'median': 106.03041, 'mean': 106.04747683333333, 'p90': 106.6973693, 'min': 105.321747, 'max': 106.822195} {'median': 55.72025489807129, 'mean': 55.717452155219185, 'p90': 55.993965530395506, 'min': 55.253631591796875, 'max': 56.261695861816406}
+reuse {'median': 105.968203, 'mean': 106.17857683333334, 'p90': 106.7582232, 'min': 104.79668, 'max': 109.785123} {'median': 55.50835037231445, 'mean': 55.873013178507485, 'p90': 56.62013282775879, 'min': 55.10345458984375, 'max': 58.935550689697266}
+reuse_const_time {'median': 93.967366, 'mean': 94.78792605555554, 'p90': 95.4537155, 'min': 93.423933, 'max': 105.60719} {'median': 43.71232032775879, 'mean': 43.96142069498698, 'p90': 44.59262275695801, 'min': 43.25766372680664, 'max': 45.77151870727539}

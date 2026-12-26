@@ -1,0 +1,15 @@
+WARNING:root:Vision embedding key might need handling: model.paligemma_with_expert.paligemma.model.vision_tower.vision_model.embeddings.patch_embedding.bias
+WARNING:root:Vision embedding key might need handling: model.paligemma_with_expert.paligemma.model.vision_tower.vision_model.embeddings.patch_embedding.weight
+Strictly loaded 813 checkpoint tensors
+pi-libero dense 13 404.419841 416.45927919999997
+pi-libero th0.98 13 326.467397 341.4968156
+pi-libero th0.96 13 307.830432 313.2429644
+pi-libero th0.94 13 301.439197 306.1652536
+pi-libero th0.92 13 296.978793 301.185594
+pi-libero th0.90 13 289.856061 294.9959136
+pi-libero th0.88 13 290.72999 294.1708088
+pi-libero th0.86 13 288.209689 292.5624508
+pi-libero th0.84 13 278.560171 288.3398462
+pi-libero th0.82 13 271.411693 286.0197452
+pi-libero th0.80 13 278.480589 285.1989584
+pi-libero th0.78 13 281.88086 289.0676998

@@ -1,0 +1,3 @@
+Fixture verified: [{"input_index": 0, "token_count": 153, "images_tokens_mask_exact": true, "state_max_abs_delta": 0.0}, {"input_index": 1, "token_count": 154, "images_tokens_mask_exact": true, "state_max_abs_delta": 0.0}, {"input_index": 2, "token_count": 156, "images_tokens_mask_exact": true, "state_max_abs_delta": 0.0}]
+Loading checkpoint with strict state-dict checks
+Terminated

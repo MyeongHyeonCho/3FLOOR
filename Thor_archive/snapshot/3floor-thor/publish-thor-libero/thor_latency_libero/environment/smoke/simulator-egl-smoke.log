@@ -1,0 +1,182 @@
+${TH_PROJECT}/env-sim/lib/python3.12/site-packages/robosuite/__init__.py:30: SyntaxWarning: invalid escape sequence '\ '
+  __logo__ = """
+Traceback (most recent call last):
+  File "${TH_PROJECT}/env-sim/lib/python3.12/site-packages/robosuite/__init__.py", line 2, in <module>
+    from robosuite.macros_private import *
+ModuleNotFoundError: No module named 'robosuite.macros_private'
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "${TH_PROJECT}/groot/n16/simulation.py", line 5, in <module>
+    from sim_env import LiberoEnv, _get_suite
+  File "${TH_PROJECT}/groot/n16/sim_env.py", line 30, in <module>
+    from libero.libero.envs import OffScreenRenderEnv
+  File "${TH_PROJECT}/env-sim/lib/python3.12/site-packages/libero/libero/envs/__init__.py", line 1, in <module>
+    from .bddl_base_domain import TASK_MAPPING
+  File "${TH_PROJECT}/env-sim/lib/python3.12/site-packages/libero/libero/envs/bddl_base_domain.py", line 3, in <module>
+    import robosuite.utils.transform_utils as T
+  File "${TH_PROJECT}/env-sim/lib/python3.12/site-packages/robosuite/__init__.py", line 5, in <module>
+    from robosuite.utils.log_utils import ROBOSUITE_DEFAULT_LOGGER
+  File "${TH_PROJECT}/env-sim/lib/python3.12/site-packages/robosuite/utils/log_utils.py", line 94, in <module>
+    ROBOSUITE_DEFAULT_LOGGER = DefaultLogger(
+                               ^^^^^^^^^^^^^^
+  File "${TH_PROJECT}/env-sim/lib/python3.12/site-packages/robosuite/utils/log_utils.py", line 71, in __init__
+    fh = logging.FileHandler("/tmp/robosuite.log")
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/logging/__init__.py", line 1231, in __init__
+    StreamHandler.__init__(self, self._open())
+                                 ^^^^^^^^^^^^
+  File "/usr/lib/python3.12/logging/__init__.py", line 1263, in _open
+    return open_func(self.baseFilename, self.mode,
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+PermissionError: [Errno 13] Permission denied: '/tmp/robosuite.log'
+Traceback (most recent call last):
+  File "${TH_RUN}/scripts/simulator_smoke.py", line 50, in main
+    raw, step, limit, done, success, trace = receive(parent)
+                                             ^^^^^^^^^^^^^^^
+  File "${TH_RUN}/scripts/simulator_smoke.py", line 17, in receive
+    message = connection.recv()
+              ^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/multiprocessing/connection.py", line 250, in recv
+    buf = self._recv_bytes()
+          ^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/multiprocessing/connection.py", line 430, in _recv_bytes
+    buf = self._recv(4)
+          ^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/multiprocessing/connection.py", line 395, in _recv
+    chunk = read(handle, remaining)
+            ^^^^^^^^^^^^^^^^^^^^^^^
+ConnectionResetError: [Errno 104] Connection reset by peer
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "${TH_RUN}/scripts/simulator_smoke.py", line 75, in <module>
+    main()
+  File "${TH_RUN}/scripts/simulator_smoke.py", line 68, in main
+    parent.send(None)
+  File "/usr/lib/python3.12/multiprocessing/connection.py", line 206, in send
+    self._send_bytes(_ForkingPickler.dumps(obj))
+  File "/usr/lib/python3.12/multiprocessing/connection.py", line 427, in _send_bytes
+    self._send(header + buf)
+  File "/usr/lib/python3.12/multiprocessing/connection.py", line 384, in _send
+    n = write(self._handle, buf)
+        ^^^^^^^^^^^^^^^^^^^^^^^^
+BrokenPipeError: [Errno 32] Broken pipe
+2026-12-06T12:24:03+09:00
+${TH_PROJECT}/env-sim/lib/python3.12/site-packages/robosuite/__init__.py:30: SyntaxWarning: invalid escape sequence '\ '
+  __logo__ = """
+[robosuite WARNING] No private macro file found! (__init__.py:7)
+[robosuite WARNING] It is recommended to use a private macro file (__init__.py:8)
+[robosuite WARNING] To setup, run: python ${TH_PROJECT}/env-sim/lib/python3.12/site-packages/robosuite/scripts/setup_macros.py (__init__.py:9)
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+Local assets not found. Downloading from HuggingFace Hub...
+Downloading LIBERO assets from Hugging Face...
+Failed to download assets from lerobot/libero-assets: Cannot find an appropriate cached snapshot folder for the specified revision on the local disk and outgoing traffic has been disabled. To enable repo look-ups and downloads online, set 'HF_HUB_OFFLINE=0' as environment variable.
+Falling back to local assets if available...
+Warning: Could not download assets from HuggingFace Hub: Cannot find an appropriate cached snapshot folder for the specified revision on the local disk and outgoing traffic has been disabled. To enable repo look-ups and downloads online, set 'HF_HUB_OFFLINE=0' as environment variable.
+Traceback (most recent call last):
+  File "${TH_PROJECT}/groot/n16/simulation.py", line 59, in <module>
+    main()
+  File "${TH_PROJECT}/groot/n16/simulation.py", line 30, in main
+    env = LiberoEnv(_get_suite(suite), task, suite, episode_index=init, obs_type="pixels_agent_pos")
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "${TH_PROJECT}/groot/n16/sim_env.py", line 153, in __init__
+    self._env = self._make_envs_task(task_suite, self.task_id)
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "${TH_PROJECT}/groot/n16/sim_env.py", line 241, in _make_envs_task
+    env = OffScreenRenderEnv(**env_args)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "${TH_PROJECT}/env-sim/lib/python3.12/site-packages/libero/libero/envs/env_wrapper.py", line 161, in __init__
+    super().__init__(**kwargs)
+  File "${TH_PROJECT}/env-sim/lib/python3.12/site-packages/libero/libero/envs/env_wrapper.py", line 56, in __init__
+    self.env = TASK_MAPPING[self.problem_name](
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "${TH_PROJECT}/env-sim/lib/python3.12/site-packages/libero/libero/envs/problems/libero_tabletop_manipulation.py", line 40, in __init__
+    super().__init__(bddl_file_name, *args, **kwargs)
+  File "${TH_PROJECT}/env-sim/lib/python3.12/site-packages/libero/libero/envs/bddl_base_domain.py", line 137, in __init__
+    super().__init__(
+  File "${TH_PROJECT}/env-sim/lib/python3.12/site-packages/robosuite/environments/manipulation/manipulation_env.py", line 162, in __init__
+    super().__init__(
+  File "${TH_PROJECT}/env-sim/lib/python3.12/site-packages/robosuite/environments/robot_env.py", line 214, in __init__
+    super().__init__(
+  File "${TH_PROJECT}/env-sim/lib/python3.12/site-packages/robosuite/environments/base.py", line 134, in __init__
+    self._load_model()
+  File "${TH_PROJECT}/env-sim/lib/python3.12/site-packages/libero/libero/envs/bddl_base_domain.py", line 311, in _load_model
+    mujoco_arena = TableArena(
+                   ^^^^^^^^^^^
+  File "${TH_PROJECT}/env-sim/lib/python3.12/site-packages/libero/libero/envs/arenas/table_arena.py", line 38, in __init__
+    super().__init__(xml_path_completion(xml))
+  File "${TH_PROJECT}/env-sim/lib/python3.12/site-packages/robosuite/models/arenas/arena.py", line 21, in __init__
+    super().__init__(fname)
+  File "${TH_PROJECT}/env-sim/lib/python3.12/site-packages/robosuite/models/base.py", line 34, in __init__
+    self.tree = ET.parse(fname)
+                ^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/xml/etree/ElementTree.py", line 1204, in parse
+    tree.parse(source, parser)
+  File "/usr/lib/python3.12/xml/etree/ElementTree.py", line 558, in parse
+    source = open(source, "rb")
+             ^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '${TH_PROJECT}/env-sim/lib/python3.12/site-packages/libero/libero/assets/scenes/libero_tabletop_base_style.xml'
+Traceback (most recent call last):
+  File "${TH_RUN}/scripts/simulator_smoke.py", line 77, in <module>
+    main()
+  File "${TH_RUN}/scripts/simulator_smoke.py", line 51, in main
+    raw, step, limit, done, success, trace = receive(parent)
+                                             ^^^^^^^^^^^^^^^
+  File "${TH_RUN}/scripts/simulator_smoke.py", line 20, in receive
+    raise RuntimeError(message["error"])
+RuntimeError: Traceback (most recent call last):
+  File "${TH_PROJECT}/groot/n16/simulation.py", line 30, in main
+    env = LiberoEnv(_get_suite(suite), task, suite, episode_index=init, obs_type="pixels_agent_pos")
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "${TH_PROJECT}/groot/n16/sim_env.py", line 153, in __init__
+    self._env = self._make_envs_task(task_suite, self.task_id)
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "${TH_PROJECT}/groot/n16/sim_env.py", line 241, in _make_envs_task
+    env = OffScreenRenderEnv(**env_args)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "${TH_PROJECT}/env-sim/lib/python3.12/site-packages/libero/libero/envs/env_wrapper.py", line 161, in __init__
+    super().__init__(**kwargs)
+  File "${TH_PROJECT}/env-sim/lib/python3.12/site-packages/libero/libero/envs/env_wrapper.py", line 56, in __init__
+    self.env = TASK_MAPPING[self.problem_name](
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "${TH_PROJECT}/env-sim/lib/python3.12/site-packages/libero/libero/envs/problems/libero_tabletop_manipulation.py", line 40, in __init__
+    super().__init__(bddl_file_name, *args, **kwargs)
+  File "${TH_PROJECT}/env-sim/lib/python3.12/site-packages/libero/libero/envs/bddl_base_domain.py", line 137, in __init__
+    super().__init__(
+  File "${TH_PROJECT}/env-sim/lib/python3.12/site-packages/robosuite/environments/manipulation/manipulation_env.py", line 162, in __init__
+    super().__init__(
+  File "${TH_PROJECT}/env-sim/lib/python3.12/site-packages/robosuite/environments/robot_env.py", line 214, in __init__
+    super().__init__(
+  File "${TH_PROJECT}/env-sim/lib/python3.12/site-packages/robosuite/environments/base.py", line 134, in __init__
+    self._load_model()
+  File "${TH_PROJECT}/env-sim/lib/python3.12/site-packages/libero/libero/envs/bddl_base_domain.py", line 311, in _load_model
+    mujoco_arena = TableArena(
+                   ^^^^^^^^^^^
+  File "${TH_PROJECT}/env-sim/lib/python3.12/site-packages/libero/libero/envs/arenas/table_arena.py", line 38, in __init__
+    super().__init__(xml_path_completion(xml))
+  File "${TH_PROJECT}/env-sim/lib/python3.12/site-packages/robosuite/models/arenas/arena.py", line 21, in __init__
+    super().__init__(fname)
+  File "${TH_PROJECT}/env-sim/lib/python3.12/site-packages/robosuite/models/base.py", line 34, in __init__
+    self.tree = ET.parse(fname)
+                ^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/xml/etree/ElementTree.py", line 1204, in parse
+    tree.parse(source, parser)
+  File "/usr/lib/python3.12/xml/etree/ElementTree.py", line 558, in parse
+    source = open(source, "rb")
+             ^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '${TH_PROJECT}/env-sim/lib/python3.12/site-packages/libero/libero/assets/scenes/libero_tabletop_base_style.xml'
+
+2026-12-06T12:24:24+09:00
+${TH_PROJECT}/env-sim/lib/python3.12/site-packages/robosuite/__init__.py:30: SyntaxWarning: invalid escape sequence '\ '
+  __logo__ = """
+[robosuite WARNING] No private macro file found! (__init__.py:7)
+[robosuite WARNING] It is recommended to use a private macro file (__init__.py:8)
+[robosuite WARNING] To setup, run: python ${TH_PROJECT}/env-sim/lib/python3.12/site-packages/robosuite/scripts/setup_macros.py (__init__.py:9)
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+{"suite": "libero_spatial", "task": 0, "init": 0, "seed": 1000, "horizon": 280, "step": 1, "success": false, "description": "pick up the black bowl between the plate and the ramekin and place it on the plate", "initial_camera_sha256": {"image": "82df0ad0e828f0982a9ac1184e72112c30462625dd6632a1769f3effa5c646dd", "wrist": "7a5e34ad00a52ebeba8178be95a450fd2472b5e974512ea4843f8770eac1eccd"}, "stepped_camera_sha256": {"image": "4fe09f2aa8ba3117bd428701b6434af7b54f4ae4c6b21b4b6ae55bd1b7043a41", "wrist": "5ef8209b60c64c016a60bc936f0b8f0b089da1947cef61462b2df7620cd00b24"}}
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+{"suite": "libero_10", "task": 9, "init": 0, "seed": 5900, "horizon": 520, "step": 1, "success": false, "description": "put the yellow and white mug in the microwave and close it", "initial_camera_sha256": {"image": "76963b0abd91136f4356c86eced1a19e8aeed8c9588a39aa92fe8ae252e97a1f", "wrist": "617b4e7f2121912e22aa0dba373aeb0901dc9cb41a7e09b63b042f95b74d5441"}, "stepped_camera_sha256": {"image": "1c2f437550919152b6d17038d1375d262583ce187c63204ec7c70f136fbfa8a0", "wrist": "f125bd56bb92dcade4d4b2fcdd7a36f92a0d26d9fb489e3c8704640762d5c344"}}
+{"mujoco_gl": "egl", "egl_libraries": ["/usr/lib/aarch64-linux-gnu/libEGL.so.1.1.0", "/usr/lib/aarch64-linux-gnu/libEGL_mesa.so.0.0.0", "/usr/lib/aarch64-linux-gnu/tegra-egl/libEGL_nvidia.so.0"]}

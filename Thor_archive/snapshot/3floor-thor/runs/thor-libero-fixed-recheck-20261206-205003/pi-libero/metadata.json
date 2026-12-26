@@ -1,0 +1,107 @@
+{
+  "pair": "pi-libero",
+  "device": {
+    "gpu": "NVIDIA Thor",
+    "gpu_uuid": "a7c66ad2-6dbb-0ab8-c1a2-37ba6dba3600",
+    "hostname": "coco-jetson-thor",
+    "torch_version": "2.10.0+cu130",
+    "cuda_version": "13.0",
+    "matmul_precision": "highest"
+  },
+  "input_manifest_sha256": "4e30a52676de3ce99a8825ba42652a4cd9fac6f667bc6ab4c0eff3443736dbaa",
+  "map_sha256": {
+    "dense": null,
+    "th0.98": "0dda6385e644e17be700ee16277377e419a10221e9610bc48bc73f5a0dba5241",
+    "th0.96": "252ee2fbcc7ac9afd918248fae30be0807b76cc6b4182d395a51f448d13a69a4",
+    "th0.94": "7d1ce615b2ecfbb5d8b129c09292cc962cfcecb9c3193a407f65ee7e9cce33f0",
+    "th0.92": "48b6067bccd3a7b074f1e9286f4724b3cd586e05b82a59de241386e28c5c5334",
+    "th0.90": "c02f61fb990c8c86e2b4f340eb70b38881509eab280b55e3519d34032d53499f",
+    "th0.88": "f7673dd6f4cf05b401c8e9aa14a7fe49369e31b3db3f6f302ad4496544dfa0a0",
+    "th0.86": "ee11b2fc90cf7d8cd2fbdd8d0513fd96fcdbce055df193eb96f21ab9a432a2c0",
+    "th0.84": "3a9d4a27e6a09df7a8be5fa6f4ecf94c878e59e37faf239832e3e848c0684525",
+    "th0.82": "e79e2c04549cc848d3f1e4af1d1a5aa94b3e9471ef5c565e7c2fa101daeb8a4e",
+    "th0.80": "cd809cdecd054d8c1a3d65a9aa95469c4b22bdad1fd9781217f45c57eb1faf2c",
+    "th0.78": "ce5093c289ff082bc78b95b75f680b367dba5ecb20695e4d3505893504e36790"
+  },
+  "reused_cells": {
+    "dense": 0,
+    "th0.98": 157,
+    "th0.96": 212,
+    "th0.94": 231,
+    "th0.92": 247,
+    "th0.90": 256,
+    "th0.88": 264,
+    "th0.86": 265,
+    "th0.84": 277,
+    "th0.82": 278,
+    "th0.80": 283,
+    "th0.78": 288
+  },
+  "snapshot_sha256": {
+    "libero_spatial_t00_i00": "1bd2726066716731f28f826f327b9fb22072f7d5e445dd06441192fbfef059e8",
+    "libero_spatial_t01_i00": "95416853e93e5d791013254525a271481298fe08f1ad48f7690ea212df5c036b",
+    "libero_spatial_t02_i00": "d1895cdf294a1f4012b90b21d5607031f8b7121d7d5e95fe3ae64821a4f7148e",
+    "libero_spatial_t03_i00": "cb01b469023ddcef53f6b1fd7563c5b66c2d474f02639eed5d3ae998a7617163",
+    "libero_spatial_t04_i00": "71c44ec090475efe0f3ccd80a8ada7dc27270bd8bbb1cc5bf74dfc9c93b06925",
+    "libero_spatial_t05_i00": "cbe6f174df01ea4496ef7e84371761accc1346301062b68fbdaffed88c5462ae",
+    "libero_spatial_t06_i00": "6cfb9fe1d29cf57a2b5aa04c7e5e9700a370f63de8c4d8f3b0fa1ff8cfd5ee07",
+    "libero_spatial_t07_i00": "6b82f88067cebdec9f1d42ee3214bbef285a1e20e1df22aadf695cd61a8d8bbb",
+    "libero_spatial_t08_i00": "9e52421be140b38d7e295d0c02e273f28880bdf67df5c44eb6a0bc9a5bf71068",
+    "libero_spatial_t09_i00": "c3ddd9fe4e34fa6bda08f068d1c53cb85dccda168965d5da32d43ab11e92f01e",
+    "libero_10_t00_i00": "b480aeb8adbf2341b9574c4698270470901418663583c506f4c599cda9eab30a",
+    "libero_10_t08_i00": "17e60c3a0d63fb63ba1869d3147a5fd7ca998dc475d96aad3a4a824211d66aea",
+    "libero_10_t09_i00": "e6d86e3dce3bfbf10213176cdf798d250b7057d669800848f95591b3461fb7d1"
+  },
+  "source_run": "thor-libero-init0-20261206-121913",
+  "steps": 10,
+  "jobs": 13,
+  "repeats": 3,
+  "warmups_per_mode_per_pass": 3,
+  "batch_size": 1,
+  "order_seed": 20261206,
+  "clock_limits": {
+    "gpc_hz": {
+      "min": 1386000000,
+      "max": 1386000000
+    },
+    "emc_hz": {
+      "min": 4266000000,
+      "max": 4266000000
+    },
+    "policy0_khz": {
+      "min": 2601000,
+      "max": 2601000
+    },
+    "policy10_khz": {
+      "min": 2601000,
+      "max": 2601000
+    },
+    "policy12_khz": {
+      "min": 2601000,
+      "max": 2601000
+    },
+    "policy2_khz": {
+      "min": 2601000,
+      "max": 2601000
+    },
+    "policy4_khz": {
+      "min": 2601000,
+      "max": 2601000
+    },
+    "policy6_khz": {
+      "min": 2601000,
+      "max": 2601000
+    },
+    "policy8_khz": {
+      "min": 2601000,
+      "max": 2601000
+    }
+  },
+  "power_mode": "NV Power Mode: 120W\n1",
+  "code_sha256": {
+    "clocks.py": "179917ef831fcb847ff039f0331645f654c0fbfdb099f195a90b2b5cc62e4597",
+    "gr_timing.py": "dff7cd272187e1bdb27407a7aacaa191e74189b3bcadf459894f17ca2228f968",
+    "pi_timing.py": "e6709e3064004f45ac8a3bb7873de5b941dbce2e1d6e29c19883792362614c5e",
+    "replay.py": "37bc2cd4a480b6f2f35e02c3007edfd84fb81b01f3904f29edd033beff33ae7a"
+  }
+}

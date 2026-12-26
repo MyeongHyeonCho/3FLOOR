@@ -1,0 +1,20 @@
+{
+  "pair": "gr00t-libero",
+  "seed": 1000000,
+  "results": {
+    "dense": {
+      "success": true,
+      "steps_env": 76,
+      "calls": 8,
+      "first_action_sha256": "c26beedb13f08d229576c78adfc3327fa639515abd9e583c2c5437e4ed3c4204",
+      "initial_observation": "a7a6f169adae4cc8392b50e1231ff097b9f13761964a3505ed73b2a38c720add"
+    },
+    "th0.78": {
+      "success": true,
+      "steps_env": 74,
+      "calls": 8,
+      "first_action_sha256": "e62b071ae572f2150459b0f4d2568d50a2e7eb8a1e837cd11f374ebca959e3bc",
+      "initial_observation": "a7a6f169adae4cc8392b50e1231ff097b9f13761964a3505ed73b2a38c720add"
+    }
+  }
+}

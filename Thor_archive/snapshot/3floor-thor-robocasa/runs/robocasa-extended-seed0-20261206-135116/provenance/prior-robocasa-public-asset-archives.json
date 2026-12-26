@@ -1,0 +1,38 @@
+[
+  {
+    "name": "textures",
+    "source_url": "https://utexas.box.com/shared/static/otdsyfjontk17jdp24bkhy2hgalofbh4.zip",
+    "archive_path": "storage/robocasa_asset_archives/textures.zip",
+    "sha256": "d36bf23cec4ce33c83eb59dfd34faeb13d8f45f9844866a654569659fc9be23d",
+    "bytes": 538397915,
+    "extracted_to": "src/robocasa-cosmos-policy/robocasa/models/assets",
+    "members": 231
+  },
+  {
+    "name": "fixtures",
+    "source_url": "https://utexas.box.com/shared/static/pobhbsjyacahg2mx8x4rm5fkz3wlmyzp.zip",
+    "archive_path": "storage/robocasa_asset_archives/fixtures.zip",
+    "sha256": "27905b494e7bf12826a8d67c167c73d95eade467841f5d2ddbdd87efc15b4c5a",
+    "bytes": 472441720,
+    "extracted_to": "src/robocasa-cosmos-policy/robocasa/models/assets",
+    "members": 1099
+  },
+  {
+    "name": "objaverse",
+    "source_url": "https://utexas.box.com/shared/static/ejt1kc2v5vhae1rl4k5697i4xvpbjcox.zip",
+    "archive_path": "storage/robocasa_asset_archives/objaverse.zip",
+    "sha256": "519f989588c7e67f818ee823e1abeb7e08a34d9ec4977395a712dc8ce80c284c",
+    "bytes": 2115607481,
+    "extracted_to": "src/robocasa-cosmos-policy/robocasa/models/assets/objects",
+    "members": 71429
+  },
+  {
+    "name": "generative_textures",
+    "source_url": "https://utexas.box.com/shared/static/gf9nkadvfrowkb9lmkcx58jwt4d6c1g3.zip",
+    "archive_path": "storage/robocasa_asset_archives/generative_textures.zip",
+    "sha256": "a90d8ce74511120b19c859b326e3263e86be0a32eab10d6877e8a002d1b98c3d",
+    "bytes": 593204309,
+    "extracted_to": "src/robocasa-cosmos-policy/robocasa/models/assets",
+    "members": 696
+  }
+]

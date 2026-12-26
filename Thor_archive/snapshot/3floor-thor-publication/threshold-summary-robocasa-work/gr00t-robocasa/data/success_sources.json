@@ -1,0 +1,50 @@
+{
+  "primary": {
+    "hardware": "NVIDIA H100 NVL",
+    "episodes_per_condition": 240,
+    "tasks_per_condition": 24,
+    "seeds": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+    ]
+  },
+  "thor": {
+    "hardware": "Jetson Thor",
+    "episodes_per_condition": 24,
+    "tasks_per_condition": 24,
+    "seeds": [
+      0
+    ],
+    "pairing": "task, seed, initial simulator state, instruction"
+  },
+  "sources": {
+    "h100_success": {
+      "path": "Threshold_based/H100/additional_thresholds/round2/success_rate/gr00t-robocasa/success_summary.csv",
+      "git_commit": "5856edde89032a9edafedc272d8c5619074f6775",
+      "sha256": "14dc9831e411d4009d49d6b2377ba2e5c755b3931dc7d1344bbf5352cf2fb5d9"
+    },
+    "h100_by_task": {
+      "path": "Threshold_based/H100/additional_thresholds/round2/success_rate/gr00t-robocasa/success_by_task.csv",
+      "git_commit": "5856edde89032a9edafedc272d8c5619074f6775",
+      "sha256": "e0d545070b166912362c2c467004c8ae48daba031e81d645f87a1d003f264519"
+    },
+    "thor_summary": {
+      "path": "Threshold_based/5090/thor_latency_robocasa24/models/gr00t-robocasa/summary/summary.csv",
+      "git_commit": "5856edde89032a9edafedc272d8c5619074f6775",
+      "sha256": "78337860b1c388cd96da7d7c6c3cc19c86a0e311bc86f0f459edc5f3bd0bba4b"
+    },
+    "thor_rollouts": {
+      "path": "Threshold_based/5090/thor_latency_robocasa24/models/gr00t-robocasa/raw/rollouts.tar.gz",
+      "git_commit": "5856edde89032a9edafedc272d8c5619074f6775",
+      "sha256": "f180cb4366c81dccaf1c52810748b289607b1cc045f6647e0175513e4f029f28"
+    }
+  }
+}

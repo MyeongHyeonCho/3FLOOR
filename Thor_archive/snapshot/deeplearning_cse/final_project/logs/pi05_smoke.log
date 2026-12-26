@@ -1,0 +1,4 @@
+Loading real checkpoint pi05
+Restoring official pi05 Orbax checkpoint on CPU...
+Warmup 2
+Baseline {'n': 3, 'mean_ms': 255.88683768485984, 'median_ms': 242.12469812482595, 'std_ms': 26.59260672680379, 'min_ms': 238.99566801264882, 'max_ms': 286.5401469171047, 'p90_ms': 277.65705715864897, 'p95_ms': 282.09860203787684, 'mean_bootstrap_ci95_ms': [238.99566801264882, 286.5401469171047], 'ci_note': 'Within-run IID bootstrap; does not cover run-to-run/thermal variation.'}

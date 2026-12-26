@@ -1,0 +1,36 @@
+{
+  "success": true,
+  "steps_env": 223,
+  "calls": 23,
+  "initial_state": "894f48c9b842deba7b507ce169d22acd9eb80898ef872c7cd54c40074144fd62",
+  "initial_observation": "1462d58541c66cd18f2c92101dbe0419255d806312c8f25ee6ea5c1179662b09",
+  "instruction": "press the stop button on the microwave",
+  "first_action_sha256": "8a4f2c380b9b9bdc2858f4537b9fa60ac49f96b02bf1cc7df53c0fe704a8cd1a",
+  "job": {
+    "id": "TurnOffMicrowave_s000",
+    "task": "TurnOffMicrowave",
+    "seed": 0,
+    "cap": 500
+  },
+  "condition": "dense",
+  "map_sha256": null,
+  "steps": 5,
+  "device": {
+    "pair": "xiaomi-robocasa",
+    "hostname": "coco-jetson-thor",
+    "arch": "aarch64",
+    "gpu": "NVIDIA Thor",
+    "gpu_uuid": "a7c66ad2-6dbb-0ab8-c1a2-37ba6dba3600",
+    "capability": [
+      11,
+      0
+    ],
+    "memory_bytes": 131856928768,
+    "torch_version": "2.10.0",
+    "cuda_version": "13.0",
+    "transformers_version": "4.57.1",
+    "flash_attn_version": "2.8.4"
+  },
+  "noise_seed": 42,
+  "snapshot_sha256": "2b6f802b995472b10b26801ad3da72908617a3852a6872fa130a90d221e28ff6"
+}

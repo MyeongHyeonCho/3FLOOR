@@ -1,0 +1,28 @@
+{
+  "environment_variables": {
+    "HF_HUB_OFFLINE": "1",
+    "TOKENIZERS_PARALLELISM": "false",
+    "CUBLAS_WORKSPACE_CONFIG": ":4096:8",
+    "MUJOCO_GL": "egl",
+    "PYOPENGL_PLATFORM": "egl",
+    "MUJOCO_EGL_DEVICE_ID": "0",
+    "EGL_DEVICE_ID": "0",
+    "OMP_NUM_THREADS": "2",
+    "OPENBLAS_NUM_THREADS": "1",
+    "MKL_NUM_THREADS": "2",
+    "NO_ALBUMENTATIONS_UPDATE": "1",
+    "PYTHONDONTWRITEBYTECODE": "1",
+    "CUDA_VISIBLE_DEVICES": "0"
+  },
+  "clock_source": "NVIDIA SMI and Linux devfreq, with nvpmodel for board power mode",
+  "process_isolation": "Each measured sample was checked with NVIDIA SMI outside the timing interval.",
+  "rollout_key": [
+    "pair",
+    "condition",
+    "suite",
+    "task",
+    "init"
+  ],
+  "batch_size": 1,
+  "warmups_excluded_per_model_condition_per_pass": 3
+}

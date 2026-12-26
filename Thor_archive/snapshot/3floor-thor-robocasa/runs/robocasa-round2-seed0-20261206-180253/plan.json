@@ -1,0 +1,322 @@
+{
+  "gr00t-robocasa": {
+    "thresholds": [
+      "0.98",
+      "0.96",
+      "0.94",
+      "0.92",
+      "0.90",
+      "0.88",
+      "0.86",
+      "0.82",
+      "0.78"
+    ],
+    "eval": [
+      {
+        "id": "PnPCounterToCab_s000",
+        "task": "PnPCounterToCab",
+        "seed": 0,
+        "cap": 500
+      },
+      {
+        "id": "PnPCabToCounter_s000",
+        "task": "PnPCabToCounter",
+        "seed": 0,
+        "cap": 500
+      },
+      {
+        "id": "PnPCounterToSink_s000",
+        "task": "PnPCounterToSink",
+        "seed": 0,
+        "cap": 700
+      },
+      {
+        "id": "PnPSinkToCounter_s000",
+        "task": "PnPSinkToCounter",
+        "seed": 0,
+        "cap": 500
+      },
+      {
+        "id": "PnPCounterToMicrowave_s000",
+        "task": "PnPCounterToMicrowave",
+        "seed": 0,
+        "cap": 600
+      },
+      {
+        "id": "PnPMicrowaveToCounter_s000",
+        "task": "PnPMicrowaveToCounter",
+        "seed": 0,
+        "cap": 500
+      },
+      {
+        "id": "PnPCounterToStove_s000",
+        "task": "PnPCounterToStove",
+        "seed": 0,
+        "cap": 500
+      },
+      {
+        "id": "PnPStoveToCounter_s000",
+        "task": "PnPStoveToCounter",
+        "seed": 0,
+        "cap": 500
+      },
+      {
+        "id": "OpenSingleDoor_s000",
+        "task": "OpenSingleDoor",
+        "seed": 0,
+        "cap": 500
+      },
+      {
+        "id": "CloseSingleDoor_s000",
+        "task": "CloseSingleDoor",
+        "seed": 0,
+        "cap": 500
+      },
+      {
+        "id": "OpenDoubleDoor_s000",
+        "task": "OpenDoubleDoor",
+        "seed": 0,
+        "cap": 1000
+      },
+      {
+        "id": "CloseDoubleDoor_s000",
+        "task": "CloseDoubleDoor",
+        "seed": 0,
+        "cap": 700
+      },
+      {
+        "id": "OpenDrawer_s000",
+        "task": "OpenDrawer",
+        "seed": 0,
+        "cap": 500
+      },
+      {
+        "id": "CloseDrawer_s000",
+        "task": "CloseDrawer",
+        "seed": 0,
+        "cap": 500
+      },
+      {
+        "id": "TurnOnStove_s000",
+        "task": "TurnOnStove",
+        "seed": 0,
+        "cap": 500
+      },
+      {
+        "id": "TurnOffStove_s000",
+        "task": "TurnOffStove",
+        "seed": 0,
+        "cap": 500
+      },
+      {
+        "id": "TurnOnSinkFaucet_s000",
+        "task": "TurnOnSinkFaucet",
+        "seed": 0,
+        "cap": 500
+      },
+      {
+        "id": "TurnOffSinkFaucet_s000",
+        "task": "TurnOffSinkFaucet",
+        "seed": 0,
+        "cap": 500
+      },
+      {
+        "id": "TurnSinkSpout_s000",
+        "task": "TurnSinkSpout",
+        "seed": 0,
+        "cap": 500
+      },
+      {
+        "id": "CoffeeSetupMug_s000",
+        "task": "CoffeeSetupMug",
+        "seed": 0,
+        "cap": 600
+      },
+      {
+        "id": "CoffeeServeMug_s000",
+        "task": "CoffeeServeMug",
+        "seed": 0,
+        "cap": 600
+      },
+      {
+        "id": "CoffeePressButton_s000",
+        "task": "CoffeePressButton",
+        "seed": 0,
+        "cap": 300
+      },
+      {
+        "id": "TurnOnMicrowave_s000",
+        "task": "TurnOnMicrowave",
+        "seed": 0,
+        "cap": 500
+      },
+      {
+        "id": "TurnOffMicrowave_s000",
+        "task": "TurnOffMicrowave",
+        "seed": 0,
+        "cap": 500
+      }
+    ]
+  },
+  "xiaomi-robocasa": {
+    "thresholds": [
+      "0.96",
+      "0.94",
+      "0.92",
+      "0.90",
+      "0.88",
+      "0.86",
+      "0.84",
+      "0.82",
+      "0.80",
+      "0.76",
+      "0.72"
+    ],
+    "eval": [
+      {
+        "id": "PnPCounterToCab_s000",
+        "task": "PnPCounterToCab",
+        "seed": 0,
+        "cap": 500
+      },
+      {
+        "id": "PnPCabToCounter_s000",
+        "task": "PnPCabToCounter",
+        "seed": 0,
+        "cap": 500
+      },
+      {
+        "id": "PnPCounterToSink_s000",
+        "task": "PnPCounterToSink",
+        "seed": 0,
+        "cap": 700
+      },
+      {
+        "id": "PnPSinkToCounter_s000",
+        "task": "PnPSinkToCounter",
+        "seed": 0,
+        "cap": 500
+      },
+      {
+        "id": "PnPCounterToMicrowave_s000",
+        "task": "PnPCounterToMicrowave",
+        "seed": 0,
+        "cap": 600
+      },
+      {
+        "id": "PnPMicrowaveToCounter_s000",
+        "task": "PnPMicrowaveToCounter",
+        "seed": 0,
+        "cap": 500
+      },
+      {
+        "id": "PnPCounterToStove_s000",
+        "task": "PnPCounterToStove",
+        "seed": 0,
+        "cap": 500
+      },
+      {
+        "id": "PnPStoveToCounter_s000",
+        "task": "PnPStoveToCounter",
+        "seed": 0,
+        "cap": 500
+      },
+      {
+        "id": "OpenSingleDoor_s000",
+        "task": "OpenSingleDoor",
+        "seed": 0,
+        "cap": 500
+      },
+      {
+        "id": "CloseSingleDoor_s000",
+        "task": "CloseSingleDoor",
+        "seed": 0,
+        "cap": 500
+      },
+      {
+        "id": "OpenDoubleDoor_s000",
+        "task": "OpenDoubleDoor",
+        "seed": 0,
+        "cap": 1000
+      },
+      {
+        "id": "CloseDoubleDoor_s000",
+        "task": "CloseDoubleDoor",
+        "seed": 0,
+        "cap": 700
+      },
+      {
+        "id": "OpenDrawer_s000",
+        "task": "OpenDrawer",
+        "seed": 0,
+        "cap": 500
+      },
+      {
+        "id": "CloseDrawer_s000",
+        "task": "CloseDrawer",
+        "seed": 0,
+        "cap": 500
+      },
+      {
+        "id": "TurnOnStove_s000",
+        "task": "TurnOnStove",
+        "seed": 0,
+        "cap": 500
+      },
+      {
+        "id": "TurnOffStove_s000",
+        "task": "TurnOffStove",
+        "seed": 0,
+        "cap": 500
+      },
+      {
+        "id": "TurnOnSinkFaucet_s000",
+        "task": "TurnOnSinkFaucet",
+        "seed": 0,
+        "cap": 500
+      },
+      {
+        "id": "TurnOffSinkFaucet_s000",
+        "task": "TurnOffSinkFaucet",
+        "seed": 0,
+        "cap": 500
+      },
+      {
+        "id": "TurnSinkSpout_s000",
+        "task": "TurnSinkSpout",
+        "seed": 0,
+        "cap": 500
+      },
+      {
+        "id": "CoffeeSetupMug_s000",
+        "task": "CoffeeSetupMug",
+        "seed": 0,
+        "cap": 600
+      },
+      {
+        "id": "CoffeeServeMug_s000",
+        "task": "CoffeeServeMug",
+        "seed": 0,
+        "cap": 600
+      },
+      {
+        "id": "CoffeePressButton_s000",
+        "task": "CoffeePressButton",
+        "seed": 0,
+        "cap": 300
+      },
+      {
+        "id": "TurnOnMicrowave_s000",
+        "task": "TurnOnMicrowave",
+        "seed": 0,
+        "cap": 500
+      },
+      {
+        "id": "TurnOffMicrowave_s000",
+        "task": "TurnOffMicrowave",
+        "seed": 0,
+        "cap": 500
+      }
+    ]
+  }
+}

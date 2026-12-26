@@ -1,0 +1,27 @@
+Using Python 3.12.3 environment at: 3floor-thor/groot/n16/upstream/.venv
+Resolved 10 packages in 171ms
+Downloading nvidia-cublas (479.2MiB)
+ Downloaded nvidia-cublas
+Prepared 10 packages in 11.60s
+Uninstalled 3 packages in 3ms
+Installed 10 packages in 3ms
+ - cuda-toolkit==13.5.0
+ + cuda-toolkit==13.1.1
+ - nvidia-cublas==13.10.0.20
+ + nvidia-cublas==13.2.1.1
+ + nvidia-cuda-cupti==13.0.85 (from file://${HOME}/codex_prompt/dit4dit_gr1_profiling_20260908_103100/storage_data/wheels/torch210/nvidia_cuda_cupti-13.0.85-py3-none-manylinux_2_25_aarch64.whl)
+ - nvidia-cuda-nvrtc==13.5.37
+ + nvidia-cuda-nvrtc==13.0.88 (from file://${HOME}/codex_prompt/dit4dit_gr1_profiling_20260908_103100/storage_data/wheels/torch210/nvidia_cuda_nvrtc-13.0.88-py3-none-manylinux2014_aarch64.manylinux_2_17_aarch64.whl)
+ + nvidia-cuda-runtime==13.0.96 (from file://${HOME}/codex_prompt/dit4dit_gr1_profiling_20260908_103100/storage_data/wheels/torch210/nvidia_cuda_runtime-13.0.96-py3-none-manylinux2014_aarch64.manylinux_2_17_aarch64.whl)
+ + nvidia-cufft==12.0.0.61 (from file://${HOME}/codex_prompt/dit4dit_gr1_profiling_20260908_103100/storage_data/wheels/torch210/nvidia_cufft-12.0.0.61-py3-none-manylinux2014_aarch64.manylinux_2_17_aarch64.whl)
+ + nvidia-cufile==1.15.1.6 (from file://${HOME}/codex_prompt/dit4dit_gr1_profiling_20260908_103100/storage_data/wheels/torch210/nvidia_cufile-1.15.1.6-py3-none-manylinux_2_27_aarch64.whl)
+ + nvidia-curand==10.4.0.35 (from file://${HOME}/codex_prompt/dit4dit_gr1_profiling_20260908_103100/storage_data/wheels/torch210/nvidia_curand-10.4.0.35-py3-none-manylinux_2_27_aarch64.whl)
+ + nvidia-cusparse==12.6.3.3 (from file://${HOME}/codex_prompt/dit4dit_gr1_profiling_20260908_103100/storage_data/wheels/torch210/nvidia_cusparse-12.6.3.3-py3-none-manylinux2014_aarch64.manylinux_2_17_aarch64.whl)
+ + nvidia-nvjitlink==13.0.88 (from file://${HOME}/codex_prompt/dit4dit_gr1_profiling_20260908_103100/storage_data/wheels/torch210/nvidia_nvjitlink-13.0.88-py3-none-manylinux2014_aarch64.manylinux_2_17_aarch64.whl)
+Using Python 3.12.3 environment at: 3floor-thor/groot/n16/upstream/.venv
+Resolved 1 package in 262ms
+Downloading nvidia-nvjpeg (3.5MiB)
+ Downloaded nvidia-nvjpeg
+Prepared 1 package in 1.43s
+Installed 1 package in 3ms
+ + nvidia-nvjpeg==13.0.1.86

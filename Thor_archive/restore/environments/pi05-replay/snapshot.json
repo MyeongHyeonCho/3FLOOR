@@ -1,0 +1,157 @@
+{
+  "creation": {
+    "home": "${WORKSPACE}/.local/share/uv/python/cpython-3.10-linux-aarch64-gnu/bin",
+    "implementation": "CPython",
+    "include-system-site-packages": "false",
+    "uv": "0.12.5",
+    "version_info": "3.10"
+  },
+  "external_links": {},
+  "packages": [
+    {
+      "name": "av",
+      "record_sha256": "d6cc32f2721247d385459bfcd9a1103a0616077bb532b01b715fedf4f9d7d09f",
+      "version": "15.1.0"
+    },
+    {
+      "name": "datasets",
+      "record_sha256": "538afe5d9c2d83cbfcc33d67df10aedee6c60fc83ba814156b004bbd527578f3",
+      "version": "4.8.5"
+    },
+    {
+      "name": "deepdiff",
+      "record_sha256": "88751e28c09ff7d2fba7ceb42bb2daf1e6e7e9abde2e5c244677a115c05d9407",
+      "version": "8.6.2"
+    },
+    {
+      "name": "diffusers",
+      "record_sha256": "125d9b176c03faaac16da00e66096f7325608bab062110571c0da1265d1685c7",
+      "version": "0.35.2"
+    },
+    {
+      "name": "dill",
+      "record_sha256": "c394cd37f3ac13de107311d3aa247f80a3bdbcd63fb41738643907475029d44c",
+      "version": "0.4.0"
+    },
+    {
+      "name": "draccus",
+      "record_sha256": "bae8314771c2c04fc04f88c1579ab590ab5a804574432e093618de300067ee25",
+      "version": "0.10.0"
+    },
+    {
+      "name": "Farama-Notifications",
+      "record_sha256": "1f263ba114522a87305f3c3036e1ee1e3df172d72fc05a08850464f5bfb4a9f3",
+      "version": "0.0.6"
+    },
+    {
+      "name": "gymnasium",
+      "record_sha256": "c5f618a651ec7952ced8267dc1e74162284996242871453c712cf84878ade51f",
+      "version": "1.4.0"
+    },
+    {
+      "name": "huggingface-hub",
+      "record_sha256": "61470d525c090e63cb3338627fda7a0105b5d09a3b9351bbf6161d4471adf587",
+      "version": "0.35.3"
+    },
+    {
+      "name": "ImageIO",
+      "record_sha256": "5287c691dde2bbf8affecd41c3db9bfa2f541b8743ad66ff7801fa07930d9f86",
+      "version": "2.38.0"
+    },
+    {
+      "direct_url": "${WORKSPACE}/3FLOOR/thor-e2e-20261205/assets/source/lerobot",
+      "editable": true,
+      "name": "lerobot",
+      "record_sha256": "6cd8e29bb99bf045c96f41818a13af60565d6cd66cfa1c381f529293d32ea333",
+      "version": "0.4.5"
+    },
+    {
+      "name": "mergedeep",
+      "record_sha256": "25c3e54a77bc2e47dc925b9dcca72c1d9267ab5886f7458e4714d12da38d8c42",
+      "version": "1.3.4"
+    },
+    {
+      "name": "multiprocess",
+      "record_sha256": "93f4e238ef664c39a3f3e6c2657dbf7cd9896f9760431d3cf1d49715c564128f",
+      "version": "0.70.19"
+    },
+    {
+      "name": "mypy_extensions",
+      "record_sha256": "5720dc48c6b55f736fc1b38d2e7b4bacb1a757b22b95414cc693c1946459148d",
+      "version": "1.2.0"
+    },
+    {
+      "name": "opencv-python-headless",
+      "record_sha256": "8b3a028a95efb4f28a27b8a845806174bf53fb08c8a7bef461016d6a8e744962",
+      "version": "4.11.0.86"
+    },
+    {
+      "name": "orderly-set",
+      "record_sha256": "5e906807598c285424802e548dedea3773eaf0275cd9b09f16ae169310be039e",
+      "version": "5.5.0"
+    },
+    {
+      "name": "pyarrow",
+      "record_sha256": "dcfac8b050322573f1c055004b78ae88f8c2375d11409b166518a45d2b39781e",
+      "version": "25.0.1"
+    },
+    {
+      "name": "pynput",
+      "record_sha256": "7e981803d06d8b66ea71345518c481cf79a598412f52f787ef5a9674e33b0a3f",
+      "version": "1.8.2"
+    },
+    {
+      "name": "pyserial",
+      "record_sha256": "8c1645bb825f9f7079015b68b38bfbfbdacf4cfc09f635f3104b589096b4166d",
+      "version": "3.5"
+    },
+    {
+      "name": "pyyaml-include",
+      "record_sha256": "f03f4663cb50e9a3df622c837deea9102690aaafa44297659d317367541a7f0a",
+      "version": "1.4.1"
+    },
+    {
+      "name": "rerun-sdk",
+      "record_sha256": "00f26559f357b5b4616601131299ddf5f30e48c981715b93a73c5dfb5cbc08ae",
+      "version": "0.26.2"
+    },
+    {
+      "direct_url": "${WORKSPACE}/3FLOOR/thor-e2e-20261205/assets/source/transformers",
+      "editable": true,
+      "name": "transformers",
+      "record_sha256": "7a8c3d1c6a126fa2a657c85a3504094f26653926b2ece51fabbd50136257c347",
+      "version": "4.53.3"
+    },
+    {
+      "name": "typing-inspect",
+      "record_sha256": "1ca026790596e68932dbc97101cdff844e40c70d9e68c1a522b7172ee2cebdc2",
+      "version": "0.9.0"
+    },
+    {
+      "name": "xxhash",
+      "record_sha256": "441046ecb0ba88370b33fa632a9d96e68e2389c276e43b156d5dc3e31e828425",
+      "version": "4.1.0"
+    }
+  ],
+  "pth_files": {
+    "__editable__.lerobot-0.4.5.pth": "${WORKSPACE}/3FLOOR/thor-e2e-20261205/assets/source/lerobot/src\n",
+    "__editable__.transformers-4.53.3.pth": "${WORKSPACE}/3FLOOR/thor-e2e-20261205/assets/source/transformers/src\n",
+    "_virtualenv.pth": "import _virtualenv",
+    "rerun_sdk.pth": "rerun_sdk\n",
+    "thor_base.pth": "${WORKSPACE}/3FLOOR/thor-e2e-20261205/assets/source/transformers/src\n${WORKSPACE}/3FLOOR/thor-e2e-20261205/assets/source/lerobot/src\n${WORKSPACE}/deeplearning_cse/final_project/environment/pi05/lib/python3.10/site-packages\n${WORKSPACE}/codex_prompt/xwam-NFE5-profiling-20260909/environment/xwam-torch210-cu130/lib/python3.10/site-packages\n"
+  },
+  "python": {
+    "implementation": "cpython",
+    "machine": "aarch64",
+    "platform": "linux",
+    "version": "3.10.21"
+  },
+  "python_executable": "${WORKSPACE}/.local/share/uv/python/cpython-3.10.21-linux-aarch64-gnu/bin/python3.10",
+  "record_audit": {
+    "checked_hashed_files": 3212,
+    "different_files": 0,
+    "missing_files": 0
+  },
+  "site_packages": "lib/python3.10/site-packages",
+  "workspace_path": "3FLOOR/thor-e2e-20261205/.venv"
+}

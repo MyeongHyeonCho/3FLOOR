@@ -1,0 +1,9 @@
+pair,higher_threshold,lower_threshold,previous_reuse_cells,current_reuse_cells,newly_reused_cells,recomputed_cells,net_change
+gr00t-robocasa,0.98,0.96,38,77,45,6,39
+gr00t-robocasa,0.96,0.94,77,99,30,8,22
+gr00t-robocasa,0.94,0.92,99,111,22,10,12
+gr00t-robocasa,0.92,0.90,111,126,27,12,15
+gr00t-robocasa,0.90,0.88,126,129,6,3,3
+gr00t-robocasa,0.88,0.86,129,137,10,2,8
+gr00t-robocasa,0.86,0.82,137,152,19,4,15
+gr00t-robocasa,0.82,0.78,152,162,14,4,10

@@ -1,0 +1,35 @@
+{
+  "success": true,
+  "steps_env": 244,
+  "calls": 31,
+  "initial_state": "9ca69f33cb1c102763e30ba12ec2811935cebc64a560bd802675c13a39393748",
+  "initial_observation": "e528a7b8539c83df6999a5a71b0a62958fa31f103b0da4de1e47533207a6c81b",
+  "instruction": "close the microwave door",
+  "first_action_sha256": "5c434f6e31dab42590a7813ca62d2efd790b98455b4da8b23ccdbcb323438792",
+  "job": {
+    "id": "CloseSingleDoor_s000",
+    "task": "CloseSingleDoor",
+    "seed": 0,
+    "cap": 500
+  },
+  "condition": "th0.86",
+  "map_sha256": "6a3217c76469e96ff53dba87cb125a49588cd2a8473c02c2be3f476ce6436d28",
+  "steps": 4,
+  "device": {
+    "pair": "gr00t-robocasa",
+    "hostname": "coco-jetson-thor",
+    "arch": "aarch64",
+    "gpu": "NVIDIA Thor",
+    "gpu_uuid": "a7c66ad2-6dbb-0ab8-c1a2-37ba6dba3600",
+    "capability": [
+      11,
+      0
+    ],
+    "memory_bytes": 131856928768,
+    "torch_version": "2.10.0",
+    "cuda_version": "13.0",
+    "transformers_version": "4.51.3",
+    "flash_attn_version": "2.8.4"
+  },
+  "noise_seed": 9000
+}

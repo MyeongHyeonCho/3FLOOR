@@ -1,0 +1,1822 @@
+{
+  "scope": "Archived \u03c00.5 eager closed-loop episodes on Hinton GPUs",
+  "font": "Carlito",
+  "source": "/home/myeonghyeon_cho/3FLOOR/3FLOOR/results",
+  "outputs": [
+    "stage3-success-rate",
+    "stage3-by-task",
+    "task8-replication",
+    "compute-saving-sweep",
+    "stage7-ladder",
+    "stage6-dse",
+    "gpu-baseline-crosscheck",
+    "paired-outcome-flips",
+    "spatial-pilot",
+    "observation-collection"
+  ],
+  "same_gpu_pairs": {
+    "S6": {
+      "both_success": 141,
+      "success_to_failure": 6,
+      "failure_to_success": 6,
+      "both_failure": 7,
+      "n": 160,
+      "delta_pp": 0.0,
+      "mcnemar_exact_p": 1.0
+    },
+    "U_r4": {
+      "both_success": 142,
+      "success_to_failure": 5,
+      "failure_to_success": 9,
+      "both_failure": 4,
+      "n": 160,
+      "delta_pp": 2.5,
+      "mcnemar_exact_p": 0.4239501953125
+    },
+    "M_40": {
+      "both_success": 146,
+      "success_to_failure": 1,
+      "failure_to_success": 8,
+      "both_failure": 5,
+      "n": 160,
+      "delta_pp": 4.375,
+      "mcnemar_exact_p": 0.0390625
+    },
+    "S4": {
+      "both_success": 141,
+      "success_to_failure": 6,
+      "failure_to_success": 7,
+      "both_failure": 6,
+      "n": 160,
+      "delta_pp": 0.625,
+      "mcnemar_exact_p": 1.0
+    },
+    "M_60": {
+      "both_success": 144,
+      "success_to_failure": 3,
+      "failure_to_success": 7,
+      "both_failure": 6,
+      "n": 160,
+      "delta_pp": 2.5,
+      "mcnemar_exact_p": 0.34375
+    },
+    "S3": {
+      "both_success": 141,
+      "success_to_failure": 6,
+      "failure_to_success": 10,
+      "both_failure": 3,
+      "n": 160,
+      "delta_pp": 2.5,
+      "mcnemar_exact_p": 0.454498291015625
+    },
+    "Mg_70": {
+      "both_success": 140,
+      "success_to_failure": 7,
+      "failure_to_success": 7,
+      "both_failure": 6,
+      "n": 160,
+      "delta_pp": 0.0,
+      "mcnemar_exact_p": 1.0
+    },
+    "S2": {
+      "both_success": 142,
+      "success_to_failure": 5,
+      "failure_to_success": 9,
+      "both_failure": 4,
+      "n": 160,
+      "delta_pp": 2.5,
+      "mcnemar_exact_p": 0.4239501953125
+    },
+    "Mx_80": {
+      "both_success": 146,
+      "success_to_failure": 1,
+      "failure_to_success": 7,
+      "both_failure": 6,
+      "n": 160,
+      "delta_pp": 3.75,
+      "mcnemar_exact_p": 0.0703125
+    },
+    "S1": {
+      "both_success": 138,
+      "success_to_failure": 9,
+      "failure_to_success": 9,
+      "both_failure": 4,
+      "n": 160,
+      "delta_pp": 0.0,
+      "mcnemar_exact_p": 1.0
+    },
+    "Mx_90": {
+      "both_success": 102,
+      "success_to_failure": 45,
+      "failure_to_success": 4,
+      "both_failure": 9,
+      "n": 160,
+      "delta_pp": -25.625,
+      "mcnemar_exact_p": 8.225455871979648e-10
+    },
+    "L_40": {
+      "both_success": 144,
+      "success_to_failure": 3,
+      "failure_to_success": 7,
+      "both_failure": 6,
+      "n": 160,
+      "delta_pp": 2.5,
+      "mcnemar_exact_p": 0.34375
+    },
+    "P_40": {
+      "both_success": 147,
+      "success_to_failure": 3,
+      "failure_to_success": 4,
+      "both_failure": 6,
+      "n": 160,
+      "delta_pp": 0.625,
+      "mcnemar_exact_p": 1.0
+    },
+    "N7_s600": {
+      "both_success": 145,
+      "success_to_failure": 2,
+      "failure_to_success": 8,
+      "both_failure": 5,
+      "n": 160,
+      "delta_pp": 3.75,
+      "mcnemar_exact_p": 0.109375
+    },
+    "N7_s700": {
+      "both_success": 146,
+      "success_to_failure": 4,
+      "failure_to_success": 6,
+      "both_failure": 4,
+      "n": 160,
+      "delta_pp": 1.25,
+      "mcnemar_exact_p": 0.75390625
+    }
+  },
+  "cross_gpu_10_step_check": {
+    "both_success": 143,
+    "success_to_failure": 4,
+    "failure_to_success": 7,
+    "both_failure": 6,
+    "n": 160,
+    "delta_pp": 1.875,
+    "mcnemar_exact_p": 0.548828125
+  },
+  "replication_pairs": {
+    "S6": {
+      "both_success": 21,
+      "success_to_failure": 2,
+      "failure_to_success": 4,
+      "both_failure": 3,
+      "n": 30,
+      "delta_pp": 6.666666666666667,
+      "mcnemar_exact_p": 0.6875
+    },
+    "M_40": {
+      "both_success": 22,
+      "success_to_failure": 1,
+      "failure_to_success": 4,
+      "both_failure": 3,
+      "n": 30,
+      "delta_pp": 10.0,
+      "mcnemar_exact_p": 0.375
+    }
+  },
+  "rollout_aliases": {
+    "U_N3": "M_60",
+    "P_60": "M_60"
+  },
+  "episode_logs": {
+    "production_rows": 2810,
+    "excluded_smoke_runs": [
+      "stage3/dryrun/dry_D/episodes.jsonl",
+      "stage3/dryrun/dry_U_r4/episodes.jsonl"
+    ]
+  },
+  "plot_style": {
+    "specification": "CoCo v1.6",
+    "font_size_pt": 24,
+    "canvas_sizes_cm": [
+      [
+        37.41,
+        12.42
+      ],
+      [
+        74.83,
+        13.13
+      ]
+    ],
+    "border_pt": 1.2,
+    "bar_group_width": 0.85,
+    "heatmap": "white to gray with an explicit success-rate scale"
+  },
+  "archive_summary_only": {
+    "spatial_pilot": {
+      "source": "00_recon.md \u00a71 and SUMMARY.md \u00a71",
+      "cohort": "LIBERO-Spatial tasks 0\u20131, initial states 0\u20139",
+      "counts": {
+        "A \u00b7 10 steps": {
+          "success": 20,
+          "n": 20,
+          "rate_pct": 100.0
+        },
+        "B8 \u00b7 8 steps": {
+          "success": 20,
+          "n": 20,
+          "rate_pct": 100.0
+        },
+        "C9 \u00b7 attention reuse": {
+          "success": 20,
+          "n": 20,
+          "rate_pct": 100.0
+        },
+        "4 steps": {
+          "success": 20,
+          "n": 20,
+          "rate_pct": 100.0
+        }
+      }
+    },
+    "observation_collection": {
+      "source": "SUMMARY.md \u00a71",
+      "cohort": "Episodes used to collect observations for the offline analysis",
+      "counts": {
+        "LIBERO-Spatial": {
+          "success": 20,
+          "n": 20,
+          "rate_pct": 100.0
+        },
+        "LIBERO-Long": {
+          "success": 12,
+          "n": 15,
+          "rate_pct": 80.0
+        }
+      }
+    }
+  },
+  "runs": {
+    "dse_sr/N7_s600": {
+      "gpu": 1,
+      "nominal_expert_flops_saved_pct": 60.19213367461972,
+      "success": {
+        "overall": {
+          "success": 153,
+          "n": 160,
+          "rate_pct": 95.625
+        },
+        "libero_spatial": {
+          "success": 98,
+          "n": 100,
+          "rate_pct": 98.0
+        },
+        "libero_10": {
+          "success": 55,
+          "n": 60,
+          "rate_pct": 91.66666666666667
+        }
+      },
+      "tasks": {
+        "libero_10/0": {
+          "success": 18,
+          "n": 20,
+          "rate_pct": 90.0
+        },
+        "libero_10/8": {
+          "success": 17,
+          "n": 20,
+          "rate_pct": 85.0
+        },
+        "libero_10/9": {
+          "success": 20,
+          "n": 20,
+          "rate_pct": 100.0
+        },
+        "libero_spatial/0": {
+          "success": 10,
+          "n": 10,
+          "rate_pct": 100.0
+        },
+        "libero_spatial/1": {
+          "success": 10,
+          "n": 10,
+          "rate_pct": 100.0
+        },
+        "libero_spatial/2": {
+          "success": 10,
+          "n": 10,
+          "rate_pct": 100.0
+        },
+        "libero_spatial/3": {
+          "success": 10,
+          "n": 10,
+          "rate_pct": 100.0
+        },
+        "libero_spatial/4": {
+          "success": 10,
+          "n": 10,
+          "rate_pct": 100.0
+        },
+        "libero_spatial/5": {
+          "success": 8,
+          "n": 10,
+          "rate_pct": 80.0
+        },
+        "libero_spatial/6": {
+          "success": 10,
+          "n": 10,
+          "rate_pct": 100.0
+        },
+        "libero_spatial/7": {
+          "success": 10,
+          "n": 10,
+          "rate_pct": 100.0
+        },
+        "libero_spatial/8": {
+          "success": 10,
+          "n": 10,
+          "rate_pct": 100.0
+        },
+        "libero_spatial/9": {
+          "success": 10,
+          "n": 10,
+          "rate_pct": 100.0
+        }
+      }
+    },
+    "dse_sr/N7_s700": {
+      "gpu": 0,
+      "nominal_expert_flops_saved_pct": 70.30160538284345,
+      "success": {
+        "overall": {
+          "success": 152,
+          "n": 160,
+          "rate_pct": 95.0
+        },
+        "libero_spatial": {
+          "success": 97,
+          "n": 100,
+          "rate_pct": 97.0
+        },
+        "libero_10": {
+          "success": 55,
+          "n": 60,
+          "rate_pct": 91.66666666666667
+        }
+      },
+      "tasks": {
+        "libero_10/0": {
+          "success": 18,
+          "n": 20,
+          "rate_pct": 90.0
+        },
+        "libero_10/8": {
+          "success": 17,
+          "n": 20,
+          "rate_pct": 85.0
+        },
+        "libero_10/9": {
+          "success": 20,
+          "n": 20,
+          "rate_pct": 100.0
+        },
+        "libero_spatial/0": {
+          "success": 10,
+          "n": 10,
+          "rate_pct": 100.0
+        },
+        "libero_spatial/1": {
+          "success": 10,
+          "n": 10,
+          "rate_pct": 100.0
+        },
+        "libero_spatial/2": {
+          "success": 10,
+          "n": 10,
+          "rate_pct": 100.0
+        },
+        "libero_spatial/3": {
+          "success": 10,
+          "n": 10,
+          "rate_pct": 100.0
+        },
+        "libero_spatial/4": {
+          "success": 10,
+          "n": 10,
+          "rate_pct": 100.0
+        },
+        "libero_spatial/5": {
+          "success": 7,
+          "n": 10,
+          "rate_pct": 70.0
+        },
+        "libero_spatial/6": {
+          "success": 10,
+          "n": 10,
+          "rate_pct": 100.0
+        },
+        "libero_spatial/7": {
+          "success": 10,
+          "n": 10,
+          "rate_pct": 100.0
+        },
+        "libero_spatial/8": {
+          "success": 10,
+          "n": 10,
+          "rate_pct": 100.0
+        },
+        "libero_spatial/9": {
+          "success": 10,
+          "n": 10,
+          "rate_pct": 100.0
+        }
+      }
+    },
+    "ladder_sr/L_40": {
+      "gpu": 1,
+      "nominal_expert_flops_saved_pct": 40.301605382843455,
+      "success": {
+        "overall": {
+          "success": 151,
+          "n": 160,
+          "rate_pct": 94.375
+        },
+        "libero_spatial": {
+          "success": 98,
+          "n": 100,
+          "rate_pct": 98.0
+        },
+        "libero_10": {
+          "success": 53,
+          "n": 60,
+          "rate_pct": 88.33333333333333
+        }
+      },
+      "tasks": {
+        "libero_10/0": {
+          "success": 18,
+          "n": 20,
+          "rate_pct": 90.0
+        },
+        "libero_10/8": {
+          "success": 16,
+          "n": 20,
+          "rate_pct": 80.0
+        },
+        "libero_10/9": {
+          "success": 19,
+          "n": 20,
+          "rate_pct": 95.0
+        },
+        "libero_spatial/0": {
+          "success": 10,
+          "n": 10,
+          "rate_pct": 100.0
+        },
+        "libero_spatial/1": {
+          "success": 10,
+          "n": 10,
+          "rate_pct": 100.0
+        },
+        "libero_spatial/2": {
+          "success": 10,
+          "n": 10,
+          "rate_pct": 100.0
+        },
+        "libero_spatial/3": {
+          "success": 10,
+          "n": 10,
+          "rate_pct": 100.0
+        },
+        "libero_spatial/4": {
+          "success": 10,
+          "n": 10,
+          "rate_pct": 100.0
+        },
+        "libero_spatial/5": {
+          "success": 8,
+          "n": 10,
+          "rate_pct": 80.0
+        },
+        "libero_spatial/6": {
+          "success": 10,
+          "n": 10,
+          "rate_pct": 100.0
+        },
+        "libero_spatial/7": {
+          "success": 10,
+          "n": 10,
+          "rate_pct": 100.0
+        },
+        "libero_spatial/8": {
+          "success": 10,
+          "n": 10,
+          "rate_pct": 100.0
+        },
+        "libero_spatial/9": {
+          "success": 10,
+          "n": 10,
+          "rate_pct": 100.0
+        }
+      }
+    },
+    "ladder_sr/P_40": {
+      "gpu": 0,
+      "nominal_expert_flops_saved_pct": 39.749528596777104,
+      "success": {
+        "overall": {
+          "success": 151,
+          "n": 160,
+          "rate_pct": 94.375
+        },
+        "libero_spatial": {
+          "success": 98,
+          "n": 100,
+          "rate_pct": 98.0
+        },
+        "libero_10": {
+          "success": 53,
+          "n": 60,
+          "rate_pct": 88.33333333333333
+        }
+      },
+      "tasks": {
+        "libero_10/0": {
+          "success": 18,
+          "n": 20,
+          "rate_pct": 90.0
+        },
+        "libero_10/8": {
+          "success": 16,
+          "n": 20,
+          "rate_pct": 80.0
+        },
+        "libero_10/9": {
+          "success": 19,
+          "n": 20,
+          "rate_pct": 95.0
+        },
+        "libero_spatial/0": {
+          "success": 10,
+          "n": 10,
+          "rate_pct": 100.0
+        },
+        "libero_spatial/1": {
+          "success": 10,
+          "n": 10,
+          "rate_pct": 100.0
+        },
+        "libero_spatial/2": {
+          "success": 10,
+          "n": 10,
+          "rate_pct": 100.0
+        },
+        "libero_spatial/3": {
+          "success": 10,
+          "n": 10,
+          "rate_pct": 100.0
+        },
+        "libero_spatial/4": {
+          "success": 9,
+          "n": 10,
+          "rate_pct": 90.0
+        },
+        "libero_spatial/5": {
+          "success": 9,
+          "n": 10,
+          "rate_pct": 90.0
+        },
+        "libero_spatial/6": {
+          "success": 10,
+          "n": 10,
+          "rate_pct": 100.0
+        },
+        "libero_spatial/7": {
+          "success": 10,
+          "n": 10,
+          "rate_pct": 100.0
+        },
+        "libero_spatial/8": {
+          "success": 10,
+          "n": 10,
+          "rate_pct": 100.0
+        },
+        "libero_spatial/9": {
+          "success": 10,
+          "n": 10,
+          "rate_pct": 100.0
+        }
+      }
+    },
+    "ladder_sr/base10_gpu0": {
+      "gpu": 0,
+      "nominal_expert_flops_saved_pct": 0.0,
+      "success": {
+        "overall": {
+          "success": 150,
+          "n": 160,
+          "rate_pct": 93.75
+        },
+        "libero_spatial": {
+          "success": 100,
+          "n": 100,
+          "rate_pct": 100.0
+        },
+        "libero_10": {
+          "success": 50,
+          "n": 60,
+          "rate_pct": 83.33333333333333
+        }
+      },
+      "tasks": {
+        "libero_10/0": {
+          "success": 16,
+          "n": 20,
+          "rate_pct": 80.0
+        },
+        "libero_10/8": {
+          "success": 15,
+          "n": 20,
+          "rate_pct": 75.0
+        },
+        "libero_10/9": {
+          "success": 19,
+          "n": 20,
+          "rate_pct": 95.0
+        },
+        "libero_spatial/0": {
+          "success": 10,
+          "n": 10,
+          "rate_pct": 100.0
+        },
+        "libero_spatial/1": {
+          "success": 10,
+          "n": 10,
+          "rate_pct": 100.0
+        },
+        "libero_spatial/2": {
+          "success": 10,
+          "n": 10,
+          "rate_pct": 100.0
+        },
+        "libero_spatial/3": {
+          "success": 10,
+          "n": 10,
+          "rate_pct": 100.0
+        },
+        "libero_spatial/4": {
+          "success": 10,
+          "n": 10,
+          "rate_pct": 100.0
+        },
+        "libero_spatial/5": {
+          "success": 10,
+          "n": 10,
+          "rate_pct": 100.0
+        },
+        "libero_spatial/6": {
+          "success": 10,
+          "n": 10,
+          "rate_pct": 100.0
+        },
+        "libero_spatial/7": {
+          "success": 10,
+          "n": 10,
+          "rate_pct": 100.0
+        },
+        "libero_spatial/8": {
+          "success": 10,
+          "n": 10,
+          "rate_pct": 100.0
+        },
+        "libero_spatial/9": {
+          "success": 10,
+          "n": 10,
+          "rate_pct": 100.0
+        }
+      }
+    },
+    "stage3/M_40": {
+      "gpu": 1,
+      "nominal_expert_flops_saved_pct": 40.05242307154376,
+      "success": {
+        "overall": {
+          "success": 154,
+          "n": 160,
+          "rate_pct": 96.25
+        },
+        "libero_spatial": {
+          "success": 98,
+          "n": 100,
+          "rate_pct": 98.0
+        },
+        "libero_10": {
+          "success": 56,
+          "n": 60,
+          "rate_pct": 93.33333333333333
+        }
+      },
+      "tasks": {
+        "libero_10/0": {
+          "success": 18,
+          "n": 20,
+          "rate_pct": 90.0
+        },
+        "libero_10/8": {
+          "success": 18,
+          "n": 20,
+          "rate_pct": 90.0
+        },
+        "libero_10/9": {
+          "success": 20,
+          "n": 20,
+          "rate_pct": 100.0
+        },
+        "libero_spatial/0": {
+          "success": 10,
+          "n": 10,
+          "rate_pct": 100.0
+        },
+        "libero_spatial/1": {
+          "success": 10,
+          "n": 10,
+          "rate_pct": 100.0
+        },
+        "libero_spatial/2": {
+          "success": 10,
+          "n": 10,
+          "rate_pct": 100.0
+        },
+        "libero_spatial/3": {
+          "success": 10,
+          "n": 10,
+          "rate_pct": 100.0
+        },
+        "libero_spatial/4": {
+          "success": 10,
+          "n": 10,
+          "rate_pct": 100.0
+        },
+        "libero_spatial/5": {
+          "success": 8,
+          "n": 10,
+          "rate_pct": 80.0
+        },
+        "libero_spatial/6": {
+          "success": 10,
+          "n": 10,
+          "rate_pct": 100.0
+        },
+        "libero_spatial/7": {
+          "success": 10,
+          "n": 10,
+          "rate_pct": 100.0
+        },
+        "libero_spatial/8": {
+          "success": 10,
+          "n": 10,
+          "rate_pct": 100.0
+        },
+        "libero_spatial/9": {
+          "success": 10,
+          "n": 10,
+          "rate_pct": 100.0
+        }
+      }
+    },
+    "stage3/M_60": {
+      "gpu": 1,
+      "nominal_expert_flops_saved_pct": 59.62429289516565,
+      "success": {
+        "overall": {
+          "success": 151,
+          "n": 160,
+          "rate_pct": 94.375
+        },
+        "libero_spatial": {
+          "success": 98,
+          "n": 100,
+          "rate_pct": 98.0
+        },
+        "libero_10": {
+          "success": 53,
+          "n": 60,
+          "rate_pct": 88.33333333333333
+        }
+      },
+      "tasks": {
+        "libero_10/0": {
+          "success": 18,
+          "n": 20,
+          "rate_pct": 90.0
+        },
+        "libero_10/8": {
+          "success": 17,
+          "n": 20,
+          "rate_pct": 85.0
+        },
+        "libero_10/9": {
+          "success": 18,
+          "n": 20,
+          "rate_pct": 90.0
+        },
+        "libero_spatial/0": {
+          "success": 10,
+          "n": 10,
+          "rate_pct": 100.0
+        },
+        "libero_spatial/1": {
+          "success": 10,
+          "n": 10,
+          "rate_pct": 100.0
+        },
+        "libero_spatial/2": {
+          "success": 10,
+          "n": 10,
+          "rate_pct": 100.0
+        },
+        "libero_spatial/3": {
+          "success": 10,
+          "n": 10,
+          "rate_pct": 100.0
+        },
+        "libero_spatial/4": {
+          "success": 10,
+          "n": 10,
+          "rate_pct": 100.0
+        },
+        "libero_spatial/5": {
+          "success": 8,
+          "n": 10,
+          "rate_pct": 80.0
+        },
+        "libero_spatial/6": {
+          "success": 10,
+          "n": 10,
+          "rate_pct": 100.0
+        },
+        "libero_spatial/7": {
+          "success": 10,
+          "n": 10,
+          "rate_pct": 100.0
+        },
+        "libero_spatial/8": {
+          "success": 10,
+          "n": 10,
+          "rate_pct": 100.0
+        },
+        "libero_spatial/9": {
+          "success": 10,
+          "n": 10,
+          "rate_pct": 100.0
+        }
+      }
+    },
+    "stage3/S4": {
+      "gpu": 1,
+      "nominal_expert_flops_saved_pct": 60.0,
+      "success": {
+        "overall": {
+          "success": 148,
+          "n": 160,
+          "rate_pct": 92.5
+        },
+        "libero_spatial": {
+          "success": 96,
+          "n": 100,
+          "rate_pct": 96.0
+        },
+        "libero_10": {
+          "success": 52,
+          "n": 60,
+          "rate_pct": 86.66666666666667
+        }
+      },
+      "tasks": {
+        "libero_10/0": {
+          "success": 18,
+          "n": 20,
+          "rate_pct": 90.0
+        },
+        "libero_10/8": {
+          "success": 15,
+          "n": 20,
+          "rate_pct": 75.0
+        },
+        "libero_10/9": {
+          "success": 19,
+          "n": 20,
+          "rate_pct": 95.0
+        },
+        "libero_spatial/0": {
+          "success": 9,
+          "n": 10,
+          "rate_pct": 90.0
+        },
+        "libero_spatial/1": {
+          "success": 10,
+          "n": 10,
+          "rate_pct": 100.0
+        },
+        "libero_spatial/2": {
+          "success": 10,
+          "n": 10,
+          "rate_pct": 100.0
+        },
+        "libero_spatial/3": {
+          "success": 10,
+          "n": 10,
+          "rate_pct": 100.0
+        },
+        "libero_spatial/4": {
+          "success": 9,
+          "n": 10,
+          "rate_pct": 90.0
+        },
+        "libero_spatial/5": {
+          "success": 8,
+          "n": 10,
+          "rate_pct": 80.0
+        },
+        "libero_spatial/6": {
+          "success": 10,
+          "n": 10,
+          "rate_pct": 100.0
+        },
+        "libero_spatial/7": {
+          "success": 10,
+          "n": 10,
+          "rate_pct": 100.0
+        },
+        "libero_spatial/8": {
+          "success": 10,
+          "n": 10,
+          "rate_pct": 100.0
+        },
+        "libero_spatial/9": {
+          "success": 10,
+          "n": 10,
+          "rate_pct": 100.0
+        }
+      }
+    },
+    "stage3/S6": {
+      "gpu": 1,
+      "nominal_expert_flops_saved_pct": 40.0,
+      "success": {
+        "overall": {
+          "success": 147,
+          "n": 160,
+          "rate_pct": 91.875
+        },
+        "libero_spatial": {
+          "success": 97,
+          "n": 100,
+          "rate_pct": 97.0
+        },
+        "libero_10": {
+          "success": 50,
+          "n": 60,
+          "rate_pct": 83.33333333333333
+        }
+      },
+      "tasks": {
+        "libero_10/0": {
+          "success": 18,
+          "n": 20,
+          "rate_pct": 90.0
+        },
+        "libero_10/8": {
+          "success": 13,
+          "n": 20,
+          "rate_pct": 65.0
+        },
+        "libero_10/9": {
+          "success": 19,
+          "n": 20,
+          "rate_pct": 95.0
+        },
+        "libero_spatial/0": {
+          "success": 10,
+          "n": 10,
+          "rate_pct": 100.0
+        },
+        "libero_spatial/1": {
+          "success": 10,
+          "n": 10,
+          "rate_pct": 100.0
+        },
+        "libero_spatial/2": {
+          "success": 10,
+          "n": 10,
+          "rate_pct": 100.0
+        },
+        "libero_spatial/3": {
+          "success": 10,
+          "n": 10,
+          "rate_pct": 100.0
+        },
+        "libero_spatial/4": {
+          "success": 9,
+          "n": 10,
+          "rate_pct": 90.0
+        },
+        "libero_spatial/5": {
+          "success": 8,
+          "n": 10,
+          "rate_pct": 80.0
+        },
+        "libero_spatial/6": {
+          "success": 10,
+          "n": 10,
+          "rate_pct": 100.0
+        },
+        "libero_spatial/7": {
+          "success": 10,
+          "n": 10,
+          "rate_pct": 100.0
+        },
+        "libero_spatial/8": {
+          "success": 10,
+          "n": 10,
+          "rate_pct": 100.0
+        },
+        "libero_spatial/9": {
+          "success": 10,
+          "n": 10,
+          "rate_pct": 100.0
+        }
+      }
+    },
+    "stage3/U_r4": {
+      "gpu": 1,
+      "nominal_expert_flops_saved_pct": 39.749528596777104,
+      "success": {
+        "overall": {
+          "success": 151,
+          "n": 160,
+          "rate_pct": 94.375
+        },
+        "libero_spatial": {
+          "success": 99,
+          "n": 100,
+          "rate_pct": 99.0
+        },
+        "libero_10": {
+          "success": 52,
+          "n": 60,
+          "rate_pct": 86.66666666666667
+        }
+      },
+      "tasks": {
+        "libero_10/0": {
+          "success": 18,
+          "n": 20,
+          "rate_pct": 90.0
+        },
+        "libero_10/8": {
+          "success": 16,
+          "n": 20,
+          "rate_pct": 80.0
+        },
+        "libero_10/9": {
+          "success": 18,
+          "n": 20,
+          "rate_pct": 90.0
+        },
+        "libero_spatial/0": {
+          "success": 10,
+          "n": 10,
+          "rate_pct": 100.0
+        },
+        "libero_spatial/1": {
+          "success": 10,
+          "n": 10,
+          "rate_pct": 100.0
+        },
+        "libero_spatial/2": {
+          "success": 10,
+          "n": 10,
+          "rate_pct": 100.0
+        },
+        "libero_spatial/3": {
+          "success": 10,
+          "n": 10,
+          "rate_pct": 100.0
+        },
+        "libero_spatial/4": {
+          "success": 9,
+          "n": 10,
+          "rate_pct": 90.0
+        },
+        "libero_spatial/5": {
+          "success": 10,
+          "n": 10,
+          "rate_pct": 100.0
+        },
+        "libero_spatial/6": {
+          "success": 10,
+          "n": 10,
+          "rate_pct": 100.0
+        },
+        "libero_spatial/7": {
+          "success": 10,
+          "n": 10,
+          "rate_pct": 100.0
+        },
+        "libero_spatial/8": {
+          "success": 10,
+          "n": 10,
+          "rate_pct": 100.0
+        },
+        "libero_spatial/9": {
+          "success": 10,
+          "n": 10,
+          "rate_pct": 100.0
+        }
+      }
+    },
+    "stage3/base10": {
+      "gpu": 1,
+      "nominal_expert_flops_saved_pct": 0.0,
+      "success": {
+        "overall": {
+          "success": 147,
+          "n": 160,
+          "rate_pct": 91.875
+        },
+        "libero_spatial": {
+          "success": 97,
+          "n": 100,
+          "rate_pct": 97.0
+        },
+        "libero_10": {
+          "success": 50,
+          "n": 60,
+          "rate_pct": 83.33333333333333
+        }
+      },
+      "tasks": {
+        "libero_10/0": {
+          "success": 17,
+          "n": 20,
+          "rate_pct": 85.0
+        },
+        "libero_10/8": {
+          "success": 14,
+          "n": 20,
+          "rate_pct": 70.0
+        },
+        "libero_10/9": {
+          "success": 19,
+          "n": 20,
+          "rate_pct": 95.0
+        },
+        "libero_spatial/0": {
+          "success": 10,
+          "n": 10,
+          "rate_pct": 100.0
+        },
+        "libero_spatial/1": {
+          "success": 10,
+          "n": 10,
+          "rate_pct": 100.0
+        },
+        "libero_spatial/2": {
+          "success": 10,
+          "n": 10,
+          "rate_pct": 100.0
+        },
+        "libero_spatial/3": {
+          "success": 10,
+          "n": 10,
+          "rate_pct": 100.0
+        },
+        "libero_spatial/4": {
+          "success": 10,
+          "n": 10,
+          "rate_pct": 100.0
+        },
+        "libero_spatial/5": {
+          "success": 7,
+          "n": 10,
+          "rate_pct": 70.0
+        },
+        "libero_spatial/6": {
+          "success": 10,
+          "n": 10,
+          "rate_pct": 100.0
+        },
+        "libero_spatial/7": {
+          "success": 10,
+          "n": 10,
+          "rate_pct": 100.0
+        },
+        "libero_spatial/8": {
+          "success": 10,
+          "n": 10,
+          "rate_pct": 100.0
+        },
+        "libero_spatial/9": {
+          "success": 10,
+          "n": 10,
+          "rate_pct": 100.0
+        }
+      }
+    },
+    "stage3_rep/M_40": {
+      "gpu": 1,
+      "nominal_expert_flops_saved_pct": 40.05242307154376,
+      "success": {
+        "overall": {
+          "success": 26,
+          "n": 30,
+          "rate_pct": 86.66666666666667
+        },
+        "libero_10": {
+          "success": 26,
+          "n": 30,
+          "rate_pct": 86.66666666666667
+        }
+      },
+      "tasks": {
+        "libero_10/8": {
+          "success": 26,
+          "n": 30,
+          "rate_pct": 86.66666666666667
+        }
+      }
+    },
+    "stage3_rep/S6": {
+      "gpu": 1,
+      "nominal_expert_flops_saved_pct": 40.0,
+      "success": {
+        "overall": {
+          "success": 25,
+          "n": 30,
+          "rate_pct": 83.33333333333333
+        },
+        "libero_10": {
+          "success": 25,
+          "n": 30,
+          "rate_pct": 83.33333333333333
+        }
+      },
+      "tasks": {
+        "libero_10/8": {
+          "success": 25,
+          "n": 30,
+          "rate_pct": 83.33333333333333
+        }
+      }
+    },
+    "stage3_rep/base10": {
+      "gpu": 1,
+      "nominal_expert_flops_saved_pct": 0.0,
+      "success": {
+        "overall": {
+          "success": 23,
+          "n": 30,
+          "rate_pct": 76.66666666666667
+        },
+        "libero_10": {
+          "success": 23,
+          "n": 30,
+          "rate_pct": 76.66666666666667
+        }
+      },
+      "tasks": {
+        "libero_10/8": {
+          "success": 23,
+          "n": 30,
+          "rate_pct": 76.66666666666667
+        }
+      }
+    },
+    "sweep_sr/Mg_70": {
+      "gpu": 1,
+      "nominal_expert_flops_saved_pct": 69.56167504435993,
+      "success": {
+        "overall": {
+          "success": 147,
+          "n": 160,
+          "rate_pct": 91.875
+        },
+        "libero_spatial": {
+          "success": 96,
+          "n": 100,
+          "rate_pct": 96.0
+        },
+        "libero_10": {
+          "success": 51,
+          "n": 60,
+          "rate_pct": 85.0
+        }
+      },
+      "tasks": {
+        "libero_10/0": {
+          "success": 18,
+          "n": 20,
+          "rate_pct": 90.0
+        },
+        "libero_10/8": {
+          "success": 15,
+          "n": 20,
+          "rate_pct": 75.0
+        },
+        "libero_10/9": {
+          "success": 18,
+          "n": 20,
+          "rate_pct": 90.0
+        },
+        "libero_spatial/0": {
+          "success": 10,
+          "n": 10,
+          "rate_pct": 100.0
+        },
+        "libero_spatial/1": {
+          "success": 10,
+          "n": 10,
+          "rate_pct": 100.0
+        },
+        "libero_spatial/2": {
+          "success": 10,
+          "n": 10,
+          "rate_pct": 100.0
+        },
+        "libero_spatial/3": {
+          "success": 10,
+          "n": 10,
+          "rate_pct": 100.0
+        },
+        "libero_spatial/4": {
+          "success": 9,
+          "n": 10,
+          "rate_pct": 90.0
+        },
+        "libero_spatial/5": {
+          "success": 7,
+          "n": 10,
+          "rate_pct": 70.0
+        },
+        "libero_spatial/6": {
+          "success": 10,
+          "n": 10,
+          "rate_pct": 100.0
+        },
+        "libero_spatial/7": {
+          "success": 10,
+          "n": 10,
+          "rate_pct": 100.0
+        },
+        "libero_spatial/8": {
+          "success": 10,
+          "n": 10,
+          "rate_pct": 100.0
+        },
+        "libero_spatial/9": {
+          "success": 10,
+          "n": 10,
+          "rate_pct": 100.0
+        }
+      }
+    },
+    "sweep_sr/Mx_80": {
+      "gpu": 1,
+      "nominal_expert_flops_saved_pct": 80.1846771625149,
+      "success": {
+        "overall": {
+          "success": 153,
+          "n": 160,
+          "rate_pct": 95.625
+        },
+        "libero_spatial": {
+          "success": 97,
+          "n": 100,
+          "rate_pct": 97.0
+        },
+        "libero_10": {
+          "success": 56,
+          "n": 60,
+          "rate_pct": 93.33333333333333
+        }
+      },
+      "tasks": {
+        "libero_10/0": {
+          "success": 19,
+          "n": 20,
+          "rate_pct": 95.0
+        },
+        "libero_10/8": {
+          "success": 18,
+          "n": 20,
+          "rate_pct": 90.0
+        },
+        "libero_10/9": {
+          "success": 19,
+          "n": 20,
+          "rate_pct": 95.0
+        },
+        "libero_spatial/0": {
+          "success": 10,
+          "n": 10,
+          "rate_pct": 100.0
+        },
+        "libero_spatial/1": {
+          "success": 10,
+          "n": 10,
+          "rate_pct": 100.0
+        },
+        "libero_spatial/2": {
+          "success": 10,
+          "n": 10,
+          "rate_pct": 100.0
+        },
+        "libero_spatial/3": {
+          "success": 10,
+          "n": 10,
+          "rate_pct": 100.0
+        },
+        "libero_spatial/4": {
+          "success": 10,
+          "n": 10,
+          "rate_pct": 100.0
+        },
+        "libero_spatial/5": {
+          "success": 7,
+          "n": 10,
+          "rate_pct": 70.0
+        },
+        "libero_spatial/6": {
+          "success": 10,
+          "n": 10,
+          "rate_pct": 100.0
+        },
+        "libero_spatial/7": {
+          "success": 10,
+          "n": 10,
+          "rate_pct": 100.0
+        },
+        "libero_spatial/8": {
+          "success": 10,
+          "n": 10,
+          "rate_pct": 100.0
+        },
+        "libero_spatial/9": {
+          "success": 10,
+          "n": 10,
+          "rate_pct": 100.0
+        }
+      }
+    },
+    "sweep_sr/Mx_90": {
+      "gpu": 1,
+      "nominal_expert_flops_saved_pct": 89.43643934274847,
+      "success": {
+        "overall": {
+          "success": 106,
+          "n": 160,
+          "rate_pct": 66.25
+        },
+        "libero_spatial": {
+          "success": 77,
+          "n": 100,
+          "rate_pct": 77.0
+        },
+        "libero_10": {
+          "success": 29,
+          "n": 60,
+          "rate_pct": 48.333333333333336
+        }
+      },
+      "tasks": {
+        "libero_10/0": {
+          "success": 11,
+          "n": 20,
+          "rate_pct": 55.0
+        },
+        "libero_10/8": {
+          "success": 7,
+          "n": 20,
+          "rate_pct": 35.0
+        },
+        "libero_10/9": {
+          "success": 11,
+          "n": 20,
+          "rate_pct": 55.0
+        },
+        "libero_spatial/0": {
+          "success": 10,
+          "n": 10,
+          "rate_pct": 100.0
+        },
+        "libero_spatial/1": {
+          "success": 7,
+          "n": 10,
+          "rate_pct": 70.0
+        },
+        "libero_spatial/2": {
+          "success": 8,
+          "n": 10,
+          "rate_pct": 80.0
+        },
+        "libero_spatial/3": {
+          "success": 9,
+          "n": 10,
+          "rate_pct": 90.0
+        },
+        "libero_spatial/4": {
+          "success": 7,
+          "n": 10,
+          "rate_pct": 70.0
+        },
+        "libero_spatial/5": {
+          "success": 4,
+          "n": 10,
+          "rate_pct": 40.0
+        },
+        "libero_spatial/6": {
+          "success": 10,
+          "n": 10,
+          "rate_pct": 100.0
+        },
+        "libero_spatial/7": {
+          "success": 8,
+          "n": 10,
+          "rate_pct": 80.0
+        },
+        "libero_spatial/8": {
+          "success": 6,
+          "n": 10,
+          "rate_pct": 60.0
+        },
+        "libero_spatial/9": {
+          "success": 8,
+          "n": 10,
+          "rate_pct": 80.0
+        }
+      }
+    },
+    "sweep_sr/S1": {
+      "gpu": 1,
+      "nominal_expert_flops_saved_pct": 90.0,
+      "success": {
+        "overall": {
+          "success": 147,
+          "n": 160,
+          "rate_pct": 91.875
+        },
+        "libero_spatial": {
+          "success": 97,
+          "n": 100,
+          "rate_pct": 97.0
+        },
+        "libero_10": {
+          "success": 50,
+          "n": 60,
+          "rate_pct": 83.33333333333333
+        }
+      },
+      "tasks": {
+        "libero_10/0": {
+          "success": 18,
+          "n": 20,
+          "rate_pct": 90.0
+        },
+        "libero_10/8": {
+          "success": 13,
+          "n": 20,
+          "rate_pct": 65.0
+        },
+        "libero_10/9": {
+          "success": 19,
+          "n": 20,
+          "rate_pct": 95.0
+        },
+        "libero_spatial/0": {
+          "success": 10,
+          "n": 10,
+          "rate_pct": 100.0
+        },
+        "libero_spatial/1": {
+          "success": 10,
+          "n": 10,
+          "rate_pct": 100.0
+        },
+        "libero_spatial/2": {
+          "success": 10,
+          "n": 10,
+          "rate_pct": 100.0
+        },
+        "libero_spatial/3": {
+          "success": 10,
+          "n": 10,
+          "rate_pct": 100.0
+        },
+        "libero_spatial/4": {
+          "success": 10,
+          "n": 10,
+          "rate_pct": 100.0
+        },
+        "libero_spatial/5": {
+          "success": 9,
+          "n": 10,
+          "rate_pct": 90.0
+        },
+        "libero_spatial/6": {
+          "success": 9,
+          "n": 10,
+          "rate_pct": 90.0
+        },
+        "libero_spatial/7": {
+          "success": 9,
+          "n": 10,
+          "rate_pct": 90.0
+        },
+        "libero_spatial/8": {
+          "success": 10,
+          "n": 10,
+          "rate_pct": 100.0
+        },
+        "libero_spatial/9": {
+          "success": 10,
+          "n": 10,
+          "rate_pct": 100.0
+        }
+      }
+    },
+    "sweep_sr/S2": {
+      "gpu": 1,
+      "nominal_expert_flops_saved_pct": 80.0,
+      "success": {
+        "overall": {
+          "success": 151,
+          "n": 160,
+          "rate_pct": 94.375
+        },
+        "libero_spatial": {
+          "success": 98,
+          "n": 100,
+          "rate_pct": 98.0
+        },
+        "libero_10": {
+          "success": 53,
+          "n": 60,
+          "rate_pct": 88.33333333333333
+        }
+      },
+      "tasks": {
+        "libero_10/0": {
+          "success": 18,
+          "n": 20,
+          "rate_pct": 90.0
+        },
+        "libero_10/8": {
+          "success": 16,
+          "n": 20,
+          "rate_pct": 80.0
+        },
+        "libero_10/9": {
+          "success": 19,
+          "n": 20,
+          "rate_pct": 95.0
+        },
+        "libero_spatial/0": {
+          "success": 10,
+          "n": 10,
+          "rate_pct": 100.0
+        },
+        "libero_spatial/1": {
+          "success": 10,
+          "n": 10,
+          "rate_pct": 100.0
+        },
+        "libero_spatial/2": {
+          "success": 10,
+          "n": 10,
+          "rate_pct": 100.0
+        },
+        "libero_spatial/3": {
+          "success": 10,
+          "n": 10,
+          "rate_pct": 100.0
+        },
+        "libero_spatial/4": {
+          "success": 9,
+          "n": 10,
+          "rate_pct": 90.0
+        },
+        "libero_spatial/5": {
+          "success": 9,
+          "n": 10,
+          "rate_pct": 90.0
+        },
+        "libero_spatial/6": {
+          "success": 10,
+          "n": 10,
+          "rate_pct": 100.0
+        },
+        "libero_spatial/7": {
+          "success": 10,
+          "n": 10,
+          "rate_pct": 100.0
+        },
+        "libero_spatial/8": {
+          "success": 10,
+          "n": 10,
+          "rate_pct": 100.0
+        },
+        "libero_spatial/9": {
+          "success": 10,
+          "n": 10,
+          "rate_pct": 100.0
+        }
+      }
+    },
+    "sweep_sr/S3": {
+      "gpu": 1,
+      "nominal_expert_flops_saved_pct": 70.0,
+      "success": {
+        "overall": {
+          "success": 151,
+          "n": 160,
+          "rate_pct": 94.375
+        },
+        "libero_spatial": {
+          "success": 97,
+          "n": 100,
+          "rate_pct": 97.0
+        },
+        "libero_10": {
+          "success": 54,
+          "n": 60,
+          "rate_pct": 90.0
+        }
+      },
+      "tasks": {
+        "libero_10/0": {
+          "success": 18,
+          "n": 20,
+          "rate_pct": 90.0
+        },
+        "libero_10/8": {
+          "success": 17,
+          "n": 20,
+          "rate_pct": 85.0
+        },
+        "libero_10/9": {
+          "success": 19,
+          "n": 20,
+          "rate_pct": 95.0
+        },
+        "libero_spatial/0": {
+          "success": 10,
+          "n": 10,
+          "rate_pct": 100.0
+        },
+        "libero_spatial/1": {
+          "success": 10,
+          "n": 10,
+          "rate_pct": 100.0
+        },
+        "libero_spatial/2": {
+          "success": 10,
+          "n": 10,
+          "rate_pct": 100.0
+        },
+        "libero_spatial/3": {
+          "success": 10,
+          "n": 10,
+          "rate_pct": 100.0
+        },
+        "libero_spatial/4": {
+          "success": 9,
+          "n": 10,
+          "rate_pct": 90.0
+        },
+        "libero_spatial/5": {
+          "success": 9,
+          "n": 10,
+          "rate_pct": 90.0
+        },
+        "libero_spatial/6": {
+          "success": 10,
+          "n": 10,
+          "rate_pct": 100.0
+        },
+        "libero_spatial/7": {
+          "success": 10,
+          "n": 10,
+          "rate_pct": 100.0
+        },
+        "libero_spatial/8": {
+          "success": 10,
+          "n": 10,
+          "rate_pct": 100.0
+        },
+        "libero_spatial/9": {
+          "success": 9,
+          "n": 10,
+          "rate_pct": 90.0
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,40 @@
+diff --git a/gr00t/model/gr00t_n1d6/gr00t_n1d6.py b/gr00t/model/gr00t_n1d6/gr00t_n1d6.py
+index db5c5afdbda2e93a60e3a5c15c84c30f88cc6b12..9403acf602dd60a57e32e5c434cd3ac006a1f618 100755
+--- a/gr00t/model/gr00t_n1d6/gr00t_n1d6.py
++++ b/gr00t/model/gr00t_n1d6/gr00t_n1d6.py
+@@ -307,11 +307,30 @@ class Gr00tN1d6ActionHead(nn.Module):
+         # Set initial actions as the sampled noise.
+         batch_size = vl_embeds.shape[0]
+         device = vl_embeds.device
+-        actions = torch.randn(
+-            size=(batch_size, self.config.action_horizon, self.action_dim),
+-            dtype=vl_embeds.dtype,
+-            device=device,
+-        )
++        noise_shape = (batch_size, self.config.action_horizon, self.action_dim)
++        cpu_noise_seed = getattr(self, "paired_noise_seed", None)
++        cpu_noise_seeds = getattr(self, "paired_noise_seeds", None)
++        paired_noise = getattr(self, "paired_noise_tensor", None)
++        if paired_noise is not None:
++            if tuple(paired_noise.shape) != noise_shape or paired_noise.device != device or paired_noise.dtype != vl_embeds.dtype:
++                raise ValueError("Paired noise differs from the native latent shape, device or dtype")
++            actions = paired_noise.clone()
++        elif cpu_noise_seeds is not None:
++            if len(cpu_noise_seeds) != batch_size:
++                raise ValueError("One paired noise seed is required per batch item")
++            samples = [
++                torch.randn((1, *noise_shape[1:]), dtype=torch.float32,
++                            generator=torch.Generator(device="cpu").manual_seed(int(seed)))
++                for seed in cpu_noise_seeds
++            ]
++            actions = torch.cat(samples).to(device=device, dtype=vl_embeds.dtype)
++        elif cpu_noise_seed is None:
++            actions = torch.randn(noise_shape, dtype=vl_embeds.dtype, device=device)
++        else:
++            generator = torch.Generator(device="cpu").manual_seed(cpu_noise_seed)
++            actions = torch.randn(noise_shape, dtype=torch.float32, generator=generator).to(
++                device=device, dtype=vl_embeds.dtype
++            )
+ 
+         dt = 1.0 / self.num_inference_timesteps
+ 

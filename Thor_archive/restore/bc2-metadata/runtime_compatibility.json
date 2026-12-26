@@ -1,0 +1,18 @@
+{
+  "source_checkpoint": "/home/myeonghyeon_cho/3FLOOR/gr00t-n17-thor-20261205/checkpoints/robocasa_24",
+  "source_repository": "RLobot-jun/gr00t-n1.7-robocasa-bc2-30k",
+  "source_revision": "f072a0da13692fe4b80ead524d742e142cafcdd6",
+  "tied_embeddings_config": "/home/myeonghyeon_cho/deeplearning_cse/final_project/checkpoints/cosmos_reason2_processor/config.json",
+  "source_tensor": "backbone.model.model.language_model.embed_tokens.weight",
+  "source_shard": "model-00001-of-00002.safetensors",
+  "runtime_alias": "backbone.model.lm_head.weight",
+  "runtime_shard": "model-tied-lm-head.safetensors",
+  "tensor_shape": [
+    151936,
+    2048
+  ],
+  "tensor_dtype": "BF16",
+  "tensor_bytes": 622329856,
+  "tensor_payload_sha256": "6282aee0b37d4f6e0e7e06a46be91ca789963a23e7da478047172a07ce041ac5",
+  "source_index_sha256": "ff5a9ac57951658b775ef7e958a3469900f767cec60cbf487b3c8d0a3d787bc7"
+}

@@ -1,0 +1,15 @@
+{
+  "cpu_only": true,
+  "cuda_initialized": false,
+  "checks": [
+    "module hooks cleaned after success",
+    "module hooks cleaned after model exception",
+    "stage class method restored after success and exception",
+    "repeated stage aggregation additive",
+    "exclusive total equals root",
+    "repeated steps retain order",
+    "layer repeated-call total correct",
+    "denoising heatmap correct"
+  ],
+  "limitations": "Does not validate CUDA event hardware behavior; no GPU access authorized at audit time."
+}

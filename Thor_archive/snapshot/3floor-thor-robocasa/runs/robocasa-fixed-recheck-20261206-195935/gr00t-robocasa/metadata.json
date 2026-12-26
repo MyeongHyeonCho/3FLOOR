@@ -1,0 +1,96 @@
+{
+  "pair": "gr00t-robocasa",
+  "device": {
+    "pair": "gr00t-robocasa",
+    "hostname": "coco-jetson-thor",
+    "arch": "aarch64",
+    "gpu": "NVIDIA Thor",
+    "gpu_uuid": "a7c66ad2-6dbb-0ab8-c1a2-37ba6dba3600",
+    "capability": [
+      11,
+      0
+    ],
+    "memory_bytes": 131856928768,
+    "torch_version": "2.10.0",
+    "cuda_version": "13.0",
+    "transformers_version": "4.51.3",
+    "flash_attn_version": "2.8.4"
+  },
+  "input_manifest_sha256": "542034a320f37bf509af1fbfabc483212295f6d229ba39e8cd30f4771a77b303",
+  "map_sha256": {
+    "dense": null,
+    "th0.98": "a4455eb13b68b587bc8a99d7b637b603e3dc70d3cc19456c188df9e3c9b610e6",
+    "th0.96": "d66e924ffa15ca82c246e996b4e42a634114dc9af5c20e09174846b9de8caf7a",
+    "th0.94": "abfdb384ea7567df57921f5eb9081b4185705765e6ef8f1af79674e2e8229029",
+    "th0.92": "9fd22816383ccdc6e874403ac5855423f1e3d7f1d17e9cc77c70f6577f9ee19d",
+    "th0.90": "28736af370556b0514cd0628b572b9abeb09d47d99279cacfb4ed9a94cb9c4de",
+    "th0.88": "53306ad50aa639b4708735231d17830e2c4378054c4baaf7c79d92699103f332",
+    "th0.86": "6a3217c76469e96ff53dba87cb125a49588cd2a8473c02c2be3f476ce6436d28",
+    "th0.82": "9e138d8c61f67335aa2bf8814bdcddcb1aa36ef06ebdb73c1b4518da7b9aeefb",
+    "th0.78": "f4dc27fb83d420bb5f90bf12e9e6dde6268d233520ed88bebfb1670378134322"
+  },
+  "reused_cells": {
+    "dense": 0,
+    "th0.98": 38,
+    "th0.96": 77,
+    "th0.94": 99,
+    "th0.92": 111,
+    "th0.90": 126,
+    "th0.88": 129,
+    "th0.86": 137,
+    "th0.82": 152,
+    "th0.78": 162
+  },
+  "source_run": "robocasa-round2-seed0-20261206-180253",
+  "steps": 4,
+  "jobs": 24,
+  "repeats": 3,
+  "warmups_per_mode_per_pass": 3,
+  "batch_size": 1,
+  "order_seed": 20261206,
+  "clock_limits": {
+    "gpc_hz": {
+      "min": 1386000000,
+      "max": 1386000000
+    },
+    "emc_hz": {
+      "min": 4266000000,
+      "max": 4266000000
+    },
+    "policy0_khz": {
+      "min": 2601000,
+      "max": 2601000
+    },
+    "policy10_khz": {
+      "min": 2601000,
+      "max": 2601000
+    },
+    "policy12_khz": {
+      "min": 2601000,
+      "max": 2601000
+    },
+    "policy2_khz": {
+      "min": 2601000,
+      "max": 2601000
+    },
+    "policy4_khz": {
+      "min": 2601000,
+      "max": 2601000
+    },
+    "policy6_khz": {
+      "min": 2601000,
+      "max": 2601000
+    },
+    "policy8_khz": {
+      "min": 2601000,
+      "max": 2601000
+    }
+  },
+  "power_mode": "NV Power Mode: 120W\n1",
+  "code_sha256": {
+    "gr_timing.py": "386d2f1ed5c413121acc39664f461552440e0e800e3e9f2a15cfaa9aeb6d70c0",
+    "clocks.py": "179917ef831fcb847ff039f0331645f654c0fbfdb099f195a90b2b5cc62e4597",
+    "xiaomi_timing.py": "b0605978fd1a8a1ae5ac316df168f6639f7cdf0a94d04a8643adad21b2545ad3",
+    "replay.py": "bdf83aefa9862601036668ffef145d57ea8c914004fd44c4391e33a169e43863"
+  }
+}

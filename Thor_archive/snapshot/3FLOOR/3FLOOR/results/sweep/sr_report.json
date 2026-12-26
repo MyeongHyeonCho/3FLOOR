@@ -1,0 +1,153 @@
+{
+ "conditions": "closed loop, eager, GPU1 RTX PRO 5000, LIBERO-Spatial tasks 0-9 x init 0-9 + libero_10 tasks 0, 8, 9 x init 0-19 (160 episodes), paired with the stage-3 10-step run (same seed and noise per episode)",
+ "base10": {
+  "success": 147,
+  "n": 160
+ },
+ "families": {
+  "step reduction": {
+   "points": [
+    {
+     "name": "S6",
+     "level": 40,
+     "success": 147,
+     "n": 160,
+     "complete": true,
+     "base_success_same_eps": 147,
+     "drop_pp": 0.0,
+     "base_ok_cfg_fail": 6,
+     "base_fail_cfg_ok": 6,
+     "mcnemar_p": 1.0,
+     "pass": true
+    },
+    {
+     "name": "S4",
+     "level": 60,
+     "success": 148,
+     "n": 160,
+     "complete": true,
+     "base_success_same_eps": 147,
+     "drop_pp": -0.625,
+     "base_ok_cfg_fail": 6,
+     "base_fail_cfg_ok": 7,
+     "mcnemar_p": 1.0,
+     "pass": true
+    },
+    {
+     "name": "S3",
+     "level": 70,
+     "success": 151,
+     "n": 160,
+     "complete": true,
+     "base_success_same_eps": 147,
+     "drop_pp": -2.5,
+     "base_ok_cfg_fail": 6,
+     "base_fail_cfg_ok": 10,
+     "mcnemar_p": 0.454498291015625,
+     "pass": true
+    },
+    {
+     "name": "S2",
+     "level": 80,
+     "success": 151,
+     "n": 160,
+     "complete": true,
+     "base_success_same_eps": 147,
+     "drop_pp": -2.5,
+     "base_ok_cfg_fail": 5,
+     "base_fail_cfg_ok": 9,
+     "mcnemar_p": 0.4239501953125,
+     "pass": true
+    },
+    {
+     "name": "S1",
+     "level": 90,
+     "success": 147,
+     "n": 160,
+     "complete": true,
+     "base_success_same_eps": 147,
+     "drop_pp": 0.0,
+     "base_ok_cfg_fail": 9,
+     "base_fail_cfg_ok": 9,
+     "mcnemar_p": 1.0,
+     "pass": true
+    }
+   ],
+   "optimal": "S1",
+   "optimal_level": 90,
+   "search_ended_by_failure": false
+  },
+  "reuse": {
+   "points": [
+    {
+     "name": "M_40",
+     "level": 40,
+     "success": 154,
+     "n": 160,
+     "complete": true,
+     "base_success_same_eps": 147,
+     "drop_pp": -4.375,
+     "base_ok_cfg_fail": 1,
+     "base_fail_cfg_ok": 8,
+     "mcnemar_p": 0.0390625,
+     "pass": true
+    },
+    {
+     "name": "M_60",
+     "level": 60,
+     "success": 151,
+     "n": 160,
+     "complete": true,
+     "base_success_same_eps": 147,
+     "drop_pp": -2.5,
+     "base_ok_cfg_fail": 3,
+     "base_fail_cfg_ok": 7,
+     "mcnemar_p": 0.34375,
+     "pass": true
+    },
+    {
+     "name": "Mg_70",
+     "level": 70,
+     "success": 147,
+     "n": 160,
+     "complete": true,
+     "base_success_same_eps": 147,
+     "drop_pp": 0.0,
+     "base_ok_cfg_fail": 7,
+     "base_fail_cfg_ok": 7,
+     "mcnemar_p": 1.0,
+     "pass": true
+    },
+    {
+     "name": "Mx_80",
+     "level": 80,
+     "success": 153,
+     "n": 160,
+     "complete": true,
+     "base_success_same_eps": 147,
+     "drop_pp": -3.75,
+     "base_ok_cfg_fail": 1,
+     "base_fail_cfg_ok": 7,
+     "mcnemar_p": 0.0703125,
+     "pass": true
+    },
+    {
+     "name": "Mx_90",
+     "level": 90,
+     "success": 106,
+     "n": 160,
+     "complete": true,
+     "base_success_same_eps": 147,
+     "drop_pp": 25.624999999999996,
+     "base_ok_cfg_fail": 45,
+     "base_fail_cfg_ok": 4,
+     "mcnemar_p": 8.225455871979648e-10,
+     "pass": false
+    }
+   ],
+   "optimal": "Mx_80",
+   "optimal_level": 80,
+   "search_ended_by_failure": true
+  }
+ }
+}

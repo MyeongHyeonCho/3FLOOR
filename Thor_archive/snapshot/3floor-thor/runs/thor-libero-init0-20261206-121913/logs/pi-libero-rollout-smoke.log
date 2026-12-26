@@ -1,0 +1,20 @@
+/home/myeonghyeon_cho/3floor-thor/env-sim/lib/python3.12/site-packages/robosuite/__init__.py:30: SyntaxWarning: invalid escape sequence '\ '
+  __logo__ = """
+[robosuite WARNING] No private macro file found! (__init__.py:7)
+[robosuite WARNING] It is recommended to use a private macro file (__init__.py:8)
+[robosuite WARNING] To setup, run: python /home/myeonghyeon_cho/3floor-thor/env-sim/lib/python3.12/site-packages/robosuite/scripts/setup_macros.py (__init__.py:9)
+WARNING:root:Vision embedding key might need handling: model.paligemma_with_expert.paligemma.model.vision_tower.vision_model.embeddings.patch_embedding.bias
+WARNING:root:Vision embedding key might need handling: model.paligemma_with_expert.paligemma.model.vision_tower.vision_model.embeddings.patch_embedding.weight
+Strictly loaded 813 checkpoint tensors
+pi-libero dense libero_spatial_t00_i00 True 9
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+/home/myeonghyeon_cho/3floor-thor/env-sim/lib/python3.12/site-packages/robosuite/__init__.py:30: SyntaxWarning: invalid escape sequence '\ '
+  __logo__ = """
+[robosuite WARNING] No private macro file found! (__init__.py:7)
+[robosuite WARNING] It is recommended to use a private macro file (__init__.py:8)
+[robosuite WARNING] To setup, run: python /home/myeonghyeon_cho/3floor-thor/env-sim/lib/python3.12/site-packages/robosuite/scripts/setup_macros.py (__init__.py:9)
+WARNING:root:Vision embedding key might need handling: model.paligemma_with_expert.paligemma.model.vision_tower.vision_model.embeddings.patch_embedding.bias
+WARNING:root:Vision embedding key might need handling: model.paligemma_with_expert.paligemma.model.vision_tower.vision_model.embeddings.patch_embedding.weight
+Strictly loaded 813 checkpoint tensors
+pi-libero th0.78 libero_spatial_t00_i00 True 9
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]

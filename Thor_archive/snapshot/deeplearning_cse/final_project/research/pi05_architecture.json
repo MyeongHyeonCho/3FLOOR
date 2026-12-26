@@ -1,0 +1,488 @@
+{
+  "model": "pi0.5",
+  "implementation": "official OpenPI PyTorch flow matching",
+  "source_sha": "215abfb217dbac7d5f1273282331b9b1866c0479",
+  "checkpoint": "gs://openpi-assets/checkpoints/pi05_base",
+  "checkpoint_size_bytes": 12441749581,
+  "checkpoint_original_dtype": "float32",
+  "checkpoint_integrity": "Every GCS object generation pinned; CRC32C verified",
+  "workload": {
+    "checkpoint_variant": "pi05_base with DROID preprocessing",
+    "batch": 1,
+    "active_cameras": 2,
+    "computed_camera_slots": 3,
+    "padded_camera_slots": 1,
+    "resolution": [
+      224,
+      224
+    ],
+    "vision_tokens": 768,
+    "valid_prompt_tokens": 52,
+    "prompt_padding_length": 200,
+    "prefix_length": 968,
+    "action_horizon": 50,
+    "model_action_dim": 32,
+    "robot_action_dim": 8,
+    "NFE": 10,
+    "attention": "eager all branches",
+    "compilation": false,
+    "input_kind": "seeded synthetic RGB and fixed DROID state; real SentencePiece tokens"
+  },
+  "parameters": {
+    "total": 3353433872,
+    "vision": 412442352,
+    "multimodal_projector": 2361344,
+    "language": 2508531712,
+    "action_expert_including_adaptive_norms": 427932672,
+    "outer_action_time_projection": 2165792,
+    "dtype_elements": {
+      "bfloat16": 3233713264,
+      "float32": 119720608
+    }
+  },
+  "hierarchy": {
+    "name": "Policy request",
+    "children": [
+      {
+        "name": "CPU preprocessing",
+        "children": [
+          {
+            "name": "DROID repack"
+          },
+          {
+            "name": "quantile normalization"
+          },
+          {
+            "name": "resize/pad"
+          },
+          {
+            "name": "SentencePiece prompt and discrete state"
+          },
+          {
+            "name": "state padding"
+          },
+          {
+            "name": "batching"
+          }
+        ]
+      },
+      {
+        "name": "H2D"
+      },
+      {
+        "name": "uint8 conversion / permute / scaling"
+      },
+      {
+        "name": "sample_actions",
+        "children": [
+          {
+            "name": "Gaussian noise"
+          },
+          {
+            "name": "image preparation"
+          },
+          {
+            "name": "embed_prefix",
+            "children": [
+              {
+                "name": "vision_embedding",
+                "calls_per_request": 3,
+                "shape_in": [
+                  1,
+                  3,
+                  224,
+                  224
+                ],
+                "shape_out": [
+                  1,
+                  256,
+                  2048
+                ],
+                "children": [
+                  {
+                    "name": "patch_embedding",
+                    "kernel": 14,
+                    "stride": 14,
+                    "width": 1152
+                  },
+                  {
+                    "name": "position_embedding",
+                    "tokens": 256
+                  },
+                  {
+                    "name": "SigLIP_encoder",
+                    "layers": 27,
+                    "heads": 16,
+                    "head_dim": 72,
+                    "hidden": 1152,
+                    "mlp": 4304,
+                    "children": [
+                      {
+                        "name": "layer_norm1"
+                      },
+                      {
+                        "name": "attention",
+                        "children": [
+                          {
+                            "name": "q_proj"
+                          },
+                          {
+                            "name": "k_proj"
+                          },
+                          {
+                            "name": "v_proj"
+                          },
+                          {
+                            "name": "RoPE (Gemma only)"
+                          },
+                          {
+                            "name": "KV cache read/write and head replication"
+                          },
+                          {
+                            "name": "QK matmul"
+                          },
+                          {
+                            "name": "mask / scale / FP32 softmax"
+                          },
+                          {
+                            "name": "attention-value matmul"
+                          },
+                          {
+                            "name": "output projection"
+                          }
+                        ]
+                      },
+                      {
+                        "name": "residual1"
+                      },
+                      {
+                        "name": "layer_norm2"
+                      },
+                      {
+                        "name": "MLP",
+                        "widths": [
+                          1152,
+                          4304,
+                          1152
+                        ]
+                      },
+                      {
+                        "name": "residual2"
+                      }
+                    ]
+                  },
+                  {
+                    "name": "post_layer_norm"
+                  },
+                  {
+                    "name": "multimodal_projector",
+                    "widths": [
+                      1152,
+                      2048
+                    ]
+                  }
+                ]
+              },
+              {
+                "name": "token_embedding",
+                "vocab": 257152,
+                "width": 2048,
+                "seq_len": 200
+              },
+              {
+                "name": "prefix masks and positions"
+              }
+            ]
+          },
+          {
+            "name": "VLM_prefill",
+            "calls_per_request": 1,
+            "hidden": 2048,
+            "seq_len": 968,
+            "layers": 18,
+            "heads": 8,
+            "kv_heads": 1,
+            "head_dim": 256,
+            "children": [
+              {
+                "name": "RMSNorm1"
+              },
+              {
+                "name": "attention",
+                "children": [
+                  {
+                    "name": "q_proj"
+                  },
+                  {
+                    "name": "k_proj"
+                  },
+                  {
+                    "name": "v_proj"
+                  },
+                  {
+                    "name": "RoPE (Gemma only)"
+                  },
+                  {
+                    "name": "KV cache read/write and head replication"
+                  },
+                  {
+                    "name": "QK matmul"
+                  },
+                  {
+                    "name": "mask / scale / FP32 softmax"
+                  },
+                  {
+                    "name": "attention-value matmul"
+                  },
+                  {
+                    "name": "output projection"
+                  }
+                ]
+              },
+              {
+                "name": "residual1"
+              },
+              {
+                "name": "RMSNorm2"
+              },
+              {
+                "name": "gated_mlp",
+                "children": [
+                  {
+                    "name": "gate projection"
+                  },
+                  {
+                    "name": "up projection"
+                  },
+                  {
+                    "name": "activation and multiply"
+                  },
+                  {
+                    "name": "down projection"
+                  }
+                ]
+              },
+              {
+                "name": "residual2"
+              },
+              {
+                "name": "final_RMSNorm"
+              }
+            ]
+          },
+          {
+            "name": "flow_matching_loop",
+            "steps": 10,
+            "children": [
+              {
+                "name": "action_embedding",
+                "widths": [
+                  32,
+                  1024
+                ]
+              },
+              {
+                "name": "time_sinusoidal_embedding",
+                "width": 1024,
+                "intermediate_dtype": "float64"
+              },
+              {
+                "name": "timestep_MLP",
+                "widths": [
+                  1024,
+                  1024,
+                  1024
+                ]
+              },
+              {
+                "name": "suffix mask/positions"
+              },
+              {
+                "name": "action_transformer",
+                "calls_per_request": 10,
+                "seq_len": 50,
+                "kv_length": 1018,
+                "hidden": 1024,
+                "layers": 18,
+                "heads": 8,
+                "kv_heads": 1,
+                "head_dim": 256,
+                "mlp_width": 4096,
+                "children": [
+                  {
+                    "name": "adaptive_RMSNorm1",
+                    "condition_projection": [
+                      1024,
+                      3072
+                    ]
+                  },
+                  {
+                    "name": "attention",
+                    "children": [
+                      {
+                        "name": "q_proj"
+                      },
+                      {
+                        "name": "k_proj"
+                      },
+                      {
+                        "name": "v_proj"
+                      },
+                      {
+                        "name": "RoPE (Gemma only)"
+                      },
+                      {
+                        "name": "KV cache read/write and head replication"
+                      },
+                      {
+                        "name": "QK matmul"
+                      },
+                      {
+                        "name": "mask / scale / FP32 softmax"
+                      },
+                      {
+                        "name": "attention-value matmul"
+                      },
+                      {
+                        "name": "output projection"
+                      }
+                    ]
+                  },
+                  {
+                    "name": "gated_residual1"
+                  },
+                  {
+                    "name": "adaptive_RMSNorm2",
+                    "condition_projection": [
+                      1024,
+                      3072
+                    ]
+                  },
+                  {
+                    "name": "gated_mlp",
+                    "children": [
+                      {
+                        "name": "gate projection"
+                      },
+                      {
+                        "name": "up projection"
+                      },
+                      {
+                        "name": "activation and multiply"
+                      },
+                      {
+                        "name": "down projection"
+                      }
+                    ]
+                  },
+                  {
+                    "name": "gated_residual2"
+                  },
+                  {
+                    "name": "final_adaptive_RMSNorm",
+                    "condition_projection": [
+                      1024,
+                      3072
+                    ]
+                  }
+                ]
+              },
+              {
+                "name": "action_output",
+                "widths": [
+                  1024,
+                  32
+                ]
+              },
+              {
+                "name": "Euler update"
+              },
+              {
+                "name": "GPU scalar while-condition"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "D2H"
+      },
+      {
+        "name": "CPU quantile unnormalization / action slice"
+      }
+    ]
+  },
+  "scope": [
+    "CPU preprocessing",
+    "host/device transfers",
+    "native sample_actions",
+    "output unnormalization"
+  ],
+  "excluded": [
+    "checkpoint loading/conversion",
+    "warmup",
+    "RPC",
+    "camera capture",
+    "robot simulation",
+    "actuator execution",
+    "high-level semantic planner",
+    "autoregressive action tokens"
+  ],
+  "deviations": [
+    "Explicit eager execution instead of config default torch.compile(max-autotune)",
+    "Unused token-output heads removed; every remaining parameter strictly loaded",
+    "Meta-only construction plus official rotary-buffer reconstruction",
+    "Python3.10 datetime.UTC compatibility alias; model math unchanged"
+  ],
+  "pitfalls": [
+    "Masked camera slots are still encoded; camera count is not compute scaling here",
+    "GPU scalar loop condition may synchronize once per step",
+    "3.353B forward parameters differs from constructor3.616B because unused random expert lm_head omitted",
+    "gemma_300m expert actual427.9M with adaptive norms",
+    "CUDA event spans include CPU launch gaps and profiler overhead; not kernel busy time",
+    "50-action chunk latency does not equal robot control tick",
+    "No task-success or cross-model controlled quality comparison"
+  ],
+  "sources": [
+    {
+      "title": "Official source README",
+      "url": "https://github.com/Physical-Intelligence/openpi/blob/215abfb217dbac7d5f1273282331b9b1866c0479/README.md"
+    },
+    {
+      "title": "Official Pi0 PyTorch execution",
+      "url": "https://github.com/Physical-Intelligence/openpi/blob/215abfb217dbac7d5f1273282331b9b1866c0479/src/openpi/models_pytorch/pi0_pytorch.py"
+    },
+    {
+      "title": "Official Gemma PyTorch composition",
+      "url": "https://github.com/Physical-Intelligence/openpi/blob/215abfb217dbac7d5f1273282331b9b1866c0479/src/openpi/models_pytorch/gemma_pytorch.py"
+    },
+    {
+      "title": "Gemma model dimensions",
+      "url": "https://github.com/Physical-Intelligence/openpi/blob/215abfb217dbac7d5f1273282331b9b1866c0479/src/openpi/models/gemma.py"
+    },
+    {
+      "title": "Official model config",
+      "url": "https://github.com/Physical-Intelligence/openpi/blob/215abfb217dbac7d5f1273282331b9b1866c0479/src/openpi/models/pi0_config.py"
+    },
+    {
+      "title": "Official conversion",
+      "url": "https://github.com/Physical-Intelligence/openpi/blob/215abfb217dbac7d5f1273282331b9b1866c0479/examples/convert_jax_model_to_pytorch.py"
+    },
+    {
+      "title": "DROID preprocessing",
+      "url": "https://github.com/Physical-Intelligence/openpi/blob/215abfb217dbac7d5f1273282331b9b1866c0479/src/openpi/policies/droid_policy.py"
+    },
+    {
+      "title": "Tokenization",
+      "url": "https://github.com/Physical-Intelligence/openpi/blob/215abfb217dbac7d5f1273282331b9b1866c0479/src/openpi/models/tokenizer.py"
+    },
+    {
+      "title": "Pi0.5 paper",
+      "url": "https://arxiv.org/abs/2504.16054"
+    },
+    {
+      "title": "Knowledge Insulation",
+      "url": "https://www.pi.website/research/knowledge_insulation"
+    }
+  ]
+}

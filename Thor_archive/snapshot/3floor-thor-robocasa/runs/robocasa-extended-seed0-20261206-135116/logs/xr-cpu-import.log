@@ -1,0 +1,12 @@
+aarch64 3.12.3 CUDA build 13.0
+torch 2.10.0
+torchvision 0.25.0
+flash-attn 2.8.4
+triton 3.5.0
+transformers 4.57.1
+numpy 2.1.3
+Pillow 11.3.0
+safetensors 0.6.2
+nvidia-cudnn-cu13 9.19.1.2
+nvidia-cudss-cu13 0.7.1.6
+CPU imports and NumPy interop passed

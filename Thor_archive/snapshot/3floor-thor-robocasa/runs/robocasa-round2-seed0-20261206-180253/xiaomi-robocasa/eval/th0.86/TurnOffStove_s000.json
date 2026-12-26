@@ -1,0 +1,35 @@
+{
+  "success": false,
+  "steps_env": 500,
+  "calls": 50,
+  "initial_state": "44580ed87605d32d562ed72c8a48933c298fbd6e38ad531bf729f362e6084f3e",
+  "initial_observation": "081b811fc84ef880ef1e4fb694db8108f776232c720a31e771f5ac08a34d9636",
+  "instruction": "turn off the rear left burner of the stove",
+  "first_action_sha256": "551d5480cf5a4d7fbfc96f4e9f2515d57129882bc1b73ce739da6df4a189a705",
+  "job": {
+    "id": "TurnOffStove_s000",
+    "task": "TurnOffStove",
+    "seed": 0,
+    "cap": 500
+  },
+  "condition": "th0.86",
+  "map_sha256": "b14c93cfe9be4cd3ec9745cff2c11e6b786840d286d977facc9990c90a3a20d3",
+  "steps": 5,
+  "device": {
+    "pair": "xiaomi-robocasa",
+    "hostname": "coco-jetson-thor",
+    "arch": "aarch64",
+    "gpu": "NVIDIA Thor",
+    "gpu_uuid": "a7c66ad2-6dbb-0ab8-c1a2-37ba6dba3600",
+    "capability": [
+      11,
+      0
+    ],
+    "memory_bytes": 131856928768,
+    "torch_version": "2.10.0",
+    "cuda_version": "13.0",
+    "transformers_version": "4.57.1",
+    "flash_attn_version": "2.8.4"
+  },
+  "noise_seed": 42
+}

@@ -1,0 +1,100 @@
+{
+  "source_repository": "https://github.com/NVIDIA/Isaac-GR00T",
+  "source_revision": "944fe70c4fd54e3fcb80a7d7258a328f9c061176",
+  "source_tracked_changes": "",
+  "checkpoint_repository": "nvidia/GR00T-N1.7-3B",
+  "checkpoint_revision": "2fc962b973bccdd5d8ce4f67cc63b264d6886495",
+  "backbone_repository": "nvidia/Cosmos-Reason2-2B",
+  "backbone_revision": "9ce19a195e423419c349abfc86fd07178b230561",
+  "backbone_config_sha256": "bec4b3d446efa05807365c9e1cec03ac590836879d02f3a6da879971154bdd3b",
+  "files": [
+    {
+      "path": "checkpoints/groot_n17/README.md",
+      "bytes": 13111,
+      "sha256": "7d0a4423a5a5bc7ac35f9ab4c1f64eb3f74f7592418a8dc5c80702b48455c788",
+      "official_lfs_sha256": null,
+      "matches_official_lfs_sha256": null
+    },
+    {
+      "path": "checkpoints/groot_n17/config.json",
+      "bytes": 2071,
+      "sha256": "54c0367060cd310d0b3343fe72a589860a8b6e8173810164a4ffd6253f52e689",
+      "official_lfs_sha256": null,
+      "matches_official_lfs_sha256": null
+    },
+    {
+      "path": "checkpoints/groot_n17/embodiment_id.json",
+      "bytes": 2145,
+      "sha256": "abc4a749389837416a102d9455a8c089336f2e417afb18565703b9944974bc35",
+      "official_lfs_sha256": null,
+      "matches_official_lfs_sha256": null
+    },
+    {
+      "path": "checkpoints/groot_n17/model-00001-of-00002.safetensors",
+      "bytes": 4990519232,
+      "sha256": "8a1a1d8a33c99103c7c80c136073c5bb8bfe9ca8f7a970c93c033ea89742906d",
+      "official_lfs_sha256": "8a1a1d8a33c99103c7c80c136073c5bb8bfe9ca8f7a970c93c033ea89742906d",
+      "matches_official_lfs_sha256": true
+    },
+    {
+      "path": "checkpoints/groot_n17/model-00002-of-00002.safetensors",
+      "bytes": 1919980184,
+      "sha256": "c3f61940deb2007ba1ad7743013b57f0f8462356151db9655175d7aca2d40661",
+      "official_lfs_sha256": "c3f61940deb2007ba1ad7743013b57f0f8462356151db9655175d7aca2d40661",
+      "matches_official_lfs_sha256": true
+    },
+    {
+      "path": "checkpoints/groot_n17/model.safetensors.index.json",
+      "bytes": 104985,
+      "sha256": "407804ea5a62f4f8823f48811ae0edbb82fac101e9cf4d7273e6e2f692bb4d59",
+      "official_lfs_sha256": null,
+      "matches_official_lfs_sha256": null
+    },
+    {
+      "path": "checkpoints/groot_n17/processor_config.json",
+      "bytes": 21137,
+      "sha256": "85c1b4690ae090559e79a45193e598b65d6146eedf14750884da65e6d31032be",
+      "official_lfs_sha256": null,
+      "matches_official_lfs_sha256": null
+    },
+    {
+      "path": "checkpoints/groot_n17/statistics.json",
+      "bytes": 4293096,
+      "sha256": "c97b1b07a82a8a8858771d56d278732d97dd8eae506032c146c77eb53828afc9",
+      "official_lfs_sha256": null,
+      "matches_official_lfs_sha256": null
+    },
+    {
+      "path": "checkpoints/groot_n17/trainer_state.json",
+      "bytes": 3228995,
+      "sha256": "81effe8b866d8ce0971a75f201ae3f56421ab6fc9fb79097d0e5549eb96c684e",
+      "official_lfs_sha256": null,
+      "matches_official_lfs_sha256": null
+    },
+    {
+      "path": "checkpoints/groot_n17/wandb_config.json",
+      "bytes": 200,
+      "sha256": "477dbe1fef39a622c1724f3d7b271f90e3891799e9e0949f934da1f1a4165f59",
+      "official_lfs_sha256": null,
+      "matches_official_lfs_sha256": null
+    }
+  ],
+  "python": "3.10.21 (main, Aug 14 2026, 15:33:58) [Clang 22.1.3 ]",
+  "effective_runtime": {
+    "torch": "2.10.0+cu130",
+    "torchvision": "0.25.0+cu130",
+    "transformers": "4.57.3",
+    "diffusers": "0.35.1",
+    "numpy": "1.26.4",
+    "albumentations": "1.4.18",
+    "huggingface-hub": "0.36.2",
+    "safetensors": "0.7.0",
+    "tokenizers": "0.22.2",
+    "dm-tree": "0.1.10"
+  },
+  "base_overlay_paths": [
+    "/home/myeonghyeon_cho/codex_prompt/flexpi_robotwin_profiling_20260908_102930/bulk/env/runtime_torch210/lib/python3.10/site-packages",
+    "/home/myeonghyeon_cho/cosmos-policy-runtime/venv/lib/python3.10/site-packages"
+  ],
+  "validation": "Whole-file SHA256 of both checkpoint shards compared with official Hugging Face LFS object SHA256; no CUDA import or activity."
+}

@@ -1,0 +1,20 @@
+gr00t-robocasa: rollouts 72/192, Dense NPZ 24/24, paired state/instruction 48, RGB differences 2, E2E 0/192, action 0/192, paired replay hashes 0
+  RGB th0.98/PnPMicrowaveToCounter_s000: Dense=15d3e1f1af8c493108bd6136e678f73d9cce5c363b3d1e3ae015afb9eb8c2f42 rollout=7d2aaad48215c500cb35c0ffac47859c00ce6f4566f5c0e39e7152aac4f868aa
+  RGB th0.96/PnPMicrowaveToCounter_s000: Dense=15d3e1f1af8c493108bd6136e678f73d9cce5c363b3d1e3ae015afb9eb8c2f42 rollout=c3a2ab7dd5e38c411ad0b5d70da46fe963c0df1416f09070bed963195dcfa5ae
+xiaomi-robocasa: rollouts 1/240, Dense NPZ 1/24, paired state/instruction 0, RGB differences 0, E2E 0/240, action 0/240, paired replay hashes 0
+gr00t-robocasa: rollouts 96/192, Dense NPZ 24/24, paired state/instruction 72, RGB differences 3, E2E 0/192, action 0/192, paired replay hashes 0
+  RGB th0.98/PnPMicrowaveToCounter_s000: Dense=15d3e1f1af8c493108bd6136e678f73d9cce5c363b3d1e3ae015afb9eb8c2f42 rollout=7d2aaad48215c500cb35c0ffac47859c00ce6f4566f5c0e39e7152aac4f868aa
+  RGB th0.96/PnPMicrowaveToCounter_s000: Dense=15d3e1f1af8c493108bd6136e678f73d9cce5c363b3d1e3ae015afb9eb8c2f42 rollout=c3a2ab7dd5e38c411ad0b5d70da46fe963c0df1416f09070bed963195dcfa5ae
+  RGB th0.94/PnPMicrowaveToCounter_s000: Dense=15d3e1f1af8c493108bd6136e678f73d9cce5c363b3d1e3ae015afb9eb8c2f42 rollout=7d2aaad48215c500cb35c0ffac47859c00ce6f4566f5c0e39e7152aac4f868aa
+xiaomi-robocasa: rollouts 72/240, Dense NPZ 24/24, paired state/instruction 48, RGB differences 0, E2E 0/240, action 0/240, paired replay hashes 0
+gr00t-robocasa: rollouts 192/192, Dense NPZ 24/24, paired state/instruction 168, RGB differences 7, E2E 0/192, action 0/192, paired replay hashes 0
+  RGB th0.98/PnPMicrowaveToCounter_s000: Dense=15d3e1f1af8c493108bd6136e678f73d9cce5c363b3d1e3ae015afb9eb8c2f42 rollout=7d2aaad48215c500cb35c0ffac47859c00ce6f4566f5c0e39e7152aac4f868aa
+  RGB th0.96/PnPMicrowaveToCounter_s000: Dense=15d3e1f1af8c493108bd6136e678f73d9cce5c363b3d1e3ae015afb9eb8c2f42 rollout=c3a2ab7dd5e38c411ad0b5d70da46fe963c0df1416f09070bed963195dcfa5ae
+  RGB th0.94/PnPMicrowaveToCounter_s000: Dense=15d3e1f1af8c493108bd6136e678f73d9cce5c363b3d1e3ae015afb9eb8c2f42 rollout=7d2aaad48215c500cb35c0ffac47859c00ce6f4566f5c0e39e7152aac4f868aa
+  RGB th0.90/PnPMicrowaveToCounter_s000: Dense=15d3e1f1af8c493108bd6136e678f73d9cce5c363b3d1e3ae015afb9eb8c2f42 rollout=90400226ddd0f71fbb2d23b6c63f4cd02714a70e5f74bed71c43f62b8a18396e
+  RGB th0.88/PnPMicrowaveToCounter_s000: Dense=15d3e1f1af8c493108bd6136e678f73d9cce5c363b3d1e3ae015afb9eb8c2f42 rollout=c3a2ab7dd5e38c411ad0b5d70da46fe963c0df1416f09070bed963195dcfa5ae
+  RGB th0.86/OpenSingleDoor_s000: Dense=85558864148ac9369fb27c61a2321be67fcdf1f0c0417935d1ee44194636918e rollout=049ade0df57aaab4b0854f858bb00cb20be37337cbdb9246574c2d171d187271
+  RGB th0.86/PnPMicrowaveToCounter_s000: Dense=15d3e1f1af8c493108bd6136e678f73d9cce5c363b3d1e3ae015afb9eb8c2f42 rollout=c3a2ab7dd5e38c411ad0b5d70da46fe963c0df1416f09070bed963195dcfa5ae
+xiaomi-robocasa: rollouts 240/240, Dense NPZ 24/24, paired state/instruction 216, RGB differences 2, E2E 0/240, action 0/240, paired replay hashes 0
+  RGB th0.90/PnPMicrowaveToCounter_s000: Dense=c29024fba9e1958a38ad0cec4bf317a044744e50f81c0cf7d71287ab7b4bdbd9 rollout=8d4751a907437beca2c53a9d99d57f7fdc2fe7f70214daccfa7d10474f72d06a
+  RGB th0.86/PnPMicrowaveToCounter_s000: Dense=c29024fba9e1958a38ad0cec4bf317a044744e50f81c0cf7d71287ab7b4bdbd9 rollout=8d4751a907437beca2c53a9d99d57f7fdc2fe7f70214daccfa7d10474f72d06a

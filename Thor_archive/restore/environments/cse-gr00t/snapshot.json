@@ -1,0 +1,75 @@
+{
+  "creation": {
+    "home": "${WORKSPACE}/cosmos-policy-runtime/python/cpython-3.10.21-linux-aarch64-gnu/bin",
+    "implementation": "CPython",
+    "include-system-site-packages": "false",
+    "uv": "0.12.5",
+    "version_info": "3.10.21"
+  },
+  "external_links": {},
+  "packages": [
+    {
+      "name": "albucore",
+      "record_sha256": "cf5d7abff7c8fa23b1581c96ccbb8e05ad5703110f8f6c4cc403a2abac4d0bac",
+      "version": "0.0.17"
+    },
+    {
+      "name": "albumentations",
+      "record_sha256": "17145609ec6325da0906c75a8139f11f7b6686587aa00a0ef8917b4bad5ebc99",
+      "version": "1.4.18"
+    },
+    {
+      "name": "diffusers",
+      "record_sha256": "51e32970976a2205f621594edfb562b79e5a650d951a9e408375378c4281b091",
+      "version": "0.35.1"
+    },
+    {
+      "name": "dm-tree",
+      "record_sha256": "199181eeb08eb840fb4aa2bac88a1fbcc60698b1966d02d6338f7d1e12ceb678",
+      "version": "0.1.10"
+    },
+    {
+      "name": "eval_type_backport",
+      "record_sha256": "d8bf2f1b546aa0b362f0f668de5caded55fc085d47ab9a28482ba16bf316dec0",
+      "version": "0.4.0"
+    },
+    {
+      "name": "huggingface_hub",
+      "record_sha256": "c259d2db7afd681f9e3169e2adbde52bd9ac34a5208277d8109f0be8acb54c9a",
+      "version": "0.36.2"
+    },
+    {
+      "name": "safetensors",
+      "record_sha256": "fe0ba1639951bf25e819f9d1750efbcce4bfce110fa8eaa5b9bcd56f245ffaad",
+      "version": "0.7.0"
+    },
+    {
+      "name": "tokenizers",
+      "record_sha256": "7c6dcc4efa10879468557f4d109b8ca3af93e45597e1dfaac1b613ed15377ee5",
+      "version": "0.22.2"
+    },
+    {
+      "name": "transformers",
+      "record_sha256": "ccce9b9a953c408a0d6e42257e2f4fd2056a1be37d6d6663fe8c69b477cbc408",
+      "version": "4.57.3"
+    }
+  ],
+  "pth_files": {
+    "_virtualenv.pth": "import _virtualenv",
+    "base_runtime.pth": "${WORKSPACE}/codex_prompt/flexpi_robotwin_profiling_20260908_102930/bulk/env/runtime_torch210/lib/python3.10/site-packages\n${WORKSPACE}/cosmos-policy-runtime/venv/lib/python3.10/site-packages\n"
+  },
+  "python": {
+    "implementation": "cpython",
+    "machine": "aarch64",
+    "platform": "linux",
+    "version": "3.10.21"
+  },
+  "python_executable": "${WORKSPACE}/cosmos-policy-runtime/python/cpython-3.10.21-linux-aarch64-gnu/bin/python3.10",
+  "record_audit": {
+    "checked_hashed_files": 3260,
+    "different_files": 0,
+    "missing_files": 0
+  },
+  "site_packages": "lib/python3.10/site-packages",
+  "workspace_path": "deeplearning_cse/final_project/environment/groot"
+}

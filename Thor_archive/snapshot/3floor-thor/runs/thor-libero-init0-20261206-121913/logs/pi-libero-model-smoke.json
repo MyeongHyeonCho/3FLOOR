@@ -1,0 +1,20 @@
+{
+  "pair": "pi-libero",
+  "seed": 1000000,
+  "results": {
+    "dense": {
+      "success": true,
+      "steps_env": 83,
+      "calls": 9,
+      "first_action_sha256": "286e0cd37610902cd5eb9849e1c724b1e93d767217b73d2aed7f0e3f5679680f",
+      "initial_observation": "a7a6f169adae4cc8392b50e1231ff097b9f13761964a3505ed73b2a38c720add"
+    },
+    "th0.78": {
+      "success": true,
+      "steps_env": 82,
+      "calls": 9,
+      "first_action_sha256": "56a9e564ecb3e69c7cdff0d7770513ba4c29f74067978f607d251beddbc75a8f",
+      "initial_observation": "a7a6f169adae4cc8392b50e1231ff097b9f13761964a3505ed73b2a38c720add"
+    }
+  }
+}

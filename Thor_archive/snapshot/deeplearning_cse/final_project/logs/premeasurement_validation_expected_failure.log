@@ -1,0 +1,8 @@
+Traceback (most recent call last):
+  File "/home/myeonghyeon_cho/deeplearning_cse/final_project/scripts/validate_results.py", line 52, in <module>
+    reports.append(validate(file))
+                   ^^^^^^^^^^^^^^
+  File "/home/myeonghyeon_cho/deeplearning_cse/final_project/scripts/validate_results.py", line 26, in validate
+    if d['status']!='measured': raise ValueError(f"{path.name}: status={d['status']}, measurement incomplete")
+                                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ValueError: pi05.json: status=waiting_gpu, measurement incomplete

@@ -1,0 +1,76 @@
+{
+  "kind": "rendered official simulator reset observations",
+  "policy_adapter": "GR00T N1.7 LIBERO: 180-degree RGB rotation, xyzw to axis angle",
+  "libero_source": "/home/myeonghyeon_cho/codex_prompt/low_denoising_analysis_20260907_1450/20261005_022021-DiT4DiT-RoboCasa-GR1-LIBERO-Long-NFE-sweep/assets/LIBERO-8f1084e3132a39270c3a13ebe37270a43ece2a01/libero/libero",
+  "mujoco_version": "3.2.6",
+  "renderer": "osmesa",
+  "settle_steps": 10,
+  "samples": [
+    {
+      "suite": "libero_10",
+      "task_id": 0,
+      "task": "LIVING_ROOM_SCENE2_put_both_the_alphabet_soup_and_the_tomato_sauce_in_the_basket",
+      "init_index": 0,
+      "seed": 5000,
+      "init_states_file": "LIVING_ROOM_SCENE2_put_both_the_alphabet_soup_and_the_tomato_sauce_in_the_basket.pruned_init",
+      "bddl_file": "LIVING_ROOM_SCENE2_put_both_the_alphabet_soup_and_the_tomato_sauce_in_the_basket.bddl",
+      "preset_sha256": "747b653b2ca1feeae8f3bd994880ce743730993ea5ce4bd003623e877f26b3bd",
+      "settled_state_sha256": "593a56062e705f0d2ee7e343944a70f9eed36c35498f42c866ea153b3301fc2d"
+    },
+    {
+      "suite": "libero_10",
+      "task_id": 0,
+      "task": "LIVING_ROOM_SCENE2_put_both_the_alphabet_soup_and_the_tomato_sauce_in_the_basket",
+      "init_index": 1,
+      "seed": 5001,
+      "init_states_file": "LIVING_ROOM_SCENE2_put_both_the_alphabet_soup_and_the_tomato_sauce_in_the_basket.pruned_init",
+      "bddl_file": "LIVING_ROOM_SCENE2_put_both_the_alphabet_soup_and_the_tomato_sauce_in_the_basket.bddl",
+      "preset_sha256": "cf85ed132ae09bfad8798a3126b14879071228e0e2e7bd17c3e9d20e519cdb5a",
+      "settled_state_sha256": "95fc4b678ff6d6d036b71b834dfcd60fb3db3950d5249f33c3a0e17232ffe3e7"
+    },
+    {
+      "suite": "libero_10",
+      "task_id": 8,
+      "task": "KITCHEN_SCENE8_put_both_moka_pots_on_the_stove",
+      "init_index": 0,
+      "seed": 5800,
+      "init_states_file": "KITCHEN_SCENE8_put_both_moka_pots_on_the_stove.pruned_init",
+      "bddl_file": "KITCHEN_SCENE8_put_both_moka_pots_on_the_stove.bddl",
+      "preset_sha256": "61a34575b44313156895ce73996cf18dd243c396572fd0e1cd476e0e9fbe70af",
+      "settled_state_sha256": "e8a127f4a2465e69c28e3604620ae3f7a1e83c686156a7ed59b3e6d456373266"
+    },
+    {
+      "suite": "libero_10",
+      "task_id": 8,
+      "task": "KITCHEN_SCENE8_put_both_moka_pots_on_the_stove",
+      "init_index": 1,
+      "seed": 5801,
+      "init_states_file": "KITCHEN_SCENE8_put_both_moka_pots_on_the_stove.pruned_init",
+      "bddl_file": "KITCHEN_SCENE8_put_both_moka_pots_on_the_stove.bddl",
+      "preset_sha256": "cf1b859b0688c3c3ea64fba0ab5bd29b88ff7f28dc5893df4cb7564ac4db8cce",
+      "settled_state_sha256": "41fec8f0304de8480d3a5b5c32c93cdb2c681abf58dd54167a6347bfee419dfb"
+    },
+    {
+      "suite": "libero_10",
+      "task_id": 9,
+      "task": "KITCHEN_SCENE6_put_the_yellow_and_white_mug_in_the_microwave_and_close_it",
+      "init_index": 0,
+      "seed": 5900,
+      "init_states_file": "KITCHEN_SCENE6_put_the_yellow_and_white_mug_in_the_microwave_and_close_it.pruned_init",
+      "bddl_file": "KITCHEN_SCENE6_put_the_yellow_and_white_mug_in_the_microwave_and_close_it.bddl",
+      "preset_sha256": "ea7db2b727794199cfa1e42f8d924c5841e4af18716a392adf30d5517114c87f",
+      "settled_state_sha256": "e0b103de115bd264749551ccef4ee0225e38e76a28285c56297b0a64a48dcca3"
+    },
+    {
+      "suite": "libero_10",
+      "task_id": 9,
+      "task": "KITCHEN_SCENE6_put_the_yellow_and_white_mug_in_the_microwave_and_close_it",
+      "init_index": 1,
+      "seed": 5901,
+      "init_states_file": "KITCHEN_SCENE6_put_the_yellow_and_white_mug_in_the_microwave_and_close_it.pruned_init",
+      "bddl_file": "KITCHEN_SCENE6_put_the_yellow_and_white_mug_in_the_microwave_and_close_it.bddl",
+      "preset_sha256": "8a1664e433521b5f995c9840cd9d41bf796b38742e57ad57786d67076de8b0cd",
+      "settled_state_sha256": "3e59bdb0373b47445a0f2e14523e3cd3c6370027a06c79e37867bfd58441d344"
+    }
+  ]
+}

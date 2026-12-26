@@ -1,0 +1,47 @@
+{
+  "success": true,
+  "steps": 10,
+  "calls": 12,
+  "action_trace_sha256": "1d40710d503701602d78ee9c013906b056f0877d3f12ffae598b48a3a15e0e15",
+  "first_action_sha256": "d025df1c87c149d5cae030370d169b582a811ffaa777a75e94ba81a142e3b381",
+  "initial_state": "4bb9af025d165197e5a04b1bec2fe3ed7e617b556e06f6a8736c3e86f52a0404",
+  "initial_observation": "e0a82fab7066646fbdc560c844e08edfa9c9ff997d5b5056dd3ef0e6b2cd71a2",
+  "instruction": "pick up the black bowl on the wooden cabinet and place it on the plate",
+  "job": {
+    "id": "libero_spatial_t09_i00",
+    "suite": "libero_spatial",
+    "task": 9,
+    "init": 0,
+    "seed": 1900,
+    "cap": 280
+  },
+  "condition": "th0.90",
+  "steps_native": 10,
+  "steps_env": 111,
+  "map_sha256": "c02f61fb990c8c86e2b4f340eb70b38881509eab280b55e3519d34032d53499f",
+  "run_shard": [
+    0,
+    1
+  ],
+  "gpu": "NVIDIA Thor",
+  "gpu_uuid": "a7c66ad2-6dbb-0ab8-c1a2-37ba6dba3600",
+  "hostname": "coco-jetson-thor",
+  "torch_version": "2.10.0+cu130",
+  "cuda_version": "13.0",
+  "latency_ms": [
+    304.8975318670273,
+    297.09494207054377,
+    295.78734654933214,
+    320.7835843786597,
+    315.06779231131077,
+    296.4187888428569,
+    302.7732903137803,
+    316.6091302409768,
+    332.0247856900096,
+    331.7156555131078,
+    320.01467887312174,
+    334.2231959104538
+  ],
+  "latency_context": "rollout diagnostic; renderer and other policy workers may overlap",
+  "latency_include_from": 0
+}

@@ -1,0 +1,36 @@
+{
+  "success": true,
+  "steps_env": 357,
+  "calls": 45,
+  "initial_state": "dcd5585a5ad938694e2158d0df28d8d56f89e8968a921f9f64cb68ba1e6fb285",
+  "initial_observation": "c40cabeea10cb10d516719d92db243a47827532aa8ba842a4cd81889210eaa52",
+  "instruction": "pick the mug from under the coffee machine dispenser and place it on the counter",
+  "first_action_sha256": "e24367c1e6d479921940467a20df1f3dfca19af91ea26937dd946d09678a86d3",
+  "job": {
+    "id": "CoffeeServeMug_s000",
+    "task": "CoffeeServeMug",
+    "seed": 0,
+    "cap": 600
+  },
+  "condition": "dense",
+  "map_sha256": null,
+  "steps": 4,
+  "device": {
+    "pair": "gr00t-robocasa",
+    "hostname": "coco-jetson-thor",
+    "arch": "aarch64",
+    "gpu": "NVIDIA Thor",
+    "gpu_uuid": "a7c66ad2-6dbb-0ab8-c1a2-37ba6dba3600",
+    "capability": [
+      11,
+      0
+    ],
+    "memory_bytes": 131856928768,
+    "torch_version": "2.10.0",
+    "cuda_version": "13.0",
+    "transformers_version": "4.51.3",
+    "flash_attn_version": "2.8.4"
+  },
+  "noise_seed": 20000,
+  "snapshot_sha256": "38f523379a25cb8d54e6f08a7a8b402b236ec63036ce9d1ca55244c106f48dab"
+}

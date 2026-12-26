@@ -1,0 +1,15 @@
+WARNING: ptxas not found. torch.compile may fail.
+  Install CUDA toolkit or set TRITON_PTXAS_PATH manually.
+Thor environment configured.
+  TRITON_PTXAS_PATH=<not set>
+  CUDA_HOME=<not set>
+  LD_LIBRARY_PATH=/home/myeonghyeon_cho/3floor-thor-robocasa/env-xr/lib/python3.12/site-packages/nvidia/cu13/lib:/home/myeonghyeon_cho/3floor-thor-robocasa/env-xr/lib/python3.12/site-packages/nvidia/cudnn/lib::/home/myeonghyeon_cho/3floor-thor-robocasa/env-xr/lib/python3.12/site-packages/torch/lib:
+xiaomi-robocasa: 5 verified seed-0 snapshots. Loading checkpoint.
+You are attempting to use Flash Attention 2 without specifying a torch dtype. This might lead to unexpected behaviour
+Loading checkpoint shards:   0%|          | 0/3 [00:00<?, ?it/s]Loading checkpoint shards:  67%|██████▋   | 2/3 [00:00<00:00, 11.17it/s]Loading checkpoint shards: 100%|██████████| 3/3 [00:00<00:00, 16.42it/s]
+xiaomi-robocasa: denoising audit {'dense': {'dit_calls': 5, 'cached_branches': 0}, 'ditpa': {'dit_calls': 4, 'cached_branches': 0}}. Starting E2E calls.
+xiaomi-robocasa: repeat 1/3, 10/30 verified calls
+xiaomi-robocasa: repeat 2/3, 20/30 verified calls
+xiaomi-robocasa: repeat 3/3, 30/30 verified calls
+dense: 15 calls, 5 steps, E2E P50 299.395 ms
+ditpa: 15 calls, 4 steps, E2E P50 264.396 ms

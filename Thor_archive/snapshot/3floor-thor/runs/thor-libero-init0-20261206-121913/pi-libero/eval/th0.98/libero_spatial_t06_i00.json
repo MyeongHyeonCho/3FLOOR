@@ -1,0 +1,47 @@
+{
+  "success": true,
+  "steps": 10,
+  "calls": 12,
+  "action_trace_sha256": "0a68c3b72a935afdbc1a7ea3392a53d1fea053a5370810add0d58661987ded70",
+  "first_action_sha256": "3813c676fffb7d4c70ec6a8b04a63aa194a9e6e1c75ca7c5adff0db54399990d",
+  "initial_state": "5ef1e595cdffa2efedcc32c5dee47d15e6230bc2ea638d6a167d5b828ad8cb09",
+  "initial_observation": "fd996aa54c8f611a36338d4eb3e01210c3327e93b6ee79aa9d3f362f486d3f74",
+  "instruction": "pick up the black bowl next to the cookie box and place it on the plate",
+  "job": {
+    "id": "libero_spatial_t06_i00",
+    "suite": "libero_spatial",
+    "task": 6,
+    "init": 0,
+    "seed": 1600,
+    "cap": 280
+  },
+  "condition": "th0.98",
+  "steps_native": 10,
+  "steps_env": 114,
+  "map_sha256": "0dda6385e644e17be700ee16277377e419a10221e9610bc48bc73f5a0dba5241",
+  "run_shard": [
+    0,
+    1
+  ],
+  "gpu": "NVIDIA Thor",
+  "gpu_uuid": "a7c66ad2-6dbb-0ab8-c1a2-37ba6dba3600",
+  "hostname": "coco-jetson-thor",
+  "torch_version": "2.10.0+cu130",
+  "cuda_version": "13.0",
+  "latency_ms": [
+    304.7532755881548,
+    301.459358073771,
+    301.47239845246077,
+    300.5583891645074,
+    321.80732395499945,
+    319.625660777092,
+    333.16765632480383,
+    319.5273606106639,
+    317.94033385813236,
+    319.2475410178304,
+    320.0277490541339,
+    320.52876707166433
+  ],
+  "latency_context": "rollout diagnostic; renderer and other policy workers may overlap",
+  "latency_include_from": 0
+}

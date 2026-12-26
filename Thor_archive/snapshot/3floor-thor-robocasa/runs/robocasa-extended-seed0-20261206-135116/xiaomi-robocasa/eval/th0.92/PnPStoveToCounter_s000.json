@@ -1,0 +1,35 @@
+{
+  "success": true,
+  "steps_env": 251,
+  "calls": 26,
+  "initial_state": "46ff343a96fbf7d4210d56524a5d9dda0eca2883bc6e4cd711f2c399854f93ce",
+  "initial_observation": "4d608d872f55b8a513ce7566a9063b45cd8bf29fc69d5de82d2569d43a9ca7e8",
+  "instruction": "pick the sweet potato from the pan and place it on the plate",
+  "first_action_sha256": "1c1f54762d07d7ab177263ac5e3f464b0eadf8b9846da7b91eabf5cc06721f7f",
+  "job": {
+    "id": "PnPStoveToCounter_s000",
+    "task": "PnPStoveToCounter",
+    "seed": 0,
+    "cap": 500
+  },
+  "condition": "th0.92",
+  "map_sha256": "8d4ae11ca111f24b5441a9400026937f127fc8aa35b74804e7f6a936853ed46a",
+  "steps": 5,
+  "device": {
+    "pair": "xiaomi-robocasa",
+    "hostname": "coco-jetson-thor",
+    "arch": "aarch64",
+    "gpu": "NVIDIA Thor",
+    "gpu_uuid": "a7c66ad2-6dbb-0ab8-c1a2-37ba6dba3600",
+    "capability": [
+      11,
+      0
+    ],
+    "memory_bytes": 131856928768,
+    "torch_version": "2.10.0",
+    "cuda_version": "13.0",
+    "transformers_version": "4.57.1",
+    "flash_attn_version": "2.8.4"
+  },
+  "noise_seed": 42
+}

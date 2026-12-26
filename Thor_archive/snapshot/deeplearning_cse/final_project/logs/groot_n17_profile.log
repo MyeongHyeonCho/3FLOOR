@@ -1,0 +1,26 @@
+Loading real checkpoint groot_n17
+/home/myeonghyeon_cho/deeplearning_cse/final_project/vendor/Isaac-GR00T/gr00t/model/modules/dit.py:255: FutureWarning: Accessing config attribute `compute_dtype` directly via 'AlternateVLDiT' object attribute is deprecated. Please access 'compute_dtype' over 'AlternateVLDiT's config object instead, e.g. 'unet.config.compute_dtype'.
+  embedding_dim=self.inner_dim, compute_dtype=self.compute_dtype
+/home/myeonghyeon_cho/deeplearning_cse/final_project/vendor/Isaac-GR00T/gr00t/model/modules/dit.py:286: FutureWarning: Accessing config attribute `output_dim` directly via 'AlternateVLDiT' object attribute is deprecated. Please access 'output_dim' over 'AlternateVLDiT's config object instead, e.g. 'unet.config.output_dim'.
+  self.proj_out_2 = nn.Linear(self.inner_dim, self.output_dim)
+Total number of DiT parameters:  1091722240
+Total number of SelfAttentionTransformer parameters:  201433088
+Warmup 10
+Baseline {'n': 50, 'mean_ms': 126.24855383299291, 'median_ms': 124.2351639084518, 'std_ms': 4.6890265983106945, 'min_ms': 122.7751886472106, 'max_ms': 139.03554296121, 'p90_ms': 135.2403732482344, 'p95_ms': 136.23585933819413, 'mean_bootstrap_ci95_ms': [125.04610976111144, 127.6019673794508], 'ci_note': 'Within-run IID bootstrap; does not cover run-to-run/thermal variation.'}
+coarse profile {'min_exclusive_ms': 0.01986106236775716, 'root_ms': 124.86290232340494, 'sum_exclusive_ms': 124.86290232340495, 'node_count': 14, 'events_per_request': 17}
+detailed profile {'min_exclusive_ms': 0.0009813333163037896, 'root_ms': 315.33258056640625, 'sum_exclusive_ms': 315.33258056640597, 'node_count': 1223, 'events_per_request': 3107}
+/home/myeonghyeon_cho/codex_prompt/flexpi_robotwin_profiling_20260908_102930/bulk/env/runtime_torch210/lib/python3.10/site-packages/torch/profiler/profiler.py:217: UserWarning: Warning: Profiler clears events at the end of each cycle.Only events from the current cycle will be reported.To keep events across cycles, set acc_events=True.
+  _warn_once(
+NFE 4 148.01508546806872
+NFE 1 85.98396885208786
+NFE 10 266.59968269523233
+NFE 2 107.54568099509925
+NFE 8 226.76825511734933
+batch_size 1 146.87730461979905
+batch_size 2 169.57553525765738
+batch_size 4 232.7335897833109
+camera_count 1 146.25488659366965
+camera_count 2 158.44559958204627
+camera_count 3 179.3366430948178
+history_frames 1 141.1780230080088
+history_frames 2 147.78119064867496

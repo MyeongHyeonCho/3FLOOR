@@ -1,0 +1,33 @@
+{
+  "fixed_run": "thor-libero-fixed-recheck-20261206-205003",
+  "original_source_sha256": {
+    "metadata.json": "cd0822bf90d64f1197a55ed6f280a629102eea1e290e6d19b88580314edc1db7",
+    "plain/repeat-01.json": "af95bbac5b709da32aa546ff158316c2402f88a7dfd817a2ce359e28475a8b13",
+    "plain/repeat-02.json": "984cf4d47ba7b3c189d1a29fa3273e5acaccfc227a5abbdc14d6fe84cd51a882",
+    "plain/repeat-03.json": "ec1d22194aa2b75c5de8e790f20bc8a87daf505e07e61abc31c97aa946f824ad",
+    "profiled/repeat-01.json": "23063cfac6dc91a450975c15c0d8c5cd5378579596a608135e0e3a20d680f800",
+    "profiled/repeat-02.json": "c7a6e0063cdc0f4122a409ba34690d243c65504976fde24ef3a2819398b4c9cd",
+    "profiled/repeat-03.json": "96ceece7580bd53339633a2958ecc41c3734164827ab1beb083c4be64ef69e61"
+  },
+  "published_member_sha256": {
+    "metadata.json": "1ab1c1cd8ed486b673d533f6b50a835e0a4eb3c0ec65dc4b6a6d253a1be371df",
+    "plain/repeat-01.json": "085775a7140aff463476d3a7234f73dfadacc285bd0f69f59b81a9068c65f801",
+    "plain/repeat-02.json": "13414b06e1e84884360d6f1b091549d962b43cb326cc1bbbed49a0c51fccc322",
+    "plain/repeat-03.json": "333a274e06e501d220a6834ae712f41c29209f1ffa966d36aad0f3bc6cca60f3",
+    "profiled/repeat-01.json": "7ded60442b75d8d95400c0ac42f9fe748b4ba7a6415aeedc7b36a8b3aee1fa6e",
+    "profiled/repeat-02.json": "c8d6543a673de054aa3d1e60f877a071acd23cb56d4d3995b4a8e33e3f5b7848",
+    "profiled/repeat-03.json": "04b14fb3f1564cf76e9f77d63751f6843e8a04709089679db3c7fb2746e0f2c1"
+  },
+  "published_archive_sha256": "263a8dd96ed6abc447b37a2fa285275e6242a43fc2ece3fdd73bfdc9f8528cef",
+  "redaction": "Host name, GPU UUID, and absolute home paths use publication placeholders.",
+  "pair": "gr00t-libero",
+  "source_run": "thor-libero-init0-20261206-121913",
+  "original_input_run_manifests": {
+    "result_manifest_sha256": "b0d7915c979be2220da0e03eb3b714bf4e900685e33edf3bd105a96f09e85319",
+    "source_manifest_sha256": "bcf930836544dfdd80848bb5451c92f910290d1cc12f07c3d5ac403528d9e565"
+  },
+  "validated_call_counts": {
+    "plain": 468,
+    "profiled": 468
+  }
+}

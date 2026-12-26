@@ -1,0 +1,664 @@
+{
+  "pi-libero": {
+    "thresholds": [
+      "0.98",
+      "0.96",
+      "0.94",
+      "0.92",
+      "0.90",
+      "0.88",
+      "0.86",
+      "0.84",
+      "0.82",
+      "0.80",
+      "0.78"
+    ],
+    "profile": [
+      {
+        "id": "libero_spatial_t00_i20",
+        "suite": "libero_spatial",
+        "task": 0,
+        "init": 20,
+        "seed": 1020,
+        "cap": 280
+      },
+      {
+        "id": "libero_spatial_t00_i21",
+        "suite": "libero_spatial",
+        "task": 0,
+        "init": 21,
+        "seed": 1021,
+        "cap": 280
+      },
+      {
+        "id": "libero_spatial_t01_i20",
+        "suite": "libero_spatial",
+        "task": 1,
+        "init": 20,
+        "seed": 1120,
+        "cap": 280
+      },
+      {
+        "id": "libero_spatial_t01_i21",
+        "suite": "libero_spatial",
+        "task": 1,
+        "init": 21,
+        "seed": 1121,
+        "cap": 280
+      },
+      {
+        "id": "libero_spatial_t02_i20",
+        "suite": "libero_spatial",
+        "task": 2,
+        "init": 20,
+        "seed": 1220,
+        "cap": 280
+      },
+      {
+        "id": "libero_spatial_t02_i21",
+        "suite": "libero_spatial",
+        "task": 2,
+        "init": 21,
+        "seed": 1221,
+        "cap": 280
+      },
+      {
+        "id": "libero_spatial_t03_i20",
+        "suite": "libero_spatial",
+        "task": 3,
+        "init": 20,
+        "seed": 1320,
+        "cap": 280
+      },
+      {
+        "id": "libero_spatial_t03_i21",
+        "suite": "libero_spatial",
+        "task": 3,
+        "init": 21,
+        "seed": 1321,
+        "cap": 280
+      },
+      {
+        "id": "libero_spatial_t04_i20",
+        "suite": "libero_spatial",
+        "task": 4,
+        "init": 20,
+        "seed": 1420,
+        "cap": 280
+      },
+      {
+        "id": "libero_spatial_t04_i21",
+        "suite": "libero_spatial",
+        "task": 4,
+        "init": 21,
+        "seed": 1421,
+        "cap": 280
+      },
+      {
+        "id": "libero_spatial_t05_i20",
+        "suite": "libero_spatial",
+        "task": 5,
+        "init": 20,
+        "seed": 1520,
+        "cap": 280
+      },
+      {
+        "id": "libero_spatial_t05_i21",
+        "suite": "libero_spatial",
+        "task": 5,
+        "init": 21,
+        "seed": 1521,
+        "cap": 280
+      },
+      {
+        "id": "libero_spatial_t06_i20",
+        "suite": "libero_spatial",
+        "task": 6,
+        "init": 20,
+        "seed": 1620,
+        "cap": 280
+      },
+      {
+        "id": "libero_spatial_t06_i21",
+        "suite": "libero_spatial",
+        "task": 6,
+        "init": 21,
+        "seed": 1621,
+        "cap": 280
+      },
+      {
+        "id": "libero_spatial_t07_i20",
+        "suite": "libero_spatial",
+        "task": 7,
+        "init": 20,
+        "seed": 1720,
+        "cap": 280
+      },
+      {
+        "id": "libero_spatial_t07_i21",
+        "suite": "libero_spatial",
+        "task": 7,
+        "init": 21,
+        "seed": 1721,
+        "cap": 280
+      },
+      {
+        "id": "libero_spatial_t08_i20",
+        "suite": "libero_spatial",
+        "task": 8,
+        "init": 20,
+        "seed": 1820,
+        "cap": 280
+      },
+      {
+        "id": "libero_spatial_t08_i21",
+        "suite": "libero_spatial",
+        "task": 8,
+        "init": 21,
+        "seed": 1821,
+        "cap": 280
+      },
+      {
+        "id": "libero_spatial_t09_i20",
+        "suite": "libero_spatial",
+        "task": 9,
+        "init": 20,
+        "seed": 1920,
+        "cap": 280
+      },
+      {
+        "id": "libero_spatial_t09_i21",
+        "suite": "libero_spatial",
+        "task": 9,
+        "init": 21,
+        "seed": 1921,
+        "cap": 280
+      },
+      {
+        "id": "libero_10_t00_i20",
+        "suite": "libero_10",
+        "task": 0,
+        "init": 20,
+        "seed": 5020,
+        "cap": 520
+      },
+      {
+        "id": "libero_10_t00_i21",
+        "suite": "libero_10",
+        "task": 0,
+        "init": 21,
+        "seed": 5021,
+        "cap": 520
+      },
+      {
+        "id": "libero_10_t08_i20",
+        "suite": "libero_10",
+        "task": 8,
+        "init": 20,
+        "seed": 5820,
+        "cap": 520
+      },
+      {
+        "id": "libero_10_t08_i21",
+        "suite": "libero_10",
+        "task": 8,
+        "init": 21,
+        "seed": 5821,
+        "cap": 520
+      },
+      {
+        "id": "libero_10_t09_i20",
+        "suite": "libero_10",
+        "task": 9,
+        "init": 20,
+        "seed": 5920,
+        "cap": 520
+      },
+      {
+        "id": "libero_10_t09_i21",
+        "suite": "libero_10",
+        "task": 9,
+        "init": 21,
+        "seed": 5921,
+        "cap": 520
+      }
+    ],
+    "eval": [
+      {
+        "id": "libero_spatial_t00_i00",
+        "suite": "libero_spatial",
+        "task": 0,
+        "init": 0,
+        "seed": 1000,
+        "cap": 280
+      },
+      {
+        "id": "libero_spatial_t01_i00",
+        "suite": "libero_spatial",
+        "task": 1,
+        "init": 0,
+        "seed": 1100,
+        "cap": 280
+      },
+      {
+        "id": "libero_spatial_t02_i00",
+        "suite": "libero_spatial",
+        "task": 2,
+        "init": 0,
+        "seed": 1200,
+        "cap": 280
+      },
+      {
+        "id": "libero_spatial_t03_i00",
+        "suite": "libero_spatial",
+        "task": 3,
+        "init": 0,
+        "seed": 1300,
+        "cap": 280
+      },
+      {
+        "id": "libero_spatial_t04_i00",
+        "suite": "libero_spatial",
+        "task": 4,
+        "init": 0,
+        "seed": 1400,
+        "cap": 280
+      },
+      {
+        "id": "libero_spatial_t05_i00",
+        "suite": "libero_spatial",
+        "task": 5,
+        "init": 0,
+        "seed": 1500,
+        "cap": 280
+      },
+      {
+        "id": "libero_spatial_t06_i00",
+        "suite": "libero_spatial",
+        "task": 6,
+        "init": 0,
+        "seed": 1600,
+        "cap": 280
+      },
+      {
+        "id": "libero_spatial_t07_i00",
+        "suite": "libero_spatial",
+        "task": 7,
+        "init": 0,
+        "seed": 1700,
+        "cap": 280
+      },
+      {
+        "id": "libero_spatial_t08_i00",
+        "suite": "libero_spatial",
+        "task": 8,
+        "init": 0,
+        "seed": 1800,
+        "cap": 280
+      },
+      {
+        "id": "libero_spatial_t09_i00",
+        "suite": "libero_spatial",
+        "task": 9,
+        "init": 0,
+        "seed": 1900,
+        "cap": 280
+      },
+      {
+        "id": "libero_10_t00_i00",
+        "suite": "libero_10",
+        "task": 0,
+        "init": 0,
+        "seed": 5000,
+        "cap": 520
+      },
+      {
+        "id": "libero_10_t08_i00",
+        "suite": "libero_10",
+        "task": 8,
+        "init": 0,
+        "seed": 5800,
+        "cap": 520
+      },
+      {
+        "id": "libero_10_t09_i00",
+        "suite": "libero_10",
+        "task": 9,
+        "init": 0,
+        "seed": 5900,
+        "cap": 520
+      }
+    ]
+  },
+  "gr00t-libero": {
+    "thresholds": [
+      "0.98",
+      "0.96",
+      "0.94",
+      "0.92",
+      "0.90",
+      "0.88",
+      "0.86",
+      "0.84",
+      "0.82",
+      "0.80",
+      "0.78"
+    ],
+    "profile": [
+      {
+        "id": "libero_spatial_t00_i20",
+        "suite": "libero_spatial",
+        "task": 0,
+        "init": 20,
+        "seed": 1020,
+        "cap": 280
+      },
+      {
+        "id": "libero_spatial_t00_i21",
+        "suite": "libero_spatial",
+        "task": 0,
+        "init": 21,
+        "seed": 1021,
+        "cap": 280
+      },
+      {
+        "id": "libero_spatial_t01_i20",
+        "suite": "libero_spatial",
+        "task": 1,
+        "init": 20,
+        "seed": 1120,
+        "cap": 280
+      },
+      {
+        "id": "libero_spatial_t01_i21",
+        "suite": "libero_spatial",
+        "task": 1,
+        "init": 21,
+        "seed": 1121,
+        "cap": 280
+      },
+      {
+        "id": "libero_spatial_t02_i20",
+        "suite": "libero_spatial",
+        "task": 2,
+        "init": 20,
+        "seed": 1220,
+        "cap": 280
+      },
+      {
+        "id": "libero_spatial_t02_i21",
+        "suite": "libero_spatial",
+        "task": 2,
+        "init": 21,
+        "seed": 1221,
+        "cap": 280
+      },
+      {
+        "id": "libero_spatial_t03_i20",
+        "suite": "libero_spatial",
+        "task": 3,
+        "init": 20,
+        "seed": 1320,
+        "cap": 280
+      },
+      {
+        "id": "libero_spatial_t03_i21",
+        "suite": "libero_spatial",
+        "task": 3,
+        "init": 21,
+        "seed": 1321,
+        "cap": 280
+      },
+      {
+        "id": "libero_spatial_t04_i20",
+        "suite": "libero_spatial",
+        "task": 4,
+        "init": 20,
+        "seed": 1420,
+        "cap": 280
+      },
+      {
+        "id": "libero_spatial_t04_i21",
+        "suite": "libero_spatial",
+        "task": 4,
+        "init": 21,
+        "seed": 1421,
+        "cap": 280
+      },
+      {
+        "id": "libero_spatial_t05_i20",
+        "suite": "libero_spatial",
+        "task": 5,
+        "init": 20,
+        "seed": 1520,
+        "cap": 280
+      },
+      {
+        "id": "libero_spatial_t05_i21",
+        "suite": "libero_spatial",
+        "task": 5,
+        "init": 21,
+        "seed": 1521,
+        "cap": 280
+      },
+      {
+        "id": "libero_spatial_t06_i20",
+        "suite": "libero_spatial",
+        "task": 6,
+        "init": 20,
+        "seed": 1620,
+        "cap": 280
+      },
+      {
+        "id": "libero_spatial_t06_i21",
+        "suite": "libero_spatial",
+        "task": 6,
+        "init": 21,
+        "seed": 1621,
+        "cap": 280
+      },
+      {
+        "id": "libero_spatial_t07_i20",
+        "suite": "libero_spatial",
+        "task": 7,
+        "init": 20,
+        "seed": 1720,
+        "cap": 280
+      },
+      {
+        "id": "libero_spatial_t07_i21",
+        "suite": "libero_spatial",
+        "task": 7,
+        "init": 21,
+        "seed": 1721,
+        "cap": 280
+      },
+      {
+        "id": "libero_spatial_t08_i20",
+        "suite": "libero_spatial",
+        "task": 8,
+        "init": 20,
+        "seed": 1820,
+        "cap": 280
+      },
+      {
+        "id": "libero_spatial_t08_i21",
+        "suite": "libero_spatial",
+        "task": 8,
+        "init": 21,
+        "seed": 1821,
+        "cap": 280
+      },
+      {
+        "id": "libero_spatial_t09_i20",
+        "suite": "libero_spatial",
+        "task": 9,
+        "init": 20,
+        "seed": 1920,
+        "cap": 280
+      },
+      {
+        "id": "libero_spatial_t09_i21",
+        "suite": "libero_spatial",
+        "task": 9,
+        "init": 21,
+        "seed": 1921,
+        "cap": 280
+      },
+      {
+        "id": "libero_10_t00_i20",
+        "suite": "libero_10",
+        "task": 0,
+        "init": 20,
+        "seed": 5020,
+        "cap": 520
+      },
+      {
+        "id": "libero_10_t00_i21",
+        "suite": "libero_10",
+        "task": 0,
+        "init": 21,
+        "seed": 5021,
+        "cap": 520
+      },
+      {
+        "id": "libero_10_t08_i20",
+        "suite": "libero_10",
+        "task": 8,
+        "init": 20,
+        "seed": 5820,
+        "cap": 520
+      },
+      {
+        "id": "libero_10_t08_i21",
+        "suite": "libero_10",
+        "task": 8,
+        "init": 21,
+        "seed": 5821,
+        "cap": 520
+      },
+      {
+        "id": "libero_10_t09_i20",
+        "suite": "libero_10",
+        "task": 9,
+        "init": 20,
+        "seed": 5920,
+        "cap": 520
+      },
+      {
+        "id": "libero_10_t09_i21",
+        "suite": "libero_10",
+        "task": 9,
+        "init": 21,
+        "seed": 5921,
+        "cap": 520
+      }
+    ],
+    "eval": [
+      {
+        "id": "libero_spatial_t00_i00",
+        "suite": "libero_spatial",
+        "task": 0,
+        "init": 0,
+        "seed": 1000,
+        "cap": 280
+      },
+      {
+        "id": "libero_spatial_t01_i00",
+        "suite": "libero_spatial",
+        "task": 1,
+        "init": 0,
+        "seed": 1100,
+        "cap": 280
+      },
+      {
+        "id": "libero_spatial_t02_i00",
+        "suite": "libero_spatial",
+        "task": 2,
+        "init": 0,
+        "seed": 1200,
+        "cap": 280
+      },
+      {
+        "id": "libero_spatial_t03_i00",
+        "suite": "libero_spatial",
+        "task": 3,
+        "init": 0,
+        "seed": 1300,
+        "cap": 280
+      },
+      {
+        "id": "libero_spatial_t04_i00",
+        "suite": "libero_spatial",
+        "task": 4,
+        "init": 0,
+        "seed": 1400,
+        "cap": 280
+      },
+      {
+        "id": "libero_spatial_t05_i00",
+        "suite": "libero_spatial",
+        "task": 5,
+        "init": 0,
+        "seed": 1500,
+        "cap": 280
+      },
+      {
+        "id": "libero_spatial_t06_i00",
+        "suite": "libero_spatial",
+        "task": 6,
+        "init": 0,
+        "seed": 1600,
+        "cap": 280
+      },
+      {
+        "id": "libero_spatial_t07_i00",
+        "suite": "libero_spatial",
+        "task": 7,
+        "init": 0,
+        "seed": 1700,
+        "cap": 280
+      },
+      {
+        "id": "libero_spatial_t08_i00",
+        "suite": "libero_spatial",
+        "task": 8,
+        "init": 0,
+        "seed": 1800,
+        "cap": 280
+      },
+      {
+        "id": "libero_spatial_t09_i00",
+        "suite": "libero_spatial",
+        "task": 9,
+        "init": 0,
+        "seed": 1900,
+        "cap": 280
+      },
+      {
+        "id": "libero_10_t00_i00",
+        "suite": "libero_10",
+        "task": 0,
+        "init": 0,
+        "seed": 5000,
+        "cap": 520
+      },
+      {
+        "id": "libero_10_t08_i00",
+        "suite": "libero_10",
+        "task": 8,
+        "init": 0,
+        "seed": 5800,
+        "cap": 520
+      },
+      {
+        "id": "libero_10_t09_i00",
+        "suite": "libero_10",
+        "task": 9,
+        "init": 0,
+        "seed": 5900,
+        "cap": 520
+      }
+    ]
+  }
+}

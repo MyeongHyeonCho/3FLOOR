@@ -1,0 +1,22 @@
+{
+ "measured": false,
+ "reason": "other processes on GPU1",
+ "gpu_state": {
+  "gpu": 1,
+  "util": 0,
+  "own_sm": 0,
+  "util_excl_self": 0,
+  "used_mb": 32900,
+  "total_mb": 48935,
+  "free_mb": 15504,
+  "free_incl_self_mb": 15504,
+  "other_procs": [
+   {
+    "pid": 3460275,
+    "mem_mb": 32930,
+    "user": "sbkim"
+   }
+  ],
+  "time": "2026-12-04T10:17:51"
+ }
+}

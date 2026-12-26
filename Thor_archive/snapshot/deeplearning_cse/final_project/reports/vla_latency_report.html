@@ -1,0 +1,928 @@
+<!doctype html><html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="color-scheme" content="light"><title>VLA 계층적 Latency Profiling</title><style>
+:root{--ink:#153047;--muted:#5d7080;--line:#dce5ed;--bg:#eef3f8;--accent:#0072b2;--card:#fff;color-scheme:light;font-family:Inter,'Noto Sans KR','Apple SD Gothic Neo',system-ui,sans-serif}*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);line-height:1.65}a{color:#006ba7}a:focus-visible,summary:focus-visible,button:focus-visible{outline:3px solid #e69f00;outline-offset:4px}header{background:#102c42;color:white;padding:48px max(24px,calc((100vw - 1420px)/2));border-bottom:6px solid #56b4e9}header .eyebrow{font-size:12px;letter-spacing:.18em;text-transform:uppercase;color:#a9dbf4;font-weight:700}h1{font-size:clamp(28px,4vw,45px);line-height:1.2;letter-spacing:-.04em;margin:14px 0}header p{color:#d3e1ed;max-width:1000px;margin:14px 0}.stamp{font-size:12px;opacity:.85}main{max-width:1480px;margin:0 auto;padding:24px}.sticky-nav{position:sticky;top:0;z-index:8;background:#eef3f8f2;backdrop-filter:blur(12px);padding:12px 0;display:flex;gap:8px;flex-wrap:wrap;border-bottom:1px solid var(--line);margin-bottom:24px}.nav-link{display:inline-flex;align-items:center;min-height:44px;text-decoration:none;padding:9px 17px;border:1px solid #b9cbd9;border-radius:8px;background:#fff;color:var(--ink);font-size:14px;font-weight:650}.nav-link[aria-current=true]{color:#fff;background:var(--accent);border-color:var(--accent)}.panel{background:var(--card);padding:30px;margin:0 0 26px;border:1px solid var(--line);border-radius:14px;box-shadow:0 3px 10px #18344b04;scroll-margin-top:95px}.section-title{display:flex;align-items:center;gap:16px;flex-wrap:wrap}h2{font-size:27px;line-height:1.3;margin:0 0 17px;letter-spacing:-.03em}h3{font-size:18px;line-height:1.4;margin:22px 0 10px}p{margin:10px 0 16px}.small{font-size:12px;color:var(--muted)}.badge{font-size:12px;font-weight:750;border-radius:25px;padding:4px 12px;margin-bottom:15px}.good{background:#dcf5e9;color:#146549}.waiting{background:#fff1d4;color:#865500}.pending,.warning{background:#fff6e5;border-left:4px solid #e69f00;padding:15px 20px;border-radius:5px}.callout{background:#f2f7fb;border-left:4px solid #0072b2;padding:12px 22px;margin:18px 0;border-radius:6px}.callout h3{margin-top:3px}.tier-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin:22px 0}.tier{padding:17px;background:#f4f8fb;border-radius:8px;border-top:3px solid #0072b2}.tier:nth-child(2){border-color:#d55e00}.tier:nth-child(3){border-color:#009e73}.tier strong{display:block;font-size:15px}.tier p{font-size:13px;margin:8px 0 0}.table-scroll{overflow-x:auto;margin:18px 0}table{border-collapse:collapse;width:100%;font-size:12px;font-variant-numeric:tabular-nums}th,td{text-align:left;border-bottom:1px solid var(--line);padding:11px 12px;vertical-align:top;white-space:nowrap}th{background:#edf4f9;color:#3f576a;font-size:11px}tr:nth-child(even) td{background:#fafcfe}.metadata td{white-space:normal;word-break:break-word}.metadata td:first-child{width:30%;font-weight:600}.metadata{margin-top:28px}.metadata>summary,.export-info>summary{padding:10px 0;font-weight:650;cursor:pointer}.export-info{font-size:12px;color:var(--muted);margin:4px 20px}.export-info p{overflow-wrap:anywhere}.hierarchy-section{margin:30px 0;background:#f8fafc;border:1px solid #dbe5ee;border-radius:10px;padding:22px}.metric-note{font-size:12px;font-weight:600;color:#775139}.legend{display:flex;gap:20px;flex-wrap:wrap;font-size:12px}.legend span{display:inline-flex;align-items:center;gap:7px}.legend i{display:inline-block;width:12px;height:12px;border-radius:2px}.tree-node,.tree-leaf{margin:8px 0;border-top:1px solid #e2eaf1;padding-top:7px}.tree-node>summary{cursor:pointer;padding:5px 3px 9px;list-style:none}.tree-node>summary::-webkit-details-marker{display:none}.tree-node>summary:before{content:'▸';float:left;margin-right:8px;color:#526b7e}.tree-node[open]>summary:before{content:'▾'}.node-row{display:flex;align-items:baseline;justify-content:space-between;gap:12px;font-size:12px;line-height:1.5}.node-name{font-weight:650;overflow-wrap:anywhere;max-width:70%}.node-metric{white-space:nowrap;font-variant-numeric:tabular-nums;font-size:11px;color:#4c6375}.track{height:23px;display:flex;background:#e6edf3;border-radius:3px;margin-top:7px;overflow:hidden}.track>span{height:100%;display:block;flex-shrink:0;min-width:0;position:relative;border-right:1px solid #ffffff8a}.track i{font-style:normal;color:white;font-size:9px;line-height:23px;white-space:nowrap;padding-left:6px;overflow:hidden;display:block}.tree-node>summary>.expanded-track{display:none}.tree-node[open]>summary>.collapsed-track{display:none}.tree-node[open]>summary>.expanded-track{display:flex}.tree-children{padding-left:16px;border-left:2px solid #ccdbe6;margin-left:5px}.tree-leaf{padding:6px 3px}.tree-leaf .track{height:16px}.residual-node{font-size:11px;color:#697f90;margin:8px 3px;display:flex;justify-content:space-between;flex-wrap:wrap}.residual-node .track{width:100%;height:12px}.figure-svg{overflow-x:auto;padding:10px}.figure-svg>svg{display:block;width:100%;height:auto;min-width:650px}figure{margin:28px 0;border:1px solid var(--line);border-radius:10px;overflow:hidden;background:white}figcaption{padding:18px 22px;background:#f6f9fc;border-bottom:1px solid #e3ebf2}figcaption h3{margin:0 0 8px}figcaption p{font-size:12px;color:#52697b;max-width:1180px;margin:0}.summary-cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px;margin:20px 0}.summary-card{padding:20px;border:1px solid var(--line);border-radius:9px}.summary-card .value{font-size:32px;font-weight:750;line-height:1.4;font-variant-numeric:tabular-nums}.summary-card .label{font-size:13px;color:var(--muted)}.summary-card .model{font-weight:700}.summary-card .unit{font-size:16px;font-weight:500}.js-only{display:none}.js-enabled .js-only{display:initial}button{font:inherit;color:var(--ink);cursor:pointer;border:1px solid #a9bfce;background:white;border-radius:5px;padding:7px 13px}.toolbar{display:flex;gap:10px;margin:15px 0}.footer{font-size:12px;color:var(--muted);padding:5px 20px 30px}code{font-size:.92em;background:#edf3f8;padding:2px 5px;border-radius:3px}.status-line{font-size:13px;color:#d6e7f3}.panel[hidden]{display:none!important}@media(max-width:780px){main{padding:12px}.panel{padding:20px 15px}.tier-grid{grid-template-columns:1fr}.sticky-nav{gap:5px}.nav-link{font-size:12px;padding:8px 10px}.node-row{display:block}.node-name{max-width:100%}.node-metric{display:block}.tree-children{padding-left:9px}.hierarchy-section{padding:12px}.figure-svg>svg{min-width:600px}}@media print{body{background:#fff}.sticky-nav,.js-only{display:none!important}.panel{box-shadow:none;border:0;padding:15px 0}.panel[hidden]{display:block!important}figure{break-inside:avoid}.figure-svg>svg{min-width:0}header{padding:20px;color:#153047;background:#fff}header p,.stamp,.status-line,header .eyebrow{color:#52697b}.export-info{display:none}.tree-node:not([open])>.tree-children{display:block}}
+
+/* All hierarchy tracks share a common pixel origin and root denominator.
+   Indent only labels, never the track container: deep nesting must not shrink
+   the apparent contribution of the same measured duration. */
+.tree-children{padding-left:0;border-left:0;margin-left:0}
+.tree-node>summary:before{margin-left:calc(var(--depth)*14px)}
+.tree-leaf>.node-row{padding-left:calc(var(--depth)*14px)}
+.node-diagnostics{font-size:11px;color:var(--muted);margin:3px 3px 10px calc(var(--depth)*14px + 3px)}
+.node-diagnostics>summary{cursor:pointer;font-weight:500;padding:3px 0}
+.node-diagnostics td{white-space:normal;word-break:break-word}
+.node-diagnostics td:first-child{min-width:130px}
+.metadata table{table-layout:fixed}
+.metadata th,.metadata td{white-space:normal;overflow-wrap:anywhere}
+@media(max-width:780px){.tree-children{padding-left:0}.tree-node>summary:before{margin-left:calc(var(--depth)*7px)}.tree-leaf>.node-row{padding-left:calc(var(--depth)*7px)}}
+</style></head><body><header><div class="eyebrow">VLA inference · reproducible latency analysis</div><h1>VLA 계층적 Latency Profiling</h1><p>π₀.₅와 GR00T N1.7의 기준 latency, 계층별 실행 구간, denoising 반복, layer 및 operator 비용을 서로 다른 측정 수준으로 분리하여 분석합니다.</p><div class="status-line">기준 관측 모델 0/2 · 생성 2026-10-24 18:48 KST · 단일 파일 / 오프라인 지원</div></header><main><nav class="sticky-nav" aria-label="보고서 선택"><a class="nav-link" href="#overview" data-target="overview">전체 비교</a><a class="nav-link" href="#model-groot_n17" data-target="groot_n17">GR00T N1.7</a><a class="nav-link" href="#model-pi05" data-target="pi05">π0.5</a><a class="nav-link" href="#methods" data-target="methods">측정 방법·해석</a><a class="nav-link" href="#overview" data-target="all">모든 결과</a></nav><div class="toolbar js-only"><button id="expand-all" type="button">계층 모두 펼치기</button><button id="collapse-all" type="button">계층 모두 접기</button></div><section class="panel" id="overview" data-view="overview"><h2>실측 결과 개요</h2><div class="pending"><strong>진행 중: 2개 모델 중 0개에 기준 latency 관측이 있습니다.</strong> 다른 사용자의 GPU 작업이 끝나기 전에는 GPU를 사용하지 않습니다. 측정 대기·차단 상태의 모델에 성능 수치를 대입하지 않습니다.</div><div class="summary-cards"><div class="summary-card"><div class="model">GR00T N1.7</div><div class="value">측정 대기</div><div class="label">Baseline wall median</div><p class="small">기존 GPU 작업 PID 432277 / 432279가 종료될 때까지 대기 중. CUDA 초기화 및 GPU 추론은 시작하지 않았습니다.</p></div><div class="summary-card"><div class="model">π0.5</div><div class="value">측정 대기</div><div class="label">Baseline wall median</div><p class="small">기존 GPU 작업 PID 432277 / 432279가 종료될 때까지 대기 중. CUDA 초기화 및 GPU 추론은 시작하지 않았습니다.</p></div></div><div class="tier-grid"><div class="tier"><strong>1 · Baseline end-to-end</strong><p>동기화된 host wall latency와 CUDA-stream span. 사용자 체감 inference 비용을 평가하는 기준입니다.</p></div><div class="tier"><strong>2 · Hierarchical instrumentation</strong><p>별도 계층 계측 실행의 inclusive span과 parent residual. CUDA launch gap과 계측 영향이 포함됩니다.</p></div><div class="tier"><strong>3 · Operator kernel work</strong><p>별도 torch.profiler의 self CUDA duration. 실제 kernel 비용의 집계이며 wall 또는 event span과 직접 합산하지 않습니다.</p></div></div><div class="callout"><strong>Native workload 비교입니다.</strong> 입력 이미지 수·토큰 수·action horizon·정밀도·attention backend·NFE가 다를 수 있습니다. 여기서 관측된 모델 간 latency 차이를 동일 조건의 아키텍처 speedup으로 해석하면 안 됩니다.</div><div class="metadata"><div class="table-scroll"><table class=""><thead><tr><th>실험 조건</th><th>GR00T N1.7</th><th>π0.5</th></tr></thead><tbody><tr><td>Checkpoint</td><td>nvidia/GR00T-N1.7-3B</td><td>/home/myeonghyeon_cho/deeplearning_cse/final_project/checkpoints/pi05_base</td></tr><tr><td>Precision</td><td>torch.bfloat16</td><td>기록 없음</td></tr><tr><td>Attention</td><td>sdpa</td><td>{&quot;vlm&quot;: &quot;eager&quot;, &quot;action_expert&quot;: &quot;eager&quot;, &quot;vision&quot;: &quot;eager&quot;}</td></tr><tr><td>Batch size</td><td>1</td><td>1</td></tr><tr><td>Denoising steps</td><td>4</td><td>10</td></tr><tr><td>Camera / image workload</td><td>{&quot;num_cameras&quot;: 1, &quot;history_frames&quot;: 2, &quot;images_per_sample&quot;: 2, &quot;input_resolution&quot;: [256, 256], &quot;processor_crop_resolution&quot;: [230, 230], &quot;image_grid_thw&quot;: [[1, 16, 16], [1, 16, 16]], &quot;image_tokens_per_sample&quot;: [128]}</td><td>{&quot;num_cameras&quot;: 2, &quot;active_cameras&quot;: 2, &quot;computed_image_slots&quot;: 3, &quot;padded_image_slots&quot;: 1, &quot;image_masks&quot;: [true, true, false], &quot;image_shape_each&quot;: [1, 3, 224, 224], &quot;camera_sweep_semantics&quot;: &quot;attention-mask ablation only: official preprocessing always encodes all three image slots&quot;}</td></tr><tr><td>Action workload</td><td>{&quot;action_horizon&quot;: 40, &quot;padded_action_dim&quot;: 132}</td><td>{&quot;action_horizon&quot;: 50, &quot;model_action_dim&quot;: 32, &quot;robot_action_dim&quot;: 8}</td></tr><tr><td>Tokens</td><td>{&quot;vision_patch_tokens_total_batch&quot;: 512, &quot;image_tokens_per_sample&quot;: [128], &quot;valid_tokens_per_sample&quot;: [148]}</td><td>{&quot;vision_tokens_each&quot;: 256, &quot;vision_tokens_total&quot;: 768}</td></tr></tbody></table></div></div><p class="pending">아직 기준 latency 관측이 없습니다. 측정이 완료되기 전까지 비교 숫자나 그래프를 만들지 않습니다.</p><figure id="fig-overview_static_parameter_storage"><figcaption><h3>실제 로딩된 파라미터와 dtype 기반 저장량 (latency 아님)</h3><p>CPU에서 실제 checkpoint를 strict-load한 모델의 parameter element 수입니다. 오른쪽은 dtype별 원소 수×원소 byte 크기로 계산한 파라미터 저장량이며 GPU peak memory, KV cache, activation, allocator reserve, checkpoint 파일 크기와 다릅니다. 파라미터 수만으로 실행 속도를 추정할 수 없습니다.</p></figcaption><div class="figure-svg"><svg xmlns:xlink="http://www.w3.org/1999/xlink" width="930.494219pt" height="352.054031pt" viewBox="0 0 930.494219 352.054031" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-10-24T18:48:23.369978</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.6.3, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 352.054031 
+L 930.494219 352.054031 
+L 930.494219 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 54.184219 319.052 
+L 464.519219 319.052 
+L 464.519219 62.232 
+L 54.184219 62.232 
+z
+" style="fill: #ffffff"/>
+   </g>
+   <g id="matplotlib.axis_1">
+    <g id="xtick_1">
+     <g id="line2d_1">
+      <defs>
+       <path id="m35da42e679" d="M 0 0 
+L 0 3.5 
+" style="stroke: #153047; stroke-width: 0.8"/>
+      </defs>
+      <g>
+       <use xlink:href="#m35da42e679" x="139.018874" y="319.052" style="fill: #153047; stroke: #153047; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_1">
+      <text style="fill: #153047; font: 10.5px 'DejaVu Sans'; text-anchor: middle" x="139.018874" y="334.030359" transform="rotate(-0 139.018874 334.030359)">GR00T N1.7</text>
+     </g>
+    </g>
+    <g id="xtick_2">
+     <g id="line2d_2">
+      <g>
+       <use xlink:href="#m35da42e679" x="379.684563" y="319.052" style="fill: #153047; stroke: #153047; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_2">
+      <text style="fill: #153047; font: 10.5px 'DejaVu Sans'; text-anchor: middle" x="379.684563" y="334.030359" transform="rotate(-0 379.684563 334.030359)">π0.5</text>
+     </g>
+    </g>
+   </g>
+   <g id="matplotlib.axis_2">
+    <g id="ytick_1">
+     <g id="line2d_3">
+      <path d="M 54.184219 319.052 
+L 464.519219 319.052 
+" clip-path="url(#pef633c5690)" style="fill: none; stroke: #dee5ec; stroke-opacity: 0.6; stroke-width: 0.7; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_4">
+      <defs>
+       <path id="me564f468cc" d="M 0 0 
+L -3.5 0 
+" style="stroke: #153047; stroke-width: 0.8"/>
+      </defs>
+      <g>
+       <use xlink:href="#me564f468cc" x="54.184219" y="319.052" style="fill: #153047; stroke: #153047; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_3">
+      <text style="fill: #153047; font: 10.5px 'DejaVu Sans'; text-anchor: end" x="47.184219" y="323.04118" transform="rotate(-0 47.184219 323.04118)">0.0</text>
+     </g>
+    </g>
+    <g id="ytick_2">
+     <g id="line2d_5">
+      <path d="M 54.184219 286.601074 
+L 464.519219 286.601074 
+" clip-path="url(#pef633c5690)" style="fill: none; stroke: #dee5ec; stroke-opacity: 0.6; stroke-width: 0.7; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_6">
+      <g>
+       <use xlink:href="#me564f468cc" x="54.184219" y="286.601074" style="fill: #153047; stroke: #153047; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_4">
+      <text style="fill: #153047; font: 10.5px 'DejaVu Sans'; text-anchor: end" x="47.184219" y="290.590254" transform="rotate(-0 47.184219 290.590254)">0.5</text>
+     </g>
+    </g>
+    <g id="ytick_3">
+     <g id="line2d_7">
+      <path d="M 54.184219 254.150148 
+L 464.519219 254.150148 
+" clip-path="url(#pef633c5690)" style="fill: none; stroke: #dee5ec; stroke-opacity: 0.6; stroke-width: 0.7; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_8">
+      <g>
+       <use xlink:href="#me564f468cc" x="54.184219" y="254.150148" style="fill: #153047; stroke: #153047; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_5">
+      <text style="fill: #153047; font: 10.5px 'DejaVu Sans'; text-anchor: end" x="47.184219" y="258.139328" transform="rotate(-0 47.184219 258.139328)">1.0</text>
+     </g>
+    </g>
+    <g id="ytick_4">
+     <g id="line2d_9">
+      <path d="M 54.184219 221.699222 
+L 464.519219 221.699222 
+" clip-path="url(#pef633c5690)" style="fill: none; stroke: #dee5ec; stroke-opacity: 0.6; stroke-width: 0.7; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_10">
+      <g>
+       <use xlink:href="#me564f468cc" x="54.184219" y="221.699222" style="fill: #153047; stroke: #153047; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_6">
+      <text style="fill: #153047; font: 10.5px 'DejaVu Sans'; text-anchor: end" x="47.184219" y="225.688402" transform="rotate(-0 47.184219 225.688402)">1.5</text>
+     </g>
+    </g>
+    <g id="ytick_5">
+     <g id="line2d_11">
+      <path d="M 54.184219 189.248297 
+L 464.519219 189.248297 
+" clip-path="url(#pef633c5690)" style="fill: none; stroke: #dee5ec; stroke-opacity: 0.6; stroke-width: 0.7; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_12">
+      <g>
+       <use xlink:href="#me564f468cc" x="54.184219" y="189.248297" style="fill: #153047; stroke: #153047; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_7">
+      <text style="fill: #153047; font: 10.5px 'DejaVu Sans'; text-anchor: end" x="47.184219" y="193.237476" transform="rotate(-0 47.184219 193.237476)">2.0</text>
+     </g>
+    </g>
+    <g id="ytick_6">
+     <g id="line2d_13">
+      <path d="M 54.184219 156.797371 
+L 464.519219 156.797371 
+" clip-path="url(#pef633c5690)" style="fill: none; stroke: #dee5ec; stroke-opacity: 0.6; stroke-width: 0.7; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_14">
+      <g>
+       <use xlink:href="#me564f468cc" x="54.184219" y="156.797371" style="fill: #153047; stroke: #153047; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_8">
+      <text style="fill: #153047; font: 10.5px 'DejaVu Sans'; text-anchor: end" x="47.184219" y="160.78655" transform="rotate(-0 47.184219 160.78655)">2.5</text>
+     </g>
+    </g>
+    <g id="ytick_7">
+     <g id="line2d_15">
+      <path d="M 54.184219 124.346445 
+L 464.519219 124.346445 
+" clip-path="url(#pef633c5690)" style="fill: none; stroke: #dee5ec; stroke-opacity: 0.6; stroke-width: 0.7; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_16">
+      <g>
+       <use xlink:href="#me564f468cc" x="54.184219" y="124.346445" style="fill: #153047; stroke: #153047; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_9">
+      <text style="fill: #153047; font: 10.5px 'DejaVu Sans'; text-anchor: end" x="47.184219" y="128.335625" transform="rotate(-0 47.184219 128.335625)">3.0</text>
+     </g>
+    </g>
+    <g id="ytick_8">
+     <g id="line2d_17">
+      <path d="M 54.184219 91.895519 
+L 464.519219 91.895519 
+" clip-path="url(#pef633c5690)" style="fill: none; stroke: #dee5ec; stroke-opacity: 0.6; stroke-width: 0.7; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_18">
+      <g>
+       <use xlink:href="#me564f468cc" x="54.184219" y="91.895519" style="fill: #153047; stroke: #153047; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_10">
+      <text style="fill: #153047; font: 10.5px 'DejaVu Sans'; text-anchor: end" x="47.184219" y="95.884699" transform="rotate(-0 47.184219 95.884699)">3.5</text>
+     </g>
+    </g>
+    <g id="text_11">
+     <text style="fill: #153047; font: 11px 'DejaVu Sans'; text-anchor: middle" x="24.198281" y="190.642" transform="rotate(-90 24.198281 190.642)">Billion parameter elements</text>
+    </g>
+   </g>
+   <g id="patch_3">
+    <path d="M 72.83581 319.052 
+L 205.201939 319.052 
+L 205.201939 114.99954 
+L 72.83581 114.99954 
+z
+" clip-path="url(#pef633c5690)" style="fill: #0072b2"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 313.501499 319.052 
+L 445.867628 319.052 
+L 445.867628 101.407932 
+L 313.501499 101.407932 
+z
+" clip-path="url(#pef633c5690)" style="fill: #d55e00"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 54.184219 319.052 
+L 54.184219 62.232 
+" style="fill: none; stroke: #c4cdd5; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="patch_6">
+    <path d="M 54.184219 319.052 
+L 464.519219 319.052 
+" style="fill: none; stroke: #c4cdd5; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="text_12">
+    <text style="fill: #153047; font: 10px 'DejaVu Sans'; text-anchor: middle" x="139.018874" y="112.078957" transform="rotate(-0 139.018874 112.078957)">3.1440 B</text>
+   </g>
+   <g id="text_13">
+    <text style="fill: #153047; font: 10px 'DejaVu Sans'; text-anchor: middle" x="379.684563" y="98.487349" transform="rotate(-0 379.684563 98.487349)">3.3534 B</text>
+   </g>
+   <g id="text_14">
+    <text style="fill: #153047; font: 700 14px 'DejaVu Sans'; text-anchor: middle" x="259.351719" y="56.232" transform="rotate(-0 259.351719 56.232)">Materialized inference parameters</text>
+   </g>
+  </g>
+  <g id="axes_2">
+   <g id="patch_7">
+    <path d="M 504.319219 319.052 
+L 914.654219 319.052 
+L 914.654219 62.232 
+L 504.319219 62.232 
+z
+" style="fill: #ffffff"/>
+   </g>
+   <g id="matplotlib.axis_3">
+    <g id="xtick_3">
+     <g id="line2d_19">
+      <g>
+       <use xlink:href="#m35da42e679" x="589.153874" y="319.052" style="fill: #153047; stroke: #153047; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_15">
+      <text style="fill: #153047; font: 10.5px 'DejaVu Sans'; text-anchor: middle" x="589.153874" y="334.030359" transform="rotate(-0 589.153874 334.030359)">GR00T N1.7</text>
+     </g>
+    </g>
+    <g id="xtick_4">
+     <g id="line2d_20">
+      <g>
+       <use xlink:href="#m35da42e679" x="829.819563" y="319.052" style="fill: #153047; stroke: #153047; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_16">
+      <text style="fill: #153047; font: 10.5px 'DejaVu Sans'; text-anchor: middle" x="829.819563" y="334.030359" transform="rotate(-0 829.819563 334.030359)">π0.5</text>
+     </g>
+    </g>
+   </g>
+   <g id="matplotlib.axis_4">
+    <g id="ytick_9">
+     <g id="line2d_21">
+      <path d="M 504.319219 319.052 
+L 914.654219 319.052 
+" clip-path="url(#p2fad6902ff)" style="fill: none; stroke: #dee5ec; stroke-opacity: 0.6; stroke-width: 0.7; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_22">
+      <g>
+       <use xlink:href="#me564f468cc" x="504.319219" y="319.052" style="fill: #153047; stroke: #153047; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_17">
+      <text style="fill: #153047; font: 10.5px 'DejaVu Sans'; text-anchor: end" x="497.319219" y="323.04118" transform="rotate(-0 497.319219 323.04118)">0</text>
+     </g>
+    </g>
+    <g id="ytick_10">
+     <g id="line2d_23">
+      <path d="M 504.319219 285.409163 
+L 914.654219 285.409163 
+" clip-path="url(#p2fad6902ff)" style="fill: none; stroke: #dee5ec; stroke-opacity: 0.6; stroke-width: 0.7; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_24">
+      <g>
+       <use xlink:href="#me564f468cc" x="504.319219" y="285.409163" style="fill: #153047; stroke: #153047; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_18">
+      <text style="fill: #153047; font: 10.5px 'DejaVu Sans'; text-anchor: end" x="497.319219" y="289.398343" transform="rotate(-0 497.319219 289.398343)">1</text>
+     </g>
+    </g>
+    <g id="ytick_11">
+     <g id="line2d_25">
+      <path d="M 504.319219 251.766327 
+L 914.654219 251.766327 
+" clip-path="url(#p2fad6902ff)" style="fill: none; stroke: #dee5ec; stroke-opacity: 0.6; stroke-width: 0.7; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_26">
+      <g>
+       <use xlink:href="#me564f468cc" x="504.319219" y="251.766327" style="fill: #153047; stroke: #153047; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_19">
+      <text style="fill: #153047; font: 10.5px 'DejaVu Sans'; text-anchor: end" x="497.319219" y="255.755506" transform="rotate(-0 497.319219 255.755506)">2</text>
+     </g>
+    </g>
+    <g id="ytick_12">
+     <g id="line2d_27">
+      <path d="M 504.319219 218.12349 
+L 914.654219 218.12349 
+" clip-path="url(#p2fad6902ff)" style="fill: none; stroke: #dee5ec; stroke-opacity: 0.6; stroke-width: 0.7; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_28">
+      <g>
+       <use xlink:href="#me564f468cc" x="504.319219" y="218.12349" style="fill: #153047; stroke: #153047; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_20">
+      <text style="fill: #153047; font: 10.5px 'DejaVu Sans'; text-anchor: end" x="497.319219" y="222.112669" transform="rotate(-0 497.319219 222.112669)">3</text>
+     </g>
+    </g>
+    <g id="ytick_13">
+     <g id="line2d_29">
+      <path d="M 504.319219 184.480653 
+L 914.654219 184.480653 
+" clip-path="url(#p2fad6902ff)" style="fill: none; stroke: #dee5ec; stroke-opacity: 0.6; stroke-width: 0.7; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_30">
+      <g>
+       <use xlink:href="#me564f468cc" x="504.319219" y="184.480653" style="fill: #153047; stroke: #153047; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_21">
+      <text style="fill: #153047; font: 10.5px 'DejaVu Sans'; text-anchor: end" x="497.319219" y="188.469833" transform="rotate(-0 497.319219 188.469833)">4</text>
+     </g>
+    </g>
+    <g id="ytick_14">
+     <g id="line2d_31">
+      <path d="M 504.319219 150.837816 
+L 914.654219 150.837816 
+" clip-path="url(#p2fad6902ff)" style="fill: none; stroke: #dee5ec; stroke-opacity: 0.6; stroke-width: 0.7; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_32">
+      <g>
+       <use xlink:href="#me564f468cc" x="504.319219" y="150.837816" style="fill: #153047; stroke: #153047; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_22">
+      <text style="fill: #153047; font: 10.5px 'DejaVu Sans'; text-anchor: end" x="497.319219" y="154.826996" transform="rotate(-0 497.319219 154.826996)">5</text>
+     </g>
+    </g>
+    <g id="ytick_15">
+     <g id="line2d_33">
+      <path d="M 504.319219 117.19498 
+L 914.654219 117.19498 
+" clip-path="url(#p2fad6902ff)" style="fill: none; stroke: #dee5ec; stroke-opacity: 0.6; stroke-width: 0.7; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_34">
+      <g>
+       <use xlink:href="#me564f468cc" x="504.319219" y="117.19498" style="fill: #153047; stroke: #153047; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_23">
+      <text style="fill: #153047; font: 10.5px 'DejaVu Sans'; text-anchor: end" x="497.319219" y="121.184159" transform="rotate(-0 497.319219 121.184159)">6</text>
+     </g>
+    </g>
+    <g id="ytick_16">
+     <g id="line2d_35">
+      <path d="M 504.319219 83.552143 
+L 914.654219 83.552143 
+" clip-path="url(#p2fad6902ff)" style="fill: none; stroke: #dee5ec; stroke-opacity: 0.6; stroke-width: 0.7; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_36">
+      <g>
+       <use xlink:href="#me564f468cc" x="504.319219" y="83.552143" style="fill: #153047; stroke: #153047; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_24">
+      <text style="fill: #153047; font: 10.5px 'DejaVu Sans'; text-anchor: end" x="497.319219" y="87.541322" transform="rotate(-0 497.319219 87.541322)">7</text>
+     </g>
+    </g>
+    <g id="text_25">
+     <text style="fill: #153047; font: 11px 'DejaVu Sans'; text-anchor: middle" x="484.350937" y="190.642" transform="rotate(-90 484.350937 190.642)">Derived parameter bytes (GiB = 2³⁰ bytes)</text>
+    </g>
+   </g>
+   <g id="patch_8">
+    <path d="M 522.97081 319.052 
+L 655.336939 319.052 
+L 655.336939 122.033285 
+L 522.97081 122.033285 
+z
+" clip-path="url(#p2fad6902ff)" style="fill: #0072b2"/>
+   </g>
+   <g id="patch_9">
+    <path d="M 763.636499 319.052 
+L 896.002628 319.052 
+L 896.002628 101.407932 
+L 763.636499 101.407932 
+z
+" clip-path="url(#p2fad6902ff)" style="fill: #d55e00"/>
+   </g>
+   <g id="patch_10">
+    <path d="M 504.319219 319.052 
+L 504.319219 62.232 
+" style="fill: none; stroke: #c4cdd5; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="patch_11">
+    <path d="M 504.319219 319.052 
+L 914.654219 319.052 
+" style="fill: none; stroke: #c4cdd5; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="text_26">
+    <text style="fill: #153047; font: 10px 'DejaVu Sans'; text-anchor: middle" x="589.153874" y="119.00543" transform="rotate(-0 589.153874 119.00543)">5.856 GiB</text>
+   </g>
+   <g id="text_27">
+    <text style="fill: #153047; font: 10px 'DejaVu Sans'; text-anchor: middle" x="829.819563" y="98.380077" transform="rotate(-0 829.819563 98.380077)">6.469 GiB</text>
+   </g>
+   <g id="text_28">
+    <text style="fill: #153047; font: 700 14px 'DejaVu Sans'; text-anchor: middle" x="709.486719" y="56.232" transform="rotate(-0 709.486719 56.232)">Parameter tensor storage only</text>
+   </g>
+  </g>
+  <g id="text_29">
+   <text style="fill: #153047; font: 700 14px 'DejaVu Sans'; text-anchor: middle" x="465.194219" y="26.477812" transform="rotate(-0 465.194219 26.477812)">CPU-validated static configuration · not latency or peak runtime memory</text>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="pef633c5690">
+   <rect x="54.184219" y="62.232" width="410.335" height="256.82"/>
+  </clipPath>
+  <clipPath id="p2fad6902ff">
+   <rect x="504.319219" y="62.232" width="410.335" height="256.82"/>
+  </clipPath>
+ </defs>
+</svg>
+</div><details class="export-info"><summary>원본 plot 파일 위치</summary><p>plots/overview_static_parameter_storage.png · plots/overview_static_parameter_storage.svg · plots/overview_static_parameter_storage.pdf</p><p class="small">이 보고서에는 그림 자체가 포함되어 있습니다. 위 경로는 workspace에서 PNG·SVG·PDF를 찾기 위한 기록이며 탐색에 필요하지 않습니다.</p></details></figure></section><section class="panel model-panel" id="model-groot_n17" data-view="groot_n17"><div class="section-title"><h2>GR00T N1.7</h2><span class="badge waiting">waiting_gpu</span></div><div class="pending"><strong>이 모델의 기준 latency 측정이 아직 없습니다.</strong> 아래에 표시되는 준비 상태·구현 정보는 실측 성능 결과를 대신하지 않습니다.</div><div class="callout"><h3>해석 범위와 주의점</h3><ul><li>기존 GPU 작업 PID 432277 / 432279가 종료될 때까지 대기 중. CUDA 초기화 및 GPU 추론은 시작하지 않았습니다.</li><li>아직 latency 실측값이 없습니다. 구조/설정 정보는 공식 코드와 CPU 가중치 로딩 검증 결과입니다.</li></ul></div><p class="pending">아직 기준 latency 관측이 없습니다. 측정이 완료되기 전까지 비교 숫자나 그래프를 만들지 않습니다.</p><figure id="fig-groot_n17_static_architecture"><figcaption><h3>소스·CPU 검증 기반 실행 구조 (latency 아님)</h3><p>공식 소스·checkpoint 설정과 CPU strict-load/전처리 검증에서 확인한 구조입니다. 박스 크기와 화살표 길이는 시간이나 비중을 나타내지 않습니다. GPU latency 관측이 없는 상태에서도 검증 가능한 구조 정보이며 실제 inference latency는 별도 GPU 측정 후에만 표시합니다.</p></figcaption><div class="figure-svg"><svg xmlns:xlink="http://www.w3.org/1999/xlink" width="1074.6pt" height="496.712727pt" viewBox="0 0 1074.6 496.712727" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-10-24T18:48:23.852559</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.6.3, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 496.712727 
+L 1074.6 496.712727 
+L 1074.6 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 39.47952 225.161812 
+L 343.31688 225.161812 
+Q 351.66024 225.161812 351.66024 215.919249 
+L 351.66024 71.889305 
+Q 351.66024 62.646742 343.31688 62.646742 
+L 39.47952 62.646742 
+Q 31.13616 62.646742 31.13616 71.889305 
+L 31.13616 215.919249 
+Q 31.13616 225.161812 39.47952 225.161812 
+z
+" clip-path="url(#p76822fc646)" style="fill: #0072b2; fill-opacity: 0.075; stroke: #0072b2; stroke-width: 1.2; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 355.04956 145.829811 
+Q 363.477922 145.829811 370.341037 145.829811 
+" clip-path="url(#p76822fc646)" style="fill: none; stroke: #8a9aa7; stroke-width: 1.4; stroke-linecap: round"/>
+    <path d="M 365.141037 143.229811 
+L 370.341037 145.829811 
+L 365.141037 148.429811 
+L 365.141037 143.229811 
+z
+" clip-path="url(#p76822fc646)" style="fill: #8a9aa7; stroke: #8a9aa7; stroke-width: 1.4; stroke-linecap: round"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 383.64312 225.161812 
+L 687.48048 225.161812 
+Q 695.82384 225.161812 695.82384 215.919249 
+L 695.82384 71.889305 
+Q 695.82384 62.646742 687.48048 62.646742 
+L 383.64312 62.646742 
+Q 375.29976 62.646742 375.29976 71.889305 
+L 375.29976 215.919249 
+Q 375.29976 225.161812 383.64312 225.161812 
+z
+" clip-path="url(#p76822fc646)" style="fill: #d55e00; fill-opacity: 0.075; stroke: #d55e00; stroke-width: 1.2; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 699.21316 145.829811 
+Q 707.641522 145.829811 714.504637 145.829811 
+" clip-path="url(#p76822fc646)" style="fill: none; stroke: #8a9aa7; stroke-width: 1.4; stroke-linecap: round"/>
+    <path d="M 709.304637 143.229811 
+L 714.504637 145.829811 
+L 709.304637 148.429811 
+L 709.304637 143.229811 
+z
+" clip-path="url(#p76822fc646)" style="fill: #8a9aa7; stroke: #8a9aa7; stroke-width: 1.4; stroke-linecap: round"/>
+   </g>
+   <g id="patch_6">
+    <path d="M 727.80672 225.161812 
+L 1031.64408 225.161812 
+Q 1039.98744 225.161812 1039.98744 215.919249 
+L 1039.98744 71.889305 
+Q 1039.98744 62.646742 1031.64408 62.646742 
+L 727.80672 62.646742 
+Q 719.46336 62.646742 719.46336 71.889305 
+L 719.46336 215.919249 
+Q 719.46336 225.161812 727.80672 225.161812 
+z
+" clip-path="url(#p76822fc646)" style="fill: #009e73; fill-opacity: 0.075; stroke: #009e73; stroke-width: 1.2; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_7">
+    <path d="M 39.47952 436.970552 
+L 343.31688 436.970552 
+Q 351.66024 436.970552 351.66024 427.727989 
+L 351.66024 283.698045 
+Q 351.66024 274.455482 343.31688 274.455482 
+L 39.47952 274.455482 
+Q 31.13616 274.455482 31.13616 283.698045 
+L 31.13616 427.727989 
+Q 31.13616 436.970552 39.47952 436.970552 
+z
+" clip-path="url(#p76822fc646)" style="fill: #cc79a7; fill-opacity: 0.075; stroke: #cc79a7; stroke-width: 1.2; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_8">
+    <path d="M 355.04956 357.638551 
+Q 363.477922 357.638551 370.341037 357.638551 
+" clip-path="url(#p76822fc646)" style="fill: none; stroke: #8a9aa7; stroke-width: 1.4; stroke-linecap: round"/>
+    <path d="M 365.141037 355.038551 
+L 370.341037 357.638551 
+L 365.141037 360.238551 
+L 365.141037 355.038551 
+z
+" clip-path="url(#p76822fc646)" style="fill: #8a9aa7; stroke: #8a9aa7; stroke-width: 1.4; stroke-linecap: round"/>
+   </g>
+   <g id="patch_9">
+    <path d="M 383.64312 436.970552 
+L 687.48048 436.970552 
+Q 695.82384 436.970552 695.82384 427.727989 
+L 695.82384 283.698045 
+Q 695.82384 274.455482 687.48048 274.455482 
+L 383.64312 274.455482 
+Q 375.29976 274.455482 375.29976 283.698045 
+L 375.29976 427.727989 
+Q 375.29976 436.970552 383.64312 436.970552 
+z
+" clip-path="url(#p76822fc646)" style="fill: #e69f00; fill-opacity: 0.075; stroke: #e69f00; stroke-width: 1.2; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_10">
+    <path d="M 699.21316 357.638551 
+Q 707.641522 357.638551 714.504637 357.638551 
+" clip-path="url(#p76822fc646)" style="fill: none; stroke: #8a9aa7; stroke-width: 1.4; stroke-linecap: round"/>
+    <path d="M 709.304637 355.038551 
+L 714.504637 357.638551 
+L 709.304637 360.238551 
+L 709.304637 355.038551 
+z
+" clip-path="url(#p76822fc646)" style="fill: #8a9aa7; stroke: #8a9aa7; stroke-width: 1.4; stroke-linecap: round"/>
+   </g>
+   <g id="patch_11">
+    <path d="M 727.80672 436.970552 
+L 1031.64408 436.970552 
+Q 1039.98744 436.970552 1039.98744 427.727989 
+L 1039.98744 283.698045 
+Q 1039.98744 274.455482 1031.64408 274.455482 
+L 727.80672 274.455482 
+Q 719.46336 274.455482 719.46336 283.698045 
+L 719.46336 427.727989 
+Q 719.46336 436.970552 727.80672 436.970552 
+z
+" clip-path="url(#p76822fc646)" style="fill: #56b4e9; fill-opacity: 0.075; stroke: #56b4e9; stroke-width: 1.2; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_12">
+    <path d="M 877.9872 232.553237 
+L 877.9872 254.753346 
+Q 877.9872 266.753346 865.9872 266.753346 
+L 193.224735 266.753346 
+" clip-path="url(#p76822fc646)" style="fill: none; stroke: #8a9aa7; stroke-width: 1.4; stroke-linecap: round"/>
+    <path d="M 198.424735 269.353346 
+L 193.224735 266.753346 
+L 198.424735 264.153346 
+L 198.424735 269.353346 
+z
+" clip-path="url(#p76822fc646)" style="fill: #8a9aa7; stroke: #8a9aa7; stroke-width: 1.4; stroke-linecap: round"/>
+   </g>
+   <g id="text_1">
+    <text style="fill: #0072b2; font: 700 10.5px 'DejaVu Sans'; text-anchor: start" x="48.51816" y="96.311614" transform="rotate(-0 48.51816 96.311614)">01  Observation + preprocessing</text>
+   </g>
+   <g id="text_2">
+    <text style="fill: #153047; font: 9.6px 'DejaVu Sans'" transform="translate(48.51816 141.571107)">1 camera × 2 history frames</text>
+    <text style="fill: #153047; font: 9.6px 'DejaVu Sans'" transform="translate(48.51816 157.427157)">Processor crop [230, 230]</text>
+    <text style="fill: #153047; font: 9.6px 'DejaVu Sans'" transform="translate(48.51816 173.283207)">Native normalization + chat template</text>
+   </g>
+   <g id="text_3">
+    <text style="fill: #d55e00; font: 700 10.5px 'DejaVu Sans'; text-anchor: start" x="392.68176" y="96.35263" transform="rotate(-0 392.68176 96.35263)">02  Qwen3-VL vision encoder</text>
+   </g>
+   <g id="text_4">
+    <text style="fill: #153047; font: 9.6px 'DejaVu Sans'" transform="translate(392.68176 141.571107)">24 blocks + spatial / deep-stack mergers</text>
+    <text style="fill: #153047; font: 9.6px 'DejaVu Sans'" transform="translate(392.68176 157.427157)">512 patch tokens</text>
+    <text style="fill: #153047; font: 9.6px 'DejaVu Sans'" transform="translate(392.68176 173.283207)">Merged image tokens [128]</text>
+   </g>
+   <g id="text_5">
+    <text style="fill: #009e73; font: 700 10.5px 'DejaVu Sans'; text-anchor: start" x="736.84536" y="96.311614" transform="rotate(-0 736.84536 96.311614)">03  Retained language backbone</text>
+   </g>
+   <g id="text_6">
+    <text style="fill: #153047; font: 9.6px 'DejaVu Sans'" transform="translate(736.84536 141.571107)">16 retained decoder blocks</text>
+    <text style="fill: #153047; font: 9.6px 'DejaVu Sans'" transform="translate(736.84536 157.427157)">Sequence 148 tokens</text>
+    <text style="fill: #153047; font: 9.6px 'DejaVu Sans'" transform="translate(736.84536 173.283207)">Official logits projection retained</text>
+   </g>
+   <g id="text_7">
+    <text style="fill: #cc79a7; font: 700 10.5px 'DejaVu Sans'; text-anchor: start" x="48.51816" y="308.120354" transform="rotate(-0 48.51816 308.120354)">04  VL + state conditioning</text>
+   </g>
+   <g id="text_8">
+    <text style="fill: #153047; font: 9.6px 'DejaVu Sans'" transform="translate(48.51816 353.379847)">4 VL adapter blocks</text>
+    <text style="fill: #153047; font: 9.6px 'DejaVu Sans'" transform="translate(48.51816 369.235897)">Embodiment-indexed state encoder</text>
+    <text style="fill: #153047; font: 9.6px 'DejaVu Sans'" transform="translate(48.51816 385.091947)">State + action queries: 41</text>
+   </g>
+   <g id="text_9">
+    <text style="fill: #e69f00; font: 700 10.5px 'DejaVu Sans'; text-anchor: start" x="392.68176" y="308.120354" transform="rotate(-0 392.68176 308.120354)">05  Flow-matching DiT</text>
+   </g>
+   <g id="text_10">
+    <text style="fill: #153047; font: 9.6px 'DejaVu Sans'" transform="translate(392.68176 353.379847)">32 blocks × 4 steps</text>
+    <text style="fill: #153047; font: 9.6px 'DejaVu Sans'" transform="translate(392.68176 369.235897)">Hidden width 1536</text>
+    <text style="fill: #153047; font: 9.6px 'DejaVu Sans'" transform="translate(392.68176 385.091947)">Alternating self / cross attention</text>
+   </g>
+   <g id="text_11">
+    <text style="fill: #56b4e9; font: 700 10.5px 'DejaVu Sans'; text-anchor: start" x="736.84536" y="308.120354" transform="rotate(-0 736.84536 308.120354)">06  Action chunk + postprocessing</text>
+   </g>
+   <g id="text_12">
+    <text style="fill: #153047; font: 9.6px 'DejaVu Sans'" transform="translate(736.84536 353.379847)">Padded output 40 × 132</text>
+    <text style="fill: #153047; font: 9.6px 'DejaVu Sans'" transform="translate(736.84536 369.235897)">Action decode + Euler per step</text>
+    <text style="fill: #153047; font: 9.6px 'DejaVu Sans'" transform="translate(736.84536 385.091947)">D2H + native robot transforms</text>
+   </g>
+   <g id="text_13">
+    <text style="fill: #153047; font: 700 17px 'DejaVu Sans'; text-anchor: start" x="33.222" y="28.757344" transform="rotate(-0 33.222 28.757344)">GR00T N1.7 · source-verified execution topology</text>
+   </g>
+   <g id="text_14">
+    <text style="fill: #687e90; font: 9.5px 'DejaVu Sans'; text-anchor: start" x="33.222" y="53.404179" transform="rotate(-0 33.222 53.404179)">STATIC CONFIGURATION / CPU LOAD VALIDATION · box size and arrow length do not encode latency</text>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="p76822fc646">
+   <rect x="15.84" y="18.744567" width="1042.92" height="462.12816"/>
+  </clipPath>
+ </defs>
+</svg>
+</div><details class="export-info"><summary>원본 plot 파일 위치</summary><p>plots/groot_n17_static_architecture.png · plots/groot_n17_static_architecture.svg · plots/groot_n17_static_architecture.pdf</p><p class="small">이 보고서에는 그림 자체가 포함되어 있습니다. 위 경로는 workspace에서 PNG·SVG·PDF를 찾기 위한 기록이며 탐색에 필요하지 않습니다.</p></details></figure><details class="metadata" open><summary>실험 설정과 재현 정보</summary><div class="table-scroll"><table class=""><thead><tr><th>항목</th><th>기록값</th></tr></thead><tbody><tr><td>model</td><td>GR00T N1.7</td></tr><tr><td>checkpoint</td><td>nvidia/GR00T-N1.7-3B</td></tr><tr><td>checkpoint_revision</td><td>2fc962b973bccdd5d8ce4f67cc63b264d6886495</td></tr><tr><td>source_revision</td><td>944fe70c4fd54e3fcb80a7d7258a328f9c061176</td></tr><tr><td>backbone_checkpoint</td><td>nvidia/Cosmos-Reason2-2B</td></tr><tr><td>backbone_revision</td><td>9ce19a195e423419c349abfc86fd07178b230561</td></tr><tr><td>device</td><td>cpu</td></tr><tr><td>dtype</td><td>torch.bfloat16</td></tr><tr><td>attention</td><td>sdpa</td></tr><tr><td>attention_runtime_config.vision</td><td>sdpa</td></tr><tr><td>attention_runtime_config.language</td><td>sdpa</td></tr><tr><td>attention_runtime_config.dit_processors</td><td>[&quot;AttnProcessor2_0&quot;]</td></tr><tr><td>attention_runtime_config.vl_adapter_processors</td><td>[&quot;AttnProcessor2_0&quot;]</td></tr><tr><td>attention_runtime_config.note</td><td>Requested/configured runtime dispatch; actual CUDA kernel is identified from CUPTI trace after GPU admission.</td></tr><tr><td>compile</td><td>False</td></tr><tr><td>implementation</td><td>official PyTorch eager inference with SDPA override</td></tr><tr><td>loading.strict_key_validation</td><td>True</td></tr><tr><td>loading.loaded_tensors</td><td>1031</td></tr><tr><td>loading.missing_keys</td><td>[]</td></tr><tr><td>loading.unexpected_keys</td><td>[]</td></tr><tr><td>loading.checkpoint_parameter_elements_by_dtype.torch.bfloat16</td><td>3455180928</td></tr><tr><td>loading.tied_embedding_head_values_checked</td><td>True</td></tr><tr><td>loading.meta_tensors_remaining</td><td>[]</td></tr><tr><td>loading.random_parameters_used</td><td>False</td></tr><tr><td>checkpoint_config.action_horizon</td><td>40</td></tr><tr><td>checkpoint_config.add_pos_embed</td><td>True</td></tr><tr><td>checkpoint_config.apply_sincos_state_encoding</td><td>False</td></tr><tr><td>checkpoint_config.architectures</td><td>[&quot;Gr00tN1d7&quot;]</td></tr><tr><td>checkpoint_config.attn_dropout</td><td>0.2</td></tr><tr><td>checkpoint_config.backbone_embedding_dim</td><td>2048</td></tr><tr><td>checkpoint_config.color_jitter_params.brightness</td><td>0.3</td></tr><tr><td>checkpoint_config.color_jitter_params.contrast</td><td>0.4</td></tr><tr><td>checkpoint_config.color_jitter_params.hue</td><td>0.08</td></tr><tr><td>checkpoint_config.color_jitter_params.saturation</td><td>0.5</td></tr><tr><td>checkpoint_config.crop_fraction</td><td>0.95</td></tr><tr><td>checkpoint_config.diffusion_model_cfg.attention_head_dim</td><td>48</td></tr><tr><td>checkpoint_config.diffusion_model_cfg.dropout</td><td>0.2</td></tr><tr><td>checkpoint_config.diffusion_model_cfg.final_dropout</td><td>True</td></tr><tr><td>checkpoint_config.diffusion_model_cfg.interleave_self_attention</td><td>True</td></tr><tr><td>checkpoint_config.diffusion_model_cfg.norm_type</td><td>ada_norm</td></tr><tr><td>checkpoint_config.diffusion_model_cfg.num_attention_heads</td><td>32</td></tr><tr><td>checkpoint_config.diffusion_model_cfg.num_layers</td><td>32</td></tr><tr><td>checkpoint_config.diffusion_model_cfg.output_dim</td><td>1024</td></tr><tr><td>checkpoint_config.diffusion_model_cfg.positional_embeddings</td><td>None</td></tr><tr><td>checkpoint_config.dtype</td><td>bfloat16</td></tr><tr><td>checkpoint_config.exclude_state</td><td>False</td></tr><tr><td>checkpoint_config.formalize_language</td><td>True</td></tr><tr><td>checkpoint_config.hidden_size</td><td>1024</td></tr><tr><td>checkpoint_config.image_crop_size</td><td>[230, 230]</td></tr><tr><td>checkpoint_config.image_target_size</td><td>[256, 256]</td></tr><tr><td>checkpoint_config.letter_box_transform</td><td>False</td></tr><tr><td>checkpoint_config.load_bf16</td><td>True</td></tr><tr><td>checkpoint_config.max_action_dim</td><td>132</td></tr><tr><td>checkpoint_config.max_num_embodiments</td><td>32</td></tr><tr><td>checkpoint_config.max_seq_len</td><td>1024</td></tr><tr><td>checkpoint_config.max_state_dim</td><td>132</td></tr><tr><td>checkpoint_config.model_dtype</td><td>bfloat16</td></tr><tr><td>checkpoint_config.model_type</td><td>Gr00tN1d7</td></tr><tr><td>checkpoint_config.noise_beta_alpha</td><td>1.5</td></tr><tr><td>checkpoint_config.noise_beta_beta</td><td>1.0</td></tr><tr><td>checkpoint_config.noise_s</td><td>0.999</td></tr><tr><td>checkpoint_config.num_inference_timesteps</td><td>4</td></tr><tr><td>checkpoint_config.num_timestep_buckets</td><td>1000</td></tr><tr><td>checkpoint_config.random_history_crop</td><td>True</td></tr><tr><td>checkpoint_config.random_rotation_angle</td><td>0</td></tr><tr><td>checkpoint_config.reproject_vision</td><td>False</td></tr><tr><td>checkpoint_config.rtc_ramp_rate</td><td>6.0</td></tr><tr><td>checkpoint_config.select_layer</td><td>16</td></tr><tr><td>checkpoint_config.shortest_image_edge</td><td>256</td></tr><tr><td>checkpoint_config.state_dropout_prob</td><td>0.2</td></tr><tr><td>checkpoint_config.state_gaussian_noise_std</td><td>0.0</td></tr><tr><td>checkpoint_config.transformers_version</td><td>4.57.1</td></tr><tr><td>checkpoint_config.tune_diffusion_model</td><td>True</td></tr><tr><td>checkpoint_config.tune_linear</td><td>True</td></tr><tr><td>checkpoint_config.tune_llm</td><td>True</td></tr><tr><td>checkpoint_config.tune_projector</td><td>True</td></tr><tr><td>checkpoint_config.tune_top_llm_layers</td><td>0</td></tr><tr><td>checkpoint_config.tune_visual</td><td>True</td></tr><tr><td>checkpoint_config.tune_vlln</td><td>True</td></tr><tr><td>checkpoint_config.use_albumentations</td><td>True</td></tr><tr><td>checkpoint_config.use_alternate_vl_dit</td><td>True</td></tr><tr><td>checkpoint_config.use_flash_attention</td><td>True</td></tr><tr><td>checkpoint_config.use_future_tokens</td><td>False</td></tr><tr><td>checkpoint_config.use_mean_std</td><td>False</td></tr><tr><td>checkpoint_config.use_percentiles</td><td>True</td></tr><tr><td>checkpoint_config.use_vl_self_attention</td><td>True</td></tr><tr><td>checkpoint_config.use_vlln</td><td>True</td></tr><tr><td>checkpoint_config.vl_self_attention_cfg.attention_head_dim</td><td>64</td></tr><tr><td>checkpoint_config.vl_self_attention_cfg.dropout</td><td>0.2</td></tr><tr><td>checkpoint_config.vl_self_attention_cfg.final_dropout</td><td>True</td></tr><tr><td>checkpoint_config.vl_self_attention_cfg.num_attention_heads</td><td>32</td></tr><tr><td>checkpoint_config.vl_self_attention_cfg.num_layers</td><td>4</td></tr><tr><td>checkpoint_config.vl_self_attention_cfg.positional_embeddings</td><td>None</td></tr><tr><td>checkpoint_config.model_name</td><td>nvidia/Cosmos-Reason2-2B</td></tr><tr><td>parameter_count</td><td>3144016000</td></tr><tr><td>runtime_versions.torch</td><td>2.10.0+cu130</td></tr><tr><td>runtime_versions.torchvision</td><td>0.25.0+cu130</td></tr><tr><td>runtime_versions.transformers</td><td>4.57.3</td></tr><tr><td>runtime_versions.diffusers</td><td>0.35.1</td></tr><tr><td>runtime_versions.albumentations</td><td>1.4.18</td></tr><tr><td>runtime_versions.numpy</td><td>1.26.4</td></tr><tr><td>vision_transformer_blocks</td><td>24</td></tr><tr><td>language_transformer_blocks</td><td>16</td></tr><tr><td>diffusion_transformer_blocks</td><td>32</td></tr><tr><td>vl_adapter_transformer_blocks</td><td>4</td></tr><tr><td>case.batch_size</td><td>1</td></tr><tr><td>case.num_cameras</td><td>1</td></tr><tr><td>case.history_frames</td><td>2</td></tr><tr><td>case.images_per_sample</td><td>2</td></tr><tr><td>case.native_video_configuration</td><td>True</td></tr><tr><td>case.input_source</td><td>deterministic synthetic RGB uint8; checkpoint mean robot state; fixed instruction</td></tr><tr><td>case.embodiment</td><td>real_g1_relative_eef_relative_joints</td></tr><tr><td>case.embodiment_id</td><td>25</td></tr><tr><td>case.input_resolution</td><td>[256, 256]</td></tr><tr><td>case.processor_crop_resolution</td><td>[230, 230]</td></tr><tr><td>case.image_grid_thw</td><td>[[1, 16, 16], [1, 16, 16]]</td></tr><tr><td>case.vision_patch_tokens_total_batch</td><td>512</td></tr><tr><td>case.image_tokens_per_sample</td><td>[128]</td></tr><tr><td>case.vlm_sequence_length</td><td>148</td></tr><tr><td>case.valid_tokens_per_sample</td><td>[148]</td></tr><tr><td>case.input_tensor_shapes.state</td><td>[1, 1, 132]</td></tr><tr><td>case.input_tensor_shapes.input_ids</td><td>[1, 148]</td></tr><tr><td>case.input_tensor_shapes.attention_mask</td><td>[1, 148]</td></tr><tr><td>case.input_tensor_shapes.pixel_values</td><td>[512, 1536]</td></tr><tr><td>case.input_tensor_shapes.image_grid_thw</td><td>[2, 3]</td></tr><tr><td>case.input_tensor_shapes.embodiment_id</td><td>[1]</td></tr><tr><td>case.steps</td><td>4</td></tr><tr><td>case.action_horizon</td><td>40</td></tr><tr><td>case.padded_action_dim</td><td>132</td></tr><tr><td>case.seed</td><td>20261024</td></tr><tr><td>scope</td><td>CPU observation preprocessing + host/device preparation + official full VLA inference + D2H + action denormalization; excludes model loading, disk I/O, transport, control execution</td></tr><tr><td>modifications_from_official_policy</td><td>[&quot;SDPA explicitly selected instead of checkpoint&#x27;s FlashAttention2 preference; no architecture or trained weights changed.&quot;, &quot;Exact complete GR00T checkpoint loaded through meta+assign with strict key/shape validation and verified tied weights; avoids redundant Cosmos pretrained weight download.&quot;, &quot;Inference modules imported without training registry side effects; Python3.10 and torch2.10+cu130 reused from the same read-only base runtime as pi0.5, instead of official Python3.12/torch2.9 environment.&quot;, &quot;Input and output preprocessing follow official Gr00tPolicy._get_action via native VLAStepData, processor, collator, BF16 conversion and FP32 decode; network serving and input validation wrapper are excluded.&quot;]</td></tr><tr><td>denoise_step_timing_scope</td><td>Per-step DiT transformer forward only; action encoder, positional embedding, action decoder and Euler update are separate siblings within denoising_loop, not included in denoise_step_transformer.</td></tr><tr><td>steps_scope</td><td>DiT only</td></tr><tr><td>cpu_only_validation.cuda_initialized</td><td>False</td></tr><tr><td>cpu_only_validation.cases</td><td>[{&quot;case&quot;: {&quot;batch_size&quot;: 1, &quot;num_cameras&quot;: 1, &quot;history_frames&quot;: 2, &quot;images_per_sample&quot;: 2, &quot;native_video_configuration&quot;: true, &quot;input_source&quot;: &quot;deterministic synthetic RGB uint8; checkpoint mean robot state; fixed instruction&quot;, &quot;embodiment&quot;: &quot;real_g1_relative_eef_relative_joints&quot;, &quot;embodiment_id&quot;: 25, &quot;input_resolution&quot;: [256, 256], &quot;processor_crop_resolution&quot;: [230, 230], &quot;image_grid_thw&quot;: [[1, 16, 16], [1, 16, 16]], &quot;vision_patch_tokens_total_batch&quot;: 512, &quot;image_tokens_per_sample&quot;: [128], &quot;vlm_sequence_length&quot;: 148, &quot;valid_tokens_per_sample&quot;: [148], &quot;input_tensor_shapes&quot;: {&quot;state&quot;: [1, 1, 132], &quot;input_ids&quot;: [1, 148], &quot;attention_mask&quot;: [1, 148], &quot;pixel_values&quot;: [512, 1536], &quot;image_grid_thw&quot;: [2, 3], &quot;embodiment_id&quot;: [1]}, &quot;steps&quot;: 4, &quot;action_horizon&quot;: 40, &quot;padded_action_dim&quot;: 132, &quot;seed&quot;: 20261024}, &quot;postprocess_finite&quot;: {&quot;left_wrist_eef_9d&quot;: true, &quot;right_wrist_eef_9d&quot;: true, &quot;left_hand&quot;: true, &quot;right_hand&quot;: true, &quot;left_arm&quot;: true, &quot;right_arm&quot;: true, &quot;waist&quot;: true, &quot;base_height_command&quot;: true, &quot;navigate_command&quot;: true}, &quot;decoded_action_shapes&quot;: {&quot;left_wrist_eef_9d&quot;: [1, 40, 9], &quot;right_wrist_eef_9d&quot;: [1, 40, 9], &quot;left_hand&quot;: [1, 40, 7], &quot;right_hand&quot;: [1, 40, 7], &quot;left_arm&quot;: [1, 40, 7], &quot;right_arm&quot;: [1, 40, 7], &quot;waist&quot;: [1, 40, 3], &quot;base_height_command&quot;: [1, 40, 1], &quot;navigate_command&quot;: [1, 40, 3]}}, {&quot;case&quot;: {&quot;batch_size&quot;: 1, &quot;num_cameras&quot;: 1, &quot;history_frames&quot;: 1, &quot;images_per_sample&quot;: 1, &quot;native_video_configuration&quot;: false, &quot;input_source&quot;: &quot;deterministic synthetic RGB uint8; checkpoint mean robot state; fixed instruction&quot;, &quot;embodiment&quot;: &quot;real_g1_relative_eef_relative_joints&quot;, &quot;embodiment_id&quot;: 25, &quot;input_resolution&quot;: [256, 256], &quot;processor_crop_resolution&quot;: [230, 230], &quot;image_grid_thw&quot;: [[1, 16, 16]], &quot;vision_patch_tokens_total_batch&quot;: 256, &quot;image_tokens_per_sample&quot;: [64], &quot;vlm_sequence_length&quot;: 82, &quot;valid_tokens_per_sample&quot;: [82], &quot;input_tensor_shapes&quot;: {&quot;state&quot;: [1, 1, 132], &quot;input_ids&quot;: [1, 82], &quot;attention_mask&quot;: [1, 82], &quot;pixel_values&quot;: [256, 1536], &quot;image_grid_thw&quot;: [1, 3], &quot;embodiment_id&quot;: [1]}, &quot;steps&quot;: 4, &quot;action_horizon&quot;: 40, &quot;padded_action_dim&quot;: 132, &quot;seed&quot;: 20261024}, &quot;postprocess_finite&quot;: {&quot;left_wrist_eef_9d&quot;: true, &quot;right_wrist_eef_9d&quot;: true, &quot;left_hand&quot;: true, &quot;right_hand&quot;: true, &quot;left_arm&quot;: true, &quot;right_arm&quot;: true, &quot;waist&quot;: true, &quot;base_height_command&quot;: true, &quot;navigate_command&quot;: true}, &quot;decoded_action_shapes&quot;: {&quot;left_wrist_eef_9d&quot;: [1, 40, 9], &quot;right_wrist_eef_9d&quot;: [1, 40, 9], &quot;left_hand&quot;: [1, 40, 7], &quot;right_hand&quot;: [1, 40, 7], &quot;left_arm&quot;: [1, 40, 7], &quot;right_arm&quot;: [1, 40, 7], &quot;waist&quot;: [1, 40, 3], &quot;base_height_command&quot;: [1, 40, 1], &quot;navigate_command&quot;: [1, 40, 3]}}, {&quot;case&quot;: {&quot;batch_size&quot;: 2, &quot;num_cameras&quot;: 3, &quot;history_frames&quot;: 2, &quot;images_per_sample&quot;: 6, &quot;native_video_configuration&quot;: false, &quot;input_source&quot;: &quot;deterministic synthetic RGB uint8; checkpoint mean robot state; fixed instruction&quot;, &quot;embodiment&quot;: &quot;real_g1_relative_eef_relative_joints&quot;, &quot;embodiment_id&quot;: 25, &quot;input_resolution&quot;: [256, 256], &quot;processor_crop_resolution&quot;: [230, 230], &quot;image_grid_thw&quot;: [[1, 16, 16], [1, 16, 16], [1, 16, 16], [1, 16, 16], [1, 16, 16], [1, 16, 16], [1, 16, 16], [1, 16, 16], [1, 16, 16], [1, 16, 16], [1, 16, 16], [1, 16, 16]], &quot;vision_patch_tokens_total_batch&quot;: 3072, &quot;image_tokens_per_sample&quot;: [384, 384], &quot;vlm_sequence_length&quot;: 412, &quot;valid_tokens_per_sample&quot;: [412, 412], &quot;input_tensor_shapes&quot;: {&quot;state&quot;: [2, 1, 132], &quot;input_ids&quot;: [2, 412], &quot;attention_mask&quot;: [2, 412], &quot;pixel_values&quot;: [3072, 1536], &quot;image_grid_thw&quot;: [12, 3], &quot;embodiment_id&quot;: [2]}, &quot;steps&quot;: 4, &quot;action_horizon&quot;: 40, &quot;padded_action_dim&quot;: 132, &quot;seed&quot;: 20261024}, &quot;postprocess_finite&quot;: {&quot;left_wrist_eef_9d&quot;: true, &quot;right_wrist_eef_9d&quot;: true, &quot;left_hand&quot;: true, &quot;right_hand&quot;: true, &quot;left_arm&quot;: true, &quot;right_arm&quot;: true, &quot;waist&quot;: true, &quot;base_height_command&quot;: true, &quot;navigate_command&quot;: true}, &quot;decoded_action_shapes&quot;: {&quot;left_wrist_eef_9d&quot;: [2, 40, 9], &quot;right_wrist_eef_9d&quot;: [2, 40, 9], &quot;left_hand&quot;: [2, 40, 7], &quot;right_hand&quot;: [2, 40, 7], &quot;left_arm&quot;: [2, 40, 7], &quot;right_arm&quot;: [2, 40, 7], &quot;waist&quot;: [2, 40, 3], &quot;base_height_command&quot;: [2, 40, 1], &quot;navigate_command&quot;: [2, 40, 3]}}]</td></tr><tr><td>cpu_only_validation.model_forward_executed</td><td>False</td></tr><tr><td>hardware.gpu</td><td>NVIDIA Thor</td></tr><tr><td>hardware.status</td><td>Waiting for pre-existing GPU workloads to exit</td></tr></tbody></table></div><p class="small">원본 측정 파일: results/groot_n17.json</p></details><h3>구현·checkpoint 근거</h3><ul><li><a href="https://github.com/Physical-Intelligence/openpi/tree/215abfb217dbac7d5f1273282331b9b1866c0479" rel="noreferrer">openpi official source</a></li><li><a href="https://github.com/NVIDIA/Isaac-GR00T/tree/944fe70c4fd54e3fcb80a7d7258a328f9c061176" rel="noreferrer">GR00T official source</a></li><li><a href="https://huggingface.co/nvidia/GR00T-N1.7-3B/tree/2fc962b973bccdd5d8ce4f67cc63b264d6886495" rel="noreferrer">GR00T exact checkpoint</a></li><li><a href="https://huggingface.co/nvidia/GR00T-N1.7-3B/blob/2fc962b973bccdd5d8ce4f67cc63b264d6886495/config.json" rel="noreferrer">checkpoint_config</a></li><li><a href="https://huggingface.co/nvidia/GR00T-N1.7-3B/blob/2fc962b973bccdd5d8ce4f67cc63b264d6886495/model.safetensors.index.json" rel="noreferrer">checkpoint_weight_index</a></li><li><a href="https://huggingface.co/nvidia/GR00T-N1.7-3B/blob/2fc962b973bccdd5d8ce4f67cc63b264d6886495/processor_config.json" rel="noreferrer">checkpoint_processor</a></li><li><a href="https://github.com/NVIDIA/Isaac-GR00T/blob/944fe70c4fd54e3fcb80a7d7258a328f9c061176/gr00t/model/gr00t_n1d7/gr00t_n1d7.py" rel="noreferrer">inference</a></li><li><a href="https://github.com/NVIDIA/Isaac-GR00T/blob/944fe70c4fd54e3fcb80a7d7258a328f9c061176/gr00t/model/modules/qwen3_backbone.py" rel="noreferrer">backbone</a></li><li><a href="https://github.com/NVIDIA/Isaac-GR00T/blob/944fe70c4fd54e3fcb80a7d7258a328f9c061176/gr00t/model/modules/dit.py" rel="noreferrer">dit</a></li><li><a href="https://github.com/NVIDIA/Isaac-GR00T/blob/944fe70c4fd54e3fcb80a7d7258a328f9c061176/gr00t/model/gr00t_n1d7/processing_gr00t_n1d7.py" rel="noreferrer">processor</a></li><li><a href="https://github.com/NVIDIA/Isaac-GR00T/blob/944fe70c4fd54e3fcb80a7d7258a328f9c061176/gr00t/configs/model/gr00t_n1d7.py" rel="noreferrer">configuration_defaults</a></li></ul><details class="metadata"><summary>소스 기반 구조·CPU 검증 기록 (GPU latency 아님)</summary><div class="table-scroll"><table class=""><thead><tr><th>Evidence file</th><th>Path</th></tr></thead><tbody><tr><td>architecture_source_file</td><td>research/groot_architecture.json</td></tr><tr><td>cpu_validation_source_file</td><td>research/groot_cpu_validation.json</td></tr></tbody></table></div><h3>primary_workload</h3><div class="table-scroll"><table class=""><thead><tr><th>항목</th><th>검증된 기록</th></tr></thead><tbody><tr><td>primary_workload.embodiment</td><td>real_g1_relative_eef_relative_joints</td></tr><tr><td>primary_workload.projector_id</td><td>25</td></tr><tr><td>primary_workload.batch_size</td><td>1</td></tr><tr><td>primary_workload.cameras</td><td>1</td></tr><tr><td>primary_workload.history_frames</td><td>2</td></tr><tr><td>primary_workload.image_temporal_delta_indices</td><td>[-20, 0]</td></tr><tr><td>primary_workload.raw_image_size</td><td>[256, 256]</td></tr><tr><td>primary_workload.input_type</td><td>synthetic RGB uint8, checkpoint mean state, fixed instruction</td></tr><tr><td>primary_workload.steps</td><td>4</td></tr><tr><td>primary_workload.precision</td><td>bfloat16</td></tr><tr><td>primary_workload.attention</td><td>PyTorch SDPA</td></tr><tr><td>primary_workload.compilation</td><td>False</td></tr></tbody></table></div><h3>dit_block_schedule</h3><div class="table-scroll"><table class=""><thead><tr><th>항목</th><th>검증된 기록</th></tr></thead><tbody><tr><td>dit_block_schedule.query_tokens</td><td>41</td></tr><tr><td>dit_block_schedule.hidden_width</td><td>1536</td></tr><tr><td>dit_block_schedule.attention_heads</td><td>32</td></tr><tr><td>dit_block_schedule.head_dim</td><td>48</td></tr><tr><td>dit_block_schedule.feed_forward_inner_dim</td><td>6144</td></tr><tr><td>dit_block_schedule.per_step.self_attention_blocks</td><td>16</td></tr><tr><td>dit_block_schedule.per_step.text_cross_attention_blocks</td><td>8</td></tr><tr><td>dit_block_schedule.per_step.image_cross_attention_blocks</td><td>8</td></tr><tr><td>dit_block_schedule.primary_total_block_calls</td><td>128</td></tr><tr><td>dit_block_schedule.cross_attention_does_not_physically_prune_tokens</td><td>True</td></tr><tr><td>dit_block_schedule.cross_attention_kv_cached_across_steps</td><td>False</td></tr></tbody></table></div><h3>interpretation</h3><div class="table-scroll"><table class=""><thead><tr><th>항목</th><th>검증된 기록</th></tr></thead><tbody><tr><td>interpretation</td><td>[&quot;Chunk latency is observation-to-full40-action prediction; dividing by40 does not give robot control-loop response latency.&quot;, &quot;Native comparison with pi0.5 differs in image count/history, action horizon, state/action dimensions and denoising steps. Do not label latency ratio architectural speedup.&quot;, &quot;Synthetic inputs test runtime and execution shapes, not task success.&quot;, &quot;Increasing camera count is an explicitly synthetic modality extension, not a trained embodiment guarantee.&quot;, &quot;Changing denoising steps changes computation and potentially policy quality; no quality conclusions follow from latency.&quot;, &quot;Reference PyTorch eager SDPA result is not TensorRT, FlashAttention2, torch.compile or NVIDIA published headline performance.&quot;]</td></tr></tbody></table></div><h3>important_default_mismatches</h3><div class="table-scroll"><table class=""><thead><tr><th>항목</th><th>검증된 기록</th></tr></thead><tbody><tr><td>important_default_mismatches</td><td>[{&quot;field&quot;: &quot;select_layer&quot;, &quot;source_default&quot;: 12, &quot;actual_checkpoint&quot;: 16}, {&quot;field&quot;: &quot;diffusion_model_cfg.num_layers&quot;, &quot;source_default&quot;: 16, &quot;actual_checkpoint&quot;: 32}, {&quot;field&quot;: &quot;load_bf16&quot;, &quot;source_default&quot;: false, &quot;actual_checkpoint&quot;: true}]</td></tr></tbody></table></div></details></section><section class="panel model-panel" id="model-pi05" data-view="pi05"><div class="section-title"><h2>π0.5</h2><span class="badge waiting">waiting_gpu</span></div><div class="pending"><strong>이 모델의 기준 latency 측정이 아직 없습니다.</strong> 아래에 표시되는 준비 상태·구현 정보는 실측 성능 결과를 대신하지 않습니다.</div><div class="callout"><h3>해석 범위와 주의점</h3><ul><li>기존 GPU 작업 PID 432277 / 432279가 종료될 때까지 대기 중. CUDA 초기화 및 GPU 추론은 시작하지 않았습니다.</li><li>아직 latency 실측값이 없습니다. 구조/설정 정보는 공식 코드와 CPU 가중치 로딩 검증 결과입니다.</li></ul></div><p class="pending">아직 기준 latency 관측이 없습니다. 측정이 완료되기 전까지 비교 숫자나 그래프를 만들지 않습니다.</p><figure id="fig-pi05_static_architecture"><figcaption><h3>소스·CPU 검증 기반 실행 구조 (latency 아님)</h3><p>공식 소스·checkpoint 설정과 CPU strict-load/전처리 검증에서 확인한 구조입니다. 박스 크기와 화살표 길이는 시간이나 비중을 나타내지 않습니다. GPU latency 관측이 없는 상태에서도 검증 가능한 구조 정보이며 실제 inference latency는 별도 GPU 측정 후에만 표시합니다.</p></figcaption><div class="figure-svg"><svg xmlns:xlink="http://www.w3.org/1999/xlink" width="1074.6pt" height="496.712727pt" viewBox="0 0 1074.6 496.712727" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-10-24T18:48:24.325580</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.6.3, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 496.712727 
+L 1074.6 496.712727 
+L 1074.6 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 39.47952 225.161812 
+L 343.31688 225.161812 
+Q 351.66024 225.161812 351.66024 215.919249 
+L 351.66024 71.889305 
+Q 351.66024 62.646742 343.31688 62.646742 
+L 39.47952 62.646742 
+Q 31.13616 62.646742 31.13616 71.889305 
+L 31.13616 215.919249 
+Q 31.13616 225.161812 39.47952 225.161812 
+z
+" clip-path="url(#p83589cf222)" style="fill: #0072b2; fill-opacity: 0.075; stroke: #0072b2; stroke-width: 1.2; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 355.04956 145.829811 
+Q 363.477922 145.829811 370.341037 145.829811 
+" clip-path="url(#p83589cf222)" style="fill: none; stroke: #8a9aa7; stroke-width: 1.4; stroke-linecap: round"/>
+    <path d="M 365.141037 143.229811 
+L 370.341037 145.829811 
+L 365.141037 148.429811 
+L 365.141037 143.229811 
+z
+" clip-path="url(#p83589cf222)" style="fill: #8a9aa7; stroke: #8a9aa7; stroke-width: 1.4; stroke-linecap: round"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 383.64312 225.161812 
+L 687.48048 225.161812 
+Q 695.82384 225.161812 695.82384 215.919249 
+L 695.82384 71.889305 
+Q 695.82384 62.646742 687.48048 62.646742 
+L 383.64312 62.646742 
+Q 375.29976 62.646742 375.29976 71.889305 
+L 375.29976 215.919249 
+Q 375.29976 225.161812 383.64312 225.161812 
+z
+" clip-path="url(#p83589cf222)" style="fill: #d55e00; fill-opacity: 0.075; stroke: #d55e00; stroke-width: 1.2; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 699.21316 145.829811 
+Q 707.641522 145.829811 714.504637 145.829811 
+" clip-path="url(#p83589cf222)" style="fill: none; stroke: #8a9aa7; stroke-width: 1.4; stroke-linecap: round"/>
+    <path d="M 709.304637 143.229811 
+L 714.504637 145.829811 
+L 709.304637 148.429811 
+L 709.304637 143.229811 
+z
+" clip-path="url(#p83589cf222)" style="fill: #8a9aa7; stroke: #8a9aa7; stroke-width: 1.4; stroke-linecap: round"/>
+   </g>
+   <g id="patch_6">
+    <path d="M 727.80672 225.161812 
+L 1031.64408 225.161812 
+Q 1039.98744 225.161812 1039.98744 215.919249 
+L 1039.98744 71.889305 
+Q 1039.98744 62.646742 1031.64408 62.646742 
+L 727.80672 62.646742 
+Q 719.46336 62.646742 719.46336 71.889305 
+L 719.46336 215.919249 
+Q 719.46336 225.161812 727.80672 225.161812 
+z
+" clip-path="url(#p83589cf222)" style="fill: #009e73; fill-opacity: 0.075; stroke: #009e73; stroke-width: 1.2; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_7">
+    <path d="M 39.47952 436.970552 
+L 343.31688 436.970552 
+Q 351.66024 436.970552 351.66024 427.727989 
+L 351.66024 283.698045 
+Q 351.66024 274.455482 343.31688 274.455482 
+L 39.47952 274.455482 
+Q 31.13616 274.455482 31.13616 283.698045 
+L 31.13616 427.727989 
+Q 31.13616 436.970552 39.47952 436.970552 
+z
+" clip-path="url(#p83589cf222)" style="fill: #cc79a7; fill-opacity: 0.075; stroke: #cc79a7; stroke-width: 1.2; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_8">
+    <path d="M 355.04956 357.638551 
+Q 363.477922 357.638551 370.341037 357.638551 
+" clip-path="url(#p83589cf222)" style="fill: none; stroke: #8a9aa7; stroke-width: 1.4; stroke-linecap: round"/>
+    <path d="M 365.141037 355.038551 
+L 370.341037 357.638551 
+L 365.141037 360.238551 
+L 365.141037 355.038551 
+z
+" clip-path="url(#p83589cf222)" style="fill: #8a9aa7; stroke: #8a9aa7; stroke-width: 1.4; stroke-linecap: round"/>
+   </g>
+   <g id="patch_9">
+    <path d="M 383.64312 436.970552 
+L 687.48048 436.970552 
+Q 695.82384 436.970552 695.82384 427.727989 
+L 695.82384 283.698045 
+Q 695.82384 274.455482 687.48048 274.455482 
+L 383.64312 274.455482 
+Q 375.29976 274.455482 375.29976 283.698045 
+L 375.29976 427.727989 
+Q 375.29976 436.970552 383.64312 436.970552 
+z
+" clip-path="url(#p83589cf222)" style="fill: #e69f00; fill-opacity: 0.075; stroke: #e69f00; stroke-width: 1.2; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_10">
+    <path d="M 699.21316 357.638551 
+Q 707.641522 357.638551 714.504637 357.638551 
+" clip-path="url(#p83589cf222)" style="fill: none; stroke: #8a9aa7; stroke-width: 1.4; stroke-linecap: round"/>
+    <path d="M 709.304637 355.038551 
+L 714.504637 357.638551 
+L 709.304637 360.238551 
+L 709.304637 355.038551 
+z
+" clip-path="url(#p83589cf222)" style="fill: #8a9aa7; stroke: #8a9aa7; stroke-width: 1.4; stroke-linecap: round"/>
+   </g>
+   <g id="patch_11">
+    <path d="M 727.80672 436.970552 
+L 1031.64408 436.970552 
+Q 1039.98744 436.970552 1039.98744 427.727989 
+L 1039.98744 283.698045 
+Q 1039.98744 274.455482 1031.64408 274.455482 
+L 727.80672 274.455482 
+Q 719.46336 274.455482 719.46336 283.698045 
+L 719.46336 427.727989 
+Q 719.46336 436.970552 727.80672 436.970552 
+z
+" clip-path="url(#p83589cf222)" style="fill: #56b4e9; fill-opacity: 0.075; stroke: #56b4e9; stroke-width: 1.2; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_12">
+    <path d="M 877.9872 232.553237 
+L 877.9872 254.753346 
+Q 877.9872 266.753346 865.9872 266.753346 
+L 193.224735 266.753346 
+" clip-path="url(#p83589cf222)" style="fill: none; stroke: #8a9aa7; stroke-width: 1.4; stroke-linecap: round"/>
+    <path d="M 198.424735 269.353346 
+L 193.224735 266.753346 
+L 198.424735 264.153346 
+L 198.424735 269.353346 
+z
+" clip-path="url(#p83589cf222)" style="fill: #8a9aa7; stroke: #8a9aa7; stroke-width: 1.4; stroke-linecap: round"/>
+   </g>
+   <g id="text_1">
+    <text style="fill: #0072b2; font: 700 10.5px 'DejaVu Sans'; text-anchor: start" x="48.51816" y="96.311614" transform="rotate(-0 48.51816 96.311614)">01  Observation + preprocessing</text>
+   </g>
+   <g id="text_2">
+    <text style="fill: #153047; font: 9.6px 'DejaVu Sans'" transform="translate(48.51816 141.571107)">2 active cameras / 3 computed slots</text>
+    <text style="fill: #153047; font: 9.6px 'DejaVu Sans'" transform="translate(48.51816 157.427157)">[224, 224] pixels per slot</text>
+    <text style="fill: #153047; font: 9.6px 'DejaVu Sans'" transform="translate(48.51816 173.283207)">DROID transforms + tokenization</text>
+   </g>
+   <g id="text_3">
+    <text style="fill: #d55e00; font: 700 10.5px 'DejaVu Sans'; text-anchor: start" x="392.68176" y="96.311614" transform="rotate(-0 392.68176 96.311614)">02  SigLIP vision encoder</text>
+   </g>
+   <g id="text_4">
+    <text style="fill: #153047; font: 9.6px 'DejaVu Sans'" transform="translate(392.68176 141.571107)">27 blocks × 3 slot forwards</text>
+    <text style="fill: #153047; font: 9.6px 'DejaVu Sans'" transform="translate(392.68176 157.427157)">Hidden width 1152</text>
+    <text style="fill: #153047; font: 9.6px 'DejaVu Sans'" transform="translate(392.68176 173.283207)">768 total visual tokens</text>
+   </g>
+   <g id="text_5">
+    <text style="fill: #009e73; font: 700 10.5px 'DejaVu Sans'; text-anchor: start" x="736.84536" y="96.311614" transform="rotate(-0 736.84536 96.311614)">03  Gemma language prefix</text>
+   </g>
+   <g id="text_6">
+    <text style="fill: #153047; font: 9.6px 'DejaVu Sans'" transform="translate(736.84536 141.571107)">18 blocks · width 2048</text>
+    <text style="fill: #153047; font: 9.6px 'DejaVu Sans'" transform="translate(736.84536 157.427157)">Padded prefix 968 tokens</text>
+    <text style="fill: #153047; font: 9.6px 'DejaVu Sans'" transform="translate(736.84536 173.283207)">One prefill; cache reused</text>
+   </g>
+   <g id="text_7">
+    <text style="fill: #cc79a7; font: 700 10.5px 'DejaVu Sans'; text-anchor: start" x="48.51816" y="308.120354" transform="rotate(-0 48.51816 308.120354)">04  Conditioning + noisy action</text>
+   </g>
+   <g id="text_8">
+    <text style="fill: #153047; font: 9.6px 'DejaVu Sans'" transform="translate(48.51816 353.379847)">Action width 32 → 1024</text>
+    <text style="fill: #153047; font: 9.6px 'DejaVu Sans'" transform="translate(48.51816 369.235897)">Sinusoidal time embedding + MLP</text>
+    <text style="fill: #153047; font: 9.6px 'DejaVu Sans'" transform="translate(48.51816 385.091947)">Adaptive RMSNorm conditioning</text>
+   </g>
+   <g id="text_9">
+    <text style="fill: #e69f00; font: 700 10.5px 'DejaVu Sans'; text-anchor: start" x="392.68176" y="308.120354" transform="rotate(-0 392.68176 308.120354)">05  Flow-matching action expert</text>
+   </g>
+   <g id="text_10">
+    <text style="fill: #153047; font: 9.6px 'DejaVu Sans'" transform="translate(392.68176 353.379847)">18 blocks × 10 denoise steps</text>
+    <text style="fill: #153047; font: 9.6px 'DejaVu Sans'" transform="translate(392.68176 369.235897)">50 action queries</text>
+    <text style="fill: #153047; font: 9.6px 'DejaVu Sans'" transform="translate(392.68176 385.091947)">Euler update outside step function</text>
+   </g>
+   <g id="text_11">
+    <text style="fill: #56b4e9; font: 700 10.5px 'DejaVu Sans'; text-anchor: start" x="736.84536" y="308.120354" transform="rotate(-0 736.84536 308.120354)">06  Action chunk + postprocessing</text>
+   </g>
+   <g id="text_12">
+    <text style="fill: #153047; font: 9.6px 'DejaVu Sans'" transform="translate(736.84536 353.379847)">Model output 50 × 32</text>
+    <text style="fill: #153047; font: 9.6px 'DejaVu Sans'" transform="translate(736.84536 369.235897)">Robot output 50 × 8</text>
+    <text style="fill: #153047; font: 9.6px 'DejaVu Sans'" transform="translate(736.84536 385.091947)">D2H + unnormalization</text>
+   </g>
+   <g id="text_13">
+    <text style="fill: #153047; font: 700 17px 'DejaVu Sans'; text-anchor: start" x="33.222" y="28.757344" transform="rotate(-0 33.222 28.757344)">π0.5 · source-verified execution topology</text>
+   </g>
+   <g id="text_14">
+    <text style="fill: #687e90; font: 9.5px 'DejaVu Sans'; text-anchor: start" x="33.222" y="53.404179" transform="rotate(-0 33.222 53.404179)">STATIC CONFIGURATION / CPU LOAD VALIDATION · box size and arrow length do not encode latency</text>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="p83589cf222">
+   <rect x="15.84" y="18.744567" width="1042.92" height="462.12816"/>
+  </clipPath>
+ </defs>
+</svg>
+</div><details class="export-info"><summary>원본 plot 파일 위치</summary><p>plots/pi05_static_architecture.png · plots/pi05_static_architecture.svg · plots/pi05_static_architecture.pdf</p><p class="small">이 보고서에는 그림 자체가 포함되어 있습니다. 위 경로는 workspace에서 PNG·SVG·PDF를 찾기 위한 기록이며 탐색에 필요하지 않습니다.</p></details></figure><details class="metadata" open><summary>실험 설정과 재현 정보</summary><div class="table-scroll"><table class=""><thead><tr><th>항목</th><th>기록값</th></tr></thead><tbody><tr><td>model</td><td>pi0.5</td></tr><tr><td>checkpoint_variant</td><td>official pi05_base</td></tr><tr><td>checkpoint</td><td>/home/myeonghyeon_cho/deeplearning_cse/final_project/checkpoints/pi05_base</td></tr><tr><td>checkpoint_url</td><td>gs://openpi-assets/checkpoints/pi05_base</td></tr><tr><td>checkpoint_manifest_sha256</td><td>96154ede7a573c72363c652ecfb7724289c3bfd6ab36c87d697c155449c693f0</td></tr><tr><td>source_repository</td><td>https://github.com/Physical-Intelligence/openpi</td></tr><tr><td>source_sha</td><td>215abfb217dbac7d5f1273282331b9b1866c0479</td></tr><tr><td>torch</td><td>2.10.0+cu130</td></tr><tr><td>transformers</td><td>4.53.2</td></tr><tr><td>device</td><td>cpu</td></tr><tr><td>parameter_count</td><td>3353433872</td></tr><tr><td>parameter_elements_by_dtype.torch.float32</td><td>119720608</td></tr><tr><td>parameter_elements_by_dtype.torch.bfloat16</td><td>3233713264</td></tr><tr><td>compile</td><td>False</td></tr><tr><td>attention.vlm</td><td>eager</td></tr><tr><td>attention.action_expert</td><td>eager</td></tr><tr><td>attention.vision</td><td>eager</td></tr><tr><td>weight_loading</td><td>Official Orbax -&gt; unmodified upstream conversion functions in RAM -&gt; strict=True; no random forward parameters</td></tr><tr><td>removed_unused_modules</td><td>[&quot;paligemma.lm_head&quot;, &quot;gemma_expert.lm_head&quot;]</td></tr><tr><td>normalization</td><td>official pi05_base/assets/droid quantiles; action first 8 dims</td></tr><tr><td>measurement_scope</td><td>CPU input transforms + H2D + native sample_actions + D2H + output transforms; excludes loading, environment, camera capture, RPC</td></tr><tr><td>important_limits</td><td>[&quot;Base checkpoint measured on synthetic inputs; no robot task success evaluated.&quot;, &quot;Openpi release implements flow-matching head only, not high-level semantic subtask generation.&quot;, &quot;Native GPU scalar while-loop control can synchronize each denoising step.&quot;, &quot;Masked cameras still run the complete vision encoder in official PyTorch source.&quot;, &quot;Unused token-output heads removed to avoid random non-forward parameters and extra memory.&quot;, &quot;Python 3.10 datetime.UTC alias supplied for upstream download metadata; model math unchanged.&quot;]</td></tr><tr><td>case.num_cameras</td><td>2</td></tr><tr><td>case.active_cameras</td><td>2</td></tr><tr><td>case.computed_image_slots</td><td>3</td></tr><tr><td>case.padded_image_slots</td><td>1</td></tr><tr><td>case.image_masks</td><td>[true, true, false]</td></tr><tr><td>case.batch_size</td><td>1</td></tr><tr><td>case.steps</td><td>10</td></tr><tr><td>case.seed</td><td>20261024</td></tr><tr><td>case.image_shape_each</td><td>[1, 3, 224, 224]</td></tr><tr><td>case.vision_tokens_each</td><td>256</td></tr><tr><td>case.vision_tokens_total</td><td>768</td></tr><tr><td>case.prompt_padded_length</td><td>200</td></tr><tr><td>case.prefix_padded_length</td><td>968</td></tr><tr><td>case.action_horizon</td><td>50</td></tr><tr><td>case.model_action_dim</td><td>32</td></tr><tr><td>case.robot_action_dim</td><td>8</td></tr><tr><td>case.input_kind</td><td>seeded synthetic RGB, fixed DROID state, real text tokenization</td></tr><tr><td>case.camera_sweep_semantics</td><td>attention-mask ablation only: official preprocessing always encodes all three image slots</td></tr><tr><td>case.noise</td><td>fresh native torch normal each call, seeded once per case</td></tr><tr><td>case.prompt_valid_lengths</td><td>[52]</td></tr><tr><td>cpu_load_seconds</td><td>16.53538680076599</td></tr><tr><td>cuda_initialized</td><td>False</td></tr><tr><td>all_parameters_and_buffers_materialized</td><td>True</td></tr><tr><td>hardware.gpu</td><td>NVIDIA Thor</td></tr><tr><td>hardware.status</td><td>Waiting for pre-existing GPU workloads to exit</td></tr></tbody></table></div><p class="small">원본 측정 파일: results/pi05.json</p></details><h3>구현·checkpoint 근거</h3><ul><li><a href="https://github.com/Physical-Intelligence/openpi/tree/215abfb217dbac7d5f1273282331b9b1866c0479" rel="noreferrer">openpi official source</a></li><li><a href="https://github.com/NVIDIA/Isaac-GR00T/tree/944fe70c4fd54e3fcb80a7d7258a328f9c061176" rel="noreferrer">GR00T official source</a></li><li><a href="https://huggingface.co/nvidia/GR00T-N1.7-3B/tree/2fc962b973bccdd5d8ce4f67cc63b264d6886495" rel="noreferrer">GR00T exact checkpoint</a></li><li><a href="https://github.com/Physical-Intelligence/openpi/blob/215abfb217dbac7d5f1273282331b9b1866c0479/README.md" rel="noreferrer">Official source README</a></li><li><a href="https://github.com/Physical-Intelligence/openpi/blob/215abfb217dbac7d5f1273282331b9b1866c0479/src/openpi/models_pytorch/pi0_pytorch.py" rel="noreferrer">Official Pi0 PyTorch execution</a></li><li><a href="https://github.com/Physical-Intelligence/openpi/blob/215abfb217dbac7d5f1273282331b9b1866c0479/src/openpi/models_pytorch/gemma_pytorch.py" rel="noreferrer">Official Gemma PyTorch composition</a></li><li><a href="https://github.com/Physical-Intelligence/openpi/blob/215abfb217dbac7d5f1273282331b9b1866c0479/src/openpi/models/gemma.py" rel="noreferrer">Gemma model dimensions</a></li><li><a href="https://github.com/Physical-Intelligence/openpi/blob/215abfb217dbac7d5f1273282331b9b1866c0479/src/openpi/models/pi0_config.py" rel="noreferrer">Official model config</a></li><li><a href="https://github.com/Physical-Intelligence/openpi/blob/215abfb217dbac7d5f1273282331b9b1866c0479/examples/convert_jax_model_to_pytorch.py" rel="noreferrer">Official conversion</a></li><li><a href="https://github.com/Physical-Intelligence/openpi/blob/215abfb217dbac7d5f1273282331b9b1866c0479/src/openpi/policies/droid_policy.py" rel="noreferrer">DROID preprocessing</a></li><li><a href="https://github.com/Physical-Intelligence/openpi/blob/215abfb217dbac7d5f1273282331b9b1866c0479/src/openpi/models/tokenizer.py" rel="noreferrer">Tokenization</a></li><li><a href="https://arxiv.org/abs/2504.16054" rel="noreferrer">Pi0.5 paper</a></li><li><a href="https://www.pi.website/research/knowledge_insulation" rel="noreferrer">Knowledge Insulation</a></li></ul><details class="metadata"><summary>소스 기반 구조·CPU 검증 기록 (GPU latency 아님)</summary><div class="table-scroll"><table class=""><thead><tr><th>Evidence file</th><th>Path</th></tr></thead><tbody><tr><td>architecture_source_file</td><td>research/pi05_architecture.json</td></tr><tr><td>cpu_validation_source_file</td><td>research/pi05_cpu_load_validation.json</td></tr></tbody></table></div><h3>workload</h3><div class="table-scroll"><table class=""><thead><tr><th>항목</th><th>검증된 기록</th></tr></thead><tbody><tr><td>workload.checkpoint_variant</td><td>pi05_base with DROID preprocessing</td></tr><tr><td>workload.batch</td><td>1</td></tr><tr><td>workload.active_cameras</td><td>2</td></tr><tr><td>workload.computed_camera_slots</td><td>3</td></tr><tr><td>workload.padded_camera_slots</td><td>1</td></tr><tr><td>workload.resolution</td><td>[224, 224]</td></tr><tr><td>workload.vision_tokens</td><td>768</td></tr><tr><td>workload.valid_prompt_tokens</td><td>52</td></tr><tr><td>workload.prompt_padding_length</td><td>200</td></tr><tr><td>workload.prefix_length</td><td>968</td></tr><tr><td>workload.action_horizon</td><td>50</td></tr><tr><td>workload.model_action_dim</td><td>32</td></tr><tr><td>workload.robot_action_dim</td><td>8</td></tr><tr><td>workload.NFE</td><td>10</td></tr><tr><td>workload.attention</td><td>eager all branches</td></tr><tr><td>workload.compilation</td><td>False</td></tr><tr><td>workload.input_kind</td><td>seeded synthetic RGB and fixed DROID state; real SentencePiece tokens</td></tr></tbody></table></div><h3>parameters</h3><div class="table-scroll"><table class=""><thead><tr><th>항목</th><th>검증된 기록</th></tr></thead><tbody><tr><td>parameters.total</td><td>3353433872</td></tr><tr><td>parameters.vision</td><td>412442352</td></tr><tr><td>parameters.multimodal_projector</td><td>2361344</td></tr><tr><td>parameters.language</td><td>2508531712</td></tr><tr><td>parameters.action_expert_including_adaptive_norms</td><td>427932672</td></tr><tr><td>parameters.outer_action_time_projection</td><td>2165792</td></tr><tr><td>parameters.dtype_elements.bfloat16</td><td>3233713264</td></tr><tr><td>parameters.dtype_elements.float32</td><td>119720608</td></tr></tbody></table></div><h3>scope</h3><div class="table-scroll"><table class=""><thead><tr><th>항목</th><th>검증된 기록</th></tr></thead><tbody><tr><td>scope</td><td>[&quot;CPU preprocessing&quot;, &quot;host/device transfers&quot;, &quot;native sample_actions&quot;, &quot;output unnormalization&quot;]</td></tr></tbody></table></div><h3>excluded</h3><div class="table-scroll"><table class=""><thead><tr><th>항목</th><th>검증된 기록</th></tr></thead><tbody><tr><td>excluded</td><td>[&quot;checkpoint loading/conversion&quot;, &quot;warmup&quot;, &quot;RPC&quot;, &quot;camera capture&quot;, &quot;robot simulation&quot;, &quot;actuator execution&quot;, &quot;high-level semantic planner&quot;, &quot;autoregressive action tokens&quot;]</td></tr></tbody></table></div><h3>deviations</h3><div class="table-scroll"><table class=""><thead><tr><th>항목</th><th>검증된 기록</th></tr></thead><tbody><tr><td>deviations</td><td>[&quot;Explicit eager execution instead of config default torch.compile(max-autotune)&quot;, &quot;Unused token-output heads removed; every remaining parameter strictly loaded&quot;, &quot;Meta-only construction plus official rotary-buffer reconstruction&quot;, &quot;Python3.10 datetime.UTC compatibility alias; model math unchanged&quot;]</td></tr></tbody></table></div><h3>pitfalls</h3><div class="table-scroll"><table class=""><thead><tr><th>항목</th><th>검증된 기록</th></tr></thead><tbody><tr><td>pitfalls</td><td>[&quot;Masked camera slots are still encoded; camera count is not compute scaling here&quot;, &quot;GPU scalar loop condition may synchronize once per step&quot;, &quot;3.353B forward parameters differs from constructor3.616B because unused random expert lm_head omitted&quot;, &quot;gemma_300m expert actual427.9M with adaptive norms&quot;, &quot;CUDA event spans include CPU launch gaps and profiler overhead; not kernel busy time&quot;, &quot;50-action chunk latency does not equal robot control tick&quot;, &quot;No task-success or cross-model controlled quality comparison&quot;]</td></tr></tbody></table></div></details></section><section class="panel" id="methods" data-view="methods"><h2>측정 방법과 정확한 읽는 법</h2>
+<h3>서로 다른 세 가지 시간을 분리합니다</h3><p><strong>Host wall time</strong>은 기록된 측정 경계에서 host timer로 측정한 경과시간입니다. CUDA 작업 완료를 동기화한 기준 실험만 비교 대상으로 사용합니다. 전처리·tokenization·device transfer·후처리의 포함 여부는 각 모델의 실험 메타데이터를 확인해야 합니다.</p><p><strong>CUDA-stream span</strong>은 CUDA event 사이의 stream 경과시간입니다. kernel이 실제 실행되는 시간뿐 아니라 host가 다음 kernel을 launch할 때까지의 빈 구간도 포함할 수 있습니다. <strong>Self CUDA kernel duration</strong>은 torch.profiler가 operator에 귀속한 kernel duration입니다. 이 세 측정량의 차이를 곧바로 CPU overhead라고 단정하지 않습니다.</p>
+<h3>계층 합산 규칙</h3><p>Inclusive span은 자식 실행을 포함합니다. Exclusive/residual은 부모 inclusive에서 직접 자식 inclusive 합을 뺀 구간입니다. 동일 깊이의 겹치지 않는 형제와 부모 residual만 더할 수 있습니다. 부모와 자식을 함께 더하면 중복 계산입니다. 자식 합이 부모를 유의하게 초과하는 경우 경고를 표시하고 가산 분해 그림에서 제외합니다. Stream concurrency가 있다면 event span도 단순 가산이 성립하지 않을 수 있습니다.</p>
+<h3>표본과 통계</h3><p>표에는 유효한 원본 관측 수 n, 평균, 중앙값, p95, p99, 표본 표준편차를 표시합니다. 분위수는 선형 보간이며 작은 n의 p99를 안정적인 tail SLO로 해석하지 않습니다. n≥10에서만 2,000회 비모수 bootstrap으로 median의 95% percentile 구간을 제공합니다. 이 구간은 독립·동일 분포 표본 가정에 의존하고 GPU 온도·clock·반복 간 상관을 보정하지 않습니다. 실측 이상치를 임의로 제거하지 않습니다.</p>
+<h3>비교 범위와 재현성</h3><p>모델 checkpoint, 소스 revision, precision, attention backend, image 크기·개수, text 길이, action horizon, batch size, denoising steps, warmup과 repetition 수가 모두 속도에 영향을 줍니다. 각 모델 기본값을 사용한 결과와 동일 설정으로 통제한 비교를 구분해야 합니다. 이 보고서는 기록된 workload의 latency 분석이며 로봇 task 성공률이나 행동 품질 평가가 아닙니다.</p><p>보고서의 그림은 실제 입력 JSON에 있는 관측만 사용합니다. 기본 화면·모델 선택·계층 막대·모든 그림은 이 HTML 한 파일에 포함되어 있으며 서버와 네트워크 없이 볼 수 있습니다. JavaScript가 차단되어도 모든 결과가 표시되고 native 펼치기/접기가 작동합니다.</p>
+<h3>원본 관측</h3><p>측정 JSON 전체를 이 파일에 포함했습니다. 아래 버튼은 네트워크 없이 JSON을 다운로드합니다. 원본 파일과 SVG·PDF·PNG는 workspace에 별도로 보존됩니다.</p><button id="download-data" class="js-only" type="button">포함된 측정 JSON 저장</button>
+</section><footer class="footer">Generated from preserved measurement JSON. Each plotted value must be traced to an actual observation. 보고서 생성 자체는 GPU를 사용하지 않습니다.</footer></main><script id="measurement-data" type="application/json">[{"schema_version": 1, "model": {"id": "groot_n17", "label": "GR00T N1.7", "checkpoint": "nvidia/GR00T-N1.7-3B", "revision": "2fc962b973bccdd5d8ce4f67cc63b264d6886495"}, "status": "waiting_gpu", "reason": "기존 GPU 작업 PID 432277 / 432279가 종료될 때까지 대기 중. CUDA 초기화 및 GPU 추론은 시작하지 않았습니다.", "metadata": {"model": "GR00T N1.7", "checkpoint": "nvidia/GR00T-N1.7-3B", "checkpoint_revision": "2fc962b973bccdd5d8ce4f67cc63b264d6886495", "source_revision": "944fe70c4fd54e3fcb80a7d7258a328f9c061176", "backbone_checkpoint": "nvidia/Cosmos-Reason2-2B", "backbone_revision": "9ce19a195e423419c349abfc86fd07178b230561", "device": "cpu", "dtype": "torch.bfloat16", "attention": "sdpa", "attention_runtime_config": {"vision": "sdpa", "language": "sdpa", "dit_processors": ["AttnProcessor2_0"], "vl_adapter_processors": ["AttnProcessor2_0"], "note": "Requested/configured runtime dispatch; actual CUDA kernel is identified from CUPTI trace after GPU admission."}, "compile": false, "implementation": "official PyTorch eager inference with SDPA override", "loading": {"strict_key_validation": true, "loaded_tensors": 1031, "missing_keys": [], "unexpected_keys": [], "checkpoint_parameter_elements_by_dtype": {"torch.bfloat16": 3455180928}, "tied_embedding_head_values_checked": true, "meta_tensors_remaining": [], "random_parameters_used": false}, "checkpoint_config": {"action_horizon": 40, "add_pos_embed": true, "apply_sincos_state_encoding": false, "architectures": ["Gr00tN1d7"], "attn_dropout": 0.2, "backbone_embedding_dim": 2048, "color_jitter_params": {"brightness": 0.3, "contrast": 0.4, "hue": 0.08, "saturation": 0.5}, "crop_fraction": 0.95, "diffusion_model_cfg": {"attention_head_dim": 48, "dropout": 0.2, "final_dropout": true, "interleave_self_attention": true, "norm_type": "ada_norm", "num_attention_heads": 32, "num_layers": 32, "output_dim": 1024, "positional_embeddings": null}, "dtype": "bfloat16", "exclude_state": false, "formalize_language": true, "hidden_size": 1024, "image_crop_size": [230, 230], "image_target_size": [256, 256], "letter_box_transform": false, "load_bf16": true, "max_action_dim": 132, "max_num_embodiments": 32, "max_seq_len": 1024, "max_state_dim": 132, "model_dtype": "bfloat16", "model_type": "Gr00tN1d7", "noise_beta_alpha": 1.5, "noise_beta_beta": 1.0, "noise_s": 0.999, "num_inference_timesteps": 4, "num_timestep_buckets": 1000, "random_history_crop": true, "random_rotation_angle": 0, "reproject_vision": false, "rtc_ramp_rate": 6.0, "select_layer": 16, "shortest_image_edge": 256, "state_dropout_prob": 0.2, "state_gaussian_noise_std": 0.0, "transformers_version": "4.57.1", "tune_diffusion_model": true, "tune_linear": true, "tune_llm": true, "tune_projector": true, "tune_top_llm_layers": 0, "tune_visual": true, "tune_vlln": true, "use_albumentations": true, "use_alternate_vl_dit": true, "use_flash_attention": true, "use_future_tokens": false, "use_mean_std": false, "use_percentiles": true, "use_vl_self_attention": true, "use_vlln": true, "vl_self_attention_cfg": {"attention_head_dim": 64, "dropout": 0.2, "final_dropout": true, "num_attention_heads": 32, "num_layers": 4, "positional_embeddings": null}, "model_name": "nvidia/Cosmos-Reason2-2B"}, "parameter_count": 3144016000, "runtime_versions": {"torch": "2.10.0+cu130", "torchvision": "0.25.0+cu130", "transformers": "4.57.3", "diffusers": "0.35.1", "albumentations": "1.4.18", "numpy": "1.26.4"}, "vision_transformer_blocks": 24, "language_transformer_blocks": 16, "diffusion_transformer_blocks": 32, "vl_adapter_transformer_blocks": 4, "case": {"batch_size": 1, "num_cameras": 1, "history_frames": 2, "images_per_sample": 2, "native_video_configuration": true, "input_source": "deterministic synthetic RGB uint8; checkpoint mean robot state; fixed instruction", "embodiment": "real_g1_relative_eef_relative_joints", "embodiment_id": 25, "input_resolution": [256, 256], "processor_crop_resolution": [230, 230], "image_grid_thw": [[1, 16, 16], [1, 16, 16]], "vision_patch_tokens_total_batch": 512, "image_tokens_per_sample": [128], "vlm_sequence_length": 148, "valid_tokens_per_sample": [148], "input_tensor_shapes": {"state": [1, 1, 132], "input_ids": [1, 148], "attention_mask": [1, 148], "pixel_values": [512, 1536], "image_grid_thw": [2, 3], "embodiment_id": [1]}, "steps": 4, "action_horizon": 40, "padded_action_dim": 132, "seed": 20261024}, "scope": "CPU observation preprocessing + host/device preparation + official full VLA inference + D2H + action denormalization; excludes model loading, disk I/O, transport, control execution", "modifications_from_official_policy": ["SDPA explicitly selected instead of checkpoint's FlashAttention2 preference; no architecture or trained weights changed.", "Exact complete GR00T checkpoint loaded through meta+assign with strict key/shape validation and verified tied weights; avoids redundant Cosmos pretrained weight download.", "Inference modules imported without training registry side effects; Python3.10 and torch2.10+cu130 reused from the same read-only base runtime as pi0.5, instead of official Python3.12/torch2.9 environment.", "Input and output preprocessing follow official Gr00tPolicy._get_action via native VLAStepData, processor, collator, BF16 conversion and FP32 decode; network serving and input validation wrapper are excluded."], "denoise_step_timing_scope": "Per-step DiT transformer forward only; action encoder, positional embedding, action decoder and Euler update are separate siblings within denoising_loop, not included in denoise_step_transformer.", "steps_scope": "DiT only", "cpu_only_validation": {"cuda_initialized": false, "cases": [{"case": {"batch_size": 1, "num_cameras": 1, "history_frames": 2, "images_per_sample": 2, "native_video_configuration": true, "input_source": "deterministic synthetic RGB uint8; checkpoint mean robot state; fixed instruction", "embodiment": "real_g1_relative_eef_relative_joints", "embodiment_id": 25, "input_resolution": [256, 256], "processor_crop_resolution": [230, 230], "image_grid_thw": [[1, 16, 16], [1, 16, 16]], "vision_patch_tokens_total_batch": 512, "image_tokens_per_sample": [128], "vlm_sequence_length": 148, "valid_tokens_per_sample": [148], "input_tensor_shapes": {"state": [1, 1, 132], "input_ids": [1, 148], "attention_mask": [1, 148], "pixel_values": [512, 1536], "image_grid_thw": [2, 3], "embodiment_id": [1]}, "steps": 4, "action_horizon": 40, "padded_action_dim": 132, "seed": 20261024}, "postprocess_finite": {"left_wrist_eef_9d": true, "right_wrist_eef_9d": true, "left_hand": true, "right_hand": true, "left_arm": true, "right_arm": true, "waist": true, "base_height_command": true, "navigate_command": true}, "decoded_action_shapes": {"left_wrist_eef_9d": [1, 40, 9], "right_wrist_eef_9d": [1, 40, 9], "left_hand": [1, 40, 7], "right_hand": [1, 40, 7], "left_arm": [1, 40, 7], "right_arm": [1, 40, 7], "waist": [1, 40, 3], "base_height_command": [1, 40, 1], "navigate_command": [1, 40, 3]}}, {"case": {"batch_size": 1, "num_cameras": 1, "history_frames": 1, "images_per_sample": 1, "native_video_configuration": false, "input_source": "deterministic synthetic RGB uint8; checkpoint mean robot state; fixed instruction", "embodiment": "real_g1_relative_eef_relative_joints", "embodiment_id": 25, "input_resolution": [256, 256], "processor_crop_resolution": [230, 230], "image_grid_thw": [[1, 16, 16]], "vision_patch_tokens_total_batch": 256, "image_tokens_per_sample": [64], "vlm_sequence_length": 82, "valid_tokens_per_sample": [82], "input_tensor_shapes": {"state": [1, 1, 132], "input_ids": [1, 82], "attention_mask": [1, 82], "pixel_values": [256, 1536], "image_grid_thw": [1, 3], "embodiment_id": [1]}, "steps": 4, "action_horizon": 40, "padded_action_dim": 132, "seed": 20261024}, "postprocess_finite": {"left_wrist_eef_9d": true, "right_wrist_eef_9d": true, "left_hand": true, "right_hand": true, "left_arm": true, "right_arm": true, "waist": true, "base_height_command": true, "navigate_command": true}, "decoded_action_shapes": {"left_wrist_eef_9d": [1, 40, 9], "right_wrist_eef_9d": [1, 40, 9], "left_hand": [1, 40, 7], "right_hand": [1, 40, 7], "left_arm": [1, 40, 7], "right_arm": [1, 40, 7], "waist": [1, 40, 3], "base_height_command": [1, 40, 1], "navigate_command": [1, 40, 3]}}, {"case": {"batch_size": 2, "num_cameras": 3, "history_frames": 2, "images_per_sample": 6, "native_video_configuration": false, "input_source": "deterministic synthetic RGB uint8; checkpoint mean robot state; fixed instruction", "embodiment": "real_g1_relative_eef_relative_joints", "embodiment_id": 25, "input_resolution": [256, 256], "processor_crop_resolution": [230, 230], "image_grid_thw": [[1, 16, 16], [1, 16, 16], [1, 16, 16], [1, 16, 16], [1, 16, 16], [1, 16, 16], [1, 16, 16], [1, 16, 16], [1, 16, 16], [1, 16, 16], [1, 16, 16], [1, 16, 16]], "vision_patch_tokens_total_batch": 3072, "image_tokens_per_sample": [384, 384], "vlm_sequence_length": 412, "valid_tokens_per_sample": [412, 412], "input_tensor_shapes": {"state": [2, 1, 132], "input_ids": [2, 412], "attention_mask": [2, 412], "pixel_values": [3072, 1536], "image_grid_thw": [12, 3], "embodiment_id": [2]}, "steps": 4, "action_horizon": 40, "padded_action_dim": 132, "seed": 20261024}, "postprocess_finite": {"left_wrist_eef_9d": true, "right_wrist_eef_9d": true, "left_hand": true, "right_hand": true, "left_arm": true, "right_arm": true, "waist": true, "base_height_command": true, "navigate_command": true}, "decoded_action_shapes": {"left_wrist_eef_9d": [2, 40, 9], "right_wrist_eef_9d": [2, 40, 9], "left_hand": [2, 40, 7], "right_hand": [2, 40, 7], "left_arm": [2, 40, 7], "right_arm": [2, 40, 7], "waist": [2, 40, 3], "base_height_command": [2, 40, 1], "navigate_command": [2, 40, 3]}}], "model_forward_executed": false}, "hardware": {"gpu": "NVIDIA Thor", "status": "Waiting for pre-existing GPU workloads to exit"}, "provenance": [{"label": "openpi official source", "url": "https://github.com/Physical-Intelligence/openpi/tree/215abfb217dbac7d5f1273282331b9b1866c0479"}, {"label": "GR00T official source", "url": "https://github.com/NVIDIA/Isaac-GR00T/tree/944fe70c4fd54e3fcb80a7d7258a328f9c061176"}, {"label": "GR00T exact checkpoint", "url": "https://huggingface.co/nvidia/GR00T-N1.7-3B/tree/2fc962b973bccdd5d8ce4f67cc63b264d6886495"}]}, "end_to_end": {}, "limitations": ["아직 latency 실측값이 없습니다. 구조/설정 정보는 공식 코드와 CPU 가중치 로딩 검증 결과입니다."], "source_file": "results/groot_n17.json", "configuration_evidence": {"architecture": {"model": "GR00T N1.7", "source_repository": "https://github.com/NVIDIA/Isaac-GR00T", "source_revision": "944fe70c4fd54e3fcb80a7d7258a328f9c061176", "checkpoint_repository": "nvidia/GR00T-N1.7-3B", "checkpoint_revision": "2fc962b973bccdd5d8ce4f67cc63b264d6886495", "cosmos_revision": "9ce19a195e423419c349abfc86fd07178b230561", "sources": {"checkpoint_config": "https://huggingface.co/nvidia/GR00T-N1.7-3B/blob/2fc962b973bccdd5d8ce4f67cc63b264d6886495/config.json", "checkpoint_weight_index": "https://huggingface.co/nvidia/GR00T-N1.7-3B/blob/2fc962b973bccdd5d8ce4f67cc63b264d6886495/model.safetensors.index.json", "checkpoint_processor": "https://huggingface.co/nvidia/GR00T-N1.7-3B/blob/2fc962b973bccdd5d8ce4f67cc63b264d6886495/processor_config.json", "inference": "https://github.com/NVIDIA/Isaac-GR00T/blob/944fe70c4fd54e3fcb80a7d7258a328f9c061176/gr00t/model/gr00t_n1d7/gr00t_n1d7.py", "backbone": "https://github.com/NVIDIA/Isaac-GR00T/blob/944fe70c4fd54e3fcb80a7d7258a328f9c061176/gr00t/model/modules/qwen3_backbone.py", "dit": "https://github.com/NVIDIA/Isaac-GR00T/blob/944fe70c4fd54e3fcb80a7d7258a328f9c061176/gr00t/model/modules/dit.py", "processor": "https://github.com/NVIDIA/Isaac-GR00T/blob/944fe70c4fd54e3fcb80a7d7258a328f9c061176/gr00t/model/gr00t_n1d7/processing_gr00t_n1d7.py", "configuration_defaults": "https://github.com/NVIDIA/Isaac-GR00T/blob/944fe70c4fd54e3fcb80a7d7258a328f9c061176/gr00t/configs/model/gr00t_n1d7.py"}, "actual_checkpoint": {"action_horizon": 40, "add_pos_embed": true, "apply_sincos_state_encoding": false, "architectures": ["Gr00tN1d7"], "attn_dropout": 0.2, "backbone_embedding_dim": 2048, "color_jitter_params": {"brightness": 0.3, "contrast": 0.4, "hue": 0.08, "saturation": 0.5}, "crop_fraction": 0.95, "diffusion_model_cfg": {"attention_head_dim": 48, "dropout": 0.2, "final_dropout": true, "interleave_self_attention": true, "norm_type": "ada_norm", "num_attention_heads": 32, "num_layers": 32, "output_dim": 1024, "positional_embeddings": null}, "dtype": "bfloat16", "exclude_state": false, "formalize_language": true, "hidden_size": 1024, "image_crop_size": [230, 230], "image_target_size": [256, 256], "letter_box_transform": false, "load_bf16": true, "max_action_dim": 132, "max_num_embodiments": 32, "max_seq_len": 1024, "max_state_dim": 132, "model_dtype": "bfloat16", "model_type": "Gr00tN1d7", "noise_beta_alpha": 1.5, "noise_beta_beta": 1.0, "noise_s": 0.999, "num_inference_timesteps": 4, "num_timestep_buckets": 1000, "random_history_crop": true, "random_rotation_angle": 0, "reproject_vision": false, "rtc_ramp_rate": 6.0, "select_layer": 16, "shortest_image_edge": 256, "state_dropout_prob": 0.2, "state_gaussian_noise_std": 0.0, "transformers_version": "4.57.1", "tune_diffusion_model": true, "tune_linear": true, "tune_llm": true, "tune_projector": true, "tune_top_llm_layers": 0, "tune_visual": true, "tune_vlln": true, "use_albumentations": true, "use_alternate_vl_dit": true, "use_flash_attention": true, "use_future_tokens": false, "use_mean_std": false, "use_percentiles": true, "use_vl_self_attention": true, "use_vlln": true, "vl_self_attention_cfg": {"attention_head_dim": 64, "dropout": 0.2, "final_dropout": true, "num_attention_heads": 32, "num_layers": 4, "positional_embeddings": null}, "model_name": "nvidia/Cosmos-Reason2-2B"}, "important_default_mismatches": [{"field": "select_layer", "source_default": 12, "actual_checkpoint": 16}, {"field": "diffusion_model_cfg.num_layers", "source_default": 16, "actual_checkpoint": 32}, {"field": "load_bf16", "source_default": false, "actual_checkpoint": true}], "backbone_config": {"architectures": ["Qwen3VLForConditionalGeneration"], "image_token_id": 151655, "model_type": "qwen3_vl", "text_config": {"attention_bias": false, "attention_dropout": 0.0, "bos_token_id": 151643, "dtype": "bfloat16", "eos_token_id": 151645, "head_dim": 128, "hidden_act": "silu", "hidden_size": 2048, "initializer_range": 0.02, "intermediate_size": 6144, "max_position_embeddings": 262144, "model_type": "qwen3_vl_text", "num_attention_heads": 16, "num_hidden_layers": 28, "num_key_value_heads": 8, "rms_norm_eps": 1e-06, "rope_scaling": {"mrope_interleaved": true, "mrope_section": [24, 20, 20], "rope_type": "default"}, "rope_theta": 5000000, "tie_word_embeddings": true, "use_cache": true, "vocab_size": 151936}, "tie_word_embeddings": true, "transformers_version": "4.57.0.dev0", "video_token_id": 151656, "vision_config": {"deepstack_visual_indexes": [5, 11, 17], "depth": 24, "hidden_act": "gelu_pytorch_tanh", "hidden_size": 1024, "in_channels": 3, "initializer_range": 0.02, "intermediate_size": 4096, "model_type": "qwen3_vl", "num_heads": 16, "num_position_embeddings": 2304, "out_hidden_size": 2048, "patch_size": 16, "spatial_merge_size": 2, "temporal_patch_size": 2}, "vision_end_token_id": 151653, "vision_start_token_id": 151652}, "primary_workload": {"embodiment": "real_g1_relative_eef_relative_joints", "projector_id": 25, "batch_size": 1, "cameras": 1, "history_frames": 2, "image_temporal_delta_indices": [-20, 0], "raw_image_size": [256, 256], "input_type": "synthetic RGB uint8, checkpoint mean state, fixed instruction", "steps": 4, "precision": "bfloat16", "attention": "PyTorch SDPA", "compilation": false}, "flow_hierarchy": {"preprocessing": ["state percentile normalization and zero padding to132", "image transform: native checkpoint eval path", "chat template and image+text tokenizer"], "input_transfer": ["move all floating tensors to BF16 on target device", "move integer inputs to target device"], "backbone": ["Qwen vision patch Conv3D;24 transformer blocks; spatial merger plus3 deep-stack mergers", "Qwen language embeddings;16 retained decoder blocks; final RMSNorm", "LM head vocabulary projection (official code computes logits even though action policy reads hidden states)"], "conditioning": ["vision-language LayerNorm", "4 VL self-attention transformer blocks", "embodiment-indexed state MLP:132→1024→1536"], "denoising_loop": {"repeat": 4, "children": ["embodiment action+time encoder:132→1536", "learned action position embeddings", "concatenate1 state token+40 action tokens", "DiT timestep encoder", "32 DiT blocks, alternating masked cross-attention and self-attention", "DiT output normalization/modulation/projection1536→1024", "embodiment action decoder1024→1024→132", "Euler action update"]}, "postprocessing": ["GPU→CPU float32 copy of40×132 normalized action", "split native joint groups", "percentile denormalization and relative→absolute robot action conversion"]}, "dit_block_schedule": {"query_tokens": 41, "hidden_width": 1536, "attention_heads": 32, "head_dim": 48, "feed_forward_inner_dim": 6144, "per_step": {"self_attention_blocks": 16, "text_cross_attention_blocks": 8, "image_cross_attention_blocks": 8}, "primary_total_block_calls": 128, "cross_attention_does_not_physically_prune_tokens": true, "cross_attention_kv_cached_across_steps": false}, "interpretation": ["Chunk latency is observation-to-full40-action prediction; dividing by40 does not give robot control-loop response latency.", "Native comparison with pi0.5 differs in image count/history, action horizon, state/action dimensions and denoising steps. Do not label latency ratio architectural speedup.", "Synthetic inputs test runtime and execution shapes, not task success.", "Increasing camera count is an explicitly synthetic modality extension, not a trained embodiment guarantee.", "Changing denoising steps changes computation and potentially policy quality; no quality conclusions follow from latency.", "Reference PyTorch eager SDPA result is not TensorRT, FlashAttention2, torch.compile or NVIDIA published headline performance."]}, "architecture_source_file": "research/groot_architecture.json", "cpu_validation": {"model": "GR00T N1.7", "checkpoint": "nvidia/GR00T-N1.7-3B", "checkpoint_revision": "2fc962b973bccdd5d8ce4f67cc63b264d6886495", "source_revision": "944fe70c4fd54e3fcb80a7d7258a328f9c061176", "backbone_checkpoint": "nvidia/Cosmos-Reason2-2B", "backbone_revision": "9ce19a195e423419c349abfc86fd07178b230561", "device": "cpu", "dtype": "torch.bfloat16", "attention": "sdpa", "attention_runtime_config": {"vision": "sdpa", "language": "sdpa", "dit_processors": ["AttnProcessor2_0"], "vl_adapter_processors": ["AttnProcessor2_0"], "note": "Requested/configured runtime dispatch; actual CUDA kernel is identified from CUPTI trace after GPU admission."}, "compile": false, "implementation": "official PyTorch eager inference with SDPA override", "loading": {"strict_key_validation": true, "loaded_tensors": 1031, "missing_keys": [], "unexpected_keys": [], "checkpoint_parameter_elements_by_dtype": {"torch.bfloat16": 3455180928}, "tied_embedding_head_values_checked": true, "meta_tensors_remaining": [], "random_parameters_used": false}, "checkpoint_config": {"action_horizon": 40, "add_pos_embed": true, "apply_sincos_state_encoding": false, "architectures": ["Gr00tN1d7"], "attn_dropout": 0.2, "backbone_embedding_dim": 2048, "color_jitter_params": {"brightness": 0.3, "contrast": 0.4, "hue": 0.08, "saturation": 0.5}, "crop_fraction": 0.95, "diffusion_model_cfg": {"attention_head_dim": 48, "dropout": 0.2, "final_dropout": true, "interleave_self_attention": true, "norm_type": "ada_norm", "num_attention_heads": 32, "num_layers": 32, "output_dim": 1024, "positional_embeddings": null}, "dtype": "bfloat16", "exclude_state": false, "formalize_language": true, "hidden_size": 1024, "image_crop_size": [230, 230], "image_target_size": [256, 256], "letter_box_transform": false, "load_bf16": true, "max_action_dim": 132, "max_num_embodiments": 32, "max_seq_len": 1024, "max_state_dim": 132, "model_dtype": "bfloat16", "model_type": "Gr00tN1d7", "noise_beta_alpha": 1.5, "noise_beta_beta": 1.0, "noise_s": 0.999, "num_inference_timesteps": 4, "num_timestep_buckets": 1000, "random_history_crop": true, "random_rotation_angle": 0, "reproject_vision": false, "rtc_ramp_rate": 6.0, "select_layer": 16, "shortest_image_edge": 256, "state_dropout_prob": 0.2, "state_gaussian_noise_std": 0.0, "transformers_version": "4.57.1", "tune_diffusion_model": true, "tune_linear": true, "tune_llm": true, "tune_projector": true, "tune_top_llm_layers": 0, "tune_visual": true, "tune_vlln": true, "use_albumentations": true, "use_alternate_vl_dit": true, "use_flash_attention": true, "use_future_tokens": false, "use_mean_std": false, "use_percentiles": true, "use_vl_self_attention": true, "use_vlln": true, "vl_self_attention_cfg": {"attention_head_dim": 64, "dropout": 0.2, "final_dropout": true, "num_attention_heads": 32, "num_layers": 4, "positional_embeddings": null}, "model_name": "nvidia/Cosmos-Reason2-2B"}, "parameter_count": 3144016000, "runtime_versions": {"torch": "2.10.0+cu130", "torchvision": "0.25.0+cu130", "transformers": "4.57.3", "diffusers": "0.35.1", "albumentations": "1.4.18", "numpy": "1.26.4"}, "vision_transformer_blocks": 24, "language_transformer_blocks": 16, "diffusion_transformer_blocks": 32, "vl_adapter_transformer_blocks": 4, "case": {"batch_size": 1, "num_cameras": 1, "history_frames": 2, "images_per_sample": 2, "native_video_configuration": true, "input_source": "deterministic synthetic RGB uint8; checkpoint mean robot state; fixed instruction", "embodiment": "real_g1_relative_eef_relative_joints", "embodiment_id": 25, "input_resolution": [256, 256], "processor_crop_resolution": [230, 230], "image_grid_thw": [[1, 16, 16], [1, 16, 16]], "vision_patch_tokens_total_batch": 512, "image_tokens_per_sample": [128], "vlm_sequence_length": 148, "valid_tokens_per_sample": [148], "input_tensor_shapes": {"state": [1, 1, 132], "input_ids": [1, 148], "attention_mask": [1, 148], "pixel_values": [512, 1536], "image_grid_thw": [2, 3], "embodiment_id": [1]}, "steps": 4, "action_horizon": 40, "padded_action_dim": 132, "seed": 20261024}, "scope": "CPU observation preprocessing + host/device preparation + official full VLA inference + D2H + action denormalization; excludes model loading, disk I/O, transport, control execution", "modifications_from_official_policy": ["SDPA explicitly selected instead of checkpoint's FlashAttention2 preference; no architecture or trained weights changed.", "Exact complete GR00T checkpoint loaded through meta+assign with strict key/shape validation and verified tied weights; avoids redundant Cosmos pretrained weight download.", "Inference modules imported without training registry side effects; Python3.10 and torch2.10+cu130 reused from the same read-only base runtime as pi0.5, instead of official Python3.12/torch2.9 environment.", "Input and output preprocessing follow official Gr00tPolicy._get_action via native VLAStepData, processor, collator, BF16 conversion and FP32 decode; network serving and input validation wrapper are excluded."], "denoise_step_timing_scope": "Per-step DiT transformer forward only; action encoder, positional embedding, action decoder and Euler update are separate siblings within denoising_loop, not included in denoise_step_transformer.", "steps_scope": "DiT only", "cpu_only_validation": {"cuda_initialized": false, "cases": [{"case": {"batch_size": 1, "num_cameras": 1, "history_frames": 2, "images_per_sample": 2, "native_video_configuration": true, "input_source": "deterministic synthetic RGB uint8; checkpoint mean robot state; fixed instruction", "embodiment": "real_g1_relative_eef_relative_joints", "embodiment_id": 25, "input_resolution": [256, 256], "processor_crop_resolution": [230, 230], "image_grid_thw": [[1, 16, 16], [1, 16, 16]], "vision_patch_tokens_total_batch": 512, "image_tokens_per_sample": [128], "vlm_sequence_length": 148, "valid_tokens_per_sample": [148], "input_tensor_shapes": {"state": [1, 1, 132], "input_ids": [1, 148], "attention_mask": [1, 148], "pixel_values": [512, 1536], "image_grid_thw": [2, 3], "embodiment_id": [1]}, "steps": 4, "action_horizon": 40, "padded_action_dim": 132, "seed": 20261024}, "postprocess_finite": {"left_wrist_eef_9d": true, "right_wrist_eef_9d": true, "left_hand": true, "right_hand": true, "left_arm": true, "right_arm": true, "waist": true, "base_height_command": true, "navigate_command": true}, "decoded_action_shapes": {"left_wrist_eef_9d": [1, 40, 9], "right_wrist_eef_9d": [1, 40, 9], "left_hand": [1, 40, 7], "right_hand": [1, 40, 7], "left_arm": [1, 40, 7], "right_arm": [1, 40, 7], "waist": [1, 40, 3], "base_height_command": [1, 40, 1], "navigate_command": [1, 40, 3]}}, {"case": {"batch_size": 1, "num_cameras": 1, "history_frames": 1, "images_per_sample": 1, "native_video_configuration": false, "input_source": "deterministic synthetic RGB uint8; checkpoint mean robot state; fixed instruction", "embodiment": "real_g1_relative_eef_relative_joints", "embodiment_id": 25, "input_resolution": [256, 256], "processor_crop_resolution": [230, 230], "image_grid_thw": [[1, 16, 16]], "vision_patch_tokens_total_batch": 256, "image_tokens_per_sample": [64], "vlm_sequence_length": 82, "valid_tokens_per_sample": [82], "input_tensor_shapes": {"state": [1, 1, 132], "input_ids": [1, 82], "attention_mask": [1, 82], "pixel_values": [256, 1536], "image_grid_thw": [1, 3], "embodiment_id": [1]}, "steps": 4, "action_horizon": 40, "padded_action_dim": 132, "seed": 20261024}, "postprocess_finite": {"left_wrist_eef_9d": true, "right_wrist_eef_9d": true, "left_hand": true, "right_hand": true, "left_arm": true, "right_arm": true, "waist": true, "base_height_command": true, "navigate_command": true}, "decoded_action_shapes": {"left_wrist_eef_9d": [1, 40, 9], "right_wrist_eef_9d": [1, 40, 9], "left_hand": [1, 40, 7], "right_hand": [1, 40, 7], "left_arm": [1, 40, 7], "right_arm": [1, 40, 7], "waist": [1, 40, 3], "base_height_command": [1, 40, 1], "navigate_command": [1, 40, 3]}}, {"case": {"batch_size": 2, "num_cameras": 3, "history_frames": 2, "images_per_sample": 6, "native_video_configuration": false, "input_source": "deterministic synthetic RGB uint8; checkpoint mean robot state; fixed instruction", "embodiment": "real_g1_relative_eef_relative_joints", "embodiment_id": 25, "input_resolution": [256, 256], "processor_crop_resolution": [230, 230], "image_grid_thw": [[1, 16, 16], [1, 16, 16], [1, 16, 16], [1, 16, 16], [1, 16, 16], [1, 16, 16], [1, 16, 16], [1, 16, 16], [1, 16, 16], [1, 16, 16], [1, 16, 16], [1, 16, 16]], "vision_patch_tokens_total_batch": 3072, "image_tokens_per_sample": [384, 384], "vlm_sequence_length": 412, "valid_tokens_per_sample": [412, 412], "input_tensor_shapes": {"state": [2, 1, 132], "input_ids": [2, 412], "attention_mask": [2, 412], "pixel_values": [3072, 1536], "image_grid_thw": [12, 3], "embodiment_id": [2]}, "steps": 4, "action_horizon": 40, "padded_action_dim": 132, "seed": 20261024}, "postprocess_finite": {"left_wrist_eef_9d": true, "right_wrist_eef_9d": true, "left_hand": true, "right_hand": true, "left_arm": true, "right_arm": true, "waist": true, "base_height_command": true, "navigate_command": true}, "decoded_action_shapes": {"left_wrist_eef_9d": [2, 40, 9], "right_wrist_eef_9d": [2, 40, 9], "left_hand": [2, 40, 7], "right_hand": [2, 40, 7], "left_arm": [2, 40, 7], "right_arm": [2, 40, 7], "waist": [2, 40, 3], "base_height_command": [2, 40, 1], "navigate_command": [2, 40, 3]}}], "model_forward_executed": false}}, "cpu_validation_source_file": "research/groot_cpu_validation.json"}}, {"schema_version": 1, "model": {"id": "pi05", "label": "π0.5", "checkpoint": "/home/myeonghyeon_cho/deeplearning_cse/final_project/checkpoints/pi05_base", "revision": "215abfb217dbac7d5f1273282331b9b1866c0479"}, "status": "waiting_gpu", "reason": "기존 GPU 작업 PID 432277 / 432279가 종료될 때까지 대기 중. CUDA 초기화 및 GPU 추론은 시작하지 않았습니다.", "metadata": {"model": "pi0.5", "checkpoint_variant": "official pi05_base", "checkpoint": "/home/myeonghyeon_cho/deeplearning_cse/final_project/checkpoints/pi05_base", "checkpoint_url": "gs://openpi-assets/checkpoints/pi05_base", "checkpoint_manifest_sha256": "96154ede7a573c72363c652ecfb7724289c3bfd6ab36c87d697c155449c693f0", "source_repository": "https://github.com/Physical-Intelligence/openpi", "source_sha": "215abfb217dbac7d5f1273282331b9b1866c0479", "torch": "2.10.0+cu130", "transformers": "4.53.2", "device": "cpu", "parameter_count": 3353433872, "parameter_elements_by_dtype": {"torch.float32": 119720608, "torch.bfloat16": 3233713264}, "compile": false, "attention": {"vlm": "eager", "action_expert": "eager", "vision": "eager"}, "weight_loading": "Official Orbax -> unmodified upstream conversion functions in RAM -> strict=True; no random forward parameters", "removed_unused_modules": ["paligemma.lm_head", "gemma_expert.lm_head"], "normalization": "official pi05_base/assets/droid quantiles; action first 8 dims", "measurement_scope": "CPU input transforms + H2D + native sample_actions + D2H + output transforms; excludes loading, environment, camera capture, RPC", "important_limits": ["Base checkpoint measured on synthetic inputs; no robot task success evaluated.", "Openpi release implements flow-matching head only, not high-level semantic subtask generation.", "Native GPU scalar while-loop control can synchronize each denoising step.", "Masked cameras still run the complete vision encoder in official PyTorch source.", "Unused token-output heads removed to avoid random non-forward parameters and extra memory.", "Python 3.10 datetime.UTC alias supplied for upstream download metadata; model math unchanged."], "case": {"num_cameras": 2, "active_cameras": 2, "computed_image_slots": 3, "padded_image_slots": 1, "image_masks": [true, true, false], "batch_size": 1, "steps": 10, "seed": 20261024, "image_shape_each": [1, 3, 224, 224], "vision_tokens_each": 256, "vision_tokens_total": 768, "prompt_padded_length": 200, "prefix_padded_length": 968, "action_horizon": 50, "model_action_dim": 32, "robot_action_dim": 8, "input_kind": "seeded synthetic RGB, fixed DROID state, real text tokenization", "camera_sweep_semantics": "attention-mask ablation only: official preprocessing always encodes all three image slots", "noise": "fresh native torch normal each call, seeded once per case", "prompt_valid_lengths": [52]}, "cpu_load_seconds": 16.53538680076599, "cuda_initialized": false, "all_parameters_and_buffers_materialized": true, "hardware": {"gpu": "NVIDIA Thor", "status": "Waiting for pre-existing GPU workloads to exit"}, "provenance": [{"label": "openpi official source", "url": "https://github.com/Physical-Intelligence/openpi/tree/215abfb217dbac7d5f1273282331b9b1866c0479"}, {"label": "GR00T official source", "url": "https://github.com/NVIDIA/Isaac-GR00T/tree/944fe70c4fd54e3fcb80a7d7258a328f9c061176"}, {"label": "GR00T exact checkpoint", "url": "https://huggingface.co/nvidia/GR00T-N1.7-3B/tree/2fc962b973bccdd5d8ce4f67cc63b264d6886495"}]}, "end_to_end": {}, "limitations": ["아직 latency 실측값이 없습니다. 구조/설정 정보는 공식 코드와 CPU 가중치 로딩 검증 결과입니다."], "source_file": "results/pi05.json", "configuration_evidence": {"architecture": {"model": "pi0.5", "implementation": "official OpenPI PyTorch flow matching", "source_sha": "215abfb217dbac7d5f1273282331b9b1866c0479", "checkpoint": "gs://openpi-assets/checkpoints/pi05_base", "checkpoint_size_bytes": 12441749581, "checkpoint_original_dtype": "float32", "checkpoint_integrity": "Every GCS object generation pinned; CRC32C verified", "workload": {"checkpoint_variant": "pi05_base with DROID preprocessing", "batch": 1, "active_cameras": 2, "computed_camera_slots": 3, "padded_camera_slots": 1, "resolution": [224, 224], "vision_tokens": 768, "valid_prompt_tokens": 52, "prompt_padding_length": 200, "prefix_length": 968, "action_horizon": 50, "model_action_dim": 32, "robot_action_dim": 8, "NFE": 10, "attention": "eager all branches", "compilation": false, "input_kind": "seeded synthetic RGB and fixed DROID state; real SentencePiece tokens"}, "parameters": {"total": 3353433872, "vision": 412442352, "multimodal_projector": 2361344, "language": 2508531712, "action_expert_including_adaptive_norms": 427932672, "outer_action_time_projection": 2165792, "dtype_elements": {"bfloat16": 3233713264, "float32": 119720608}}, "hierarchy": {"name": "Policy request", "children": [{"name": "CPU preprocessing", "children": [{"name": "DROID repack"}, {"name": "quantile normalization"}, {"name": "resize/pad"}, {"name": "SentencePiece prompt and discrete state"}, {"name": "state padding"}, {"name": "batching"}]}, {"name": "H2D"}, {"name": "uint8 conversion / permute / scaling"}, {"name": "sample_actions", "children": [{"name": "Gaussian noise"}, {"name": "image preparation"}, {"name": "embed_prefix", "children": [{"name": "vision_embedding", "calls_per_request": 3, "shape_in": [1, 3, 224, 224], "shape_out": [1, 256, 2048], "children": [{"name": "patch_embedding", "kernel": 14, "stride": 14, "width": 1152}, {"name": "position_embedding", "tokens": 256}, {"name": "SigLIP_encoder", "layers": 27, "heads": 16, "head_dim": 72, "hidden": 1152, "mlp": 4304, "children": [{"name": "layer_norm1"}, {"name": "attention", "children": [{"name": "q_proj"}, {"name": "k_proj"}, {"name": "v_proj"}, {"name": "RoPE (Gemma only)"}, {"name": "KV cache read/write and head replication"}, {"name": "QK matmul"}, {"name": "mask / scale / FP32 softmax"}, {"name": "attention-value matmul"}, {"name": "output projection"}]}, {"name": "residual1"}, {"name": "layer_norm2"}, {"name": "MLP", "widths": [1152, 4304, 1152]}, {"name": "residual2"}]}, {"name": "post_layer_norm"}, {"name": "multimodal_projector", "widths": [1152, 2048]}]}, {"name": "token_embedding", "vocab": 257152, "width": 2048, "seq_len": 200}, {"name": "prefix masks and positions"}]}, {"name": "VLM_prefill", "calls_per_request": 1, "hidden": 2048, "seq_len": 968, "layers": 18, "heads": 8, "kv_heads": 1, "head_dim": 256, "children": [{"name": "RMSNorm1"}, {"name": "attention", "children": [{"name": "q_proj"}, {"name": "k_proj"}, {"name": "v_proj"}, {"name": "RoPE (Gemma only)"}, {"name": "KV cache read/write and head replication"}, {"name": "QK matmul"}, {"name": "mask / scale / FP32 softmax"}, {"name": "attention-value matmul"}, {"name": "output projection"}]}, {"name": "residual1"}, {"name": "RMSNorm2"}, {"name": "gated_mlp", "children": [{"name": "gate projection"}, {"name": "up projection"}, {"name": "activation and multiply"}, {"name": "down projection"}]}, {"name": "residual2"}, {"name": "final_RMSNorm"}]}, {"name": "flow_matching_loop", "steps": 10, "children": [{"name": "action_embedding", "widths": [32, 1024]}, {"name": "time_sinusoidal_embedding", "width": 1024, "intermediate_dtype": "float64"}, {"name": "timestep_MLP", "widths": [1024, 1024, 1024]}, {"name": "suffix mask/positions"}, {"name": "action_transformer", "calls_per_request": 10, "seq_len": 50, "kv_length": 1018, "hidden": 1024, "layers": 18, "heads": 8, "kv_heads": 1, "head_dim": 256, "mlp_width": 4096, "children": [{"name": "adaptive_RMSNorm1", "condition_projection": [1024, 3072]}, {"name": "attention", "children": [{"name": "q_proj"}, {"name": "k_proj"}, {"name": "v_proj"}, {"name": "RoPE (Gemma only)"}, {"name": "KV cache read/write and head replication"}, {"name": "QK matmul"}, {"name": "mask / scale / FP32 softmax"}, {"name": "attention-value matmul"}, {"name": "output projection"}]}, {"name": "gated_residual1"}, {"name": "adaptive_RMSNorm2", "condition_projection": [1024, 3072]}, {"name": "gated_mlp", "children": [{"name": "gate projection"}, {"name": "up projection"}, {"name": "activation and multiply"}, {"name": "down projection"}]}, {"name": "gated_residual2"}, {"name": "final_adaptive_RMSNorm", "condition_projection": [1024, 3072]}]}, {"name": "action_output", "widths": [1024, 32]}, {"name": "Euler update"}, {"name": "GPU scalar while-condition"}]}]}, {"name": "D2H"}, {"name": "CPU quantile unnormalization / action slice"}]}, "scope": ["CPU preprocessing", "host/device transfers", "native sample_actions", "output unnormalization"], "excluded": ["checkpoint loading/conversion", "warmup", "RPC", "camera capture", "robot simulation", "actuator execution", "high-level semantic planner", "autoregressive action tokens"], "deviations": ["Explicit eager execution instead of config default torch.compile(max-autotune)", "Unused token-output heads removed; every remaining parameter strictly loaded", "Meta-only construction plus official rotary-buffer reconstruction", "Python3.10 datetime.UTC compatibility alias; model math unchanged"], "pitfalls": ["Masked camera slots are still encoded; camera count is not compute scaling here", "GPU scalar loop condition may synchronize once per step", "3.353B forward parameters differs from constructor3.616B because unused random expert lm_head omitted", "gemma_300m expert actual427.9M with adaptive norms", "CUDA event spans include CPU launch gaps and profiler overhead; not kernel busy time", "50-action chunk latency does not equal robot control tick", "No task-success or cross-model controlled quality comparison"], "sources": [{"title": "Official source README", "url": "https://github.com/Physical-Intelligence/openpi/blob/215abfb217dbac7d5f1273282331b9b1866c0479/README.md"}, {"title": "Official Pi0 PyTorch execution", "url": "https://github.com/Physical-Intelligence/openpi/blob/215abfb217dbac7d5f1273282331b9b1866c0479/src/openpi/models_pytorch/pi0_pytorch.py"}, {"title": "Official Gemma PyTorch composition", "url": "https://github.com/Physical-Intelligence/openpi/blob/215abfb217dbac7d5f1273282331b9b1866c0479/src/openpi/models_pytorch/gemma_pytorch.py"}, {"title": "Gemma model dimensions", "url": "https://github.com/Physical-Intelligence/openpi/blob/215abfb217dbac7d5f1273282331b9b1866c0479/src/openpi/models/gemma.py"}, {"title": "Official model config", "url": "https://github.com/Physical-Intelligence/openpi/blob/215abfb217dbac7d5f1273282331b9b1866c0479/src/openpi/models/pi0_config.py"}, {"title": "Official conversion", "url": "https://github.com/Physical-Intelligence/openpi/blob/215abfb217dbac7d5f1273282331b9b1866c0479/examples/convert_jax_model_to_pytorch.py"}, {"title": "DROID preprocessing", "url": "https://github.com/Physical-Intelligence/openpi/blob/215abfb217dbac7d5f1273282331b9b1866c0479/src/openpi/policies/droid_policy.py"}, {"title": "Tokenization", "url": "https://github.com/Physical-Intelligence/openpi/blob/215abfb217dbac7d5f1273282331b9b1866c0479/src/openpi/models/tokenizer.py"}, {"title": "Pi0.5 paper", "url": "https://arxiv.org/abs/2504.16054"}, {"title": "Knowledge Insulation", "url": "https://www.pi.website/research/knowledge_insulation"}]}, "architecture_source_file": "research/pi05_architecture.json", "cpu_validation": {"model": "pi0.5", "checkpoint_variant": "official pi05_base", "checkpoint": "/home/myeonghyeon_cho/deeplearning_cse/final_project/checkpoints/pi05_base", "checkpoint_url": "gs://openpi-assets/checkpoints/pi05_base", "checkpoint_manifest_sha256": "96154ede7a573c72363c652ecfb7724289c3bfd6ab36c87d697c155449c693f0", "source_repository": "https://github.com/Physical-Intelligence/openpi", "source_sha": "215abfb217dbac7d5f1273282331b9b1866c0479", "torch": "2.10.0+cu130", "transformers": "4.53.2", "device": "cpu", "parameter_count": 3353433872, "parameter_elements_by_dtype": {"torch.float32": 119720608, "torch.bfloat16": 3233713264}, "compile": false, "attention": {"vlm": "eager", "action_expert": "eager", "vision": "eager"}, "weight_loading": "Official Orbax -> unmodified upstream conversion functions in RAM -> strict=True; no random forward parameters", "removed_unused_modules": ["paligemma.lm_head", "gemma_expert.lm_head"], "normalization": "official pi05_base/assets/droid quantiles; action first 8 dims", "measurement_scope": "CPU input transforms + H2D + native sample_actions + D2H + output transforms; excludes loading, environment, camera capture, RPC", "important_limits": ["Base checkpoint measured on synthetic inputs; no robot task success evaluated.", "Openpi release implements flow-matching head only, not high-level semantic subtask generation.", "Native GPU scalar while-loop control can synchronize each denoising step.", "Masked cameras still run the complete vision encoder in official PyTorch source.", "Unused token-output heads removed to avoid random non-forward parameters and extra memory.", "Python 3.10 datetime.UTC alias supplied for upstream download metadata; model math unchanged."], "case": {"num_cameras": 2, "active_cameras": 2, "computed_image_slots": 3, "padded_image_slots": 1, "image_masks": [true, true, false], "batch_size": 1, "steps": 10, "seed": 20261024, "image_shape_each": [1, 3, 224, 224], "vision_tokens_each": 256, "vision_tokens_total": 768, "prompt_padded_length": 200, "prefix_padded_length": 968, "action_horizon": 50, "model_action_dim": 32, "robot_action_dim": 8, "input_kind": "seeded synthetic RGB, fixed DROID state, real text tokenization", "camera_sweep_semantics": "attention-mask ablation only: official preprocessing always encodes all three image slots", "noise": "fresh native torch normal each call, seeded once per case", "prompt_valid_lengths": [52]}, "cpu_load_seconds": 16.53538680076599, "cuda_initialized": false, "all_parameters_and_buffers_materialized": true}, "cpu_validation_source_file": "research/pi05_cpu_load_validation.json"}}]</script><script>
+(()=>{'use strict';
+document.documentElement.classList.add('js-enabled');
+const links=[...document.querySelectorAll('.nav-link')];
+const panels=[...document.querySelectorAll('main > .panel')];
+function show(target){
+  if(target==='all'){panels.forEach(p=>p.hidden=false);}else{panels.forEach(p=>p.hidden=p.dataset.view!==target);}
+  links.forEach(a=>a.setAttribute('aria-current',String(a.dataset.target===target)));
+}
+links.forEach(a=>a.addEventListener('click',e=>{e.preventDefault();show(a.dataset.target);window.scrollTo({top:document.querySelector('main').offsetTop,behavior:'smooth'});}));
+document.getElementById('expand-all').addEventListener('click',()=>document.querySelectorAll('.tree-node').forEach(d=>d.open=true));
+document.getElementById('collapse-all').addEventListener('click',()=>document.querySelectorAll('.tree-node').forEach(d=>d.open=false));
+document.getElementById('download-data').addEventListener('click',()=>{
+ const raw=document.getElementById('measurement-data').textContent;
+ const blob=new Blob([raw],{type:'application/json'});const url=URL.createObjectURL(blob);
+ const a=document.createElement('a');a.href=url;a.download='vla_latency_measurements.json';a.click();setTimeout(()=>URL.revokeObjectURL(url),1000);
+});
+const hash=location.hash.replace('#','');
+const match=panels.find(p=>p.id===hash);
+show(match?match.dataset.view:'overview');
+})();
+</script></body></html>

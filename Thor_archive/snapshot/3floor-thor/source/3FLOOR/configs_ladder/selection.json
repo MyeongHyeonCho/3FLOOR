@@ -1,0 +1,88 @@
+{
+ "rule": "per level (40 %, 60 %): the 2 configs of A+B with the lowest test median MSE (identical outputs counted once) + P; a config with the same per-call test outputs as an already evaluated map reuses that closed-loop run",
+ "levels": {
+  "40": {
+   "ranked_by_test_median": [
+    [
+     "L_40",
+     3.859575554088224e-05
+    ],
+    [
+     "P_40",
+     6.665766341029666e-05
+    ],
+    [
+     "U+_N2",
+     6.927761205588467e-05
+    ],
+    [
+     "M-rule_40",
+     0.00022822554456070065
+    ],
+    [
+     "D_40",
+     0.00026048322615679353
+    ],
+    [
+     "M-cos_40",
+     0.0002804742834996432
+    ]
+   ],
+   "chosen": [
+    "L_40",
+    "P_40"
+   ],
+   "same_outputs_as_existing_run": {}
+  },
+  "60": {
+   "ranked_by_test_median": [
+    [
+     "U_N3",
+     0.0006944455089978874
+    ],
+    [
+     "U+_N3",
+     0.0006944455089978874
+    ],
+    [
+     "P_60",
+     0.0006944455089978874
+    ],
+    [
+     "L_60",
+     0.0006944455089978874
+    ],
+    [
+     "M-cos_60",
+     0.0006944455089978874
+    ],
+    [
+     "D_60",
+     0.0006944455089978874
+    ]
+   ],
+   "chosen": [
+    "U_N3",
+    "P_60"
+   ],
+   "same_outputs_as_existing_run": {
+    "U_N3": "M_60",
+    "P_60": "M_60"
+   }
+  }
+ },
+ "order": [
+  "L_40",
+  "P_40",
+  "U_N3",
+  "P_60"
+ ],
+ "same_as": {
+  "U_N3": "M_60",
+  "P_60": "M_60"
+ },
+ "run": [
+  "L_40",
+  "P_40"
+ ]
+}

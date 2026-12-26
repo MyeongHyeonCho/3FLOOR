@@ -1,0 +1,498 @@
+{
+  "task_catalog_source": "/home/myeonghyeon_cho/codex_prompt/low_denoising_analysis_20260907_1450/20261115_005146-cosmos-robocasa24-additional10-full32-nfe1/reproduction/experiment_config.py",
+  "checkpoint_processor": "/home/myeonghyeon_cho/3FLOOR/gr00t-n17-thor-20261205/checkpoints/robocasa_24/processor_config.json",
+  "source": "Native simulator reset observations; no synthetic camera or proprioception values",
+  "robocasa_revision": "d89d481ce9c76da7f179466981676e268aa842e5",
+  "embodiment": "robocasa_panda_omron",
+  "camera_mapping": {
+    "left_view": "res256_image_side_0",
+    "right_view": "res256_image_side_1",
+    "wrist_view": "res256_image_wrist_0"
+  },
+  "renderer": "osmesa",
+  "dependencies": {
+    "numpy": "1.23.3",
+    "mujoco": "3.2.6",
+    "robosuite": "1.5.1",
+    "gymnasium": "1.2.2"
+  },
+  "task_coverage": "All 24 original kitchen task names. Checkpoint training covers four of those tasks.",
+  "samples": [
+    {
+      "task": "PnPCounterToMicrowave",
+      "task_id": 4,
+      "env_id": "robocasa_panda_omron/PnPCounterToMicrowave_PandaOmron_Env",
+      "seed": 20004,
+      "split": "calibration",
+      "training_task": true,
+      "layout_id": 7,
+      "style_id": 10,
+      "object_split": "B",
+      "canonical_episode_step_cap": 600,
+      "camera_sha256": {
+        "left_view": "9fd5998c6f00f3aab32ecbc1989bc1f64216dcb93f379ffc5c33e41fa96c4ae3",
+        "right_view": "258034a3d4aa9aba5cb97932a8637b66ce64de756d3c19c949e09c9e55db5fbc",
+        "wrist_view": "136f84eb68e4bfd6265694165c96dfedce3cb4b788c66ce577866bb67305b2e3"
+      }
+    },
+    {
+      "task": "PnPMicrowaveToCounter",
+      "task_id": 5,
+      "env_id": "robocasa_panda_omron/PnPMicrowaveToCounter_PandaOmron_Env",
+      "seed": 20005,
+      "split": "calibration",
+      "training_task": true,
+      "layout_id": 6,
+      "style_id": 9,
+      "object_split": "B",
+      "canonical_episode_step_cap": 500,
+      "camera_sha256": {
+        "left_view": "61a613d11ff7d0618a09b69b08bc287769214702c8390c063028b036bed27475",
+        "right_view": "df652be2b258f550b4620323650631d5417013105831367791567b1abf195e85",
+        "wrist_view": "540746c38cae43fcb906f6f6b92b3adf8dac2a8d1920035c7ce47365cc7aa723"
+      }
+    },
+    {
+      "task": "TurnOffStove",
+      "task_id": 15,
+      "env_id": "robocasa_panda_omron/TurnOffStove_PandaOmron_Env",
+      "seed": 20015,
+      "split": "calibration",
+      "training_task": true,
+      "layout_id": 2,
+      "style_id": 2,
+      "object_split": "B",
+      "canonical_episode_step_cap": 500,
+      "camera_sha256": {
+        "left_view": "8f7da0c6dfaffef564621b20a13462d99f8efd277f1f0af4bfefe1217863cda5",
+        "right_view": "e41331e71fcae1450b0a1be5713a01bcccd2eda5cbbda7bb6ce64bf784c49787",
+        "wrist_view": "eb8b13a025c451c5f872ad28686fb6038ef26bb96afbb4a648fc12d3d873dba3"
+      }
+    },
+    {
+      "task": "CoffeeSetupMug",
+      "task_id": 19,
+      "env_id": "robocasa_panda_omron/CoffeeSetupMug_PandaOmron_Env",
+      "seed": 20019,
+      "split": "calibration",
+      "training_task": true,
+      "layout_id": 4,
+      "style_id": 4,
+      "object_split": "B",
+      "canonical_episode_step_cap": 600,
+      "camera_sha256": {
+        "left_view": "6c8f81242364af08117eac6e6427bcdac7a55e2a61bc7b858f016af8d5625493",
+        "right_view": "b2c5ba1e70411c9c6cd71e6af24d0ef876b8ec227ce3fbba0368b742239a2b47",
+        "wrist_view": "dc1e9badc1800955de5f89c7582cdf39deec143fdb9c5309912d2e7e01a31ea1"
+      }
+    },
+    {
+      "task": "PnPCounterToCab",
+      "task_id": 0,
+      "env_id": "robocasa_panda_omron/PnPCounterToCab_PandaOmron_Env",
+      "seed": 10000,
+      "split": "evaluation",
+      "training_task": false,
+      "layout_id": 4,
+      "style_id": 4,
+      "object_split": "B",
+      "canonical_episode_step_cap": 500,
+      "camera_sha256": {
+        "left_view": "52d41b8bd0b41ce8dec2678182d83103754f9eedba39adda8f8bbdecd5e1b39f",
+        "right_view": "b4b44744fddb40cba4ad73d7e94407be96f5bb340273be5392d55795b8dad27f",
+        "wrist_view": "9c7befbfe7da86853b4380aa264f088bd2f99f560c8af737883fc9d71d060e0a"
+      }
+    },
+    {
+      "task": "PnPCabToCounter",
+      "task_id": 1,
+      "env_id": "robocasa_panda_omron/PnPCabToCounter_PandaOmron_Env",
+      "seed": 10001,
+      "split": "evaluation",
+      "training_task": false,
+      "layout_id": 7,
+      "style_id": 10,
+      "object_split": "B",
+      "canonical_episode_step_cap": 500,
+      "camera_sha256": {
+        "left_view": "454a7571fff0d32fcb822ffee21d01a7a24c9b086fec23be0b343f261e89681a",
+        "right_view": "9af593b2c249072d8e5c9d2d6b62adeeb654893f773364c674e4cd3d2e5e9119",
+        "wrist_view": "443b9e0fd9a84aae7d4abaf896a37cc9de5edf236dce7aa813759baa6e3daa40"
+      }
+    },
+    {
+      "task": "PnPCounterToSink",
+      "task_id": 2,
+      "env_id": "robocasa_panda_omron/PnPCounterToSink_PandaOmron_Env",
+      "seed": 10002,
+      "split": "evaluation",
+      "training_task": false,
+      "layout_id": 2,
+      "style_id": 2,
+      "object_split": "B",
+      "canonical_episode_step_cap": 700,
+      "camera_sha256": {
+        "left_view": "a7b292598d824af6e6fcf2bf4f41c8d04cfb3685da37382001ec3e63880c27de",
+        "right_view": "6d162b6f692ea86399db6cff1f3de09f56cd354a2f632ef4ff064e3ff8601df4",
+        "wrist_view": "18fd789b5d749825dc44dd1961e3535a622fa62f59c51a1144897d5b446391db"
+      }
+    },
+    {
+      "task": "PnPSinkToCounter",
+      "task_id": 3,
+      "env_id": "robocasa_panda_omron/PnPSinkToCounter_PandaOmron_Env",
+      "seed": 10003,
+      "split": "evaluation",
+      "training_task": false,
+      "layout_id": 4,
+      "style_id": 4,
+      "object_split": "B",
+      "canonical_episode_step_cap": 500,
+      "camera_sha256": {
+        "left_view": "be3617d464aa57ca5fee43e4682bb53e2db3e2a9e857d7a9671819d53eb87a0e",
+        "right_view": "0b6bcd3a0e4864f264de4373fcd7d85e8fd09dac4db28524d2fcb9b5af2ab440",
+        "wrist_view": "b59ce1adae922e31a08027dc285bd2e45ad87c9e2126c168f40bda9e2988d4bb"
+      }
+    },
+    {
+      "task": "PnPCounterToMicrowave",
+      "task_id": 4,
+      "env_id": "robocasa_panda_omron/PnPCounterToMicrowave_PandaOmron_Env",
+      "seed": 10004,
+      "split": "evaluation",
+      "training_task": true,
+      "layout_id": 2,
+      "style_id": 2,
+      "object_split": "B",
+      "canonical_episode_step_cap": 600,
+      "camera_sha256": {
+        "left_view": "d0ef1993c6e9c6be8ba23e08f2453ac8cf9d21f2d5243eeb4509cd99812a195e",
+        "right_view": "4b342da005291c8063d4e79addeddbc962ef7edd9fc4b0ea475849022ec73a52",
+        "wrist_view": "93cd96e0f8645e8842dfd2c130495d43f4c752266722ebbd292887786152bb6f"
+      }
+    },
+    {
+      "task": "PnPMicrowaveToCounter",
+      "task_id": 5,
+      "env_id": "robocasa_panda_omron/PnPMicrowaveToCounter_PandaOmron_Env",
+      "seed": 10005,
+      "split": "evaluation",
+      "training_task": true,
+      "layout_id": 2,
+      "style_id": 2,
+      "object_split": "B",
+      "canonical_episode_step_cap": 500,
+      "camera_sha256": {
+        "left_view": "5a1256546ff5761e70ec776952a2e0ea6663ead331dc1e1619aca02597aefcbc",
+        "right_view": "1ac9c812ca8dbc42763cf2b1e055de2ee682bee2492b4d79c6606ecc5f13d50f",
+        "wrist_view": "a838a6db34456533be2864c77b6ce68dafa3cffc23dd2f0dec6071e7ef7873ef"
+      }
+    },
+    {
+      "task": "PnPCounterToStove",
+      "task_id": 6,
+      "env_id": "robocasa_panda_omron/PnPCounterToStove_PandaOmron_Env",
+      "seed": 10006,
+      "split": "evaluation",
+      "training_task": false,
+      "layout_id": 4,
+      "style_id": 4,
+      "object_split": "B",
+      "canonical_episode_step_cap": 500,
+      "camera_sha256": {
+        "left_view": "7f9c8198a29fe1cdbf02649aa4d78f7dbb61d5f85c34330bbec42c2b66071779",
+        "right_view": "a490d8fdf55c8b10aa899fed78b9c36102edfb299a877d2f8e0fc79d89936ced",
+        "wrist_view": "e437cc1d5ec60d20530e10234fcb2c2ce78a5d038f6e9acc65d3ea4197cb2c62"
+      }
+    },
+    {
+      "task": "PnPStoveToCounter",
+      "task_id": 7,
+      "env_id": "robocasa_panda_omron/PnPStoveToCounter_PandaOmron_Env",
+      "seed": 10007,
+      "split": "evaluation",
+      "training_task": false,
+      "layout_id": 1,
+      "style_id": 1,
+      "object_split": "B",
+      "canonical_episode_step_cap": 500,
+      "camera_sha256": {
+        "left_view": "38e2cc83e37d1fa1ef40a70627481bfa663772989239910d0bd89eb90539e46a",
+        "right_view": "28a21197b66fe2e46cec31c8f9f69e347568404d04a6fb202776d161e04e7233",
+        "wrist_view": "638c019ae471992d4ed5f78594d542ccf254268d02dc4c86ee5a1b412b944c4e"
+      }
+    },
+    {
+      "task": "OpenSingleDoor",
+      "task_id": 8,
+      "env_id": "robocasa_panda_omron/OpenSingleDoor_PandaOmron_Env",
+      "seed": 10008,
+      "split": "evaluation",
+      "training_task": false,
+      "layout_id": 2,
+      "style_id": 2,
+      "object_split": "B",
+      "canonical_episode_step_cap": 500,
+      "camera_sha256": {
+        "left_view": "73ab189934748a5cfd62b3b9fac031f03a25dbe517a63f6b3c5545b03bba12ba",
+        "right_view": "96dabb3d43dd581e1eec8430d90094642c90263242237c8da8354cea5cc6eaae",
+        "wrist_view": "0f9dc1cf5ab1034abc8743b2074384a04760d883789c1981847dc9f2723ad6da"
+      }
+    },
+    {
+      "task": "CloseSingleDoor",
+      "task_id": 9,
+      "env_id": "robocasa_panda_omron/CloseSingleDoor_PandaOmron_Env",
+      "seed": 10009,
+      "split": "evaluation",
+      "training_task": false,
+      "layout_id": 2,
+      "style_id": 2,
+      "object_split": "B",
+      "canonical_episode_step_cap": 500,
+      "camera_sha256": {
+        "left_view": "bdc6084f8c1db275efa952ec9594ef3ad39bdf3269c8c734d22d32165845f2e3",
+        "right_view": "63bd5692162bdf3410a923700f72c0ed435f6b6559d55a106a22625975ac3f03",
+        "wrist_view": "03852ad5f17ae936ae428b7c1b62fac50eb7a0bfa5985b1f7d037d4d5972fa76"
+      }
+    },
+    {
+      "task": "OpenDoubleDoor",
+      "task_id": 10,
+      "env_id": "robocasa_panda_omron/OpenDoubleDoor_PandaOmron_Env",
+      "seed": 10010,
+      "split": "evaluation",
+      "training_task": false,
+      "layout_id": 7,
+      "style_id": 10,
+      "object_split": "B",
+      "canonical_episode_step_cap": 1000,
+      "camera_sha256": {
+        "left_view": "cc6d4e2494c54eeb283b499fc1d165c641060d053bd224dd26d76bdb2bbd77b4",
+        "right_view": "3f9cb1975ddc1eefe8f8c59b52a29fa7f3778940609b02ef7e126c9412b79552",
+        "wrist_view": "2b2d9765196ae06eaffcf83db09216fa95c1aeec0681b9915bfad5413d8a1cff"
+      }
+    },
+    {
+      "task": "CloseDoubleDoor",
+      "task_id": 11,
+      "env_id": "robocasa_panda_omron/CloseDoubleDoor_PandaOmron_Env",
+      "seed": 10011,
+      "split": "evaluation",
+      "training_task": false,
+      "layout_id": 6,
+      "style_id": 9,
+      "object_split": "B",
+      "canonical_episode_step_cap": 700,
+      "camera_sha256": {
+        "left_view": "19680d7b2c8aa27b2b03388072ec745fbbfc3d3845e8091e557a171b6b92de2d",
+        "right_view": "099cf9de4046d011e4c4b9b841a34608c10f7874b5744522bfddef59c88ae084",
+        "wrist_view": "ac4332d6eac06c44e68e65b268b8d278ae8fbf0706c1bc468dec23f7a1b53ba0"
+      }
+    },
+    {
+      "task": "OpenDrawer",
+      "task_id": 12,
+      "env_id": "robocasa_panda_omron/OpenDrawer_PandaOmron_Env",
+      "seed": 10012,
+      "split": "evaluation",
+      "training_task": false,
+      "layout_id": 1,
+      "style_id": 1,
+      "object_split": "B",
+      "canonical_episode_step_cap": 500,
+      "camera_sha256": {
+        "left_view": "d7d9387f23ee080af4d99a9dc7d8fdb917c319a3b79e1eefdbcc5d79beabb7e9",
+        "right_view": "512b2c032e98069d4414b7c5b75974f70c2c76f3535cdd4bf5cb699259396796",
+        "wrist_view": "fbcb198375e7c4b9e3ab95fd82da09a3971f545f047e293f05e0b29aabed4859"
+      }
+    },
+    {
+      "task": "CloseDrawer",
+      "task_id": 13,
+      "env_id": "robocasa_panda_omron/CloseDrawer_PandaOmron_Env",
+      "seed": 10013,
+      "split": "evaluation",
+      "training_task": false,
+      "layout_id": 2,
+      "style_id": 2,
+      "object_split": "B",
+      "canonical_episode_step_cap": 500,
+      "camera_sha256": {
+        "left_view": "8debf034e27f9818996bf909cf4fb2a6776b539d24bf0823bca4c17c0490ae13",
+        "right_view": "3d43e227eab819d5215a28587df4f857ef891aff761dee278a63c5a4ae025508",
+        "wrist_view": "1056320ee675fa640c371a9f1c4f077abf00831ae73143ac501860d02e883443"
+      }
+    },
+    {
+      "task": "TurnOnStove",
+      "task_id": 14,
+      "env_id": "robocasa_panda_omron/TurnOnStove_PandaOmron_Env",
+      "seed": 10014,
+      "split": "evaluation",
+      "training_task": false,
+      "layout_id": 4,
+      "style_id": 4,
+      "object_split": "B",
+      "canonical_episode_step_cap": 500,
+      "camera_sha256": {
+        "left_view": "1351c52378fb6f5706a5ffe8cdfd4539b2fe51cae6dc0e18c258146727254607",
+        "right_view": "5ca7f143394c0ac19605637105cdaf0bfb2d209e77352393e0a26e40bb3197fe",
+        "wrist_view": "e5335be277cfd0ba122f3e1f74605a5da6cd948e68eb7748caad70840f613f26"
+      }
+    },
+    {
+      "task": "TurnOffStove",
+      "task_id": 15,
+      "env_id": "robocasa_panda_omron/TurnOffStove_PandaOmron_Env",
+      "seed": 10015,
+      "split": "evaluation",
+      "training_task": true,
+      "layout_id": 7,
+      "style_id": 10,
+      "object_split": "B",
+      "canonical_episode_step_cap": 500,
+      "camera_sha256": {
+        "left_view": "e00f87a94df057f071caf6cb5a62c5fdef60df65a4a206205aa4d03012cd0ffb",
+        "right_view": "d093b9bf724abeee30b0966aa3b2a8495660e07b42b6b444a561ae7872d34733",
+        "wrist_view": "3c452430ae58fade3c6f162c9b13a03e44cef2a2e130a48f34311dcc860d5be2"
+      }
+    },
+    {
+      "task": "TurnOnSinkFaucet",
+      "task_id": 16,
+      "env_id": "robocasa_panda_omron/TurnOnSinkFaucet_PandaOmron_Env",
+      "seed": 10016,
+      "split": "evaluation",
+      "training_task": false,
+      "layout_id": 6,
+      "style_id": 9,
+      "object_split": "B",
+      "canonical_episode_step_cap": 500,
+      "camera_sha256": {
+        "left_view": "3682554b40712f77c6f2669d257b1717d5825579fef10892d425800cababf64e",
+        "right_view": "d39bc23d8cd1e1d95f1bbb52449426f60b1a23cf7c7e348e9664e489cf011774",
+        "wrist_view": "77fc9a73322acbd2e8283e6270128cc025f7021e65917982deca4ebdb19ff70a"
+      }
+    },
+    {
+      "task": "TurnOffSinkFaucet",
+      "task_id": 17,
+      "env_id": "robocasa_panda_omron/TurnOffSinkFaucet_PandaOmron_Env",
+      "seed": 10017,
+      "split": "evaluation",
+      "training_task": false,
+      "layout_id": 6,
+      "style_id": 9,
+      "object_split": "B",
+      "canonical_episode_step_cap": 500,
+      "camera_sha256": {
+        "left_view": "6da9d2245626b73bf90aa95cee86422000d5dfd72cbc5ff7d73bf65d3ac1510f",
+        "right_view": "565c4c38175ec1fc52975584f29bbf04a0bb767e36210a910cec8f252734f74c",
+        "wrist_view": "e5175c3bcd7b745b43fae7880bb2f39e35ecf03325fb798b2b363fcd11c23f6c"
+      }
+    },
+    {
+      "task": "TurnSinkSpout",
+      "task_id": 18,
+      "env_id": "robocasa_panda_omron/TurnSinkSpout_PandaOmron_Env",
+      "seed": 10018,
+      "split": "evaluation",
+      "training_task": false,
+      "layout_id": 1,
+      "style_id": 1,
+      "object_split": "B",
+      "canonical_episode_step_cap": 500,
+      "camera_sha256": {
+        "left_view": "5ee2b7ba24fcd46a9396beee3c05fe884a52e4397f4742fd7b52d8cfd2c69d16",
+        "right_view": "bf80b82f2ac27d538f9f83ad929f70753a2f2bcbb46ca430a93b5ef96e15ed39",
+        "wrist_view": "0d49dd03b76a7b3328fb14db7064e817bb3345e040d8daa51c559261eb1909c3"
+      }
+    },
+    {
+      "task": "CoffeeSetupMug",
+      "task_id": 19,
+      "env_id": "robocasa_panda_omron/CoffeeSetupMug_PandaOmron_Env",
+      "seed": 10019,
+      "split": "evaluation",
+      "training_task": true,
+      "layout_id": 6,
+      "style_id": 9,
+      "object_split": "B",
+      "canonical_episode_step_cap": 600,
+      "camera_sha256": {
+        "left_view": "278e6e74d90b4ce86a3f78036e6b558ecdad3175835f7b15a36c4958f5c60295",
+        "right_view": "54a7dc60d5ad49430deb705d8f02b1318def49fa783076d2d54d98d63b6ed631",
+        "wrist_view": "0812a48fba5ee8b52f3b2101af6ff2a75bb78a50ce9911ac0d642e47313e2f0f"
+      }
+    },
+    {
+      "task": "CoffeeServeMug",
+      "task_id": 20,
+      "env_id": "robocasa_panda_omron/CoffeeServeMug_PandaOmron_Env",
+      "seed": 10020,
+      "split": "evaluation",
+      "training_task": false,
+      "layout_id": 4,
+      "style_id": 4,
+      "object_split": "B",
+      "canonical_episode_step_cap": 600,
+      "camera_sha256": {
+        "left_view": "ec690dcafd27a653eddf3080ba689e2cda943332f0f0b4706aede026aa828d04",
+        "right_view": "b1564f14aa9190c66dbe7ec1b4773487f89a54f4eaec1765bc3306b15723ebeb",
+        "wrist_view": "7279f409d6b4c4b7a5e3df304d0c35631198e640061eca358ce0a3651a37e5ec"
+      }
+    },
+    {
+      "task": "CoffeePressButton",
+      "task_id": 21,
+      "env_id": "robocasa_panda_omron/CoffeePressButton_PandaOmron_Env",
+      "seed": 10021,
+      "split": "evaluation",
+      "training_task": false,
+      "layout_id": 6,
+      "style_id": 9,
+      "object_split": "B",
+      "canonical_episode_step_cap": 300,
+      "camera_sha256": {
+        "left_view": "07977650e15f895c10aa7f4203c4dc31839d22fd203a651629cd7fb05aa3f097",
+        "right_view": "bcd394a8f6600576a0809865de93a3fa300d510d245c6cddf7fd6dbc254a1657",
+        "wrist_view": "a094f5b88e0c84182c51ebc82735258c39b126091468e946cad879a3f3a13330"
+      }
+    },
+    {
+      "task": "TurnOnMicrowave",
+      "task_id": 22,
+      "env_id": "robocasa_panda_omron/TurnOnMicrowave_PandaOmron_Env",
+      "seed": 10022,
+      "split": "evaluation",
+      "training_task": false,
+      "layout_id": 1,
+      "style_id": 1,
+      "object_split": "B",
+      "canonical_episode_step_cap": 500,
+      "camera_sha256": {
+        "left_view": "26fb644a655bd6d43588ed53c9a4623c4cd3a2fc99813b6720d8ef3f08b020e0",
+        "right_view": "7ef70337a37cda5580ad27756773c8d55dea2dac0b1088e6ada8bccb866b00ad",
+        "wrist_view": "3700aaeef09107a078222e736e4e3ebdd7d3e51b0bb84cb9761cc57a41bde68e"
+      }
+    },
+    {
+      "task": "TurnOffMicrowave",
+      "task_id": 23,
+      "env_id": "robocasa_panda_omron/TurnOffMicrowave_PandaOmron_Env",
+      "seed": 10023,
+      "split": "evaluation",
+      "training_task": false,
+      "layout_id": 4,
+      "style_id": 4,
+      "object_split": "B",
+      "canonical_episode_step_cap": 500,
+      "camera_sha256": {
+        "left_view": "f4a024d93856c9199172f191a658955105b1f60d9d3933df3863ebe65de35720",
+        "right_view": "048a1192c073a2e0d6141029c492603440e26ca2a8ff6f35d79b4bb54de5dbe3",
+        "wrist_view": "d9338a9bb881c4989d87220c7a0ba18c58ae9d701fef15f9985e649ac2dc8c65"
+      }
+    }
+  ]
+}

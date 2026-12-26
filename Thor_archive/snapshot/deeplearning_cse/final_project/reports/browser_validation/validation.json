@@ -1,0 +1,148 @@
+{
+  "report": "/home/myeonghyeon_cho/deeplearning_cse/final_project/reports/index.html",
+  "cpu_only_browser_flags": [
+    "--disable-gpu",
+    "--disable-software-rasterizer"
+  ],
+  "all_passed": true,
+  "cases": [
+    {
+      "origin": "local file",
+      "javascript_enabled": true,
+      "csp_blocks_scripts": false,
+      "enhanced": true,
+      "model_navigation_targets": [
+        "overview",
+        "pi05",
+        "groot_n17",
+        "methods",
+        "all"
+      ],
+      "tree": {
+        "count": 573,
+        "root_segments": 7,
+        "nested_click": true
+      },
+      "unexpected_network_requests": [],
+      "page_errors": [],
+      "resource_requests": 1,
+      "same_document_navigation": true,
+      "pass": true
+    },
+    {
+      "origin": "remote mocked webview",
+      "javascript_enabled": true,
+      "csp_blocks_scripts": false,
+      "enhanced": true,
+      "model_navigation_targets": [
+        "overview",
+        "pi05",
+        "groot_n17",
+        "methods",
+        "all"
+      ],
+      "tree": {
+        "count": 573,
+        "root_segments": 7,
+        "nested_click": true
+      },
+      "unexpected_network_requests": [],
+      "page_errors": [],
+      "resource_requests": 1,
+      "same_document_navigation": true,
+      "pass": true
+    },
+    {
+      "origin": "local file",
+      "javascript_enabled": false,
+      "csp_blocks_scripts": false,
+      "enhanced": false,
+      "model_navigation_targets": [
+        "overview",
+        "pi05",
+        "groot_n17",
+        "methods",
+        "all"
+      ],
+      "tree": {
+        "count": 573,
+        "root_segments": 7,
+        "nested_click": true
+      },
+      "unexpected_network_requests": [],
+      "page_errors": [],
+      "resource_requests": 1,
+      "same_document_navigation": true,
+      "pass": true
+    },
+    {
+      "origin": "remote mocked webview",
+      "javascript_enabled": false,
+      "csp_blocks_scripts": false,
+      "enhanced": false,
+      "model_navigation_targets": [
+        "overview",
+        "pi05",
+        "groot_n17",
+        "methods",
+        "all"
+      ],
+      "tree": {
+        "count": 573,
+        "root_segments": 7,
+        "nested_click": true
+      },
+      "unexpected_network_requests": [],
+      "page_errors": [],
+      "resource_requests": 1,
+      "same_document_navigation": true,
+      "pass": true
+    },
+    {
+      "origin": "remote mocked webview",
+      "javascript_enabled": true,
+      "csp_blocks_scripts": true,
+      "enhanced": false,
+      "model_navigation_targets": [
+        "overview",
+        "pi05",
+        "groot_n17",
+        "methods",
+        "all"
+      ],
+      "tree": {
+        "count": 573,
+        "root_segments": 7,
+        "nested_click": true
+      },
+      "unexpected_network_requests": [],
+      "page_errors": [],
+      "resource_requests": 1,
+      "same_document_navigation": true,
+      "pass": true
+    },
+    {
+      "origin": "remote mocked webview",
+      "javascript_enabled": true,
+      "csp_blocks_scripts": false,
+      "enhanced": true,
+      "model_navigation_targets": [
+        "overview",
+        "pi05",
+        "groot_n17",
+        "methods",
+        "all"
+      ],
+      "tree": {
+        "count": 573,
+        "root_segments": 7,
+        "nested_click": true
+      },
+      "unexpected_network_requests": [],
+      "page_errors": [],
+      "resource_requests": 1,
+      "same_document_navigation": true,
+      "pass": true
+    }
+  ]
+}

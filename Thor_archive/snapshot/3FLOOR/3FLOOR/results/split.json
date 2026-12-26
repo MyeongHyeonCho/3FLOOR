@@ -1,0 +1,2812 @@
+{
+ "train": [
+  {
+   "file": "libero_spatial_t2_i0.pt",
+   "idx": 5,
+   "suite": "libero_spatial",
+   "task": 2,
+   "init": 0,
+   "call": 5,
+   "env_step": 50,
+   "episode_success": true
+  },
+  {
+   "file": "libero_spatial_t9_i0.pt",
+   "idx": 10,
+   "suite": "libero_spatial",
+   "task": 9,
+   "init": 0,
+   "call": 10,
+   "env_step": 100,
+   "episode_success": true
+  },
+  {
+   "file": "libero_spatial_t4_i1.pt",
+   "idx": 11,
+   "suite": "libero_spatial",
+   "task": 4,
+   "init": 1,
+   "call": 11,
+   "env_step": 110,
+   "episode_success": true
+  },
+  {
+   "file": "libero_spatial_t7_i1.pt",
+   "idx": 5,
+   "suite": "libero_spatial",
+   "task": 7,
+   "init": 1,
+   "call": 5,
+   "env_step": 50,
+   "episode_success": true
+  },
+  {
+   "file": "libero_spatial_t2_i0.pt",
+   "idx": 8,
+   "suite": "libero_spatial",
+   "task": 2,
+   "init": 0,
+   "call": 8,
+   "env_step": 80,
+   "episode_success": true
+  },
+  {
+   "file": "libero_spatial_t8_i1.pt",
+   "idx": 8,
+   "suite": "libero_spatial",
+   "task": 8,
+   "init": 1,
+   "call": 8,
+   "env_step": 80,
+   "episode_success": true
+  },
+  {
+   "file": "libero_spatial_t9_i0.pt",
+   "idx": 3,
+   "suite": "libero_spatial",
+   "task": 9,
+   "init": 0,
+   "call": 3,
+   "env_step": 30,
+   "episode_success": true
+  },
+  {
+   "file": "libero_spatial_t7_i1.pt",
+   "idx": 6,
+   "suite": "libero_spatial",
+   "task": 7,
+   "init": 1,
+   "call": 6,
+   "env_step": 60,
+   "episode_success": true
+  },
+  {
+   "file": "libero_spatial_t9_i1.pt",
+   "idx": 10,
+   "suite": "libero_spatial",
+   "task": 9,
+   "init": 1,
+   "call": 10,
+   "env_step": 100,
+   "episode_success": true
+  },
+  {
+   "file": "libero_spatial_t7_i0.pt",
+   "idx": 1,
+   "suite": "libero_spatial",
+   "task": 7,
+   "init": 0,
+   "call": 1,
+   "env_step": 10,
+   "episode_success": true
+  },
+  {
+   "file": "libero_spatial_t1_i0.pt",
+   "idx": 0,
+   "suite": "libero_spatial",
+   "task": 1,
+   "init": 0,
+   "call": 0,
+   "env_step": 0,
+   "episode_success": true
+  },
+  {
+   "file": "libero_spatial_t9_i0.pt",
+   "idx": 2,
+   "suite": "libero_spatial",
+   "task": 9,
+   "init": 0,
+   "call": 2,
+   "env_step": 20,
+   "episode_success": true
+  },
+  {
+   "file": "libero_spatial_t2_i1.pt",
+   "idx": 3,
+   "suite": "libero_spatial",
+   "task": 2,
+   "init": 1,
+   "call": 3,
+   "env_step": 30,
+   "episode_success": true
+  },
+  {
+   "file": "libero_spatial_t8_i0.pt",
+   "idx": 4,
+   "suite": "libero_spatial",
+   "task": 8,
+   "init": 0,
+   "call": 4,
+   "env_step": 40,
+   "episode_success": true
+  },
+  {
+   "file": "libero_spatial_t3_i0.pt",
+   "idx": 0,
+   "suite": "libero_spatial",
+   "task": 3,
+   "init": 0,
+   "call": 0,
+   "env_step": 0,
+   "episode_success": true
+  },
+  {
+   "file": "libero_spatial_t1_i0.pt",
+   "idx": 9,
+   "suite": "libero_spatial",
+   "task": 1,
+   "init": 0,
+   "call": 9,
+   "env_step": 90,
+   "episode_success": true
+  },
+  {
+   "file": "libero_spatial_t9_i0.pt",
+   "idx": 7,
+   "suite": "libero_spatial",
+   "task": 9,
+   "init": 0,
+   "call": 7,
+   "env_step": 70,
+   "episode_success": true
+  },
+  {
+   "file": "libero_spatial_t2_i0.pt",
+   "idx": 6,
+   "suite": "libero_spatial",
+   "task": 2,
+   "init": 0,
+   "call": 6,
+   "env_step": 60,
+   "episode_success": true
+  },
+  {
+   "file": "libero_spatial_t7_i1.pt",
+   "idx": 10,
+   "suite": "libero_spatial",
+   "task": 7,
+   "init": 1,
+   "call": 10,
+   "env_step": 100,
+   "episode_success": true
+  },
+  {
+   "file": "libero_spatial_t6_i1.pt",
+   "idx": 1,
+   "suite": "libero_spatial",
+   "task": 6,
+   "init": 1,
+   "call": 1,
+   "env_step": 10,
+   "episode_success": true
+  },
+  {
+   "file": "libero_spatial_t5_i1.pt",
+   "idx": 6,
+   "suite": "libero_spatial",
+   "task": 5,
+   "init": 1,
+   "call": 6,
+   "env_step": 60,
+   "episode_success": true
+  },
+  {
+   "file": "libero_spatial_t5_i0.pt",
+   "idx": 1,
+   "suite": "libero_spatial",
+   "task": 5,
+   "init": 0,
+   "call": 1,
+   "env_step": 10,
+   "episode_success": true
+  },
+  {
+   "file": "libero_spatial_t7_i0.pt",
+   "idx": 9,
+   "suite": "libero_spatial",
+   "task": 7,
+   "init": 0,
+   "call": 9,
+   "env_step": 90,
+   "episode_success": true
+  },
+  {
+   "file": "libero_spatial_t1_i1.pt",
+   "idx": 4,
+   "suite": "libero_spatial",
+   "task": 1,
+   "init": 1,
+   "call": 4,
+   "env_step": 40,
+   "episode_success": true
+  },
+  {
+   "file": "libero_spatial_t3_i1.pt",
+   "idx": 4,
+   "suite": "libero_spatial",
+   "task": 3,
+   "init": 1,
+   "call": 4,
+   "env_step": 40,
+   "episode_success": true
+  },
+  {
+   "file": "libero_spatial_t8_i1.pt",
+   "idx": 3,
+   "suite": "libero_spatial",
+   "task": 8,
+   "init": 1,
+   "call": 3,
+   "env_step": 30,
+   "episode_success": true
+  },
+  {
+   "file": "libero_spatial_t1_i1.pt",
+   "idx": 1,
+   "suite": "libero_spatial",
+   "task": 1,
+   "init": 1,
+   "call": 1,
+   "env_step": 10,
+   "episode_success": true
+  },
+  {
+   "file": "libero_spatial_t4_i1.pt",
+   "idx": 4,
+   "suite": "libero_spatial",
+   "task": 4,
+   "init": 1,
+   "call": 4,
+   "env_step": 40,
+   "episode_success": true
+  },
+  {
+   "file": "libero_spatial_t8_i1.pt",
+   "idx": 9,
+   "suite": "libero_spatial",
+   "task": 8,
+   "init": 1,
+   "call": 9,
+   "env_step": 90,
+   "episode_success": true
+  },
+  {
+   "file": "libero_spatial_t4_i1.pt",
+   "idx": 8,
+   "suite": "libero_spatial",
+   "task": 4,
+   "init": 1,
+   "call": 8,
+   "env_step": 80,
+   "episode_success": true
+  },
+  {
+   "file": "libero_spatial_t3_i1.pt",
+   "idx": 3,
+   "suite": "libero_spatial",
+   "task": 3,
+   "init": 1,
+   "call": 3,
+   "env_step": 30,
+   "episode_success": true
+  },
+  {
+   "file": "libero_spatial_t2_i0.pt",
+   "idx": 1,
+   "suite": "libero_spatial",
+   "task": 2,
+   "init": 0,
+   "call": 1,
+   "env_step": 10,
+   "episode_success": true
+  },
+  {
+   "file": "libero_spatial_t1_i0.pt",
+   "idx": 5,
+   "suite": "libero_spatial",
+   "task": 1,
+   "init": 0,
+   "call": 5,
+   "env_step": 50,
+   "episode_success": true
+  },
+  {
+   "file": "libero_spatial_t8_i0.pt",
+   "idx": 1,
+   "suite": "libero_spatial",
+   "task": 8,
+   "init": 0,
+   "call": 1,
+   "env_step": 10,
+   "episode_success": true
+  },
+  {
+   "file": "libero_spatial_t4_i1.pt",
+   "idx": 3,
+   "suite": "libero_spatial",
+   "task": 4,
+   "init": 1,
+   "call": 3,
+   "env_step": 30,
+   "episode_success": true
+  },
+  {
+   "file": "libero_spatial_t5_i0.pt",
+   "idx": 5,
+   "suite": "libero_spatial",
+   "task": 5,
+   "init": 0,
+   "call": 5,
+   "env_step": 50,
+   "episode_success": true
+  },
+  {
+   "file": "libero_spatial_t8_i0.pt",
+   "idx": 9,
+   "suite": "libero_spatial",
+   "task": 8,
+   "init": 0,
+   "call": 9,
+   "env_step": 90,
+   "episode_success": true
+  },
+  {
+   "file": "libero_spatial_t7_i0.pt",
+   "idx": 3,
+   "suite": "libero_spatial",
+   "task": 7,
+   "init": 0,
+   "call": 3,
+   "env_step": 30,
+   "episode_success": true
+  },
+  {
+   "file": "libero_spatial_t0_i0.pt",
+   "idx": 6,
+   "suite": "libero_spatial",
+   "task": 0,
+   "init": 0,
+   "call": 6,
+   "env_step": 60,
+   "episode_success": true
+  },
+  {
+   "file": "libero_spatial_t6_i0.pt",
+   "idx": 10,
+   "suite": "libero_spatial",
+   "task": 6,
+   "init": 0,
+   "call": 10,
+   "env_step": 100,
+   "episode_success": true
+  },
+  {
+   "file": "libero_spatial_t4_i0.pt",
+   "idx": 0,
+   "suite": "libero_spatial",
+   "task": 4,
+   "init": 0,
+   "call": 0,
+   "env_step": 0,
+   "episode_success": true
+  },
+  {
+   "file": "libero_spatial_t2_i1.pt",
+   "idx": 1,
+   "suite": "libero_spatial",
+   "task": 2,
+   "init": 1,
+   "call": 1,
+   "env_step": 10,
+   "episode_success": true
+  },
+  {
+   "file": "libero_spatial_t9_i1.pt",
+   "idx": 1,
+   "suite": "libero_spatial",
+   "task": 9,
+   "init": 1,
+   "call": 1,
+   "env_step": 10,
+   "episode_success": true
+  },
+  {
+   "file": "libero_spatial_t0_i1.pt",
+   "idx": 4,
+   "suite": "libero_spatial",
+   "task": 0,
+   "init": 1,
+   "call": 4,
+   "env_step": 40,
+   "episode_success": true
+  },
+  {
+   "file": "libero_spatial_t4_i1.pt",
+   "idx": 10,
+   "suite": "libero_spatial",
+   "task": 4,
+   "init": 1,
+   "call": 10,
+   "env_step": 100,
+   "episode_success": true
+  },
+  {
+   "file": "libero_spatial_t6_i1.pt",
+   "idx": 2,
+   "suite": "libero_spatial",
+   "task": 6,
+   "init": 1,
+   "call": 2,
+   "env_step": 20,
+   "episode_success": true
+  },
+  {
+   "file": "libero_spatial_t4_i0.pt",
+   "idx": 12,
+   "suite": "libero_spatial",
+   "task": 4,
+   "init": 0,
+   "call": 12,
+   "env_step": 120,
+   "episode_success": true
+  },
+  {
+   "file": "libero_spatial_t5_i1.pt",
+   "idx": 5,
+   "suite": "libero_spatial",
+   "task": 5,
+   "init": 1,
+   "call": 5,
+   "env_step": 50,
+   "episode_success": true
+  },
+  {
+   "file": "libero_spatial_t5_i1.pt",
+   "idx": 7,
+   "suite": "libero_spatial",
+   "task": 5,
+   "init": 1,
+   "call": 7,
+   "env_step": 70,
+   "episode_success": true
+  },
+  {
+   "file": "libero_spatial_t0_i0.pt",
+   "idx": 1,
+   "suite": "libero_spatial",
+   "task": 0,
+   "init": 0,
+   "call": 1,
+   "env_step": 10,
+   "episode_success": true
+  },
+  {
+   "file": "libero_spatial_t3_i0.pt",
+   "idx": 1,
+   "suite": "libero_spatial",
+   "task": 3,
+   "init": 0,
+   "call": 1,
+   "env_step": 10,
+   "episode_success": true
+  },
+  {
+   "file": "libero_spatial_t7_i0.pt",
+   "idx": 4,
+   "suite": "libero_spatial",
+   "task": 7,
+   "init": 0,
+   "call": 4,
+   "env_step": 40,
+   "episode_success": true
+  },
+  {
+   "file": "libero_spatial_t7_i0.pt",
+   "idx": 7,
+   "suite": "libero_spatial",
+   "task": 7,
+   "init": 0,
+   "call": 7,
+   "env_step": 70,
+   "episode_success": true
+  },
+  {
+   "file": "libero_spatial_t9_i1.pt",
+   "idx": 5,
+   "suite": "libero_spatial",
+   "task": 9,
+   "init": 1,
+   "call": 5,
+   "env_step": 50,
+   "episode_success": true
+  },
+  {
+   "file": "libero_spatial_t3_i0.pt",
+   "idx": 7,
+   "suite": "libero_spatial",
+   "task": 3,
+   "init": 0,
+   "call": 7,
+   "env_step": 70,
+   "episode_success": true
+  },
+  {
+   "file": "libero_spatial_t8_i1.pt",
+   "idx": 1,
+   "suite": "libero_spatial",
+   "task": 8,
+   "init": 1,
+   "call": 1,
+   "env_step": 10,
+   "episode_success": true
+  },
+  {
+   "file": "libero_spatial_t9_i0.pt",
+   "idx": 0,
+   "suite": "libero_spatial",
+   "task": 9,
+   "init": 0,
+   "call": 0,
+   "env_step": 0,
+   "episode_success": true
+  },
+  {
+   "file": "libero_spatial_t7_i0.pt",
+   "idx": 5,
+   "suite": "libero_spatial",
+   "task": 7,
+   "init": 0,
+   "call": 5,
+   "env_step": 50,
+   "episode_success": true
+  },
+  {
+   "file": "libero_spatial_t4_i1.pt",
+   "idx": 6,
+   "suite": "libero_spatial",
+   "task": 4,
+   "init": 1,
+   "call": 6,
+   "env_step": 60,
+   "episode_success": true
+  },
+  {
+   "file": "libero_spatial_t2_i0.pt",
+   "idx": 0,
+   "suite": "libero_spatial",
+   "task": 2,
+   "init": 0,
+   "call": 0,
+   "env_step": 0,
+   "episode_success": true
+  },
+  {
+   "file": "libero_spatial_t3_i1.pt",
+   "idx": 1,
+   "suite": "libero_spatial",
+   "task": 3,
+   "init": 1,
+   "call": 1,
+   "env_step": 10,
+   "episode_success": true
+  },
+  {
+   "file": "libero_spatial_t2_i0.pt",
+   "idx": 2,
+   "suite": "libero_spatial",
+   "task": 2,
+   "init": 0,
+   "call": 2,
+   "env_step": 20,
+   "episode_success": true
+  },
+  {
+   "file": "libero_spatial_t5_i0.pt",
+   "idx": 7,
+   "suite": "libero_spatial",
+   "task": 5,
+   "init": 0,
+   "call": 7,
+   "env_step": 70,
+   "episode_success": true
+  },
+  {
+   "file": "libero_spatial_t7_i1.pt",
+   "idx": 8,
+   "suite": "libero_spatial",
+   "task": 7,
+   "init": 1,
+   "call": 8,
+   "env_step": 80,
+   "episode_success": true
+  },
+  {
+   "file": "libero_spatial_t0_i1.pt",
+   "idx": 0,
+   "suite": "libero_spatial",
+   "task": 0,
+   "init": 1,
+   "call": 0,
+   "env_step": 0,
+   "episode_success": true
+  },
+  {
+   "file": "libero_spatial_t0_i0.pt",
+   "idx": 5,
+   "suite": "libero_spatial",
+   "task": 0,
+   "init": 0,
+   "call": 5,
+   "env_step": 50,
+   "episode_success": true
+  },
+  {
+   "file": "libero_spatial_t4_i1.pt",
+   "idx": 5,
+   "suite": "libero_spatial",
+   "task": 4,
+   "init": 1,
+   "call": 5,
+   "env_step": 50,
+   "episode_success": true
+  },
+  {
+   "file": "libero_spatial_t8_i1.pt",
+   "idx": 6,
+   "suite": "libero_spatial",
+   "task": 8,
+   "init": 1,
+   "call": 6,
+   "env_step": 60,
+   "episode_success": true
+  },
+  {
+   "file": "libero_spatial_t0_i1.pt",
+   "idx": 3,
+   "suite": "libero_spatial",
+   "task": 0,
+   "init": 1,
+   "call": 3,
+   "env_step": 30,
+   "episode_success": true
+  },
+  {
+   "file": "libero_spatial_t0_i0.pt",
+   "idx": 7,
+   "suite": "libero_spatial",
+   "task": 0,
+   "init": 0,
+   "call": 7,
+   "env_step": 70,
+   "episode_success": true
+  },
+  {
+   "file": "libero_10_t0_i0.pt",
+   "idx": 17,
+   "suite": "libero_10",
+   "task": 0,
+   "init": 0,
+   "call": 17,
+   "env_step": 170,
+   "episode_success": true
+  },
+  {
+   "file": "libero_10_t8_i2.pt",
+   "idx": 5,
+   "suite": "libero_10",
+   "task": 8,
+   "init": 2,
+   "call": 5,
+   "env_step": 50,
+   "episode_success": false
+  },
+  {
+   "file": "libero_10_t0_i1.pt",
+   "idx": 9,
+   "suite": "libero_10",
+   "task": 0,
+   "init": 1,
+   "call": 9,
+   "env_step": 90,
+   "episode_success": true
+  },
+  {
+   "file": "libero_10_t8_i1.pt",
+   "idx": 34,
+   "suite": "libero_10",
+   "task": 8,
+   "init": 1,
+   "call": 34,
+   "env_step": 340,
+   "episode_success": true
+  },
+  {
+   "file": "libero_10_t9_i4.pt",
+   "idx": 17,
+   "suite": "libero_10",
+   "task": 9,
+   "init": 4,
+   "call": 17,
+   "env_step": 170,
+   "episode_success": true
+  },
+  {
+   "file": "libero_10_t0_i4.pt",
+   "idx": 16,
+   "suite": "libero_10",
+   "task": 0,
+   "init": 4,
+   "call": 16,
+   "env_step": 160,
+   "episode_success": true
+  },
+  {
+   "file": "libero_10_t0_i4.pt",
+   "idx": 14,
+   "suite": "libero_10",
+   "task": 0,
+   "init": 4,
+   "call": 14,
+   "env_step": 140,
+   "episode_success": true
+  },
+  {
+   "file": "libero_10_t0_i2.pt",
+   "idx": 4,
+   "suite": "libero_10",
+   "task": 0,
+   "init": 2,
+   "call": 4,
+   "env_step": 40,
+   "episode_success": true
+  },
+  {
+   "file": "libero_10_t8_i2.pt",
+   "idx": 9,
+   "suite": "libero_10",
+   "task": 8,
+   "init": 2,
+   "call": 9,
+   "env_step": 90,
+   "episode_success": false
+  },
+  {
+   "file": "libero_10_t8_i0.pt",
+   "idx": 29,
+   "suite": "libero_10",
+   "task": 8,
+   "init": 0,
+   "call": 29,
+   "env_step": 290,
+   "episode_success": false
+  },
+  {
+   "file": "libero_10_t9_i2.pt",
+   "idx": 14,
+   "suite": "libero_10",
+   "task": 9,
+   "init": 2,
+   "call": 14,
+   "env_step": 140,
+   "episode_success": true
+  },
+  {
+   "file": "libero_10_t8_i4.pt",
+   "idx": 21,
+   "suite": "libero_10",
+   "task": 8,
+   "init": 4,
+   "call": 21,
+   "env_step": 210,
+   "episode_success": true
+  },
+  {
+   "file": "libero_10_t0_i1.pt",
+   "idx": 8,
+   "suite": "libero_10",
+   "task": 0,
+   "init": 1,
+   "call": 8,
+   "env_step": 80,
+   "episode_success": true
+  },
+  {
+   "file": "libero_10_t0_i1.pt",
+   "idx": 2,
+   "suite": "libero_10",
+   "task": 0,
+   "init": 1,
+   "call": 2,
+   "env_step": 20,
+   "episode_success": true
+  },
+  {
+   "file": "libero_10_t8_i1.pt",
+   "idx": 24,
+   "suite": "libero_10",
+   "task": 8,
+   "init": 1,
+   "call": 24,
+   "env_step": 240,
+   "episode_success": true
+  },
+  {
+   "file": "libero_10_t8_i4.pt",
+   "idx": 38,
+   "suite": "libero_10",
+   "task": 8,
+   "init": 4,
+   "call": 38,
+   "env_step": 380,
+   "episode_success": true
+  },
+  {
+   "file": "libero_10_t8_i1.pt",
+   "idx": 12,
+   "suite": "libero_10",
+   "task": 8,
+   "init": 1,
+   "call": 12,
+   "env_step": 120,
+   "episode_success": true
+  },
+  {
+   "file": "libero_10_t8_i3.pt",
+   "idx": 27,
+   "suite": "libero_10",
+   "task": 8,
+   "init": 3,
+   "call": 27,
+   "env_step": 270,
+   "episode_success": false
+  },
+  {
+   "file": "libero_10_t8_i0.pt",
+   "idx": 36,
+   "suite": "libero_10",
+   "task": 8,
+   "init": 0,
+   "call": 36,
+   "env_step": 360,
+   "episode_success": false
+  },
+  {
+   "file": "libero_10_t8_i0.pt",
+   "idx": 20,
+   "suite": "libero_10",
+   "task": 8,
+   "init": 0,
+   "call": 20,
+   "env_step": 200,
+   "episode_success": false
+  },
+  {
+   "file": "libero_10_t9_i1.pt",
+   "idx": 10,
+   "suite": "libero_10",
+   "task": 9,
+   "init": 1,
+   "call": 10,
+   "env_step": 100,
+   "episode_success": true
+  },
+  {
+   "file": "libero_10_t0_i3.pt",
+   "idx": 13,
+   "suite": "libero_10",
+   "task": 0,
+   "init": 3,
+   "call": 13,
+   "env_step": 130,
+   "episode_success": true
+  },
+  {
+   "file": "libero_10_t8_i0.pt",
+   "idx": 45,
+   "suite": "libero_10",
+   "task": 8,
+   "init": 0,
+   "call": 45,
+   "env_step": 450,
+   "episode_success": false
+  },
+  {
+   "file": "libero_10_t8_i1.pt",
+   "idx": 6,
+   "suite": "libero_10",
+   "task": 8,
+   "init": 1,
+   "call": 6,
+   "env_step": 60,
+   "episode_success": true
+  },
+  {
+   "file": "libero_10_t0_i2.pt",
+   "idx": 14,
+   "suite": "libero_10",
+   "task": 0,
+   "init": 2,
+   "call": 14,
+   "env_step": 140,
+   "episode_success": true
+  },
+  {
+   "file": "libero_10_t9_i1.pt",
+   "idx": 17,
+   "suite": "libero_10",
+   "task": 9,
+   "init": 1,
+   "call": 17,
+   "env_step": 170,
+   "episode_success": true
+  },
+  {
+   "file": "libero_10_t8_i0.pt",
+   "idx": 24,
+   "suite": "libero_10",
+   "task": 8,
+   "init": 0,
+   "call": 24,
+   "env_step": 240,
+   "episode_success": false
+  },
+  {
+   "file": "libero_10_t8_i2.pt",
+   "idx": 6,
+   "suite": "libero_10",
+   "task": 8,
+   "init": 2,
+   "call": 6,
+   "env_step": 60,
+   "episode_success": false
+  },
+  {
+   "file": "libero_10_t8_i3.pt",
+   "idx": 12,
+   "suite": "libero_10",
+   "task": 8,
+   "init": 3,
+   "call": 12,
+   "env_step": 120,
+   "episode_success": false
+  },
+  {
+   "file": "libero_10_t0_i1.pt",
+   "idx": 22,
+   "suite": "libero_10",
+   "task": 0,
+   "init": 1,
+   "call": 22,
+   "env_step": 220,
+   "episode_success": true
+  },
+  {
+   "file": "libero_10_t9_i4.pt",
+   "idx": 23,
+   "suite": "libero_10",
+   "task": 9,
+   "init": 4,
+   "call": 23,
+   "env_step": 230,
+   "episode_success": true
+  },
+  {
+   "file": "libero_10_t8_i0.pt",
+   "idx": 14,
+   "suite": "libero_10",
+   "task": 8,
+   "init": 0,
+   "call": 14,
+   "env_step": 140,
+   "episode_success": false
+  },
+  {
+   "file": "libero_10_t8_i1.pt",
+   "idx": 13,
+   "suite": "libero_10",
+   "task": 8,
+   "init": 1,
+   "call": 13,
+   "env_step": 130,
+   "episode_success": true
+  },
+  {
+   "file": "libero_10_t0_i4.pt",
+   "idx": 28,
+   "suite": "libero_10",
+   "task": 0,
+   "init": 4,
+   "call": 28,
+   "env_step": 280,
+   "episode_success": true
+  },
+  {
+   "file": "libero_10_t8_i0.pt",
+   "idx": 10,
+   "suite": "libero_10",
+   "task": 8,
+   "init": 0,
+   "call": 10,
+   "env_step": 100,
+   "episode_success": false
+  },
+  {
+   "file": "libero_10_t0_i2.pt",
+   "idx": 21,
+   "suite": "libero_10",
+   "task": 0,
+   "init": 2,
+   "call": 21,
+   "env_step": 210,
+   "episode_success": true
+  },
+  {
+   "file": "libero_10_t0_i2.pt",
+   "idx": 22,
+   "suite": "libero_10",
+   "task": 0,
+   "init": 2,
+   "call": 22,
+   "env_step": 220,
+   "episode_success": true
+  },
+  {
+   "file": "libero_10_t0_i1.pt",
+   "idx": 1,
+   "suite": "libero_10",
+   "task": 0,
+   "init": 1,
+   "call": 1,
+   "env_step": 10,
+   "episode_success": true
+  },
+  {
+   "file": "libero_10_t9_i2.pt",
+   "idx": 5,
+   "suite": "libero_10",
+   "task": 9,
+   "init": 2,
+   "call": 5,
+   "env_step": 50,
+   "episode_success": true
+  },
+  {
+   "file": "libero_10_t8_i2.pt",
+   "idx": 40,
+   "suite": "libero_10",
+   "task": 8,
+   "init": 2,
+   "call": 40,
+   "env_step": 400,
+   "episode_success": false
+  },
+  {
+   "file": "libero_10_t8_i2.pt",
+   "idx": 41,
+   "suite": "libero_10",
+   "task": 8,
+   "init": 2,
+   "call": 41,
+   "env_step": 410,
+   "episode_success": false
+  },
+  {
+   "file": "libero_10_t9_i1.pt",
+   "idx": 13,
+   "suite": "libero_10",
+   "task": 9,
+   "init": 1,
+   "call": 13,
+   "env_step": 130,
+   "episode_success": true
+  },
+  {
+   "file": "libero_10_t9_i0.pt",
+   "idx": 24,
+   "suite": "libero_10",
+   "task": 9,
+   "init": 0,
+   "call": 24,
+   "env_step": 240,
+   "episode_success": true
+  },
+  {
+   "file": "libero_10_t9_i3.pt",
+   "idx": 16,
+   "suite": "libero_10",
+   "task": 9,
+   "init": 3,
+   "call": 16,
+   "env_step": 160,
+   "episode_success": true
+  },
+  {
+   "file": "libero_10_t8_i1.pt",
+   "idx": 16,
+   "suite": "libero_10",
+   "task": 8,
+   "init": 1,
+   "call": 16,
+   "env_step": 160,
+   "episode_success": true
+  },
+  {
+   "file": "libero_10_t0_i4.pt",
+   "idx": 10,
+   "suite": "libero_10",
+   "task": 0,
+   "init": 4,
+   "call": 10,
+   "env_step": 100,
+   "episode_success": true
+  },
+  {
+   "file": "libero_10_t9_i0.pt",
+   "idx": 7,
+   "suite": "libero_10",
+   "task": 9,
+   "init": 0,
+   "call": 7,
+   "env_step": 70,
+   "episode_success": true
+  },
+  {
+   "file": "libero_10_t9_i1.pt",
+   "idx": 1,
+   "suite": "libero_10",
+   "task": 9,
+   "init": 1,
+   "call": 1,
+   "env_step": 10,
+   "episode_success": true
+  },
+  {
+   "file": "libero_10_t8_i1.pt",
+   "idx": 8,
+   "suite": "libero_10",
+   "task": 8,
+   "init": 1,
+   "call": 8,
+   "env_step": 80,
+   "episode_success": true
+  },
+  {
+   "file": "libero_10_t8_i2.pt",
+   "idx": 23,
+   "suite": "libero_10",
+   "task": 8,
+   "init": 2,
+   "call": 23,
+   "env_step": 230,
+   "episode_success": false
+  },
+  {
+   "file": "libero_10_t0_i4.pt",
+   "idx": 23,
+   "suite": "libero_10",
+   "task": 0,
+   "init": 4,
+   "call": 23,
+   "env_step": 230,
+   "episode_success": true
+  },
+  {
+   "file": "libero_10_t8_i3.pt",
+   "idx": 29,
+   "suite": "libero_10",
+   "task": 8,
+   "init": 3,
+   "call": 29,
+   "env_step": 290,
+   "episode_success": false
+  },
+  {
+   "file": "libero_10_t8_i2.pt",
+   "idx": 47,
+   "suite": "libero_10",
+   "task": 8,
+   "init": 2,
+   "call": 47,
+   "env_step": 470,
+   "episode_success": false
+  },
+  {
+   "file": "libero_10_t9_i4.pt",
+   "idx": 7,
+   "suite": "libero_10",
+   "task": 9,
+   "init": 4,
+   "call": 7,
+   "env_step": 70,
+   "episode_success": true
+  },
+  {
+   "file": "libero_10_t0_i2.pt",
+   "idx": 23,
+   "suite": "libero_10",
+   "task": 0,
+   "init": 2,
+   "call": 23,
+   "env_step": 230,
+   "episode_success": true
+  },
+  {
+   "file": "libero_10_t9_i4.pt",
+   "idx": 10,
+   "suite": "libero_10",
+   "task": 9,
+   "init": 4,
+   "call": 10,
+   "env_step": 100,
+   "episode_success": true
+  },
+  {
+   "file": "libero_10_t8_i3.pt",
+   "idx": 14,
+   "suite": "libero_10",
+   "task": 8,
+   "init": 3,
+   "call": 14,
+   "env_step": 140,
+   "episode_success": false
+  },
+  {
+   "file": "libero_10_t0_i3.pt",
+   "idx": 19,
+   "suite": "libero_10",
+   "task": 0,
+   "init": 3,
+   "call": 19,
+   "env_step": 190,
+   "episode_success": true
+  },
+  {
+   "file": "libero_10_t8_i1.pt",
+   "idx": 3,
+   "suite": "libero_10",
+   "task": 8,
+   "init": 1,
+   "call": 3,
+   "env_step": 30,
+   "episode_success": true
+  },
+  {
+   "file": "libero_10_t9_i4.pt",
+   "idx": 6,
+   "suite": "libero_10",
+   "task": 9,
+   "init": 4,
+   "call": 6,
+   "env_step": 60,
+   "episode_success": true
+  },
+  {
+   "file": "libero_10_t9_i4.pt",
+   "idx": 24,
+   "suite": "libero_10",
+   "task": 9,
+   "init": 4,
+   "call": 24,
+   "env_step": 240,
+   "episode_success": true
+  },
+  {
+   "file": "libero_10_t0_i0.pt",
+   "idx": 22,
+   "suite": "libero_10",
+   "task": 0,
+   "init": 0,
+   "call": 22,
+   "env_step": 220,
+   "episode_success": true
+  },
+  {
+   "file": "libero_10_t8_i3.pt",
+   "idx": 11,
+   "suite": "libero_10",
+   "task": 8,
+   "init": 3,
+   "call": 11,
+   "env_step": 110,
+   "episode_success": false
+  },
+  {
+   "file": "libero_10_t8_i4.pt",
+   "idx": 33,
+   "suite": "libero_10",
+   "task": 8,
+   "init": 4,
+   "call": 33,
+   "env_step": 330,
+   "episode_success": true
+  },
+  {
+   "file": "libero_10_t8_i3.pt",
+   "idx": 45,
+   "suite": "libero_10",
+   "task": 8,
+   "init": 3,
+   "call": 45,
+   "env_step": 450,
+   "episode_success": false
+  },
+  {
+   "file": "libero_10_t9_i4.pt",
+   "idx": 15,
+   "suite": "libero_10",
+   "task": 9,
+   "init": 4,
+   "call": 15,
+   "env_step": 150,
+   "episode_success": true
+  },
+  {
+   "file": "libero_10_t8_i2.pt",
+   "idx": 2,
+   "suite": "libero_10",
+   "task": 8,
+   "init": 2,
+   "call": 2,
+   "env_step": 20,
+   "episode_success": false
+  },
+  {
+   "file": "libero_10_t8_i1.pt",
+   "idx": 32,
+   "suite": "libero_10",
+   "task": 8,
+   "init": 1,
+   "call": 32,
+   "env_step": 320,
+   "episode_success": true
+  },
+  {
+   "file": "libero_10_t8_i2.pt",
+   "idx": 43,
+   "suite": "libero_10",
+   "task": 8,
+   "init": 2,
+   "call": 43,
+   "env_step": 430,
+   "episode_success": false
+  },
+  {
+   "file": "libero_10_t8_i2.pt",
+   "idx": 34,
+   "suite": "libero_10",
+   "task": 8,
+   "init": 2,
+   "call": 34,
+   "env_step": 340,
+   "episode_success": false
+  }
+ ],
+ "test": [
+  {
+   "file": "libero_spatial_t2_i1.pt",
+   "idx": 6,
+   "suite": "libero_spatial",
+   "task": 2,
+   "init": 1,
+   "call": 6,
+   "env_step": 60,
+   "episode_success": true
+  },
+  {
+   "file": "libero_spatial_t6_i1.pt",
+   "idx": 9,
+   "suite": "libero_spatial",
+   "task": 6,
+   "init": 1,
+   "call": 9,
+   "env_step": 90,
+   "episode_success": true
+  },
+  {
+   "file": "libero_spatial_t1_i0.pt",
+   "idx": 4,
+   "suite": "libero_spatial",
+   "task": 1,
+   "init": 0,
+   "call": 4,
+   "env_step": 40,
+   "episode_success": true
+  },
+  {
+   "file": "libero_spatial_t6_i0.pt",
+   "idx": 6,
+   "suite": "libero_spatial",
+   "task": 6,
+   "init": 0,
+   "call": 6,
+   "env_step": 60,
+   "episode_success": true
+  },
+  {
+   "file": "libero_spatial_t1_i1.pt",
+   "idx": 0,
+   "suite": "libero_spatial",
+   "task": 1,
+   "init": 1,
+   "call": 0,
+   "env_step": 0,
+   "episode_success": true
+  },
+  {
+   "file": "libero_spatial_t9_i1.pt",
+   "idx": 4,
+   "suite": "libero_spatial",
+   "task": 9,
+   "init": 1,
+   "call": 4,
+   "env_step": 40,
+   "episode_success": true
+  },
+  {
+   "file": "libero_spatial_t1_i1.pt",
+   "idx": 6,
+   "suite": "libero_spatial",
+   "task": 1,
+   "init": 1,
+   "call": 6,
+   "env_step": 60,
+   "episode_success": true
+  },
+  {
+   "file": "libero_spatial_t0_i0.pt",
+   "idx": 2,
+   "suite": "libero_spatial",
+   "task": 0,
+   "init": 0,
+   "call": 2,
+   "env_step": 20,
+   "episode_success": true
+  },
+  {
+   "file": "libero_spatial_t6_i1.pt",
+   "idx": 4,
+   "suite": "libero_spatial",
+   "task": 6,
+   "init": 1,
+   "call": 4,
+   "env_step": 40,
+   "episode_success": true
+  },
+  {
+   "file": "libero_spatial_t7_i1.pt",
+   "idx": 3,
+   "suite": "libero_spatial",
+   "task": 7,
+   "init": 1,
+   "call": 3,
+   "env_step": 30,
+   "episode_success": true
+  },
+  {
+   "file": "libero_spatial_t2_i0.pt",
+   "idx": 4,
+   "suite": "libero_spatial",
+   "task": 2,
+   "init": 0,
+   "call": 4,
+   "env_step": 40,
+   "episode_success": true
+  },
+  {
+   "file": "libero_spatial_t8_i0.pt",
+   "idx": 8,
+   "suite": "libero_spatial",
+   "task": 8,
+   "init": 0,
+   "call": 8,
+   "env_step": 80,
+   "episode_success": true
+  },
+  {
+   "file": "libero_spatial_t5_i1.pt",
+   "idx": 3,
+   "suite": "libero_spatial",
+   "task": 5,
+   "init": 1,
+   "call": 3,
+   "env_step": 30,
+   "episode_success": true
+  },
+  {
+   "file": "libero_spatial_t7_i1.pt",
+   "idx": 1,
+   "suite": "libero_spatial",
+   "task": 7,
+   "init": 1,
+   "call": 1,
+   "env_step": 10,
+   "episode_success": true
+  },
+  {
+   "file": "libero_spatial_t0_i1.pt",
+   "idx": 5,
+   "suite": "libero_spatial",
+   "task": 0,
+   "init": 1,
+   "call": 5,
+   "env_step": 50,
+   "episode_success": true
+  },
+  {
+   "file": "libero_spatial_t8_i0.pt",
+   "idx": 3,
+   "suite": "libero_spatial",
+   "task": 8,
+   "init": 0,
+   "call": 3,
+   "env_step": 30,
+   "episode_success": true
+  },
+  {
+   "file": "libero_spatial_t2_i0.pt",
+   "idx": 3,
+   "suite": "libero_spatial",
+   "task": 2,
+   "init": 0,
+   "call": 3,
+   "env_step": 30,
+   "episode_success": true
+  },
+  {
+   "file": "libero_spatial_t5_i0.pt",
+   "idx": 6,
+   "suite": "libero_spatial",
+   "task": 5,
+   "init": 0,
+   "call": 6,
+   "env_step": 60,
+   "episode_success": true
+  },
+  {
+   "file": "libero_spatial_t2_i0.pt",
+   "idx": 7,
+   "suite": "libero_spatial",
+   "task": 2,
+   "init": 0,
+   "call": 7,
+   "env_step": 70,
+   "episode_success": true
+  },
+  {
+   "file": "libero_spatial_t4_i0.pt",
+   "idx": 6,
+   "suite": "libero_spatial",
+   "task": 4,
+   "init": 0,
+   "call": 6,
+   "env_step": 60,
+   "episode_success": true
+  },
+  {
+   "file": "libero_spatial_t6_i0.pt",
+   "idx": 0,
+   "suite": "libero_spatial",
+   "task": 6,
+   "init": 0,
+   "call": 0,
+   "env_step": 0,
+   "episode_success": true
+  },
+  {
+   "file": "libero_spatial_t3_i0.pt",
+   "idx": 5,
+   "suite": "libero_spatial",
+   "task": 3,
+   "init": 0,
+   "call": 5,
+   "env_step": 50,
+   "episode_success": true
+  },
+  {
+   "file": "libero_spatial_t2_i1.pt",
+   "idx": 9,
+   "suite": "libero_spatial",
+   "task": 2,
+   "init": 1,
+   "call": 9,
+   "env_step": 90,
+   "episode_success": true
+  },
+  {
+   "file": "libero_spatial_t4_i1.pt",
+   "idx": 12,
+   "suite": "libero_spatial",
+   "task": 4,
+   "init": 1,
+   "call": 12,
+   "env_step": 120,
+   "episode_success": true
+  },
+  {
+   "file": "libero_spatial_t6_i0.pt",
+   "idx": 7,
+   "suite": "libero_spatial",
+   "task": 6,
+   "init": 0,
+   "call": 7,
+   "env_step": 70,
+   "episode_success": true
+  },
+  {
+   "file": "libero_spatial_t2_i1.pt",
+   "idx": 5,
+   "suite": "libero_spatial",
+   "task": 2,
+   "init": 1,
+   "call": 5,
+   "env_step": 50,
+   "episode_success": true
+  },
+  {
+   "file": "libero_spatial_t3_i1.pt",
+   "idx": 8,
+   "suite": "libero_spatial",
+   "task": 3,
+   "init": 1,
+   "call": 8,
+   "env_step": 80,
+   "episode_success": true
+  },
+  {
+   "file": "libero_spatial_t5_i1.pt",
+   "idx": 4,
+   "suite": "libero_spatial",
+   "task": 5,
+   "init": 1,
+   "call": 4,
+   "env_step": 40,
+   "episode_success": true
+  },
+  {
+   "file": "libero_spatial_t8_i0.pt",
+   "idx": 6,
+   "suite": "libero_spatial",
+   "task": 8,
+   "init": 0,
+   "call": 6,
+   "env_step": 60,
+   "episode_success": true
+  },
+  {
+   "file": "libero_spatial_t1_i1.pt",
+   "idx": 2,
+   "suite": "libero_spatial",
+   "task": 1,
+   "init": 1,
+   "call": 2,
+   "env_step": 20,
+   "episode_success": true
+  },
+  {
+   "file": "libero_spatial_t8_i0.pt",
+   "idx": 0,
+   "suite": "libero_spatial",
+   "task": 8,
+   "init": 0,
+   "call": 0,
+   "env_step": 0,
+   "episode_success": true
+  },
+  {
+   "file": "libero_spatial_t9_i0.pt",
+   "idx": 6,
+   "suite": "libero_spatial",
+   "task": 9,
+   "init": 0,
+   "call": 6,
+   "env_step": 60,
+   "episode_success": true
+  },
+  {
+   "file": "libero_spatial_t3_i1.pt",
+   "idx": 0,
+   "suite": "libero_spatial",
+   "task": 3,
+   "init": 1,
+   "call": 0,
+   "env_step": 0,
+   "episode_success": true
+  },
+  {
+   "file": "libero_spatial_t9_i0.pt",
+   "idx": 1,
+   "suite": "libero_spatial",
+   "task": 9,
+   "init": 0,
+   "call": 1,
+   "env_step": 10,
+   "episode_success": true
+  },
+  {
+   "file": "libero_spatial_t2_i1.pt",
+   "idx": 2,
+   "suite": "libero_spatial",
+   "task": 2,
+   "init": 1,
+   "call": 2,
+   "env_step": 20,
+   "episode_success": true
+  },
+  {
+   "file": "libero_spatial_t4_i0.pt",
+   "idx": 11,
+   "suite": "libero_spatial",
+   "task": 4,
+   "init": 0,
+   "call": 11,
+   "env_step": 110,
+   "episode_success": true
+  },
+  {
+   "file": "libero_spatial_t3_i1.pt",
+   "idx": 2,
+   "suite": "libero_spatial",
+   "task": 3,
+   "init": 1,
+   "call": 2,
+   "env_step": 20,
+   "episode_success": true
+  },
+  {
+   "file": "libero_spatial_t5_i0.pt",
+   "idx": 3,
+   "suite": "libero_spatial",
+   "task": 5,
+   "init": 0,
+   "call": 3,
+   "env_step": 30,
+   "episode_success": true
+  },
+  {
+   "file": "libero_spatial_t4_i1.pt",
+   "idx": 0,
+   "suite": "libero_spatial",
+   "task": 4,
+   "init": 1,
+   "call": 0,
+   "env_step": 0,
+   "episode_success": true
+  },
+  {
+   "file": "libero_spatial_t9_i1.pt",
+   "idx": 8,
+   "suite": "libero_spatial",
+   "task": 9,
+   "init": 1,
+   "call": 8,
+   "env_step": 80,
+   "episode_success": true
+  },
+  {
+   "file": "libero_spatial_t9_i1.pt",
+   "idx": 9,
+   "suite": "libero_spatial",
+   "task": 9,
+   "init": 1,
+   "call": 9,
+   "env_step": 90,
+   "episode_success": true
+  },
+  {
+   "file": "libero_spatial_t6_i0.pt",
+   "idx": 2,
+   "suite": "libero_spatial",
+   "task": 6,
+   "init": 0,
+   "call": 2,
+   "env_step": 20,
+   "episode_success": true
+  },
+  {
+   "file": "libero_spatial_t1_i0.pt",
+   "idx": 2,
+   "suite": "libero_spatial",
+   "task": 1,
+   "init": 0,
+   "call": 2,
+   "env_step": 20,
+   "episode_success": true
+  },
+  {
+   "file": "libero_spatial_t5_i1.pt",
+   "idx": 0,
+   "suite": "libero_spatial",
+   "task": 5,
+   "init": 1,
+   "call": 0,
+   "env_step": 0,
+   "episode_success": true
+  },
+  {
+   "file": "libero_spatial_t7_i0.pt",
+   "idx": 10,
+   "suite": "libero_spatial",
+   "task": 7,
+   "init": 0,
+   "call": 10,
+   "env_step": 100,
+   "episode_success": true
+  },
+  {
+   "file": "libero_spatial_t4_i1.pt",
+   "idx": 7,
+   "suite": "libero_spatial",
+   "task": 4,
+   "init": 1,
+   "call": 7,
+   "env_step": 70,
+   "episode_success": true
+  },
+  {
+   "file": "libero_spatial_t4_i0.pt",
+   "idx": 10,
+   "suite": "libero_spatial",
+   "task": 4,
+   "init": 0,
+   "call": 10,
+   "env_step": 100,
+   "episode_success": true
+  },
+  {
+   "file": "libero_spatial_t0_i1.pt",
+   "idx": 2,
+   "suite": "libero_spatial",
+   "task": 0,
+   "init": 1,
+   "call": 2,
+   "env_step": 20,
+   "episode_success": true
+  },
+  {
+   "file": "libero_spatial_t0_i0.pt",
+   "idx": 8,
+   "suite": "libero_spatial",
+   "task": 0,
+   "init": 0,
+   "call": 8,
+   "env_step": 80,
+   "episode_success": true
+  },
+  {
+   "file": "libero_spatial_t3_i0.pt",
+   "idx": 2,
+   "suite": "libero_spatial",
+   "task": 3,
+   "init": 0,
+   "call": 2,
+   "env_step": 20,
+   "episode_success": true
+  },
+  {
+   "file": "libero_spatial_t1_i1.pt",
+   "idx": 5,
+   "suite": "libero_spatial",
+   "task": 1,
+   "init": 1,
+   "call": 5,
+   "env_step": 50,
+   "episode_success": true
+  },
+  {
+   "file": "libero_spatial_t8_i1.pt",
+   "idx": 4,
+   "suite": "libero_spatial",
+   "task": 8,
+   "init": 1,
+   "call": 4,
+   "env_step": 40,
+   "episode_success": true
+  },
+  {
+   "file": "libero_spatial_t4_i0.pt",
+   "idx": 2,
+   "suite": "libero_spatial",
+   "task": 4,
+   "init": 0,
+   "call": 2,
+   "env_step": 20,
+   "episode_success": true
+  },
+  {
+   "file": "libero_spatial_t0_i0.pt",
+   "idx": 4,
+   "suite": "libero_spatial",
+   "task": 0,
+   "init": 0,
+   "call": 4,
+   "env_step": 40,
+   "episode_success": true
+  },
+  {
+   "file": "libero_spatial_t6_i0.pt",
+   "idx": 11,
+   "suite": "libero_spatial",
+   "task": 6,
+   "init": 0,
+   "call": 11,
+   "env_step": 110,
+   "episode_success": true
+  },
+  {
+   "file": "libero_spatial_t5_i0.pt",
+   "idx": 2,
+   "suite": "libero_spatial",
+   "task": 5,
+   "init": 0,
+   "call": 2,
+   "env_step": 20,
+   "episode_success": true
+  },
+  {
+   "file": "libero_spatial_t9_i0.pt",
+   "idx": 5,
+   "suite": "libero_spatial",
+   "task": 9,
+   "init": 0,
+   "call": 5,
+   "env_step": 50,
+   "episode_success": true
+  },
+  {
+   "file": "libero_spatial_t2_i0.pt",
+   "idx": 9,
+   "suite": "libero_spatial",
+   "task": 2,
+   "init": 0,
+   "call": 9,
+   "env_step": 90,
+   "episode_success": true
+  },
+  {
+   "file": "libero_spatial_t6_i1.pt",
+   "idx": 5,
+   "suite": "libero_spatial",
+   "task": 6,
+   "init": 1,
+   "call": 5,
+   "env_step": 50,
+   "episode_success": true
+  },
+  {
+   "file": "libero_spatial_t9_i1.pt",
+   "idx": 0,
+   "suite": "libero_spatial",
+   "task": 9,
+   "init": 1,
+   "call": 0,
+   "env_step": 0,
+   "episode_success": true
+  },
+  {
+   "file": "libero_spatial_t8_i1.pt",
+   "idx": 2,
+   "suite": "libero_spatial",
+   "task": 8,
+   "init": 1,
+   "call": 2,
+   "env_step": 20,
+   "episode_success": true
+  },
+  {
+   "file": "libero_spatial_t9_i1.pt",
+   "idx": 11,
+   "suite": "libero_spatial",
+   "task": 9,
+   "init": 1,
+   "call": 11,
+   "env_step": 110,
+   "episode_success": true
+  },
+  {
+   "file": "libero_spatial_t7_i0.pt",
+   "idx": 8,
+   "suite": "libero_spatial",
+   "task": 7,
+   "init": 0,
+   "call": 8,
+   "env_step": 80,
+   "episode_success": true
+  },
+  {
+   "file": "libero_spatial_t8_i0.pt",
+   "idx": 2,
+   "suite": "libero_spatial",
+   "task": 8,
+   "init": 0,
+   "call": 2,
+   "env_step": 20,
+   "episode_success": true
+  },
+  {
+   "file": "libero_spatial_t3_i1.pt",
+   "idx": 6,
+   "suite": "libero_spatial",
+   "task": 3,
+   "init": 1,
+   "call": 6,
+   "env_step": 60,
+   "episode_success": true
+  },
+  {
+   "file": "libero_spatial_t8_i0.pt",
+   "idx": 5,
+   "suite": "libero_spatial",
+   "task": 8,
+   "init": 0,
+   "call": 5,
+   "env_step": 50,
+   "episode_success": true
+  },
+  {
+   "file": "libero_spatial_t9_i0.pt",
+   "idx": 4,
+   "suite": "libero_spatial",
+   "task": 9,
+   "init": 0,
+   "call": 4,
+   "env_step": 40,
+   "episode_success": true
+  },
+  {
+   "file": "libero_spatial_t1_i1.pt",
+   "idx": 3,
+   "suite": "libero_spatial",
+   "task": 1,
+   "init": 1,
+   "call": 3,
+   "env_step": 30,
+   "episode_success": true
+  },
+  {
+   "file": "libero_spatial_t3_i1.pt",
+   "idx": 7,
+   "suite": "libero_spatial",
+   "task": 3,
+   "init": 1,
+   "call": 7,
+   "env_step": 70,
+   "episode_success": true
+  },
+  {
+   "file": "libero_spatial_t9_i1.pt",
+   "idx": 3,
+   "suite": "libero_spatial",
+   "task": 9,
+   "init": 1,
+   "call": 3,
+   "env_step": 30,
+   "episode_success": true
+  },
+  {
+   "file": "libero_10_t8_i2.pt",
+   "idx": 22,
+   "suite": "libero_10",
+   "task": 8,
+   "init": 2,
+   "call": 22,
+   "env_step": 220,
+   "episode_success": false
+  },
+  {
+   "file": "libero_10_t9_i0.pt",
+   "idx": 19,
+   "suite": "libero_10",
+   "task": 9,
+   "init": 0,
+   "call": 19,
+   "env_step": 190,
+   "episode_success": true
+  },
+  {
+   "file": "libero_10_t8_i2.pt",
+   "idx": 37,
+   "suite": "libero_10",
+   "task": 8,
+   "init": 2,
+   "call": 37,
+   "env_step": 370,
+   "episode_success": false
+  },
+  {
+   "file": "libero_10_t0_i3.pt",
+   "idx": 15,
+   "suite": "libero_10",
+   "task": 0,
+   "init": 3,
+   "call": 15,
+   "env_step": 150,
+   "episode_success": true
+  },
+  {
+   "file": "libero_10_t8_i1.pt",
+   "idx": 2,
+   "suite": "libero_10",
+   "task": 8,
+   "init": 1,
+   "call": 2,
+   "env_step": 20,
+   "episode_success": true
+  },
+  {
+   "file": "libero_10_t8_i2.pt",
+   "idx": 39,
+   "suite": "libero_10",
+   "task": 8,
+   "init": 2,
+   "call": 39,
+   "env_step": 390,
+   "episode_success": false
+  },
+  {
+   "file": "libero_10_t8_i2.pt",
+   "idx": 51,
+   "suite": "libero_10",
+   "task": 8,
+   "init": 2,
+   "call": 51,
+   "env_step": 510,
+   "episode_success": false
+  },
+  {
+   "file": "libero_10_t8_i2.pt",
+   "idx": 12,
+   "suite": "libero_10",
+   "task": 8,
+   "init": 2,
+   "call": 12,
+   "env_step": 120,
+   "episode_success": false
+  },
+  {
+   "file": "libero_10_t0_i4.pt",
+   "idx": 0,
+   "suite": "libero_10",
+   "task": 0,
+   "init": 4,
+   "call": 0,
+   "env_step": 0,
+   "episode_success": true
+  },
+  {
+   "file": "libero_10_t0_i4.pt",
+   "idx": 19,
+   "suite": "libero_10",
+   "task": 0,
+   "init": 4,
+   "call": 19,
+   "env_step": 190,
+   "episode_success": true
+  },
+  {
+   "file": "libero_10_t0_i0.pt",
+   "idx": 14,
+   "suite": "libero_10",
+   "task": 0,
+   "init": 0,
+   "call": 14,
+   "env_step": 140,
+   "episode_success": true
+  },
+  {
+   "file": "libero_10_t8_i2.pt",
+   "idx": 18,
+   "suite": "libero_10",
+   "task": 8,
+   "init": 2,
+   "call": 18,
+   "env_step": 180,
+   "episode_success": false
+  },
+  {
+   "file": "libero_10_t0_i3.pt",
+   "idx": 25,
+   "suite": "libero_10",
+   "task": 0,
+   "init": 3,
+   "call": 25,
+   "env_step": 250,
+   "episode_success": true
+  },
+  {
+   "file": "libero_10_t8_i3.pt",
+   "idx": 38,
+   "suite": "libero_10",
+   "task": 8,
+   "init": 3,
+   "call": 38,
+   "env_step": 380,
+   "episode_success": false
+  },
+  {
+   "file": "libero_10_t8_i3.pt",
+   "idx": 1,
+   "suite": "libero_10",
+   "task": 8,
+   "init": 3,
+   "call": 1,
+   "env_step": 10,
+   "episode_success": false
+  },
+  {
+   "file": "libero_10_t8_i3.pt",
+   "idx": 40,
+   "suite": "libero_10",
+   "task": 8,
+   "init": 3,
+   "call": 40,
+   "env_step": 400,
+   "episode_success": false
+  },
+  {
+   "file": "libero_10_t9_i0.pt",
+   "idx": 1,
+   "suite": "libero_10",
+   "task": 9,
+   "init": 0,
+   "call": 1,
+   "env_step": 10,
+   "episode_success": true
+  },
+  {
+   "file": "libero_10_t0_i0.pt",
+   "idx": 13,
+   "suite": "libero_10",
+   "task": 0,
+   "init": 0,
+   "call": 13,
+   "env_step": 130,
+   "episode_success": true
+  },
+  {
+   "file": "libero_10_t9_i3.pt",
+   "idx": 9,
+   "suite": "libero_10",
+   "task": 9,
+   "init": 3,
+   "call": 9,
+   "env_step": 90,
+   "episode_success": true
+  },
+  {
+   "file": "libero_10_t9_i1.pt",
+   "idx": 23,
+   "suite": "libero_10",
+   "task": 9,
+   "init": 1,
+   "call": 23,
+   "env_step": 230,
+   "episode_success": true
+  },
+  {
+   "file": "libero_10_t8_i0.pt",
+   "idx": 5,
+   "suite": "libero_10",
+   "task": 8,
+   "init": 0,
+   "call": 5,
+   "env_step": 50,
+   "episode_success": false
+  },
+  {
+   "file": "libero_10_t8_i3.pt",
+   "idx": 4,
+   "suite": "libero_10",
+   "task": 8,
+   "init": 3,
+   "call": 4,
+   "env_step": 40,
+   "episode_success": false
+  },
+  {
+   "file": "libero_10_t8_i0.pt",
+   "idx": 38,
+   "suite": "libero_10",
+   "task": 8,
+   "init": 0,
+   "call": 38,
+   "env_step": 380,
+   "episode_success": false
+  },
+  {
+   "file": "libero_10_t8_i1.pt",
+   "idx": 11,
+   "suite": "libero_10",
+   "task": 8,
+   "init": 1,
+   "call": 11,
+   "env_step": 110,
+   "episode_success": true
+  },
+  {
+   "file": "libero_10_t8_i2.pt",
+   "idx": 17,
+   "suite": "libero_10",
+   "task": 8,
+   "init": 2,
+   "call": 17,
+   "env_step": 170,
+   "episode_success": false
+  },
+  {
+   "file": "libero_10_t0_i4.pt",
+   "idx": 5,
+   "suite": "libero_10",
+   "task": 0,
+   "init": 4,
+   "call": 5,
+   "env_step": 50,
+   "episode_success": true
+  },
+  {
+   "file": "libero_10_t9_i0.pt",
+   "idx": 12,
+   "suite": "libero_10",
+   "task": 9,
+   "init": 0,
+   "call": 12,
+   "env_step": 120,
+   "episode_success": true
+  },
+  {
+   "file": "libero_10_t0_i0.pt",
+   "idx": 12,
+   "suite": "libero_10",
+   "task": 0,
+   "init": 0,
+   "call": 12,
+   "env_step": 120,
+   "episode_success": true
+  },
+  {
+   "file": "libero_10_t9_i4.pt",
+   "idx": 20,
+   "suite": "libero_10",
+   "task": 9,
+   "init": 4,
+   "call": 20,
+   "env_step": 200,
+   "episode_success": true
+  },
+  {
+   "file": "libero_10_t8_i3.pt",
+   "idx": 31,
+   "suite": "libero_10",
+   "task": 8,
+   "init": 3,
+   "call": 31,
+   "env_step": 310,
+   "episode_success": false
+  },
+  {
+   "file": "libero_10_t8_i2.pt",
+   "idx": 29,
+   "suite": "libero_10",
+   "task": 8,
+   "init": 2,
+   "call": 29,
+   "env_step": 290,
+   "episode_success": false
+  },
+  {
+   "file": "libero_10_t8_i1.pt",
+   "idx": 26,
+   "suite": "libero_10",
+   "task": 8,
+   "init": 1,
+   "call": 26,
+   "env_step": 260,
+   "episode_success": true
+  },
+  {
+   "file": "libero_10_t9_i4.pt",
+   "idx": 12,
+   "suite": "libero_10",
+   "task": 9,
+   "init": 4,
+   "call": 12,
+   "env_step": 120,
+   "episode_success": true
+  },
+  {
+   "file": "libero_10_t0_i4.pt",
+   "idx": 17,
+   "suite": "libero_10",
+   "task": 0,
+   "init": 4,
+   "call": 17,
+   "env_step": 170,
+   "episode_success": true
+  },
+  {
+   "file": "libero_10_t9_i3.pt",
+   "idx": 15,
+   "suite": "libero_10",
+   "task": 9,
+   "init": 3,
+   "call": 15,
+   "env_step": 150,
+   "episode_success": true
+  },
+  {
+   "file": "libero_10_t0_i1.pt",
+   "idx": 19,
+   "suite": "libero_10",
+   "task": 0,
+   "init": 1,
+   "call": 19,
+   "env_step": 190,
+   "episode_success": true
+  },
+  {
+   "file": "libero_10_t8_i1.pt",
+   "idx": 25,
+   "suite": "libero_10",
+   "task": 8,
+   "init": 1,
+   "call": 25,
+   "env_step": 250,
+   "episode_success": true
+  },
+  {
+   "file": "libero_10_t8_i3.pt",
+   "idx": 19,
+   "suite": "libero_10",
+   "task": 8,
+   "init": 3,
+   "call": 19,
+   "env_step": 190,
+   "episode_success": false
+  },
+  {
+   "file": "libero_10_t0_i3.pt",
+   "idx": 14,
+   "suite": "libero_10",
+   "task": 0,
+   "init": 3,
+   "call": 14,
+   "env_step": 140,
+   "episode_success": true
+  },
+  {
+   "file": "libero_10_t0_i3.pt",
+   "idx": 11,
+   "suite": "libero_10",
+   "task": 0,
+   "init": 3,
+   "call": 11,
+   "env_step": 110,
+   "episode_success": true
+  },
+  {
+   "file": "libero_10_t8_i3.pt",
+   "idx": 48,
+   "suite": "libero_10",
+   "task": 8,
+   "init": 3,
+   "call": 48,
+   "env_step": 480,
+   "episode_success": false
+  },
+  {
+   "file": "libero_10_t8_i3.pt",
+   "idx": 16,
+   "suite": "libero_10",
+   "task": 8,
+   "init": 3,
+   "call": 16,
+   "env_step": 160,
+   "episode_success": false
+  },
+  {
+   "file": "libero_10_t8_i2.pt",
+   "idx": 7,
+   "suite": "libero_10",
+   "task": 8,
+   "init": 2,
+   "call": 7,
+   "env_step": 70,
+   "episode_success": false
+  },
+  {
+   "file": "libero_10_t8_i2.pt",
+   "idx": 30,
+   "suite": "libero_10",
+   "task": 8,
+   "init": 2,
+   "call": 30,
+   "env_step": 300,
+   "episode_success": false
+  },
+  {
+   "file": "libero_10_t8_i3.pt",
+   "idx": 25,
+   "suite": "libero_10",
+   "task": 8,
+   "init": 3,
+   "call": 25,
+   "env_step": 250,
+   "episode_success": false
+  },
+  {
+   "file": "libero_10_t0_i2.pt",
+   "idx": 12,
+   "suite": "libero_10",
+   "task": 0,
+   "init": 2,
+   "call": 12,
+   "env_step": 120,
+   "episode_success": true
+  },
+  {
+   "file": "libero_10_t9_i0.pt",
+   "idx": 15,
+   "suite": "libero_10",
+   "task": 9,
+   "init": 0,
+   "call": 15,
+   "env_step": 150,
+   "episode_success": true
+  },
+  {
+   "file": "libero_10_t9_i1.pt",
+   "idx": 22,
+   "suite": "libero_10",
+   "task": 9,
+   "init": 1,
+   "call": 22,
+   "env_step": 220,
+   "episode_success": true
+  },
+  {
+   "file": "libero_10_t0_i2.pt",
+   "idx": 11,
+   "suite": "libero_10",
+   "task": 0,
+   "init": 2,
+   "call": 11,
+   "env_step": 110,
+   "episode_success": true
+  },
+  {
+   "file": "libero_10_t8_i2.pt",
+   "idx": 46,
+   "suite": "libero_10",
+   "task": 8,
+   "init": 2,
+   "call": 46,
+   "env_step": 460,
+   "episode_success": false
+  },
+  {
+   "file": "libero_10_t8_i0.pt",
+   "idx": 47,
+   "suite": "libero_10",
+   "task": 8,
+   "init": 0,
+   "call": 47,
+   "env_step": 470,
+   "episode_success": false
+  },
+  {
+   "file": "libero_10_t9_i1.pt",
+   "idx": 11,
+   "suite": "libero_10",
+   "task": 9,
+   "init": 1,
+   "call": 11,
+   "env_step": 110,
+   "episode_success": true
+  },
+  {
+   "file": "libero_10_t9_i1.pt",
+   "idx": 20,
+   "suite": "libero_10",
+   "task": 9,
+   "init": 1,
+   "call": 20,
+   "env_step": 200,
+   "episode_success": true
+  },
+  {
+   "file": "libero_10_t9_i3.pt",
+   "idx": 18,
+   "suite": "libero_10",
+   "task": 9,
+   "init": 3,
+   "call": 18,
+   "env_step": 180,
+   "episode_success": true
+  },
+  {
+   "file": "libero_10_t9_i3.pt",
+   "idx": 10,
+   "suite": "libero_10",
+   "task": 9,
+   "init": 3,
+   "call": 10,
+   "env_step": 100,
+   "episode_success": true
+  },
+  {
+   "file": "libero_10_t8_i3.pt",
+   "idx": 24,
+   "suite": "libero_10",
+   "task": 8,
+   "init": 3,
+   "call": 24,
+   "env_step": 240,
+   "episode_success": false
+  },
+  {
+   "file": "libero_10_t8_i2.pt",
+   "idx": 14,
+   "suite": "libero_10",
+   "task": 8,
+   "init": 2,
+   "call": 14,
+   "env_step": 140,
+   "episode_success": false
+  },
+  {
+   "file": "libero_10_t9_i2.pt",
+   "idx": 0,
+   "suite": "libero_10",
+   "task": 9,
+   "init": 2,
+   "call": 0,
+   "env_step": 0,
+   "episode_success": true
+  },
+  {
+   "file": "libero_10_t8_i0.pt",
+   "idx": 34,
+   "suite": "libero_10",
+   "task": 8,
+   "init": 0,
+   "call": 34,
+   "env_step": 340,
+   "episode_success": false
+  },
+  {
+   "file": "libero_10_t0_i0.pt",
+   "idx": 15,
+   "suite": "libero_10",
+   "task": 0,
+   "init": 0,
+   "call": 15,
+   "env_step": 150,
+   "episode_success": true
+  },
+  {
+   "file": "libero_10_t8_i4.pt",
+   "idx": 34,
+   "suite": "libero_10",
+   "task": 8,
+   "init": 4,
+   "call": 34,
+   "env_step": 340,
+   "episode_success": true
+  },
+  {
+   "file": "libero_10_t9_i3.pt",
+   "idx": 0,
+   "suite": "libero_10",
+   "task": 9,
+   "init": 3,
+   "call": 0,
+   "env_step": 0,
+   "episode_success": true
+  },
+  {
+   "file": "libero_10_t0_i4.pt",
+   "idx": 2,
+   "suite": "libero_10",
+   "task": 0,
+   "init": 4,
+   "call": 2,
+   "env_step": 20,
+   "episode_success": true
+  },
+  {
+   "file": "libero_10_t9_i1.pt",
+   "idx": 24,
+   "suite": "libero_10",
+   "task": 9,
+   "init": 1,
+   "call": 24,
+   "env_step": 240,
+   "episode_success": true
+  },
+  {
+   "file": "libero_10_t9_i4.pt",
+   "idx": 22,
+   "suite": "libero_10",
+   "task": 9,
+   "init": 4,
+   "call": 22,
+   "env_step": 220,
+   "episode_success": true
+  },
+  {
+   "file": "libero_10_t9_i2.pt",
+   "idx": 4,
+   "suite": "libero_10",
+   "task": 9,
+   "init": 2,
+   "call": 4,
+   "env_step": 40,
+   "episode_success": true
+  },
+  {
+   "file": "libero_10_t8_i3.pt",
+   "idx": 35,
+   "suite": "libero_10",
+   "task": 8,
+   "init": 3,
+   "call": 35,
+   "env_step": 350,
+   "episode_success": false
+  },
+  {
+   "file": "libero_10_t8_i3.pt",
+   "idx": 3,
+   "suite": "libero_10",
+   "task": 8,
+   "init": 3,
+   "call": 3,
+   "env_step": 30,
+   "episode_success": false
+  },
+  {
+   "file": "libero_10_t8_i3.pt",
+   "idx": 36,
+   "suite": "libero_10",
+   "task": 8,
+   "init": 3,
+   "call": 36,
+   "env_step": 360,
+   "episode_success": false
+  },
+  {
+   "file": "libero_10_t8_i4.pt",
+   "idx": 18,
+   "suite": "libero_10",
+   "task": 8,
+   "init": 4,
+   "call": 18,
+   "env_step": 180,
+   "episode_success": true
+  }
+ ],
+ "per_suite": 140,
+ "seed": 0,
+ "n_available": {
+  "libero_spatial": 208,
+  "libero_10": 485
+ }
+}

@@ -1,0 +1,35 @@
+{
+  "success": true,
+  "steps_env": 692,
+  "calls": 87,
+  "initial_state": "988dc760db7067d2d5a7ca87bc3bc85374bf950da04a9e9865e10e5c90443066",
+  "initial_observation": "95b799967b899b7653e08809cce05e2c0926f234f20c76ba60ce0a70aad531c0",
+  "instruction": "open the cabinet doors",
+  "first_action_sha256": "37ccb4c5bcc0f177ec12982f2df02e97c9bf167467dec710a4dcca54cd019c28",
+  "job": {
+    "id": "OpenDoubleDoor_s000",
+    "task": "OpenDoubleDoor",
+    "seed": 0,
+    "cap": 1000
+  },
+  "condition": "th0.82",
+  "map_sha256": "9e138d8c61f67335aa2bf8814bdcddcb1aa36ef06ebdb73c1b4518da7b9aeefb",
+  "steps": 4,
+  "device": {
+    "pair": "gr00t-robocasa",
+    "hostname": "coco-jetson-thor",
+    "arch": "aarch64",
+    "gpu": "NVIDIA Thor",
+    "gpu_uuid": "a7c66ad2-6dbb-0ab8-c1a2-37ba6dba3600",
+    "capability": [
+      11,
+      0
+    ],
+    "memory_bytes": 131856928768,
+    "torch_version": "2.10.0",
+    "cuda_version": "13.0",
+    "transformers_version": "4.51.3",
+    "flash_attn_version": "2.8.4"
+  },
+  "noise_seed": 10000
+}

@@ -1,0 +1,305 @@
+--- a/runner.py
++++ b/runner.py
+@@ -28,13 +28,11 @@
+ sys.path.insert(0, str(E))
+ 
+ TH_G = ("0.98", "0.96", "0.94")
+-TH_G_EXT = ("0.84", "0.82", "0.80", "0.78")
++TH_G_EXT = ('0.98', '0.96', '0.94', '0.92', '0.90', '0.88', '0.86', '0.84', '0.82', '0.80', '0.78')
+ TH_X = ("0.96", "0.94", "0.92", "0.90", "0.88")
+ SPECS = {
+     "pi-libero": (10, 18, TH_G_EXT),
+     "gr00t-libero": (4, 32, TH_G_EXT),
+-    "gr00t-robocasa": (4, 32, TH_G),
+-    "xiaomi-robocasa": (5, 36, TH_X),
+ }
+ LIB = {"libero_spatial": (range(10), 1000, 280),
+        "libero_10": ((0, 8, 9), 5000, 520)}
+@@ -45,7 +43,7 @@
+ def jobs(pair, profile):
+     if pair.endswith("-libero"):
+         for suite, (tasks, base, cap) in LIB.items():
+-            for task, init in product(tasks, (20, 21) if profile else range(10)):
++            for task, init in product(tasks, (20, 21) if profile else (0,)):
+                 yield dict(id=f"{suite}_t{task:02d}_i{init:02d}", suite=suite,
+                            task=task, init=init, seed=base+100*task+init, cap=cap)
+     else:
+@@ -69,6 +67,21 @@
+     return hashlib.sha256(path.read_bytes()).hexdigest()
+ 
+ 
++def runtime_metadata(torch):
++    device = torch.cuda.get_device_properties(0)
++    uuid = getattr(device, "uuid", None)
++    if not uuid:
++        uuid = subprocess.check_output(
++            ["nvidia-smi", "-i", "0", "--query-gpu=uuid", "--format=csv,noheader"],
++            text=True, timeout=10,
++        ).strip()
++        if not uuid.startswith("GPU-") or len(uuid.splitlines()) != 1:
++            raise RuntimeError(f"Cannot identify the Thor CUDA device: {uuid!r}")
++        uuid = uuid.removeprefix("GPU-")
++    return dict(gpu=device.name, gpu_uuid=str(uuid), hostname=platform.node(),
++                torch_version=str(torch.__version__), cuda_version=torch.version.cuda)
++
++
+ def load_module(name, path):
+     spec = importlib.util.spec_from_file_location(name, path)
+     module = importlib.util.module_from_spec(spec)
+@@ -262,6 +275,9 @@
+         if done:
+             break
+         if not times:
++            for camera in ("image", "wrist"):
++                if raw[camera].shape != (256, 256, 3):
++                    raise ValueError(f"Invalid LIBERO {camera} camera shape: {raw[camera].shape}")
+             state = ("pos", "quat", "gripper")
+             first = hashlib.sha256(b"".join(np.asarray(raw[k]).tobytes() for k in state)).hexdigest()
+             raw_hash = hashlib.sha256(b"".join(np.asarray(raw[k]).tobytes() for k in (*state,"image","wrist"))).hexdigest()
+@@ -277,6 +293,8 @@
+         actions = predict(raw, job["seed"]*1000+len(times))
+         torch.cuda.synchronize()
+         times.append((time.perf_counter()-start)*1000)
++        if actions.shape != (10, 7) or not np.isfinite(actions).all():
++            raise ValueError(f"Invalid LIBERO action for {job['id']}: {actions.shape}")
+         action_bytes = np.ascontiguousarray(actions).tobytes()
+         if len(times) == 1:
+             first_action = hashlib.sha256(action_bytes).hexdigest()
+@@ -306,6 +324,7 @@
+     torch.backends.cudnn.benchmark = False
+     torch.backends.cudnn.deterministic = True
+     torch.use_deterministic_algorithms(True, warn_only=True)
++    runtime = runtime_metadata(torch)
+     with ExitStack() as stack, torch.inference_mode():
+         env = dict(os.environ)
+         warmup_calls = 3
+@@ -443,10 +462,17 @@
+                 target = base/"episode.json" if profile else base/f"{job['id']}.json"
+                 if target.is_file():
+                     prior = read(target)
+-                    if (prior["job"],prior["condition"],prior["map_sha256"]) != (job,condition,map_sha):
++                    if ((prior["job"], prior["condition"], prior["map_sha256"], prior["steps_native"])
++                            != (job, condition, map_sha, n)
++                            or any(prior[key] != value for key, value in runtime.items())
++                            or type(prior["success"]) is not bool
++                            or not 0 < prior["steps_env"] <= job["cap"]):
+                         raise ValueError(f"Resume mismatch: {target}")
+                     if profile and not (base/"samples.csv").is_file():
+                         raise ValueError(f"Missing completed profile CSV: {base}")
++                    raw_snapshot = snapshot(job)
++                    if raw_snapshot is not None and not raw_snapshot.is_file():
++                        raise ValueError(f"Missing saved observation for completed rollout: {target}")
+                     continue
+                 context = BranchCosineRecorder(modules,n,base/"samples.csv") if profile else nullcontext()
+                 with context as recorder:
+@@ -460,10 +486,7 @@
+                 discard = min(remaining_warmup,len(times))
+                 remaining_warmup -= discard
+                 row.update(job=job, condition=condition, steps_native=n, steps_env=row["steps"],
+-                           map_sha256=map_sha, gpu=torch.cuda.get_device_name(),
+-                           gpu_uuid=str(torch.cuda.get_device_properties(0).uuid),
+-                           hostname=platform.node(), run_shard=list(shard),
+-                           torch_version=torch.__version__, cuda_version=torch.version.cuda,
++                           map_sha256=map_sha, run_shard=list(shard), **runtime,
+                            latency_ms=[] if profile else times,
+                            latency_context=None if profile else "rollout diagnostic; renderer and other policy workers may overlap",
+                            latency_include_from=None if profile else discard)
+--- a/time_5090.py
++++ b/time_5090.py
+@@ -1,9 +1,8 @@
+-"""Isolated matched-input timings of the full LIBERO policy path for the 5090."""
++"""Isolated matched-input timings of the full LIBERO policy path on Thor."""
+ import argparse
+ import hashlib
+ import json
+ from pathlib import Path
+-import platform
+ import time
+ 
+ import numpy as np
+@@ -21,8 +20,8 @@
+ def get_cases(pair, work):
+     jobs = list(runner.jobs(pair, False))
+     paths = {p.stem: p for p in (work / "latency_inputs").glob("*.npz")}
+-    if len(jobs) != 130 or set(paths) != {j["id"] for j in jobs}:
+-        raise ValueError(f"Expected the first dense observation of all 130 eval episodes, found {len(paths)}")
++    if len(jobs) != 13 or set(paths) != {j["id"] for j in jobs}:
++        raise ValueError(f"Expected the first dense observation of all 13 Thor eval episodes, found {len(paths)}")
+     cases = []
+     for job in jobs:
+         name = job["id"]
+@@ -43,6 +42,21 @@
+     return cases
+ 
+ 
++def validate_replay(record, path, cases, expected):
++    if any(record[key] != value for key, value in expected.items()):
++        raise ValueError(f"Replay header differs from the run inputs or runtime: {path}")
++    samples = record["samples"]
++    if len(samples) != len(cases):
++        raise ValueError(f"Replay sample count differs from the plan: {path}")
++    for sample, (job, _, seed, digest) in zip(samples, cases, strict=True):
++        fields = (sample["episode_id"], sample["suite"], sample["task"], sample["init"],
++                  sample["noise_seed"], sample["initial_observation_sha256"])
++        entry = (job["id"], job["suite"], job["task"], job["init"], seed, digest)
++        if fields != entry or len(sample["action_sha256"]) != 64:
++            raise ValueError(f"Replay sample differs from the saved input: {path}, {job['id']}")
++    return samples
++
++
+ def pi_predictor():
+     import torch
+     import pi05_reuse_map as reuse
+@@ -147,11 +161,22 @@
+         input_sha = hashlib.sha256(json.dumps(
+             [(job["id"],digest,raw["prompt"],seed) for job,raw,seed,digest in cases],
+             ensure_ascii=False,separators=(",",":")).encode()).hexdigest()
+-        device = torch.cuda.get_device_properties(0)
++        runtime = dict(**runner.runtime_metadata(torch),
++                       matmul_precision=torch.get_float32_matmul_precision())
+         for condition in conditions:
+             assert_isolated()
+             plan, map_sha = runner.static_map(pair, work, condition)
+             filename = work/"latency"/f"{condition}.json"
++            metadata = dict(pair=pair, condition=condition, map_sha256=map_sha,
++                            reused_cells_per_call=len(plan), steps=runner.SPECS[pair][0],
++                            n=len(cases), warmups=3, batch_size=1, input_manifest_sha256=input_sha,
++                            **runtime)
++            if filename.is_file():
++                samples = validate_replay(runner.read(filename), filename, cases, metadata)
++                if any(not np.isfinite(s["policy_ms"]) or s["policy_ms"] <= 0 for s in samples):
++                    raise ValueError(f"Invalid completed E2E timings: {filename}")
++                print(pair, condition, "retained", len(samples), flush=True)
++                continue
+             cfg = configure(plan)
+             if check_empty is not None:
+                 check_empty(cases[0], cfg)
+@@ -163,12 +188,8 @@
+                 samples.append(one(case))
+             assert_isolated()
+             times = [s["policy_ms"] for s in samples]
+-            payload = dict(pair=pair, condition=condition, map_sha256=map_sha,
+-                           reused_cells_per_call=len(plan), steps=runner.SPECS[pair][0], sample_unit="one first dense request per episode",
+-                           n=len(samples), warmups=3, warmup_case=cases[0][0]["id"], batch_size=1,
+-                           gpu=device.name, gpu_uuid=str(device.uuid), hostname=platform.node(),
+-                           torch_version=str(torch.__version__), cuda_version=torch.version.cuda,
+-                           matmul_precision=torch.get_float32_matmul_precision(), input_manifest_sha256=input_sha,
++            payload = dict(**metadata, sample_unit="one first dense request per episode",
++                           warmup_case=cases[0][0]["id"],
+                            pi_stock_empty_bitwise_verified=check_empty is not None, timing_boundary=STATEMENT,
+                            median_ms=float(np.median(times)), p90_ms=float(np.percentile(times,90)), samples=samples)
+             runner.save(filename, payload)
+@@ -179,6 +200,6 @@
+     parser = argparse.ArgumentParser(description=__doc__)
+     parser.add_argument("--pair", required=True, choices=("pi-libero","gr00t-libero"))
+     parser.add_argument("--out", required=True, type=Path)
+-    parser.add_argument("--condition", nargs="+", help="Default: dense and both additional thresholds")
++    parser.add_argument("--condition", nargs="+", help="Default: dense and all eleven thresholds")
+     args = parser.parse_args()
+     main(args.pair, args.out, args.condition)
+--- a/component/measure_component.py
++++ b/component/measure_component.py
+@@ -1,10 +1,10 @@
+-"""Replay the eight LIBERO conditions and time only their action transformer."""
++"""Replay the twelve LIBERO conditions and time their action transformer on Thor."""
+ 
+ from argparse import ArgumentParser
+ from hashlib import sha256
+ import json
++import math
+ from pathlib import Path
+-import platform
+ import sys
+ from unittest.mock import patch
+ 
+@@ -13,9 +13,8 @@
+ 
+ OUTPUT = Path(__file__).resolve().parent
+ EXTENSION = OUTPUT.parent
+-PROJECT = EXTENSION.parent
+-NATIVE = PROJECT / "th-cosine-native-results"
+-CONDITIONS = dict.fromkeys(("th0.84", "th0.82", "th0.80", "th0.78"), EXTENSION)
++NATIVE = EXTENSION
++CONDITIONS = dict.fromkeys(('dense', 'th0.98', 'th0.96', 'th0.94', 'th0.92', 'th0.90', 'th0.88', 'th0.86', 'th0.84', 'th0.82', 'th0.80', 'th0.78'), EXTENSION)
+ 
+ BOUNDARIES = {
+     "gr00t-libero": (
+@@ -32,7 +31,7 @@
+ }
+ 
+ sys.path.insert(0, str(EXTENSION))
+-from time_5090 import get_cases, groot_predictor, pi_predictor, runner
++from time_5090 import get_cases, groot_predictor, pi_predictor, runner, validate_replay
+ 
+ 
+ class StepEvents:
+@@ -122,11 +121,9 @@
+         else:
+             policy, configure, check_empty, predict = groot_predictor()
+             owner, name = policy.model.action_head.model, "forward"
+-        device = torch.cuda.get_device_properties(0)
+         timer = StepEvents(torch.cuda, count)
+         timed_forward = timer.wrap(getattr(owner, name))
+-        runtime = dict(gpu=device.name, gpu_uuid=str(device.uuid), hostname=platform.node(),
+-                       torch_version=str(torch.__version__), cuda_version=torch.version.cuda,
++        runtime = dict(**runner.runtime_metadata(torch),
+                        matmul_precision=torch.get_float32_matmul_precision())
+ 
+         def one(case):
+@@ -145,11 +142,23 @@
+         for condition in conditions:
+             assert_isolated()
+             plan, map_sha, reference = condition_inputs(pair, condition, count, layers)
+-            if cohort_sha != reference["input_manifest_sha256"] or any(reference[k] != val for k, val in runtime.items()):
+-                raise ValueError(f"Saved input cohort or runtime changed for {pair} {condition}")
+-            indexed = {sample["episode_id"]: sample for sample in reference["samples"]}
+-            if len(reference["samples"]) != len(cases) or set(indexed) != {case[0]["id"] for case in cases}:
+-                raise ValueError(f"Incomplete reference cases for {pair} {condition}")
++            metadata = dict(pair=pair, condition=condition, map_sha256=map_sha, steps=count,
++                            reused_cells_per_call=len(plan), batch_size=1, warmups=3, n=len(cases),
++                            input_manifest_sha256=cohort_sha, **runtime)
++            reference_path = CONDITIONS[condition] / pair / "latency" / f"{condition}.json"
++            baseline = validate_replay(reference, reference_path, cases, metadata)
++            indexed = {sample["episode_id"]: sample for sample in baseline}
++            filename = OUTPUT / pair / f"{condition}.json"
++            if filename.is_file():
++                samples = validate_replay(runner.read(filename), filename, cases, metadata)
++                for sample, prior in zip(samples, baseline, strict=True):
++                    steps = sample["step_ms"]
++                    if (sample["action_sha256"] != prior["action_sha256"] or len(steps) != count
++                            or any(not math.isfinite(step) or step <= 0 for step in steps)
++                            or not math.isclose(sum(steps), sample["component_ms"], rel_tol=0, abs_tol=1e-6)):
++                        raise ValueError(f"Invalid completed action timing: {filename}, {sample['episode_id']}")
++                print(pair, condition, "retained", len(samples), flush=True)
++                continue
+             configured = configure(plan)
+             if check_empty is not None:
+                 check_empty(cases[0], configured)
+@@ -168,13 +177,11 @@
+             assert_isolated()
+             values = [record["component_ms"] for record in samples]
+             median, p90 = map(float, np.percentile(values, [50, 90]))
+-            result = dict(pair=pair, condition=condition, map_sha256=map_sha, steps=count,
+-                          reused_cells_per_call=len(plan), batch_size=1, warmups=3, n=len(samples),
+-                          input_manifest_sha256=cohort_sha, timing_boundary=BOUNDARIES[pair],
++            result = dict(**metadata, timing_boundary=BOUNDARIES[pair],
+                           measurement="sum of same-stream CUDA event spans, one span per denoising forward",
+                           verified_matching_action_hashes=len(samples), median_ms=median, p90_ms=p90,
+-                          samples=samples, **runtime)
+-            runner.save(OUTPUT / pair / f"{condition}.json", result)
++                          samples=samples)
++            runner.save(filename, result)
+             print(f"{pair} {condition} n={len(samples)} p50={median:.4f} ms p90={p90:.4f} ms", flush=True)
+ 
+ 
+--- a/cosine-pilot/pi05-libero/run.py
++++ b/cosine-pilot/pi05-libero/run.py
+@@ -27,7 +27,7 @@
+ sys.path.insert(0, str(ROOT))
+ from cosine_pilot import BranchCosineRecorder
+ 
+-TOKENIZER = '/data/calvin/wam_denoising_sweeps/cache/openpi/big_vision/paligemma_tokenizer.model'
++TOKENIZER = os.environ["TH_PI_TOKENIZER"]
+ CKPT = HERE / 'runtime/checkpoint'
+ 
+ 

@@ -1,0 +1,35 @@
+{
+  "success": false,
+  "steps_env": 700,
+  "calls": 70,
+  "initial_state": "e13f18330259472e3240e442f04117ba9d811f57d32c45dd94f25179749be588",
+  "initial_observation": "eca953a7e35c18443cfefa282cc8fb61d2cc9e26773bd8b873f0354e9a67a9e1",
+  "instruction": "pick the wine from the counter and place it in the sink",
+  "first_action_sha256": "13e4f4399dec50190e748be1b9e4997874b96358db7d47ff6c3791db95719b07",
+  "job": {
+    "id": "PnPCounterToSink_s000",
+    "task": "PnPCounterToSink",
+    "seed": 0,
+    "cap": 700
+  },
+  "condition": "th0.82",
+  "map_sha256": "cc14e1246ef30af6f7f15ea5783d2c1ff343389e04fa9e1f2dc067c4bc4e625b",
+  "steps": 5,
+  "device": {
+    "pair": "xiaomi-robocasa",
+    "hostname": "coco-jetson-thor",
+    "arch": "aarch64",
+    "gpu": "NVIDIA Thor",
+    "gpu_uuid": "a7c66ad2-6dbb-0ab8-c1a2-37ba6dba3600",
+    "capability": [
+      11,
+      0
+    ],
+    "memory_bytes": 131856928768,
+    "torch_version": "2.10.0",
+    "cuda_version": "13.0",
+    "transformers_version": "4.57.1",
+    "flash_attn_version": "2.8.4"
+  },
+  "noise_seed": 42
+}

@@ -1,0 +1,20 @@
+Preparing worktree (detached HEAD f1ddc40)
+HEAD is now at f1ddc40 Publish H100 RoboCasa success-rate results
+From https://github.com/NVIDIA/Isaac-GR00T
+ * branch            ead52833afbbf4243f8cd5e7664f48a94de03b19 -> FETCH_HEAD
+groot/n16/upstream ead52833afbbf4243f8cd5e7664f48a94de03b19
+From https://github.com/NVIDIA/Isaac-GR00T
+ * branch            9b37aa1ce69c73c6d165233fa88128283bba4508 -> FETCH_HEAD
+groot16-robocasa/upstream 9b37aa1ce69c73c6d165233fa88128283bba4508
+From https://github.com/squarefk/robocasa
+ * branch            d89d481ce9c76da7f179466981676e268aa842e5 -> FETCH_HEAD
+groot16-robocasa/upstream/external_dependencies/robocasa d89d481ce9c76da7f179466981676e268aa842e5
+From https://github.com/XiaomiRobotics/Xiaomi-Robotics-1
+ * branch            0dd7aef8dc87296246aae812a1f59ccb708e5546 -> FETCH_HEAD
+xiaomi/upstream 0dd7aef8dc87296246aae812a1f59ccb708e5546
+From https://github.com/robocasa/robocasa
+ * branch            756598a5be52e052339bb2d957426e39015c2afb -> FETCH_HEAD
+xiaomi/sim-source 756598a5be52e052339bb2d957426e39015c2afb
+From https://github.com/ARISE-Initiative/robosuite
+ * branch            5ce6643f3092639d08f7b0f90ed1c6a84f50552c -> FETCH_HEAD
+xiaomi/robosuite-src 5ce6643f3092639d08f7b0f90ed1c6a84f50552c

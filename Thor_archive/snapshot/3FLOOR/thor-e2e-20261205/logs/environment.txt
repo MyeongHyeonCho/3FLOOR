@@ -1,0 +1,36 @@
+2026-12-05T20:37:24+09:00
+coco-jetson-thor
+Linux coco-jetson-thor 6.8.12-1021-tegra #1 SMP PREEMPT Mon Jun  1 13:25:46 PDT 2026 aarch64 aarch64 aarch64 GNU/Linux
+# R39 (release), REVISION: 2.0, GCID: 45755727, BOARD: generic, EABI: aarch64, DATE: Mon Jun  1 09:28:48 PM UTC 2026
+# KERNEL_VARIANT: oot
+TARGET_USERSPACE_LIB_DIR=nvidia
+TARGET_USERSPACE_LIB_DIR_PATH=usr/lib/aarch64-linux-gnu/nvidia
+NV Power Mode: 120W
+1
+cbc8bfb2e618a16b7d1cb46bdc0f8ac6073c1b29
+dcddb970176382c0fcf4521b0c0e6fc15894dfe0
+Sat Dec  5 20:37:24 2026       
++-----------------------------------------------------------------------------------------+
+| NVIDIA-SMI 595.78                 Driver Version: 595.78         CUDA Version: 13.2     |
++-----------------------------------------+------------------------+----------------------+
+| GPU  Name                 Persistence-M | Bus-Id          Disp.A | Volatile Uncorr. ECC |
+| Fan  Temp   Perf          Pwr:Usage/Cap |           Memory-Usage | GPU-Util  Compute M. |
+|                                         |                        |               MIG M. |
+|=========================================+========================+======================|
+|   0  NVIDIA Thor                    Off |   00000000:01:00.0 Off |                  N/A |
+| N/A   38C  N/A               5W /  N/A  | Not Supported          |      0%      Default |
+|                                         |                        |             Disabled |
++-----------------------------------------+------------------------+----------------------+
+
++-----------------------------------------------------------------------------------------+
+| Processes:                                                                              |
+|  GPU   GI   CI              PID   Type   Process name                        GPU Memory |
+|        ID   ID                                                               Usage      |
+|=========================================================================================|
+|    0   N/A  N/A            2653      G   /usr/lib/xorg/Xorg                       48MiB |
+|    0   N/A  N/A            2715      G   /usr/bin/gnome-shell                     29MiB |
+|    0   N/A  N/A         2778764    C+G   ...obotwin-thor/cuenv/bin/python       4511MiB |
+|    0   N/A  N/A         2817130      C   ...wam-torch210-cu130/bin/python      40309MiB |
++-----------------------------------------------------------------------------------------+
+/usr/bin/tegrastats
+sudo: a password is required

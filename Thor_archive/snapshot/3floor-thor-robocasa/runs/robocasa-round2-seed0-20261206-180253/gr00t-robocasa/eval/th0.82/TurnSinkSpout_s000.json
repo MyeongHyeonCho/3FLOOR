@@ -1,0 +1,35 @@
+{
+  "success": true,
+  "steps_env": 127,
+  "calls": 16,
+  "initial_state": "d5dcc92f55fc144a75971edfbf50b054ffc0e961bfefcc188be87edbb3aaf36a",
+  "initial_observation": "781fbc4e2c2364e68d193dccc812cc57665efbb4f4992a0167bd4864aa0075e3",
+  "instruction": "turn the sink spout to the right",
+  "first_action_sha256": "ddfe97529e3e6880ba8aa07af3f778554510cb1157e7d2be90b0864fafbb6555",
+  "job": {
+    "id": "TurnSinkSpout_s000",
+    "task": "TurnSinkSpout",
+    "seed": 0,
+    "cap": 500
+  },
+  "condition": "th0.82",
+  "map_sha256": "9e138d8c61f67335aa2bf8814bdcddcb1aa36ef06ebdb73c1b4518da7b9aeefb",
+  "steps": 4,
+  "device": {
+    "pair": "gr00t-robocasa",
+    "hostname": "coco-jetson-thor",
+    "arch": "aarch64",
+    "gpu": "NVIDIA Thor",
+    "gpu_uuid": "a7c66ad2-6dbb-0ab8-c1a2-37ba6dba3600",
+    "capability": [
+      11,
+      0
+    ],
+    "memory_bytes": 131856928768,
+    "torch_version": "2.10.0",
+    "cuda_version": "13.0",
+    "transformers_version": "4.51.3",
+    "flash_attn_version": "2.8.4"
+  },
+  "noise_seed": 18000
+}

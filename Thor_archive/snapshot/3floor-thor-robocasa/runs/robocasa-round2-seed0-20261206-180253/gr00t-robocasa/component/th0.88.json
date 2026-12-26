@@ -1,0 +1,412 @@
+{
+  "pair": "gr00t-robocasa",
+  "condition": "th0.88",
+  "map_sha256": "53306ad50aa639b4708735231d17830e2c4378054c4baaf7c79d92699103f332",
+  "reused_cells": 129,
+  "steps": 4,
+  "device": {
+    "pair": "gr00t-robocasa",
+    "hostname": "coco-jetson-thor",
+    "arch": "aarch64",
+    "gpu": "NVIDIA Thor",
+    "gpu_uuid": "a7c66ad2-6dbb-0ab8-c1a2-37ba6dba3600",
+    "capability": [
+      11,
+      0
+    ],
+    "memory_bytes": 131856928768,
+    "torch_version": "2.10.0",
+    "cuda_version": "13.0",
+    "transformers_version": "4.51.3",
+    "flash_attn_version": "2.8.4"
+  },
+  "batch_size": 1,
+  "warmups": 3,
+  "input_manifest_sha256": "542034a320f37bf509af1fbfabc483212295f6d229ba39e8cd30f4771a77b303",
+  "samples": [
+    {
+      "episode_id": "PnPCounterToCab_s000",
+      "snapshot_sha256": "a61f5063cca694b9bf5305d90c02903b1e73ae468979468b9026c572533810ed",
+      "initial_observation": "0eb5981e91bfea43b2fa4fb20724ddf150e4e31400d8c4e4e9dff23ddd051344",
+      "initial_state": "0b9f4171691e603896d9836dcf36332bed7485eccfcbcc0864c147d19523ec61",
+      "instruction": "pick the sweet potato from the counter and place it in the cabinet",
+      "noise_seed": 0,
+      "action_sha256": "8fdda4690e5b5170677ffbd215684c5914a87bf4f5370a0fc9f85d76aff6b888",
+      "component_ms": 92.77452754974365,
+      "step_ms": [
+        42.957088470458984,
+        10.65664005279541,
+        17.101919174194336,
+        22.058879852294922
+      ]
+    },
+    {
+      "episode_id": "PnPCabToCounter_s000",
+      "snapshot_sha256": "f22aec64c3eac12f0c5fa5d3b94d7ab250927f62f81501fb7d432a93e44c681e",
+      "initial_observation": "c73e00ec1c25c2aa21cad7528e047c9bb545a88ce2f5667aa961fafd204df81f",
+      "initial_state": "75b77756bad6ddde0f45109188a40a5927d8b24b52987103a69f7b30cbda731b",
+      "instruction": "pick the sweet potato from the cabinet and place it on the counter",
+      "noise_seed": 1000,
+      "action_sha256": "1ea106c32377febc92f804ce0046ea75401714c04620b28c0c66a69cc99a5462",
+      "component_ms": 90.79337406158447,
+      "step_ms": [
+        41.57948684692383,
+        10.398783683776855,
+        16.869152069091797,
+        21.945951461791992
+      ]
+    },
+    {
+      "episode_id": "PnPCounterToSink_s000",
+      "snapshot_sha256": "7233e6bf025e84e1fb88a66cb3f3d5b1871123e6b850d9df36e3e464358ed2e1",
+      "initial_observation": "13f082fb7f9456ede180c496c5192e92183e51fa2d52cda1c750e93271bac7ee",
+      "initial_state": "e13f18330259472e3240e442f04117ba9d811f57d32c45dd94f25179749be588",
+      "instruction": "pick the wine from the counter and place it in the sink",
+      "noise_seed": 2000,
+      "action_sha256": "5d1e038b075f02895d5434ba05b16ec8943b04f33becd944507c0c02291de58b",
+      "component_ms": 95.97846221923828,
+      "step_ms": [
+        46.032222747802734,
+        10.800031661987305,
+        16.867551803588867,
+        22.278656005859375
+      ]
+    },
+    {
+      "episode_id": "PnPSinkToCounter_s000",
+      "snapshot_sha256": "f56414c73350e6c8b8171f48ced6545460258921f68924a46c7d29174e451866",
+      "initial_observation": "74c2ffcf349a6050f299bcc9d0c78b6e4b437609b0d21951e9a7d25b81c8c6fd",
+      "initial_state": "3aac2e8ffec6a84408159ee4cbc91db7050c39ef8f713f26cd3ef3d3ab3f4316",
+      "instruction": "pick the apple from the sink and place it on the plate located on the counter",
+      "noise_seed": 3000,
+      "action_sha256": "cbd2ef71652257a093650249e9d6c939344970e188b00225f766974ad7ed2d84",
+      "component_ms": 97.79661083221436,
+      "step_ms": [
+        47.716129302978516,
+        11.072896003723145,
+        17.18320083618164,
+        21.824384689331055
+      ]
+    },
+    {
+      "episode_id": "PnPCounterToMicrowave_s000",
+      "snapshot_sha256": "9b1b902c780f08b9c3f2de6ca4d8f8669000ef1587a43482c9629d09944f8f30",
+      "initial_observation": "b23208ba69d164420c0afb93844d567f3587644ecceaa4232b9c6f322177ba05",
+      "initial_state": "558e72dda5b49d803653bbbfa2a25264fcfffa82e037f403fc70807c198ca55a",
+      "instruction": "pick the cheese from the counter and place it in the microwave",
+      "noise_seed": 4000,
+      "action_sha256": "6bb220e552ca798a54cb1346d39af9f798e6775b780048c860a0be4d668a1472",
+      "component_ms": 100.25331115722656,
+      "step_ms": [
+        48.9463996887207,
+        11.327232360839844,
+        17.567039489746094,
+        22.412639617919922
+      ]
+    },
+    {
+      "episode_id": "PnPMicrowaveToCounter_s000",
+      "snapshot_sha256": "cd2c9d804c92ffb302335c1c2d351080dfab70e44dea21f1c319832ba16497d7",
+      "initial_observation": "15d3e1f1af8c493108bd6136e678f73d9cce5c363b3d1e3ae015afb9eb8c2f42",
+      "initial_state": "053f85ba1e2ba40ff1b558e91278f4245feaa0736304cbebf34920845248b630",
+      "instruction": "pick the cheese from the microwave and place it on plate located on the counter",
+      "noise_seed": 5000,
+      "action_sha256": "d9dbfd8847a109a9b6fa993f2780820008d140bce2b52e186104f2d337fd5f65",
+      "component_ms": 95.74304008483887,
+      "step_ms": [
+        45.34000015258789,
+        10.794015884399414,
+        17.17840003967285,
+        22.43062400817871
+      ]
+    },
+    {
+      "episode_id": "PnPCounterToStove_s000",
+      "snapshot_sha256": "8a1379613c98c6337db8aa2bf8a82fa29a9788d3f02e31e5eb05f92e8b86fe2e",
+      "initial_observation": "e31e74ddd9fd9b3addf9ff767e3f89a51aaef47974ded7e2b1dc3668ffd073e9",
+      "initial_state": "6a75f2d16b489e4d433d8e21a3ed919ce39f156a6fcd634c9640a24e40541015",
+      "instruction": "pick the lemon from the plate and place it in the pan",
+      "noise_seed": 6000,
+      "action_sha256": "6f7410e87c94594e38833540dea341a2451f36bf88d73e16dbce10f9d0f141c2",
+      "component_ms": 90.66911888122559,
+      "step_ms": [
+        39.88051223754883,
+        10.270879745483398,
+        17.922687530517578,
+        22.59503936767578
+      ]
+    },
+    {
+      "episode_id": "PnPStoveToCounter_s000",
+      "snapshot_sha256": "4b6584b589dad39829efb26044515ecddf92f86667343d67b87996e36cb11586",
+      "initial_observation": "868b8c88b7a816ac36c51109a692fd1b98de7ba7eae7c7a2b61a6f695b914342",
+      "initial_state": "46ff343a96fbf7d4210d56524a5d9dda0eca2883bc6e4cd711f2c399854f93ce",
+      "instruction": "pick the sweet potato from the pan and place it on the plate",
+      "noise_seed": 7000,
+      "action_sha256": "b669e3f6095275e7cb81fde0821f0fc77af232d3ae670d8d6a74d0a661585ce4",
+      "component_ms": 88.67004871368408,
+      "step_ms": [
+        37.484352111816406,
+        10.381728172302246,
+        18.066911697387695,
+        22.737056732177734
+      ]
+    },
+    {
+      "episode_id": "OpenSingleDoor_s000",
+      "snapshot_sha256": "cf97ee82bbc8f12de7dc29776a660877b9a5cc784424db4d66700e2347a12698",
+      "initial_observation": "85558864148ac9369fb27c61a2321be67fcdf1f0c0417935d1ee44194636918e",
+      "initial_state": "9c8eaf7568eebb3e99789c51a22a67f8abf167518884915a2d408d5e65920576",
+      "instruction": "open the microwave door",
+      "noise_seed": 8000,
+      "action_sha256": "4dc1c92addba369d570ec2126c29102a67514ee906603a2918426d937cc377fd",
+      "component_ms": 91.46246337890625,
+      "step_ms": [
+        40.07484817504883,
+        11.247936248779297,
+        17.564287185668945,
+        22.57539176940918
+      ]
+    },
+    {
+      "episode_id": "CloseSingleDoor_s000",
+      "snapshot_sha256": "0c949fa65c47d94180bed019705dbf5bd33ad5edb6032e13887f9ba1cc708e12",
+      "initial_observation": "e528a7b8539c83df6999a5a71b0a62958fa31f103b0da4de1e47533207a6c81b",
+      "initial_state": "9ca69f33cb1c102763e30ba12ec2811935cebc64a560bd802675c13a39393748",
+      "instruction": "close the microwave door",
+      "noise_seed": 9000,
+      "action_sha256": "94d8b366b076ba5a55439d05a79e99e3594ebc228c02da4ce371d8bd91f0494f",
+      "component_ms": 89.68358421325684,
+      "step_ms": [
+        38.1146240234375,
+        11.271295547485352,
+        17.49238395690918,
+        22.805280685424805
+      ]
+    },
+    {
+      "episode_id": "OpenDoubleDoor_s000",
+      "snapshot_sha256": "b24ad3a486fea44092b968d68b42d053e389522183948a47b1818fa6f84b32fe",
+      "initial_observation": "95b799967b899b7653e08809cce05e2c0926f234f20c76ba60ce0a70aad531c0",
+      "initial_state": "988dc760db7067d2d5a7ca87bc3bc85374bf950da04a9e9865e10e5c90443066",
+      "instruction": "open the cabinet doors",
+      "noise_seed": 10000,
+      "action_sha256": "f7f4efb08b80c1c5622b360b305778636b6b1adf59cd7a68d6da3cea6bb8a33a",
+      "component_ms": 86.26317024230957,
+      "step_ms": [
+        36.08428955078125,
+        10.036447525024414,
+        16.785728454589844,
+        23.356704711914062
+      ]
+    },
+    {
+      "episode_id": "CloseDoubleDoor_s000",
+      "snapshot_sha256": "7b1e04887e097cdca30d2bab4246c4d2ba2ac0bfebaeaea1c27254a601e6d2f1",
+      "initial_observation": "01e53d8cf373193186da7c6645d60490c496b8113fc34909cadb5c8f69e53e68",
+      "initial_state": "3a7dc2db36d7cea8e36e81c4fd0a2b106eff896abd707e282a8942d216f5949e",
+      "instruction": "close the cabinet doors",
+      "noise_seed": 11000,
+      "action_sha256": "ad6bf392094b490d3c2184c4159d708338c3ddb22aa7c3e7454bdfe8b042d0f5",
+      "component_ms": 84.92089748382568,
+      "step_ms": [
+        34.88438415527344,
+        10.329855918884277,
+        16.96499252319336,
+        22.74166488647461
+      ]
+    },
+    {
+      "episode_id": "OpenDrawer_s000",
+      "snapshot_sha256": "ddf98425670a667ff55d14fad1df705c9c41f915cb655aba64fe5ee251c8d764",
+      "initial_observation": "2f2b44829aa45c90f7527abaeed051bd39bebb2647c415f5146792315c4fb605",
+      "initial_state": "40f25c6985121e944bdfc3fa7eb5d894a86fd5d24f5f339987b289813aaf6903",
+      "instruction": "open the left drawer",
+      "noise_seed": 12000,
+      "action_sha256": "aa587a3483d8acdc845b6abf74b21a311c5489f68997aa902705eb3e2d2ecbfb",
+      "component_ms": 84.31638431549072,
+      "step_ms": [
+        36.035457611083984,
+        9.943039894104004,
+        16.53558349609375,
+        21.802303314208984
+      ]
+    },
+    {
+      "episode_id": "CloseDrawer_s000",
+      "snapshot_sha256": "700d260bd3506ef6385fbdb7115f3929b1625b91416c538c65437510d87a0324",
+      "initial_observation": "164a94f589f0d638b928ec771a56bc8c9cd4e47644308a05087ade6034d5a7a8",
+      "initial_state": "441a3aa8d4b01bc4273be640bdc7e8ee18b5ebb4742a12abbfb620a2709dace8",
+      "instruction": "close the left drawer",
+      "noise_seed": 13000,
+      "action_sha256": "8b7e8aae4bbde4a16151262a1e5fc8c82342d85bc21c4823f7983edab8d3d556",
+      "component_ms": 85.30412578582764,
+      "step_ms": [
+        37.34588623046875,
+        9.970080375671387,
+        16.41721534729004,
+        21.57094383239746
+      ]
+    },
+    {
+      "episode_id": "TurnOnStove_s000",
+      "snapshot_sha256": "d568a57ad8fed3fd60fbf7596d27af7ab7e16c56ddf81e5dfebc0087b50e5f5f",
+      "initial_observation": "83e003b66abd687ea4722407e81ea292912d316c80d0b6f31beef7428685dffa",
+      "initial_state": "ae5e10aca72b0ebbd1fb5e53dfaf6a870c6bdbee2dce71b3dadddce8de91948f",
+      "instruction": "turn on the rear left burner of the stove",
+      "noise_seed": 14000,
+      "action_sha256": "4f4a2f474918724115061472672c415bb256a89205650e474279d09c3f1d3bbf",
+      "component_ms": 91.01299285888672,
+      "step_ms": [
+        41.454689025878906,
+        10.281503677368164,
+        16.891231536865234,
+        22.385568618774414
+      ]
+    },
+    {
+      "episode_id": "TurnOffStove_s000",
+      "snapshot_sha256": "c77f3ce80c2daeec2361c441abb5f957ccdce0db62671bd0fd1f3822b0779557",
+      "initial_observation": "f8a83afaad131cbae045542155e180059cae3c8b39cb62dbd1edb247a746e531",
+      "initial_state": "44580ed87605d32d562ed72c8a48933c298fbd6e38ad531bf729f362e6084f3e",
+      "instruction": "turn off the rear left burner of the stove",
+      "noise_seed": 15000,
+      "action_sha256": "ee79c0a9403e507f041a54b405826cbff962be2990db649f8f6ae87d42928582",
+      "component_ms": 90.40537452697754,
+      "step_ms": [
+        41.59183883666992,
+        10.634719848632812,
+        16.646303176879883,
+        21.532512664794922
+      ]
+    },
+    {
+      "episode_id": "TurnOnSinkFaucet_s000",
+      "snapshot_sha256": "2f760094e37242935d0f3a7a4e8cf46c22af6a2b9e36df35aef51d58cbef1c0d",
+      "initial_observation": "1f824d2d5f7becd458c182920df29476c6d33c90a2d0bf0596368822e332293d",
+      "initial_state": "f65b60d87167b507d7af18733f0f7187a5624a28a2fac4fec64e72bb68f2e074",
+      "instruction": "turn on the sink faucet",
+      "noise_seed": 16000,
+      "action_sha256": "f3c32272ae4c7d12dd6c9b1d6824828982664b8461a161fd87b90f792b726b97",
+      "component_ms": 88.82451438903809,
+      "step_ms": [
+        40.055137634277344,
+        10.310239791870117,
+        16.90220832824707,
+        21.556928634643555
+      ]
+    },
+    {
+      "episode_id": "TurnOffSinkFaucet_s000",
+      "snapshot_sha256": "a0c925860b816482a63421c9621a045e48e2df26e58018cf4617958e89d1c098",
+      "initial_observation": "503962882bb5af4af8a9c4059935d78fb0c0e487f540fa4fefa7b690d1d16be8",
+      "initial_state": "76a5f39544aa779351153f8bd09a4f21ec499adfc49171f124858fb730ca0e67",
+      "instruction": "turn off the sink faucet",
+      "noise_seed": 17000,
+      "action_sha256": "0e7c4b7b678ad4d5bb4823ca588bb029b688f62b9d4c06c3e4d8e5e666851211",
+      "component_ms": 89.57177448272705,
+      "step_ms": [
+        41.2283821105957,
+        10.320992469787598,
+        16.364063262939453,
+        21.658336639404297
+      ]
+    },
+    {
+      "episode_id": "TurnSinkSpout_s000",
+      "snapshot_sha256": "774b2f3834eb8ad0eafe9c0c97855b434ef38a7cac6cff32cb2418551a0bff2c",
+      "initial_observation": "781fbc4e2c2364e68d193dccc812cc57665efbb4f4992a0167bd4864aa0075e3",
+      "initial_state": "d5dcc92f55fc144a75971edfbf50b054ffc0e961bfefcc188be87edbb3aaf36a",
+      "instruction": "turn the sink spout to the right",
+      "noise_seed": 18000,
+      "action_sha256": "dc877e6ad344c6490c41a885e063781e28410e1bb36c014118ef7cc8850b10bc",
+      "component_ms": 96.94333076477051,
+      "step_ms": [
+        46.800193786621094,
+        10.396608352661133,
+        17.16352081298828,
+        22.5830078125
+      ]
+    },
+    {
+      "episode_id": "CoffeeSetupMug_s000",
+      "snapshot_sha256": "1edb5372f2b84c5b020ae31fbaa7450ac94b13a5d8771279f716776a82557aec",
+      "initial_observation": "1333e44e54ef54a8606ed6658cb766e6d18c59e40d8974892ddadfa7b3bb0c68",
+      "initial_state": "7d41dd16d9b4b761089de15987f1e718f3adbd19d4df4b8a663d600d204d5ad8",
+      "instruction": "pick the mug from the counter and place it under the coffee machine dispenser",
+      "noise_seed": 19000,
+      "action_sha256": "9c9e5f3fd4461ddbddb9ee71720670d9cc9c7a76ae174318d479073b7eb845bf",
+      "component_ms": 95.11910343170166,
+      "step_ms": [
+        43.23468780517578,
+        10.730463981628418,
+        18.20969581604004,
+        22.944255828857422
+      ]
+    },
+    {
+      "episode_id": "CoffeeServeMug_s000",
+      "snapshot_sha256": "38f523379a25cb8d54e6f08a7a8b402b236ec63036ce9d1ca55244c106f48dab",
+      "initial_observation": "c40cabeea10cb10d516719d92db243a47827532aa8ba842a4cd81889210eaa52",
+      "initial_state": "dcd5585a5ad938694e2158d0df28d8d56f89e8968a921f9f64cb68ba1e6fb285",
+      "instruction": "pick the mug from under the coffee machine dispenser and place it on the counter",
+      "noise_seed": 20000,
+      "action_sha256": "e7b015cacacc5555f82bb920771b527cc1c3f05a42bc489290ea609f6db0dc69",
+      "component_ms": 83.42924785614014,
+      "step_ms": [
+        35.5799674987793,
+        9.817919731140137,
+        16.3022403717041,
+        21.7291202545166
+      ]
+    },
+    {
+      "episode_id": "CoffeePressButton_s000",
+      "snapshot_sha256": "bfee6c6cf1f7fa102eb0e0873e5ba099d068df9e3e48b46c47c702138fa4d154",
+      "initial_observation": "c40cabeea10cb10d516719d92db243a47827532aa8ba842a4cd81889210eaa52",
+      "initial_state": "dcd5585a5ad938694e2158d0df28d8d56f89e8968a921f9f64cb68ba1e6fb285",
+      "instruction": "press the button on the coffee machine to serve coffee",
+      "noise_seed": 21000,
+      "action_sha256": "fbbcea56258de2f14f5f84ed0fe0e9bdd52442a40e0d8319ade2862feed34fdf",
+      "component_ms": 91.64764881134033,
+      "step_ms": [
+        43.09987258911133,
+        10.266688346862793,
+        16.514751434326172,
+        21.76633644104004
+      ]
+    },
+    {
+      "episode_id": "TurnOnMicrowave_s000",
+      "snapshot_sha256": "29d30b388ee11244a4d63782e66a0e79bcb230d1bcc70a5a5651cb3c9ec32bb1",
+      "initial_observation": "f44af1ce654a52afb7ddee7252df1d3f3b8a1cd2221713c80f3a9ddfa8e6725b",
+      "initial_state": "894f48c9b842deba7b507ce169d22acd9eb80898ef872c7cd54c40074144fd62",
+      "instruction": "press the start button on the microwave",
+      "noise_seed": 22000,
+      "action_sha256": "c18f099f5da3271539663a3eaa880097d41c751da44dcf42ed94b7da857e265c",
+      "component_ms": 92.892897605896,
+      "step_ms": [
+        43.99273681640625,
+        10.45628833770752,
+        16.514944076538086,
+        21.92892837524414
+      ]
+    },
+    {
+      "episode_id": "TurnOffMicrowave_s000",
+      "snapshot_sha256": "b9099a4d7eac48b6c4f3568af360faa42faf4a43d10ee401262d3b0841eeda84",
+      "initial_observation": "f44af1ce654a52afb7ddee7252df1d3f3b8a1cd2221713c80f3a9ddfa8e6725b",
+      "initial_state": "894f48c9b842deba7b507ce169d22acd9eb80898ef872c7cd54c40074144fd62",
+      "instruction": "press the stop button on the microwave",
+      "noise_seed": 23000,
+      "action_sha256": "c43fa2a5663e8ac5984619145ce5b275cf20007bc640950f08e92b63f873be8a",
+      "component_ms": 97.91961860656738,
+      "step_ms": [
+        47.71900939941406,
+        10.90982437133789,
+        16.77782440185547,
+        22.51296043395996
+      ]
+    }
+  ]
+}

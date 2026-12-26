@@ -1,0 +1,33 @@
+{
+  "kind": "rendered official simulator reset observations",
+  "policy_adapter": "GR00T N1.7 LIBERO: 180-degree RGB rotation, xyzw to axis angle",
+  "libero_source": "/home/myeonghyeon_cho/codex_prompt/low_denoising_analysis_20260907_1450/20261005_022021-DiT4DiT-RoboCasa-GR1-LIBERO-Long-NFE-sweep/assets/LIBERO-8f1084e3132a39270c3a13ebe37270a43ece2a01/libero/libero",
+  "mujoco_version": "3.2.6",
+  "renderer": "osmesa",
+  "discarded_settling_rgb_rendered": false,
+  "settle_steps": 10,
+  "samples": [
+    {
+      "suite": "libero_10",
+      "task_id": 0,
+      "task": "LIVING_ROOM_SCENE2_put_both_the_alphabet_soup_and_the_tomato_sauce_in_the_basket",
+      "init_index": 0,
+      "seed": 5000,
+      "init_states_file": "LIVING_ROOM_SCENE2_put_both_the_alphabet_soup_and_the_tomato_sauce_in_the_basket.pruned_init",
+      "bddl_file": "LIVING_ROOM_SCENE2_put_both_the_alphabet_soup_and_the_tomato_sauce_in_the_basket.bddl",
+      "preset_sha256": "747b653b2ca1feeae8f3bd994880ce743730993ea5ce4bd003623e877f26b3bd",
+      "settled_state_sha256": "593a56062e705f0d2ee7e343944a70f9eed36c35498f42c866ea153b3301fc2d"
+    },
+    {
+      "suite": "libero_10",
+      "task_id": 0,
+      "task": "LIVING_ROOM_SCENE2_put_both_the_alphabet_soup_and_the_tomato_sauce_in_the_basket",
+      "init_index": 1,
+      "seed": 5001,
+      "init_states_file": "LIVING_ROOM_SCENE2_put_both_the_alphabet_soup_and_the_tomato_sauce_in_the_basket.pruned_init",
+      "bddl_file": "LIVING_ROOM_SCENE2_put_both_the_alphabet_soup_and_the_tomato_sauce_in_the_basket.bddl",
+      "preset_sha256": "cf85ed132ae09bfad8798a3126b14879071228e0e2e7bd17c3e9d20e519cdb5a",
+      "settled_state_sha256": "95fc4b678ff6d6d036b71b834dfcd60fb3db3950d5249f33c3a0e17232ffe3e7"
+    }
+  ]
+}

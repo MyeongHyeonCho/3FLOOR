@@ -1,0 +1,36 @@
+{
+  "success": true,
+  "steps_env": 516,
+  "calls": 52,
+  "initial_state": "558e72dda5b49d803653bbbfa2a25264fcfffa82e037f403fc70807c198ca55a",
+  "initial_observation": "24da5f719f26ecda9d734e17422ddb2329a971863bba9cc2a75a4100a2386693",
+  "instruction": "pick the cheese from the counter and place it in the microwave",
+  "first_action_sha256": "d7941fdf3118a70f10ad0ce40d4889bbc73b1f1504929547cce37254b212a30b",
+  "job": {
+    "id": "PnPCounterToMicrowave_s000",
+    "task": "PnPCounterToMicrowave",
+    "seed": 0,
+    "cap": 600
+  },
+  "condition": "dense",
+  "map_sha256": null,
+  "steps": 5,
+  "device": {
+    "pair": "xiaomi-robocasa",
+    "hostname": "coco-jetson-thor",
+    "arch": "aarch64",
+    "gpu": "NVIDIA Thor",
+    "gpu_uuid": "a7c66ad2-6dbb-0ab8-c1a2-37ba6dba3600",
+    "capability": [
+      11,
+      0
+    ],
+    "memory_bytes": 131856928768,
+    "torch_version": "2.10.0",
+    "cuda_version": "13.0",
+    "transformers_version": "4.57.1",
+    "flash_attn_version": "2.8.4"
+  },
+  "noise_seed": 42,
+  "snapshot_sha256": "74eed13171dc345a910ad6b15e81001cc7e0c637beb01ac6a39ac298d9a11e10"
+}

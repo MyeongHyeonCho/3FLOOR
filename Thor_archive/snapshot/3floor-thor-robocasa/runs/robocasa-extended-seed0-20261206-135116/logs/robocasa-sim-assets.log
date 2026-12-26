@@ -1,0 +1,12 @@
+2026-12-06T13:53:17+09:00
+Traceback (most recent call last):
+  File "/home/myeonghyeon_cho/3floor-thor-robocasa/runs/robocasa-extended-seed0-20261206-135116/provenance/link_robocasa_assets.py", line 76, in <module>
+    main(Path(sys.argv[1]))
+  File "/home/myeonghyeon_cho/3floor-thor-robocasa/runs/robocasa-extended-seed0-20261206-135116/provenance/link_robocasa_assets.py", line 68, in main
+    raise RuntimeError(f"Incomplete Kitchen asset directories: {pair}: {counts}")
+RuntimeError: Incomplete Kitchen asset directories: gr00t-robocasa: {'textures': 220, 'fixtures': 784, 'objects/objaverse': 33335, 'objects/aigen_objs': 0, 'generative_textures': 456}
+2026-12-06T13:54:04+09:00
+gr00t-robocasa d89d481ce9c76da7f179466981676e268aa842e5 94 {'textures': 220, 'fixtures': 784, 'objects/objaverse': 33335, 'generative_textures': 456}
+xiaomi-robocasa 756598a5be52e052339bb2d957426e39015c2afb 94 {'textures': 220, 'fixtures': 784, 'objects/objaverse': 33335, 'generative_textures': 456}
+17cd82a62c5a7b2282029aa9fa0605040d5d2db0272cbdba1277e4ae311ed313  /home/myeonghyeon_cho/3floor-thor-robocasa/runs/robocasa-extended-seed0-20261206-135116/provenance/link_robocasa_assets.py
+c2be3e98078aa33ce4d65dffaa475499f1f456ea6a188352152f031296606f1a  /home/myeonghyeon_cho/3floor-thor-robocasa/runs/robocasa-extended-seed0-20261206-135116/provenance/robocasa-kitchen-assets.json

@@ -1,0 +1,83 @@
+{
+ "map": "thor/maps/M_40.json",
+ "map_cells": 142,
+ "map_saved_fraction": 0.4005242307154376,
+ "conditions": {
+  "gpu": "GPU1 RTX PRO 5000",
+  "gpu_state_at_start": {
+   "gpu": 1,
+   "util": 1,
+   "own_sm": 0,
+   "util_excl_self": 1,
+   "used_mb": 30298,
+   "total_mb": 48935,
+   "free_mb": 18106,
+   "free_incl_self_mb": 18106,
+   "other_procs": [
+    {
+     "pid": 3460275,
+     "mem_mb": 30308,
+     "user": "sbkim"
+    }
+   ],
+   "time": "2026-12-04T10:23:36"
+  },
+  "batch": 1,
+  "calls": "libero_spatial_t0_i0 calls 0-2"
+ },
+ "call0": {
+  "empty_map_equal_lerobot": true,
+  "map_equal_x2core_hooks": true,
+  "map_vs_base_mse": 0.00013391088577918708
+ },
+ "call1": {
+  "empty_map_equal_lerobot": true,
+  "map_equal_x2core_hooks": true,
+  "map_vs_base_mse": 6.012494122842327e-05
+ },
+ "call2": {
+  "empty_map_equal_lerobot": true,
+  "map_equal_x2core_hooks": true,
+  "map_vs_base_mse": 3.0097950002527796e-05
+ },
+ "compile_modes": {
+  "max-autotune": {
+   "ok": true,
+   "compile_and_4_calls_s": 25.877036571502686,
+   "repeat_calls_identical": true,
+   "max_abs_vs_eager": 0.06556034088134766,
+   "mse_vs_eager": 7.917160110082477e-05,
+   "sample_actions_ms_median_10": 48.5032958984375,
+   "latency_valid": false,
+   "other_procs_after": [
+    "sbkim"
+   ]
+  },
+  "max-autotune-no-cudagraphs": {
+   "ok": true,
+   "compile_and_4_calls_s": 295.6877567768097,
+   "repeat_calls_identical": true,
+   "max_abs_vs_eager": 0.06556034088134766,
+   "mse_vs_eager": 7.917160110082477e-05,
+   "sample_actions_ms_median_10": 68.73987579345703,
+   "latency_valid": false,
+   "other_procs_after": [
+    "sbkim"
+   ]
+  }
+ },
+ "compile": {
+  "ok": true,
+  "compile_and_4_calls_s": 25.877036571502686,
+  "repeat_calls_identical": true,
+  "max_abs_vs_eager": 0.06556034088134766,
+  "mse_vs_eager": 7.917160110082477e-05,
+  "sample_actions_ms_median_10": 48.5032958984375,
+  "latency_valid": false,
+  "other_procs_after": [
+   "sbkim"
+  ],
+  "mode": "max-autotune",
+  "compile_s": 25.877036571502686
+ }
+}

@@ -1,0 +1,21 @@
+2026-12-06T13:55:33+09:00
+[robosuite WARNING] No private macro file found! (macros.py:57)
+2026-12-06 13:55:37,290 WARNING No private macro file found!
+[robosuite WARNING] It is recommended to use a private macro file (macros.py:58)
+2026-12-06 13:55:37,290 WARNING It is recommended to use a private macro file
+[robosuite WARNING] To setup, run: python /home/myeonghyeon_cho/3floor-thor-robocasa/xiaomi/robosuite-src/robosuite/scripts/setup_macros.py (macros.py:59)
+2026-12-06 13:55:37,290 WARNING To setup, run: python /home/myeonghyeon_cho/3floor-thor-robocasa/xiaomi/robosuite-src/robosuite/scripts/setup_macros.py
+[robosuite WARNING] Could not import robosuite_models. Some robots may not be available. If you want to use these robots, please install robosuite_models from source (https://github.com/ARISE-Initiative/robosuite_models) or through pip install. (__init__.py:30)
+2026-12-06 13:55:37,767 WARNING Could not import robosuite_models. Some robots may not be available. If you want to use these robots, please install robosuite_models from source (https://github.com/ARISE-Initiative/robosuite_models) or through pip install.
+[robosuite WARNING] Could not load the mink-based whole-body IK. Make sure you install related import properly (e.g. pip install mink==0.0.5), otherwise you will not be able to use the default IK controller setting for GR1 robot. (__init__.py:40)
+2026-12-06 13:55:37,771 WARNING Could not load the mink-based whole-body IK. Make sure you install related import properly (e.g. pip install mink==0.0.5), otherwise you will not be able to use the default IK controller setting for GR1 robot.
+[robosuite WARNING] No private macro file found! (macros.py:28)
+2026-12-06 13:55:37,776 WARNING No private macro file found!
+[robosuite WARNING] It is recommended to use a private macro file (macros.py:29)
+2026-12-06 13:55:37,776 WARNING It is recommended to use a private macro file
+[robosuite WARNING] To setup, run: python /home/myeonghyeon_cho/3floor-thor-robocasa/xiaomi/sim-source/robocasa/scripts/setup_macros.py (macros.py:30)
+2026-12-06 13:55:37,776 WARNING To setup, run: python /home/myeonghyeon_cho/3floor-thor-robocasa/xiaomi/sim-source/robocasa/scripts/setup_macros.py
+WARNING: mimicgen environments not imported since mimicgen is not installed!
+[robosuite INFO] Loading controller configuration from: /home/myeonghyeon_cho/3floor-thor-robocasa/xiaomi/robosuite-src/robosuite/controllers/config/robots/default_pandaomron.json (composite_controller_factory.py:121)
+2026-12-06 13:55:37,926 INFO Loading controller configuration from: /home/myeonghyeon_cho/3floor-thor-robocasa/xiaomi/robosuite-src/robosuite/controllers/config/robots/default_pandaomron.json
+{"pair": "xiaomi-robocasa", "task": "OpenDrawer", "seed": 0, "instruction": "open the left drawer", "state_sha256": "40f25c6985121e944bdfc3fa7eb5d894a86fd5d24f5f339987b289813aaf6903", "rgb_sha256": {"robot0_agentview_left": "805104f21f46e0ff2e9c6778b8576096e5359da446c48698c09c02ed04296c87", "robot0_agentview_right": "92988552c101adc32f6e69d63f9863b72eb5e58c35010dcbf074a7eaadfa0f91", "robot0_eye_in_hand": "6f44adc9a9408a69c68b61be12f7786ce1f19c7c1dba13ce150a22d8612919d2"}, "rgb_step_sha256": {"robot0_agentview_left": "8cfe9798354d5b9c82f5327e114f7cfcd039b03563c5a51f188b69b7cf34e3c1", "robot0_agentview_right": "419d156decb3aa1c67234c1aa802e61728e55464e066dd4fb726830d1a7c554b", "robot0_eye_in_hand": "18c9a35f0f177a7010645bad2bf1c3010eeebeaa2f6f21fd435be6ad4d234061"}, "layout_id": 2, "style_id": 2, "obj_registries": ["objaverse"], "success": false, "action_shape": [12], "opengl_vendor": "NVIDIA Corporation", "opengl_renderer": "NVIDIA Thor/PCIe"}

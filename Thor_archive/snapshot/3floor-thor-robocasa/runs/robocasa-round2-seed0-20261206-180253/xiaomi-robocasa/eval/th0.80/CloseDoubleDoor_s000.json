@@ -1,0 +1,35 @@
+{
+  "success": true,
+  "steps_env": 354,
+  "calls": 36,
+  "initial_state": "3a7dc2db36d7cea8e36e81c4fd0a2b106eff896abd707e282a8942d216f5949e",
+  "initial_observation": "dcec048e574be445573023bc65f0fd3da452094a6e8a0951d719f6cd7c3851f4",
+  "instruction": "close the cabinet doors",
+  "first_action_sha256": "71d589224d2cc27bee0661887b3f126296d5d8720f80bf47a5a13593343eea6c",
+  "job": {
+    "id": "CloseDoubleDoor_s000",
+    "task": "CloseDoubleDoor",
+    "seed": 0,
+    "cap": 700
+  },
+  "condition": "th0.80",
+  "map_sha256": "7b120170a7a4923a2900c53492018fd343592badf9b071b8e3838ea3760bf643",
+  "steps": 5,
+  "device": {
+    "pair": "xiaomi-robocasa",
+    "hostname": "coco-jetson-thor",
+    "arch": "aarch64",
+    "gpu": "NVIDIA Thor",
+    "gpu_uuid": "a7c66ad2-6dbb-0ab8-c1a2-37ba6dba3600",
+    "capability": [
+      11,
+      0
+    ],
+    "memory_bytes": 131856928768,
+    "torch_version": "2.10.0",
+    "cuda_version": "13.0",
+    "transformers_version": "4.57.1",
+    "flash_attn_version": "2.8.4"
+  },
+  "noise_seed": 42
+}

@@ -1,0 +1,74 @@
+{
+  "model": "pi0.5",
+  "checkpoint_variant": "official pi05_base",
+  "checkpoint": "/home/myeonghyeon_cho/deeplearning_cse/final_project/checkpoints/pi05_base",
+  "checkpoint_url": "gs://openpi-assets/checkpoints/pi05_base",
+  "checkpoint_manifest_sha256": "96154ede7a573c72363c652ecfb7724289c3bfd6ab36c87d697c155449c693f0",
+  "source_repository": "https://github.com/Physical-Intelligence/openpi",
+  "source_sha": "215abfb217dbac7d5f1273282331b9b1866c0479",
+  "torch": "2.10.0+cu130",
+  "transformers": "4.53.2",
+  "device": "cpu",
+  "parameter_count": 3353433872,
+  "parameter_elements_by_dtype": {
+    "torch.float32": 119720608,
+    "torch.bfloat16": 3233713264
+  },
+  "compile": false,
+  "attention": {
+    "vlm": "eager",
+    "action_expert": "eager",
+    "vision": "eager"
+  },
+  "weight_loading": "Official Orbax -> unmodified upstream conversion functions in RAM -> strict=True; no random forward parameters",
+  "removed_unused_modules": [
+    "paligemma.lm_head",
+    "gemma_expert.lm_head"
+  ],
+  "normalization": "official pi05_base/assets/droid quantiles; action first 8 dims",
+  "measurement_scope": "CPU input transforms + H2D + native sample_actions + D2H + output transforms; excludes loading, environment, camera capture, RPC",
+  "important_limits": [
+    "Base checkpoint measured on synthetic inputs; no robot task success evaluated.",
+    "Openpi release implements flow-matching head only, not high-level semantic subtask generation.",
+    "Native GPU scalar while-loop control can synchronize each denoising step.",
+    "Masked cameras still run the complete vision encoder in official PyTorch source.",
+    "Unused token-output heads removed to avoid random non-forward parameters and extra memory.",
+    "Python 3.10 datetime.UTC alias supplied for upstream download metadata; model math unchanged."
+  ],
+  "case": {
+    "num_cameras": 2,
+    "active_cameras": 2,
+    "computed_image_slots": 3,
+    "padded_image_slots": 1,
+    "image_masks": [
+      true,
+      true,
+      false
+    ],
+    "batch_size": 1,
+    "steps": 10,
+    "seed": 20261024,
+    "image_shape_each": [
+      1,
+      3,
+      224,
+      224
+    ],
+    "vision_tokens_each": 256,
+    "vision_tokens_total": 768,
+    "prompt_padded_length": 200,
+    "prefix_padded_length": 968,
+    "action_horizon": 50,
+    "model_action_dim": 32,
+    "robot_action_dim": 8,
+    "input_kind": "seeded synthetic RGB, fixed DROID state, real text tokenization",
+    "camera_sweep_semantics": "attention-mask ablation only: official preprocessing always encodes all three image slots",
+    "noise": "fresh native torch normal each call, seeded once per case",
+    "prompt_valid_lengths": [
+      52
+    ]
+  },
+  "cpu_load_seconds": 16.53538680076599,
+  "cuda_initialized": false,
+  "all_parameters_and_buffers_materialized": true
+}

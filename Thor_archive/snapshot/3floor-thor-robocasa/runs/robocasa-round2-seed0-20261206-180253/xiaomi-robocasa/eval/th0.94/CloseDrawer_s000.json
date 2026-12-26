@@ -1,0 +1,35 @@
+{
+  "success": true,
+  "steps_env": 182,
+  "calls": 19,
+  "initial_state": "441a3aa8d4b01bc4273be640bdc7e8ee18b5ebb4742a12abbfb620a2709dace8",
+  "initial_observation": "b116b7f5de684e04f50cc74f73c74fdb5da45ec9e0fd1482d441013197020a16",
+  "instruction": "close the left drawer",
+  "first_action_sha256": "fc095e855c5bb2a6f188e7036e34b92900fb2ffb9b2e5c747d179f73549afe1e",
+  "job": {
+    "id": "CloseDrawer_s000",
+    "task": "CloseDrawer",
+    "seed": 0,
+    "cap": 500
+  },
+  "condition": "th0.94",
+  "map_sha256": "9ba3f1431aff777c735568b1fd7f0e3775c4e6c3b03510a0706fea7c78f909ae",
+  "steps": 5,
+  "device": {
+    "pair": "xiaomi-robocasa",
+    "hostname": "coco-jetson-thor",
+    "arch": "aarch64",
+    "gpu": "NVIDIA Thor",
+    "gpu_uuid": "a7c66ad2-6dbb-0ab8-c1a2-37ba6dba3600",
+    "capability": [
+      11,
+      0
+    ],
+    "memory_bytes": 131856928768,
+    "torch_version": "2.10.0",
+    "cuda_version": "13.0",
+    "transformers_version": "4.57.1",
+    "flash_attn_version": "2.8.4"
+  },
+  "noise_seed": 42
+}

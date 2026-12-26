@@ -1,0 +1,36 @@
+{
+  "success": true,
+  "steps_env": 249,
+  "calls": 25,
+  "initial_state": "f65b60d87167b507d7af18733f0f7187a5624a28a2fac4fec64e72bb68f2e074",
+  "initial_observation": "a9103a3f224420dc0b492036de593541477d1717a1abd940d68c5b8ecab48ca7",
+  "instruction": "turn on the sink faucet",
+  "first_action_sha256": "54c89836b13e8f59aeb658c12304ef5929306eab34ce640d37cf1da7320d0acb",
+  "job": {
+    "id": "TurnOnSinkFaucet_s000",
+    "task": "TurnOnSinkFaucet",
+    "seed": 0,
+    "cap": 500
+  },
+  "condition": "dense",
+  "map_sha256": null,
+  "steps": 5,
+  "device": {
+    "pair": "xiaomi-robocasa",
+    "hostname": "coco-jetson-thor",
+    "arch": "aarch64",
+    "gpu": "NVIDIA Thor",
+    "gpu_uuid": "a7c66ad2-6dbb-0ab8-c1a2-37ba6dba3600",
+    "capability": [
+      11,
+      0
+    ],
+    "memory_bytes": 131856928768,
+    "torch_version": "2.10.0",
+    "cuda_version": "13.0",
+    "transformers_version": "4.57.1",
+    "flash_attn_version": "2.8.4"
+  },
+  "noise_seed": 42,
+  "snapshot_sha256": "9b19a262657372e4925d55f49e23cdd58e37bd201bc0b658c4344175e3c7e33d"
+}

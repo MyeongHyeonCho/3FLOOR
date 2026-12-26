@@ -1,0 +1,4 @@
+# The inventory hashes the archived bytes, including each original line ending.
+/snapshot/** -text
+/restore/environments/** -text
+/restore/bc2-metadata/** -text

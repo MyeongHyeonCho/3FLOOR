@@ -1,0 +1,20 @@
+Fixture verified: [{"input_index": 0, "token_count": 153, "images_tokens_mask_exact": true, "state_max_abs_delta": 0.0}, {"input_index": 1, "token_count": 154, "images_tokens_mask_exact": true, "state_max_abs_delta": 0.0}, {"input_index": 2, "token_count": 156, "images_tokens_mask_exact": true, "state_max_abs_delta": 0.0}]
+Loading checkpoint with strict state-dict checks
+WARNING:root:Vision embedding key might need handling: model.paligemma_with_expert.paligemma.model.vision_tower.vision_model.embeddings.patch_embedding.bias
+WARNING:root:Vision embedding key might need handling: model.paligemma_with_expert.paligemma.model.vision_tower.vision_model.embeddings.patch_embedding.weight
+Starting 12 warm-ups and 60 interleaved requests per configuration
+Warm-up complete; recording requests
+Measured 10/60 requests per configuration
+Measured 20/60 requests per configuration
+Measured 30/60 requests per configuration
+Measured 40/60 requests per configuration
+Measured 50/60 requests per configuration
+Measured 60/60 requests per configuration
+naive_vla {"mean": 351.1705765499999, "median": 350.06646349999994, "p90": 356.8605648, "p95": 358.05873104999995, "min": 344.304554, "max": 358.589}
+naive_vla expert {"mean": 216.62959111531575, "median": 215.8569793701172, "p90": 222.25625915527343, "p95": 223.67091445922853, "min": 211.49197387695312, "max": 224.4714813232422}
+dense_const_time {"mean": 312.4756564166666, "median": 311.472026, "p90": 315.9676527, "p95": 317.59826115, "min": 305.981242, "max": 340.4477}
+dense_const_time expert {"mean": 177.71165415445964, "median": 176.35599517822266, "p90": 181.68033447265626, "p95": 183.14068298339845, "min": 173.56275939941406, "max": 203.85801696777344}
+m40_reuse {"mean": 296.94827921666655, "median": 295.652938, "p90": 301.1525102, "p95": 303.15622815, "min": 290.092426, "max": 333.049579}
+m40_reuse expert {"mean": 162.14429041544597, "median": 160.93024444580078, "p90": 166.21121215820312, "p95": 167.99502029418946, "min": 156.84812927246094, "max": 195.22280883789062}
+m40_const_time {"mean": 260.4834725, "median": 259.5673915, "p90": 263.5252179, "p95": 263.8752865, "min": 256.034771, "max": 268.25287099999997}
+m40_const_time expert {"mean": 125.74564463297526, "median": 125.17678451538086, "p90": 128.80895538330077, "p95": 129.12146682739257, "min": 122.71148681640625, "max": 133.5302734375}

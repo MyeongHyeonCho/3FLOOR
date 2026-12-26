@@ -1,0 +1,279 @@
+{
+  "source_repository": "https://github.com/Physical-Intelligence/openpi",
+  "source_sha": "215abfb217dbac7d5f1273282331b9b1866c0479",
+  "upstream_worktree_clean": true,
+  "upstream_files_sha256": {
+    "examples/convert_jax_model_to_pytorch.py": "62980fda1a1b1a09167d413232a2a9295db8370e52b58a70cfba52ef5d88c440",
+    "src/openpi/models_pytorch/pi0_pytorch.py": "dcd7b6f508808ce4b7170a1720a4c62c6da04edae3652d16c94a469dca924e16",
+    "src/openpi/models_pytorch/gemma_pytorch.py": "225092e06509da0ae37bb9dca55c00d2804255bb1496f7c8700304b4c52a95eb",
+    "src/openpi/models_pytorch/preprocessing_pytorch.py": "6a44e91be2d7a724c6140d2cc98ed0a631b8d38bbb29f63b380a0a19f903bbf6",
+    "src/openpi/models/pi0_config.py": "d321858c30b398126035ea2b6da09e1c422eeeebb5ebf8df631daf9dc77647fa",
+    "src/openpi/models/gemma.py": "7e42ada4ae7e9995f0ef3e33a0c224758323c2015e2d9d72ec15726a8a001d2a",
+    "src/openpi/models/model.py": "0d74bc1d8f4623ac3d8e543710b8bf75f9b95e588a3ebf6127c659e001385cff",
+    "src/openpi/models/tokenizer.py": "965be8b3c393a6811875bbc32da9e01a5d01cc2f87802de801cf7293e049748c",
+    "src/openpi/policies/droid_policy.py": "99ebf8b252bde5e33dba7af10552137c421589ec88887bb0ee6507366d24da68",
+    "src/openpi/transforms.py": "a1b94e9e72849a18834778f229c6bb389a495eb7fbe0aa800edea728b9424ff4"
+  },
+  "transformers_patches": {
+    "src/openpi/models_pytorch/transformers_replace/models/gemma/configuration_gemma.py": {
+      "upstream_sha256": "26fd0d0f52730ab32b6f337eb73ae9a26cb71ae0915bc49eced1d0e2ed8d0ec6",
+      "installed_sha256": "26fd0d0f52730ab32b6f337eb73ae9a26cb71ae0915bc49eced1d0e2ed8d0ec6",
+      "identical": true
+    },
+    "src/openpi/models_pytorch/transformers_replace/models/gemma/modeling_gemma.py": {
+      "upstream_sha256": "17eeb54e277939e58cd6f8a92719a275e36baf0c9f463b2754227d42f87aedde",
+      "installed_sha256": "17eeb54e277939e58cd6f8a92719a275e36baf0c9f463b2754227d42f87aedde",
+      "identical": true
+    },
+    "src/openpi/models_pytorch/transformers_replace/models/paligemma/modeling_paligemma.py": {
+      "upstream_sha256": "c945d330b829264f927f3ee5339f977238631772de07a28e855e265bb85fd53c",
+      "installed_sha256": "c945d330b829264f927f3ee5339f977238631772de07a28e855e265bb85fd53c",
+      "identical": true
+    },
+    "src/openpi/models_pytorch/transformers_replace/models/siglip/check.py": {
+      "upstream_sha256": "466e8eb7887ac5ccc98118a3169298d6ab65a284d834bae74751e3854dbc4245",
+      "installed_sha256": "466e8eb7887ac5ccc98118a3169298d6ab65a284d834bae74751e3854dbc4245",
+      "identical": true
+    },
+    "src/openpi/models_pytorch/transformers_replace/models/siglip/modeling_siglip.py": {
+      "upstream_sha256": "ef2e99500f263fdd78db9d4d9a255e29d844eb92f53c25ad640f8056700ef84b",
+      "installed_sha256": "ef2e99500f263fdd78db9d4d9a255e29d844eb92f53c25ad640f8056700ef84b",
+      "identical": true
+    }
+  },
+  "checkpoint": {
+    "official_uri": "gs://openpi-assets/checkpoints/pi05_base",
+    "manifest": "checkpoints/pi05_base/gcs_manifest.json",
+    "manifest_sha256": "96154ede7a573c72363c652ecfb7724289c3bfd6ab36c87d697c155449c693f0",
+    "total_objects": 29,
+    "total_bytes": 12441749581,
+    "all_object_sizes_present": true,
+    "verification": "download_pi05.py verified every GCS generation-pinned object using native google_crc32c; full completion logged",
+    "log": "logs/pi05_download.log",
+    "objects": [
+      {
+        "name": "checkpoints/pi05_base/assets/arx/norm_stats.json",
+        "generation": "1757354310096104",
+        "size": "3476",
+        "crc32c": "6nyXHA==",
+        "md5Hash": "Qy/oPSHJD94BHxRaLllgsg=="
+      },
+      {
+        "name": "checkpoints/pi05_base/assets/arx_mobile/norm_stats.json",
+        "generation": "1757354310086315",
+        "size": "3677",
+        "crc32c": "3XZHoA==",
+        "md5Hash": "Cs4bLtdB+15zZI0ObagbEQ=="
+      },
+      {
+        "name": "checkpoints/pi05_base/assets/droid/norm_stats.json",
+        "generation": "1757354310090122",
+        "size": "2062",
+        "crc32c": "sr4eWw==",
+        "md5Hash": "HQC4cGUtEo+86jMc1vBR7w=="
+      },
+      {
+        "name": "checkpoints/pi05_base/assets/fibocom_mobile/norm_stats.json",
+        "generation": "1757354310088094",
+        "size": "3951",
+        "crc32c": "Fh5IlA==",
+        "md5Hash": "w0SZXV8c/ogHVtS7Ckh++Q=="
+      },
+      {
+        "name": "checkpoints/pi05_base/assets/franka/norm_stats.json",
+        "generation": "1757354310090331",
+        "size": "2081",
+        "crc32c": "LDm8qg==",
+        "md5Hash": "LC6+FS5cfmXjBJKG9hderA=="
+      },
+      {
+        "name": "checkpoints/pi05_base/assets/trossen/norm_stats.json",
+        "generation": "1757354310095901",
+        "size": "3394",
+        "crc32c": "ej6a+A==",
+        "md5Hash": "OfbauPUY0C6yjwF1jFjdsg=="
+      },
+      {
+        "name": "checkpoints/pi05_base/assets/trossen_mobile/norm_stats.json",
+        "generation": "1757354310090749",
+        "size": "3699",
+        "crc32c": "l2F3EA==",
+        "md5Hash": "PEW+oUP3c2vo1fwB0Qtp+A=="
+      },
+      {
+        "name": "checkpoints/pi05_base/assets/ur5e/norm_stats.json",
+        "generation": "1757354310089361",
+        "size": "1851",
+        "crc32c": "o9bKwg==",
+        "md5Hash": "ljxT2aK0MQVTC87Sw+ZeQw=="
+      },
+      {
+        "name": "checkpoints/pi05_base/assets/ur5e_dual/norm_stats.json",
+        "generation": "1757354310089903",
+        "size": "3459",
+        "crc32c": "X5QwQA==",
+        "md5Hash": "YxVr2ClglFN0p/7g43ycPw=="
+      },
+      {
+        "name": "checkpoints/pi05_base/params/_CHECKPOINT_METADATA",
+        "generation": "1757354310086279",
+        "size": "258",
+        "crc32c": "3q5lUQ==",
+        "md5Hash": "uDrD0GJ9/soyYRTjoi8CTw=="
+      },
+      {
+        "name": "checkpoints/pi05_base/params/_METADATA",
+        "generation": "1757354310086139",
+        "size": "21402",
+        "crc32c": "frXw2w==",
+        "md5Hash": "2KbT3SeW+TztM+bI4gRvTQ=="
+      },
+      {
+        "name": "checkpoints/pi05_base/params/_sharding",
+        "generation": "1757354310089508",
+        "size": "11420",
+        "crc32c": "4PKBJg==",
+        "md5Hash": "fWlnNNk1SS+IQh+CEMIX6g=="
+      },
+      {
+        "name": "checkpoints/pi05_base/params/array_metadatas/process_0",
+        "generation": "1757354310090622",
+        "size": "8856",
+        "crc32c": "CS/yRg==",
+        "md5Hash": "/YmvRR2S0+o29qZiGEPt0w=="
+      },
+      {
+        "name": "checkpoints/pi05_base/params/commit_success.txt",
+        "generation": "1757354310089792",
+        "size": "0",
+        "crc32c": "AAAAAA==",
+        "md5Hash": "1B2M2Y8AsgTpgAmY7PhCfg=="
+      },
+      {
+        "name": "checkpoints/pi05_base/params/d/1c4302d2d2000b5f3eb4fa1350fdef9a",
+        "generation": "1757354310119002",
+        "size": "2132",
+        "crc32c": "SGdLxw==",
+        "md5Hash": "M9VQtg9mmNpNxUk3PFqKaA=="
+      },
+      {
+        "name": "checkpoints/pi05_base/params/manifest.ocdbt",
+        "generation": "1757354310086335",
+        "size": "117",
+        "crc32c": "SGdLxw==",
+        "md5Hash": "JHMt8vA2+4zTj7e08rGstQ=="
+      },
+      {
+        "name": "checkpoints/pi05_base/params/ocdbt.process_0/d/0832cad6c37f82d4eedd897dcbb8da9d",
+        "generation": "1757354310220587",
+        "size": "2240590484",
+        "crc32c": "4YAIHA==",
+        "md5Hash": null
+      },
+      {
+        "name": "checkpoints/pi05_base/params/ocdbt.process_0/d/247d4b7c814d8b1a23fa8a20f36a88f7",
+        "generation": "1757354310092980",
+        "size": "34945019",
+        "crc32c": "ceM1dg==",
+        "md5Hash": "OXwd3VCCtNmDWnq+Av+/8w=="
+      },
+      {
+        "name": "checkpoints/pi05_base/params/ocdbt.process_0/d/35a545f74995e511808d4f94dfbef3b6",
+        "generation": "1757354310090576",
+        "size": "70041571",
+        "crc32c": "Iq8YUA==",
+        "md5Hash": "H9E9107OxwddcrM7+5WzAw=="
+      },
+      {
+        "name": "checkpoints/pi05_base/params/ocdbt.process_0/d/73bbae8a4deba6498bf07d96b215a574",
+        "generation": "1757354310087457",
+        "size": "2935855",
+        "crc32c": "2IEHcA==",
+        "md5Hash": "HVlWzNlQc0i4zG5dA3jWrA=="
+      },
+      {
+        "name": "checkpoints/pi05_base/params/ocdbt.process_0/d/7bc9d3296d23a6fb83a6b3778ac6e964",
+        "generation": "1757354310232242",
+        "size": "2240315383",
+        "crc32c": "R6AiOQ==",
+        "md5Hash": null
+      },
+      {
+        "name": "checkpoints/pi05_base/params/ocdbt.process_0/d/7d78f38c5d8be1eea31406644dde9bd6",
+        "generation": "1757354310097613",
+        "size": "133821",
+        "crc32c": "3ljcDg==",
+        "md5Hash": "qA3aTOnuJOm8TSyveL+ScA=="
+      },
+      {
+        "name": "checkpoints/pi05_base/params/ocdbt.process_0/d/828bee85475e37c61e1cc19e32d1c5ef",
+        "generation": "1757354310090811",
+        "size": "929",
+        "crc32c": "SGdLxw==",
+        "md5Hash": "l5njiIkDe+WMHZv9hjz9yQ=="
+      },
+      {
+        "name": "checkpoints/pi05_base/params/ocdbt.process_0/d/8c5d7070ea57bdce2f0a19f95b8a21b4",
+        "generation": "1757354310234847",
+        "size": "3077149148",
+        "crc32c": "gQSvJQ==",
+        "md5Hash": null
+      },
+      {
+        "name": "checkpoints/pi05_base/params/ocdbt.process_0/d/b4349aaadb7dfa45c3a53fc67c04b8f6",
+        "generation": "1757354310188883",
+        "size": "1120156687",
+        "crc32c": "FlwBrA==",
+        "md5Hash": null
+      },
+      {
+        "name": "checkpoints/pi05_base/params/ocdbt.process_0/d/caf01a82962cbd4651563d2ac1063e0b",
+        "generation": "1757354310098105",
+        "size": "27445152",
+        "crc32c": "Yosa6g==",
+        "md5Hash": "eKeUW1e7wkNVuJ7OtsXgXQ=="
+      },
+      {
+        "name": "checkpoints/pi05_base/params/ocdbt.process_0/d/deefd3c43390a50472cbcd317b0fff58",
+        "generation": "1757354310196805",
+        "size": "2393670849",
+        "crc32c": "JyiHIA==",
+        "md5Hash": null
+      },
+      {
+        "name": "checkpoints/pi05_base/params/ocdbt.process_0/d/ec484cf8f02dcf59e1892180f0862e40",
+        "generation": "1757354310192419",
+        "size": "1234292390",
+        "crc32c": "TP2sFA==",
+        "md5Hash": null
+      },
+      {
+        "name": "checkpoints/pi05_base/params/ocdbt.process_0/manifest.ocdbt",
+        "generation": "1757354310097331",
+        "size": "458",
+        "crc32c": "SGdLxw==",
+        "md5Hash": "76clmla5BpNyk9xZmuw44g=="
+      }
+    ]
+  },
+  "environment": {
+    "overlay": "environment/pi05",
+    "requirements": "environment/pi05_requirements.freeze.txt",
+    "requirements_sha256": "8dcd6d6e9d89003982b538bb53d71b98d42edc6bfe224368c8c98d1978638efc",
+    "readonly_torch_base": "/home/myeonghyeon_cho/codex_prompt/flexpi_robotwin_profiling_20260908_102930/bulk/env/runtime_torch210",
+    "python": "3.10.21",
+    "torch": "2.10.0+cu130",
+    "cuda_toolkit_wheel": "13.0",
+    "portability_note": "Overlay freeze intentionally excludes Torch/NVIDIA packages inherited from read-only base. Recreate script requires an explicitly supplied compatible Python3.10 Torch2.10.0+cu130 base. No existing environment was modified.",
+    "recreation_script": "scripts/recreate_pi05_env.sh",
+    "cuda_initialized_during_validation": false,
+    "compatibility_alias": "datetime.UTC = datetime.timezone.utc on Python3.10"
+  },
+  "adapter_sha256": "1d1da4ba72692a3cd2009ab3bc94411aa8fd4c4f075e05e94e16dc733d601554",
+  "tokenizer": {
+    "url": "https://storage.googleapis.com/big_vision/paligemma_tokenizer.model",
+    "local": "checkpoints/paligemma_tokenizer.model",
+    "sha256": "8986bb4f423f07f8c7f70d0dbe3526fb2316056c17bae71b1ea975e77a168fc6"
+  },
+  "validation": "research/pi05_cpu_load_validation.json"
+}

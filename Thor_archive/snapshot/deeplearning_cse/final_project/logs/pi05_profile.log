@@ -1,0 +1,19 @@
+Loading real checkpoint pi05
+Restoring official pi05 Orbax checkpoint on CPU...
+Warmup 10
+Baseline {'n': 50, 'mean_ms': 247.20406626351178, 'median_ms': 243.97344840690494, 'std_ms': 7.171089274661507, 'min_ms': 242.36554000526667, 'max_ms': 264.50116094201803, 'p90_ms': 260.8575406484306, 'p95_ms': 263.06001991033554, 'mean_bootstrap_ci95_ms': [245.36874119378626, 249.24367399560288], 'ci_note': 'Within-run IID bootstrap; does not cover run-to-run/thermal variation.'}
+coarse profile {'min_exclusive_ms': 0.005909333471208811, 'root_ms': 247.56771850585938, 'sum_exclusive_ms': 247.56771850585932, 'node_count': 16, 'events_per_request': 45}
+detailed profile {'min_exclusive_ms': 0.005461333319544792, 'root_ms': 517.7174275716146, 'sum_exclusive_ms': 517.7174275716145, 'node_count': 863, 'events_per_request': 4051}
+/home/myeonghyeon_cho/codex_prompt/flexpi_robotwin_profiling_20260908_102930/bulk/env/runtime_torch210/lib/python3.10/site-packages/torch/profiler/profiler.py:217: UserWarning: Warning: Profiler clears events at the end of each cycle.Only events from the current cycle will be reported.To keep events across cycles, set acc_events=True.
+  _warn_once(
+NFE 4 190.32221636734903
+NFE 1 143.36451247800142
+NFE 10 300.02509830519557
+NFE 2 155.11433952488005
+NFE 8 262.51624224241823
+batch_size 1 299.50205289448303
+batch_size 2 398.2692073720197
+batch_size 4 697.7868141296009
+active_camera_masks 1 301.14965870355564
+active_camera_masks 2 301.67067994674045
+active_camera_masks 3 301.780450468262

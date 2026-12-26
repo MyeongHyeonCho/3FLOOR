@@ -1,0 +1,35 @@
+{
+  "success": true,
+  "steps_env": 187,
+  "calls": 19,
+  "initial_state": "dcd5585a5ad938694e2158d0df28d8d56f89e8968a921f9f64cb68ba1e6fb285",
+  "initial_observation": "833baf9967f99cb7c04cfa634e511f9a9234e2978bcf98416f9573d8a87cca7c",
+  "instruction": "press the button on the coffee machine to serve coffee",
+  "first_action_sha256": "a01cb658c3a7e25726fcb7af0f7467e57fd729e3b4e74988eef2ef858ddfac2e",
+  "job": {
+    "id": "CoffeePressButton_s000",
+    "task": "CoffeePressButton",
+    "seed": 0,
+    "cap": 300
+  },
+  "condition": "th0.92",
+  "map_sha256": "8d4ae11ca111f24b5441a9400026937f127fc8aa35b74804e7f6a936853ed46a",
+  "steps": 5,
+  "device": {
+    "pair": "xiaomi-robocasa",
+    "hostname": "coco-jetson-thor",
+    "arch": "aarch64",
+    "gpu": "NVIDIA Thor",
+    "gpu_uuid": "a7c66ad2-6dbb-0ab8-c1a2-37ba6dba3600",
+    "capability": [
+      11,
+      0
+    ],
+    "memory_bytes": 131856928768,
+    "torch_version": "2.10.0",
+    "cuda_version": "13.0",
+    "transformers_version": "4.57.1",
+    "flash_attn_version": "2.8.4"
+  },
+  "noise_seed": 42
+}

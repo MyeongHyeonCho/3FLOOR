@@ -1,0 +1,76 @@
+[
+  {
+    "id": "libero_10_t00_i00",
+    "suite": "libero_10",
+    "task": 0,
+    "init": 0,
+    "seed": 5000,
+    "noise_seed": 5000000,
+    "prompt": "put both the alphabet soup and the tomato sauce in the basket",
+    "snapshot": "libero_10_t00_i00.npz",
+    "snapshot_sha256": "a074f9dc87095ca471f798e1ce2c8805677db32c951f17532739c4b6845d854a",
+    "initial_observation_sha256": "e8e5b8080eb4188f7e4817979bc207b70d1028eb37ebbe3ac7552c4d00fa5265",
+    "original_dense_action_sha256": {
+      "pi-libero": "403e704f78a678bf739707e456d0210cc19e654444de3cca0a0ac5257bff88fc",
+      "gr00t-libero": "9a528afe8c4b45ba8fd2be7fb30141ab57b099fa6180dbe2ab6a6937e4a7a6a8"
+    }
+  },
+  {
+    "id": "libero_10_t01_i00",
+    "suite": "libero_10",
+    "task": 1,
+    "init": 0,
+    "seed": 5100,
+    "noise_seed": 5100000,
+    "prompt": "put both the cream cheese box and the butter in the basket",
+    "snapshot": "libero_10_t01_i00.npz",
+    "snapshot_sha256": "5d8509f81865005a69795ccedfcfdfaa5bb022679f910b6e8a1d589744550ff0",
+    "initial_observation_sha256": "2c6d12c13a6f56569fa08b42bc96e03b05f49dd35e091a4b28a76e2dafaba9ca",
+    "original_dense_action_sha256": {}
+  },
+  {
+    "id": "libero_10_t02_i00",
+    "suite": "libero_10",
+    "task": 2,
+    "init": 0,
+    "seed": 5200,
+    "noise_seed": 5200000,
+    "prompt": "turn on the stove and put the moka pot on it",
+    "snapshot": "libero_10_t02_i00.npz",
+    "snapshot_sha256": "e173ec87b5c05893190b4e9c42538d7ba584ba565a77449f66fcea819f11dbb3",
+    "initial_observation_sha256": "cd0d96d9ca2bc6a9ef5eb6af27d1c2084dd16a09b762e564a6316c4ebc1c43a2",
+    "original_dense_action_sha256": {}
+  },
+  {
+    "id": "libero_10_t08_i00",
+    "suite": "libero_10",
+    "task": 8,
+    "init": 0,
+    "seed": 5800,
+    "noise_seed": 5800000,
+    "prompt": "put both moka pots on the stove",
+    "snapshot": "libero_10_t08_i00.npz",
+    "snapshot_sha256": "2f3b20beddf96f978725e951a3a9e7472af5d4539b85b83bd466beebe3557b22",
+    "initial_observation_sha256": "f2dc556cfc69b50cf473fe9c6de3397ec5b4e985df057b25e258f0ca347d53bb",
+    "original_dense_action_sha256": {
+      "pi-libero": "b08006bc5df62526898f9f7f07da8e93942aa29d64182bf5beb7e6ff8ebed5c4",
+      "gr00t-libero": "e0b3de3c6fbcb57a3b6a5e6bd956327567896fb1e5d4caf9817f87e61c447bd9"
+    }
+  },
+  {
+    "id": "libero_10_t09_i00",
+    "suite": "libero_10",
+    "task": 9,
+    "init": 0,
+    "seed": 5900,
+    "noise_seed": 5900000,
+    "prompt": "put the yellow and white mug in the microwave and close it",
+    "snapshot": "libero_10_t09_i00.npz",
+    "snapshot_sha256": "a4aa59815795750fbb35c501dc6f7e22f05230ffeb503d762b9829396b6ea8d9",
+    "initial_observation_sha256": "7a82684c9a8b6845436efb696fcd05ed9a40affc1cdc517fd3079bd6c47e57c9",
+    "original_dense_action_sha256": {
+      "pi-libero": "e1f83db25fa081fb780c80afdf4a39fabc6cb109a728271b171a73aec4a01ab5",
+      "gr00t-libero": "8d8227dfa32ab2c996a0e537a70802417bd3d79a1f117dce87d7481ca59695a0"
+    }
+  }
+]

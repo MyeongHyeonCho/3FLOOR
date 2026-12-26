@@ -1,0 +1,36 @@
+{
+  "success": false,
+  "steps_env": 500,
+  "calls": 63,
+  "initial_state": "6a75f2d16b489e4d433d8e21a3ed919ce39f156a6fcd634c9640a24e40541015",
+  "initial_observation": "e31e74ddd9fd9b3addf9ff767e3f89a51aaef47974ded7e2b1dc3668ffd073e9",
+  "instruction": "pick the lemon from the plate and place it in the pan",
+  "first_action_sha256": "38557356f1a1f4513b779f0e42e630f8ca3aecaf23cd2928c47e3f33af45a9b1",
+  "job": {
+    "id": "PnPCounterToStove_s000",
+    "task": "PnPCounterToStove",
+    "seed": 0,
+    "cap": 500
+  },
+  "condition": "dense",
+  "map_sha256": null,
+  "steps": 4,
+  "device": {
+    "pair": "gr00t-robocasa",
+    "hostname": "coco-jetson-thor",
+    "arch": "aarch64",
+    "gpu": "NVIDIA Thor",
+    "gpu_uuid": "a7c66ad2-6dbb-0ab8-c1a2-37ba6dba3600",
+    "capability": [
+      11,
+      0
+    ],
+    "memory_bytes": 131856928768,
+    "torch_version": "2.10.0",
+    "cuda_version": "13.0",
+    "transformers_version": "4.51.3",
+    "flash_attn_version": "2.8.4"
+  },
+  "noise_seed": 6000,
+  "snapshot_sha256": "8a1379613c98c6337db8aa2bf8a82fa29a9788d3f02e31e5eb05f92e8b86fe2e"
+}

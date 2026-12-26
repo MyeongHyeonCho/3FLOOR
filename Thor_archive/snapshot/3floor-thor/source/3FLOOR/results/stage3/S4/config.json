@@ -1,0 +1,29 @@
+{
+ "name": "S4",
+ "family": "S",
+ "saved_nominal": 0.6,
+ "q4_test_mse": 0.0009836617970514843,
+ "q4_test_ci95": 0.00028919580178554666,
+ "saved_measured_q4": 0.6,
+ "steps": 4,
+ "why": "step reduction 60 %",
+ "mode": "eager",
+ "gpu_state_at_start": {
+  "gpu": 1,
+  "util": 1,
+  "own_sm": 0,
+  "util_excl_self": 1,
+  "used_mb": 38356,
+  "total_mb": 48935,
+  "free_mb": 10048,
+  "free_incl_self_mb": 17940,
+  "other_procs": [
+   {
+    "pid": 3106887,
+    "mem_mb": 30428,
+    "user": "sbkim"
+   }
+  ],
+  "time": "2026-12-04T07:58:57"
+ }
+}

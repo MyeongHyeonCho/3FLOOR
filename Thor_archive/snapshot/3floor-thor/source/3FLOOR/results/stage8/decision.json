@@ -1,0 +1,11 @@
+{
+ "median_ratio_train20_c1": 3.4842318775966126,
+ "ratios_c1": [
+  0.13104513189186986,
+  7.792624305541828,
+  4.7294163090247245,
+  2.2390474461685006
+ ],
+ "choice": 2,
+ "rule": "median over M1_10..M1_40 of actual/predicted on the 20 train calls <= 2 -> improvement 1 (two-step-run cost), else improvement 2 (conditional greedy); fixed before the diag numbers were seen"
+}

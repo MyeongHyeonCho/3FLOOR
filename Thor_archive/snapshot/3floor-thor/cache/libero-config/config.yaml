@@ -1,0 +1,5 @@
+benchmark_root: "/home/myeonghyeon_cho/3floor-thor/source/LIBERO/libero/libero"
+bddl_files: "/home/myeonghyeon_cho/3floor-thor/source/LIBERO/libero/libero/bddl_files"
+init_states: "/home/myeonghyeon_cho/3floor-thor/source/LIBERO/libero/libero/init_files"
+assets: "/home/myeonghyeon_cho/3floor-thor/source/LIBERO/libero/libero/assets"
+datasets: "/home/myeonghyeon_cho/3floor-thor/source/LIBERO/libero/datasets"

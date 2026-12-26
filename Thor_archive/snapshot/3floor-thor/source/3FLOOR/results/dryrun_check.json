@@ -1,0 +1,46 @@
+{
+  "meta": {
+    "suite": "libero_spatial",
+    "task": 0,
+    "init": 0,
+    "seed": 1000,
+    "success": true,
+    "env_steps": 82,
+    "max_steps": 280,
+    "n_calls": 9,
+    "rollout_s": 7.659949289867654,
+    "task_str": "pick up the black bowl between the plate and the ramekin and place it on the plate"
+  },
+  "exact": {
+    "hooked_equal": true,
+    "driver_equal": true,
+    "max_abs_driver": 0.0
+  },
+  "rollout_chunk_reproduced": true,
+  "rollout_chunk_maxabs": 0.0,
+  "batch4_vs_single_mse": [
+    3.8396083255065605e-05,
+    3.1607993150828406e-05,
+    1.599186180101242e-05,
+    1.6240181139437482e-05
+  ],
+  "batch4_vs_single_equal": false,
+  "smoke_plan_attn_step1_reused": 18,
+  "smoke_plan_mse_vs_base": 5.239409802015871e-06,
+  "smoke_plan_saved_fraction": 0.041137198137641315,
+  "max_mem_alloc_GB": 8.15567616,
+  "flops": {
+    "per_layer": {
+      "qkv": 131072000,
+      "core": 208486400,
+      "o_proj": 104857600,
+      "mlp": 629145600,
+      "norm": 6291456,
+      "attn": 444416000
+    },
+    "step_other": 8519680,
+    "per_step": 19445874688,
+    "n_prefix": 968,
+    "n_act": 50
+  }
+}

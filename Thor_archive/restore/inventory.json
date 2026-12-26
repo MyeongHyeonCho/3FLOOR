@@ -1,0 +1,62 @@
+{
+  "by_directory": {
+    "3FLOOR": {
+      "snapshot": 582,
+      "build-cache": 1031,
+      "download": 29,
+      "generated": 12,
+      "source": 5812,
+      "asset-link": 769,
+      "environment": 3633
+    },
+    "3floor-thor": {
+      "snapshot": 1101,
+      "build-cache": 4,
+      "download-cache": 47,
+      "download": 24,
+      "environment": 59953,
+      "source": 1426
+    },
+    "3floor-thor-robocasa": {
+      "snapshot": 1528,
+      "build-cache": 2,
+      "download-cache": 2915,
+      "environment": 51859,
+      "source": 2846,
+      "download": 25,
+      "asset-link": 188
+    },
+    "deeplearning_cse": {
+      "snapshot": 189,
+      "download": 53,
+      "download-cache": 50,
+      "environment": 14047,
+      "build-cache": 63,
+      "source": 581
+    },
+    "3floor-thor-publication": {
+      "snapshot": 325,
+      "source": 619
+    }
+  },
+  "count": {
+    "snapshot": 3725,
+    "build-cache": 1100,
+    "download": 131,
+    "generated": 12,
+    "source": 11284,
+    "asset-link": 957,
+    "environment": 129492,
+    "download-cache": 3012
+  },
+  "logical_bytes": {
+    "snapshot": 211425913,
+    "build-cache": 8416183,
+    "download": 84204337857,
+    "generated": 10155977573,
+    "source": 1368691044,
+    "asset-link": 133965,
+    "environment": 14266438090,
+    "download-cache": 141164799
+  }
+}

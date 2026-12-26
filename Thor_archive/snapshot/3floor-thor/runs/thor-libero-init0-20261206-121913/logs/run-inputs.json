@@ -1,0 +1,70 @@
+{
+  "checkpoint_verification_sha256": "19615d68dadc0868b1aa445432e98dc98afe9fa8e5c46d81742c110477b7df73",
+  "clock_limits_hz": {
+    "/sys/class/devfreq/bwmgr/max_freq": "4266000000",
+    "/sys/class/devfreq/bwmgr/min_freq": "665600000",
+    "/sys/class/devfreq/gpu-gpc-0/max_freq": "1386000000",
+    "/sys/class/devfreq/gpu-gpc-0/min_freq": "315000000"
+  },
+  "gpu": "GPU-a7c66ad2-6dbb-0ab8-c1a2-37ba6dba3600, NVIDIA Thor, 00000000:01:00.0, 595.78",
+  "hostname": "coco-jetson-thor",
+  "kernel": "6.8.12-1021-tegra",
+  "power_mode": "NV Power Mode: 120W\n1",
+  "runtime_packages_sha256": {
+    "gr00t-libero": "6be5b392f98b7d88325ca1f629bbc7abfada53e6db06ae06cb6c8ddb74ebaebc",
+    "pi-libero": "b63b5c0b7957f65e844f34091e28712dac66eebeac40c709f6a68268b0f166d3",
+    "sim": "8f293e7433eb617c8af84160769a38e2b0305d0edc9536a91333088872f0ad39"
+  },
+  "source_files_sha256": {
+    "/home/myeonghyeon_cho/3FLOOR/thor-e2e-20261205/.venv/lib/python3.10/site-packages/__editable__.lerobot-0.4.5.pth": "66b102181537000ace20165602d812cd5a3020124de592b98cb9747ae8777fc7",
+    "/home/myeonghyeon_cho/3FLOOR/thor-e2e-20261205/.venv/lib/python3.10/site-packages/__editable__.transformers-4.53.3.pth": "9129e04c5ef810d0fc2caa5436b9920a9a6f7fd504632ac4ad5e5c860df4a044",
+    "/home/myeonghyeon_cho/3FLOOR/thor-e2e-20261205/.venv/lib/python3.10/site-packages/_virtualenv.pth": "69ac3d8f27e679c81b94ab30b3b56e9cd138219b1ba94a1fa3606d5a76a1433d",
+    "/home/myeonghyeon_cho/3FLOOR/thor-e2e-20261205/.venv/lib/python3.10/site-packages/rerun_sdk.pth": "f3da7d8a00d37100a486c5e396737f6fa8fa22b2617d5d5ea61c7a77c2c8595f",
+    "/home/myeonghyeon_cho/3FLOOR/thor-e2e-20261205/.venv/lib/python3.10/site-packages/thor_base.pth": "779ea411ae52593f9ff415b10799c22061ac6b39b4f10475353135d4b7e87c29",
+    "/home/myeonghyeon_cho/3FLOOR/thor-e2e-20261205/.venv/pyvenv.cfg": "3f201f963396010c323cc578ca17423faf3539f3afd5fc041fc4c71429ec7172",
+    "/home/myeonghyeon_cho/3floor-thor/cache/libero-config/config.yaml": "965786a8226b0c9e4c8b4d469826a8b395b1b17b9440cb21a36b1e3d616836f7",
+    "/home/myeonghyeon_cho/3floor-thor/cosine-pilot/pi05-libero/run.py": "3ac4088f7041d6ccd6e0820742891cbd67f2018da10002e370fd9c3c76a4f0d1",
+    "/home/myeonghyeon_cho/3floor-thor/cosine_pilot.py": "b6ab8c0cff51a3b9e4c65bfdddf7f5b1556885005f88ac1312a0ffa1b5b096c7",
+    "/home/myeonghyeon_cho/3floor-thor/env-sim/pyvenv.cfg": "03e62cf2aac6616b4647928c9e5b296526cbed0205981a0bacb7621852ae2a0f",
+    "/home/myeonghyeon_cho/3floor-thor/groot/n16/execution.py": "ef0a8159964f2240497e591a880f20830ecdc8662bb099fcc08f0a9230dcca7a",
+    "/home/myeonghyeon_cho/3floor-thor/groot/n16/measure_latency.py": "886b6c116a355701c1ef0f285744f96616effbce33528d7583624e964f49b669",
+    "/home/myeonghyeon_cho/3floor-thor/groot/n16/native-libs/libnvpl_blas_core.so.0": "5d74d2a7d48ace2b563405d42695053f8dd058a92db19a5e54ecdeab21a3f6d5",
+    "/home/myeonghyeon_cho/3floor-thor/groot/n16/native-libs/libnvpl_blas_lp64_gomp.so.0": "4ba3cde968a086163fcfc923c0fabcfb43be2cfbea7662399889b3cf086f4077",
+    "/home/myeonghyeon_cho/3floor-thor/groot/n16/native-libs/libnvpl_lapack_core.so.0": "10ef87919b461fe818a9bfabf149526150cf463d938ad1aa0863311ea4a10c15",
+    "/home/myeonghyeon_cho/3floor-thor/groot/n16/native-libs/libnvpl_lapack_lp64_gomp.so.0": "0e02dc39b705e466bb887d6967140ff4c02595f0e10b1865adb012fc232352de",
+    "/home/myeonghyeon_cho/3floor-thor/groot/n16/reuse.py": "9cc319ec054c7dce38ea9ec0fa8222873252ece4fa6bee7c7ae3c7a981d14315",
+    "/home/myeonghyeon_cho/3floor-thor/groot/n16/sim_env.py": "62abad41c038890de8c684a9728a6c456c21f6ce737f66d87e57b95fb02cfd88",
+    "/home/myeonghyeon_cho/3floor-thor/groot/n16/simulation.py": "e69f2ad2ccd09db4efb3c19a17bc69e9fcb3ca8cc63977b0e70a8497edad47a1",
+    "/home/myeonghyeon_cho/3floor-thor/groot/n16/upstream/.venv/pyvenv.cfg": "03e62cf2aac6616b4647928c9e5b296526cbed0205981a0bacb7621852ae2a0f",
+    "/home/myeonghyeon_cho/3floor-thor/runs/thor-libero-init0-20261206-121913/component/measure_component.py": "eb6f82a23cf102de0d05e27e73b8654ee1f14b14c8b3bad65492172e6cbabdbe",
+    "/home/myeonghyeon_cho/3floor-thor/runs/thor-libero-init0-20261206-121913/map-index.json": "161aaff96b351f52f002817ca861c999a83f08ffdfd006b5d7509739461d6d73",
+    "/home/myeonghyeon_cho/3floor-thor/runs/thor-libero-init0-20261206-121913/plan.json": "3d8de33480362488e04573bba4869688d09ed8a01cb482b768979ad64d45f1d9",
+    "/home/myeonghyeon_cho/3floor-thor/runs/thor-libero-init0-20261206-121913/runner.py": "bbc87379b6817f0641a082d3e0884f8de03c731767cc2eb01bdfde4fa3d2bd7b",
+    "/home/myeonghyeon_cho/3floor-thor/runs/thor-libero-init0-20261206-121913/scripts/env.sh": "2797cc344dc2433f1ff47ee3f91641413c8f7f101c5c2316ba292710b442ce42",
+    "/home/myeonghyeon_cho/3floor-thor/runs/thor-libero-init0-20261206-121913/time_5090.py": "762d6fd7955244c7b5c3e4e5ca42e314bd711de8db1c1cee2eca871403a3b6cc",
+    "/home/myeonghyeon_cho/3floor-thor/source/3FLOOR/thor/pi05_reuse_map.py": "0d8a88203092f180d2f4fb00d64ebdb1ebdf8c2a6b9302b1fbddb90be7480029",
+    "/home/myeonghyeon_cho/3floor-thor/source/3FLOOR/thor/sample_obs.pt": "ba30f05e26d4645e666d9b86e0f32f63d940fec3db3f4f573716d007418a53cd"
+  },
+  "source_git": {
+    "/home/myeonghyeon_cho/3FLOOR/thor-e2e-20261205/assets/source/lerobot": {
+      "diff_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "revision": "cbc8bfb2e618a16b7d1cb46bdc0f8ac6073c1b29"
+    },
+    "/home/myeonghyeon_cho/3FLOOR/thor-e2e-20261205/assets/source/transformers": {
+      "diff_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "revision": "dcddb970176382c0fcf4521b0c0e6fc15894dfe0"
+    },
+    "/home/myeonghyeon_cho/3floor-thor/groot/n16/upstream": {
+      "diff_sha256": "f5b0142e1f777593bb1f972e4f53f1f347cd73d91682366f5320901df9d31a7b",
+      "revision": "ead52833afbbf4243f8cd5e7664f48a94de03b19"
+    },
+    "/home/myeonghyeon_cho/3floor-thor/source/3FLOOR-thor-src": {
+      "diff_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "revision": "f1ddc401a98c5bc8b90855e26cd4b1218d836bce"
+    },
+    "/home/myeonghyeon_cho/3floor-thor/source/LIBERO": {
+      "diff_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "revision": "8f1084e3132a39270c3a13ebe37270a43ece2a01"
+    }
+  }
+}

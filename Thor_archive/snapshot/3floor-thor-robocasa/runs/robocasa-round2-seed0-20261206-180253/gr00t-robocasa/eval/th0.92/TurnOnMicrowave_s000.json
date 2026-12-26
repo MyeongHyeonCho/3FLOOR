@@ -1,0 +1,35 @@
+{
+  "success": true,
+  "steps_env": 302,
+  "calls": 38,
+  "initial_state": "894f48c9b842deba7b507ce169d22acd9eb80898ef872c7cd54c40074144fd62",
+  "initial_observation": "f44af1ce654a52afb7ddee7252df1d3f3b8a1cd2221713c80f3a9ddfa8e6725b",
+  "instruction": "press the start button on the microwave",
+  "first_action_sha256": "e2bd3ecab06004960334114f03ecc8ab06e778b71016ed5cf8881a1c1d7f1d97",
+  "job": {
+    "id": "TurnOnMicrowave_s000",
+    "task": "TurnOnMicrowave",
+    "seed": 0,
+    "cap": 500
+  },
+  "condition": "th0.92",
+  "map_sha256": "9fd22816383ccdc6e874403ac5855423f1e3d7f1d17e9cc77c70f6577f9ee19d",
+  "steps": 4,
+  "device": {
+    "pair": "gr00t-robocasa",
+    "hostname": "coco-jetson-thor",
+    "arch": "aarch64",
+    "gpu": "NVIDIA Thor",
+    "gpu_uuid": "a7c66ad2-6dbb-0ab8-c1a2-37ba6dba3600",
+    "capability": [
+      11,
+      0
+    ],
+    "memory_bytes": 131856928768,
+    "torch_version": "2.10.0",
+    "cuda_version": "13.0",
+    "transformers_version": "4.51.3",
+    "flash_attn_version": "2.8.4"
+  },
+  "noise_seed": 22000
+}

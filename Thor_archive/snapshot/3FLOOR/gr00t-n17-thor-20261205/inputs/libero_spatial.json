@@ -1,0 +1,230 @@
+{
+  "kind": "rendered official simulator reset observations",
+  "policy_adapter": "GR00T N1.7 LIBERO: 180-degree RGB rotation, xyzw to axis angle",
+  "libero_source": "/home/myeonghyeon_cho/codex_prompt/low_denoising_analysis_20260907_1450/20261005_022021-DiT4DiT-RoboCasa-GR1-LIBERO-Long-NFE-sweep/assets/LIBERO-8f1084e3132a39270c3a13ebe37270a43ece2a01/libero/libero",
+  "mujoco_version": "3.2.6",
+  "renderer": "osmesa",
+  "settle_steps": 10,
+  "samples": [
+    {
+      "suite": "libero_spatial",
+      "task_id": 0,
+      "task": "pick_up_the_black_bowl_between_the_plate_and_the_ramekin_and_place_it_on_the_plate",
+      "init_index": 0,
+      "seed": 1000,
+      "init_states_file": "pick_up_the_black_bowl_between_the_plate_and_the_ramekin_and_place_it_on_the_plate.pruned_init",
+      "bddl_file": "pick_up_the_black_bowl_between_the_plate_and_the_ramekin_and_place_it_on_the_plate.bddl",
+      "preset_sha256": "4e3eaf7a315bc3bafb6db4837c8eef0e5f8aea717782a2a3ea33139392d966ed",
+      "settled_state_sha256": "bca9887f3f35e3b0fb9d8a17febcf539d1c6c3e5bd1d46d67cd0fb2016728920"
+    },
+    {
+      "suite": "libero_spatial",
+      "task_id": 0,
+      "task": "pick_up_the_black_bowl_between_the_plate_and_the_ramekin_and_place_it_on_the_plate",
+      "init_index": 1,
+      "seed": 1001,
+      "init_states_file": "pick_up_the_black_bowl_between_the_plate_and_the_ramekin_and_place_it_on_the_plate.pruned_init",
+      "bddl_file": "pick_up_the_black_bowl_between_the_plate_and_the_ramekin_and_place_it_on_the_plate.bddl",
+      "preset_sha256": "6c2936dc25a97728b811f9db579687d011cbd231d5472e985775a67ca9892cf8",
+      "settled_state_sha256": "fc9417db76cfe002655a569ff9cbad41f8d89b056771c4bddbbf6f91845f5b89"
+    },
+    {
+      "suite": "libero_spatial",
+      "task_id": 1,
+      "task": "pick_up_the_black_bowl_next_to_the_ramekin_and_place_it_on_the_plate",
+      "init_index": 0,
+      "seed": 1100,
+      "init_states_file": "pick_up_the_black_bowl_next_to_the_ramekin_and_place_it_on_the_plate.pruned_init",
+      "bddl_file": "pick_up_the_black_bowl_next_to_the_ramekin_and_place_it_on_the_plate.bddl",
+      "preset_sha256": "d116842e01703fbea595511db813a3816c8d9f2302b4e979ebec4f15b7a750a2",
+      "settled_state_sha256": "94605840271bbe875f6499a73f8d074ba3239a676221407199c6d8e30f33105d"
+    },
+    {
+      "suite": "libero_spatial",
+      "task_id": 1,
+      "task": "pick_up_the_black_bowl_next_to_the_ramekin_and_place_it_on_the_plate",
+      "init_index": 1,
+      "seed": 1101,
+      "init_states_file": "pick_up_the_black_bowl_next_to_the_ramekin_and_place_it_on_the_plate.pruned_init",
+      "bddl_file": "pick_up_the_black_bowl_next_to_the_ramekin_and_place_it_on_the_plate.bddl",
+      "preset_sha256": "b8757ca36fc25bb010af8934ff98b8d3a221cbd3a5e38e7b07cc8055c3108a0b",
+      "settled_state_sha256": "dca338e34e1669915c9a45d451388e5c8fe02b7ca7191fc61a9a91ab5c07b618"
+    },
+    {
+      "suite": "libero_spatial",
+      "task_id": 2,
+      "task": "pick_up_the_black_bowl_from_table_center_and_place_it_on_the_plate",
+      "init_index": 0,
+      "seed": 1200,
+      "init_states_file": "pick_up_the_black_bowl_from_table_center_and_place_it_on_the_plate.pruned_init",
+      "bddl_file": "pick_up_the_black_bowl_from_table_center_and_place_it_on_the_plate.bddl",
+      "preset_sha256": "408c455fb617e5320060d643ef80ec2035d4e98600659cc3deb5a1e85482bf76",
+      "settled_state_sha256": "3a41224f7f3d532f29e64153e33b16128135f6b37ede08556638f56946c67e20"
+    },
+    {
+      "suite": "libero_spatial",
+      "task_id": 2,
+      "task": "pick_up_the_black_bowl_from_table_center_and_place_it_on_the_plate",
+      "init_index": 1,
+      "seed": 1201,
+      "init_states_file": "pick_up_the_black_bowl_from_table_center_and_place_it_on_the_plate.pruned_init",
+      "bddl_file": "pick_up_the_black_bowl_from_table_center_and_place_it_on_the_plate.bddl",
+      "preset_sha256": "05962fe9baf173d80806225d32a331fa8eedcdb5c14a085ee5354715380c0f8f",
+      "settled_state_sha256": "daebf908df6d0504cfc57c350375df7f08e4dad3876f223225f2b1d311ef5647"
+    },
+    {
+      "suite": "libero_spatial",
+      "task_id": 3,
+      "task": "pick_up_the_black_bowl_on_the_cookie_box_and_place_it_on_the_plate",
+      "init_index": 0,
+      "seed": 1300,
+      "init_states_file": "pick_up_the_black_bowl_on_the_cookie_box_and_place_it_on_the_plate.pruned_init",
+      "bddl_file": "pick_up_the_black_bowl_on_the_cookie_box_and_place_it_on_the_plate.bddl",
+      "preset_sha256": "36424fa758f0e72399a35cefa285d0658e4b5bd17bfb3e2127f85aa2e0944517",
+      "settled_state_sha256": "062cc87978045ed7ac2bc5c451bbc699e0fefd84b1e9e5b683a1056b4cf60c97"
+    },
+    {
+      "suite": "libero_spatial",
+      "task_id": 3,
+      "task": "pick_up_the_black_bowl_on_the_cookie_box_and_place_it_on_the_plate",
+      "init_index": 1,
+      "seed": 1301,
+      "init_states_file": "pick_up_the_black_bowl_on_the_cookie_box_and_place_it_on_the_plate.pruned_init",
+      "bddl_file": "pick_up_the_black_bowl_on_the_cookie_box_and_place_it_on_the_plate.bddl",
+      "preset_sha256": "3a92ca9cb754b9daca5db603179f05e323c01209edfaf5d287655d5998252f9f",
+      "settled_state_sha256": "91f0b817679e9c0f64e473e5f3cfbe15203c315713e5a4443dafad9addcfffac"
+    },
+    {
+      "suite": "libero_spatial",
+      "task_id": 4,
+      "task": "pick_up_the_black_bowl_in_the_top_drawer_of_the_wooden_cabinet_and_place_it_on_the_plate",
+      "init_index": 0,
+      "seed": 1400,
+      "init_states_file": "pick_up_the_black_bowl_in_the_top_drawer_of_the_wooden_cabinet_and_place_it_on_the_plate.pruned_init",
+      "bddl_file": "pick_up_the_black_bowl_in_the_top_drawer_of_the_wooden_cabinet_and_place_it_on_the_plate.bddl",
+      "preset_sha256": "2e3f91b350eaef1b23c2d4ee14c513b2158a106bff7ed6c249b58e2cf89367f4",
+      "settled_state_sha256": "78f8ffe16366cdef7a11c93f08e65601c9ba0fee7ac5d527f6ca01f5a05b0c4d"
+    },
+    {
+      "suite": "libero_spatial",
+      "task_id": 4,
+      "task": "pick_up_the_black_bowl_in_the_top_drawer_of_the_wooden_cabinet_and_place_it_on_the_plate",
+      "init_index": 1,
+      "seed": 1401,
+      "init_states_file": "pick_up_the_black_bowl_in_the_top_drawer_of_the_wooden_cabinet_and_place_it_on_the_plate.pruned_init",
+      "bddl_file": "pick_up_the_black_bowl_in_the_top_drawer_of_the_wooden_cabinet_and_place_it_on_the_plate.bddl",
+      "preset_sha256": "d1f552d41794709fdcdccf886e4be6384f15a50c1d0e6227a99e08d86e19e23e",
+      "settled_state_sha256": "cbc8e8355d6dcb36b2f3ca12920f6bba859e1c7de8fc542b47ac307d392d6fc0"
+    },
+    {
+      "suite": "libero_spatial",
+      "task_id": 5,
+      "task": "pick_up_the_black_bowl_on_the_ramekin_and_place_it_on_the_plate",
+      "init_index": 0,
+      "seed": 1500,
+      "init_states_file": "pick_up_the_black_bowl_on_the_ramekin_and_place_it_on_the_plate.pruned_init",
+      "bddl_file": "pick_up_the_black_bowl_on_the_ramekin_and_place_it_on_the_plate.bddl",
+      "preset_sha256": "63f019944e240d60a5770936f1eaa3853e38bbfeb1c26c987826fb004ed4346c",
+      "settled_state_sha256": "036c81070602e26b42d077cf8baf5952409256502a220717136ff7a31abd2844"
+    },
+    {
+      "suite": "libero_spatial",
+      "task_id": 5,
+      "task": "pick_up_the_black_bowl_on_the_ramekin_and_place_it_on_the_plate",
+      "init_index": 1,
+      "seed": 1501,
+      "init_states_file": "pick_up_the_black_bowl_on_the_ramekin_and_place_it_on_the_plate.pruned_init",
+      "bddl_file": "pick_up_the_black_bowl_on_the_ramekin_and_place_it_on_the_plate.bddl",
+      "preset_sha256": "7e74f7975ea3899ecb94c8bee1f302127d74c600d13393826d7537db89bf9cc1",
+      "settled_state_sha256": "7e5a6055efee8092e15da66f42cf20b27e535774a258fd62cb340cccca864d5b"
+    },
+    {
+      "suite": "libero_spatial",
+      "task_id": 6,
+      "task": "pick_up_the_black_bowl_next_to_the_cookie_box_and_place_it_on_the_plate",
+      "init_index": 0,
+      "seed": 1600,
+      "init_states_file": "pick_up_the_black_bowl_next_to_the_cookie_box_and_place_it_on_the_plate.pruned_init",
+      "bddl_file": "pick_up_the_black_bowl_next_to_the_cookie_box_and_place_it_on_the_plate.bddl",
+      "preset_sha256": "d81530779b15be6bdfe4935a7a802102e3e3883823b29fefd40a2131e50fd515",
+      "settled_state_sha256": "164ca2f38c1fe8a973a98bef8535959e50d1228c49e0ad93586a1f43c3045680"
+    },
+    {
+      "suite": "libero_spatial",
+      "task_id": 6,
+      "task": "pick_up_the_black_bowl_next_to_the_cookie_box_and_place_it_on_the_plate",
+      "init_index": 1,
+      "seed": 1601,
+      "init_states_file": "pick_up_the_black_bowl_next_to_the_cookie_box_and_place_it_on_the_plate.pruned_init",
+      "bddl_file": "pick_up_the_black_bowl_next_to_the_cookie_box_and_place_it_on_the_plate.bddl",
+      "preset_sha256": "1f2318d9cbd670217d18ba98020fb95f9969550b5cb30709224eb6f2d08319cf",
+      "settled_state_sha256": "7cc3b807f6bb50c12a4817972bc9d30fb98c5f3458f478d7111a2959d52cd13b"
+    },
+    {
+      "suite": "libero_spatial",
+      "task_id": 7,
+      "task": "pick_up_the_black_bowl_on_the_stove_and_place_it_on_the_plate",
+      "init_index": 0,
+      "seed": 1700,
+      "init_states_file": "pick_up_the_black_bowl_on_the_stove_and_place_it_on_the_plate.pruned_init",
+      "bddl_file": "pick_up_the_black_bowl_on_the_stove_and_place_it_on_the_plate.bddl",
+      "preset_sha256": "501105aff4e1897d96cac0d0ee69fc702ad209e317511807e27df8b421ae1f2a",
+      "settled_state_sha256": "e8e7cb8cf8ba975544a26beea40365241095f432c99df70bceadfb928c08d19b"
+    },
+    {
+      "suite": "libero_spatial",
+      "task_id": 7,
+      "task": "pick_up_the_black_bowl_on_the_stove_and_place_it_on_the_plate",
+      "init_index": 1,
+      "seed": 1701,
+      "init_states_file": "pick_up_the_black_bowl_on_the_stove_and_place_it_on_the_plate.pruned_init",
+      "bddl_file": "pick_up_the_black_bowl_on_the_stove_and_place_it_on_the_plate.bddl",
+      "preset_sha256": "9fb3287b9233e63f3c25de74a5c1697d6c3e3ce33d71da6cb975e98884df7b65",
+      "settled_state_sha256": "3d65b1354c0df9248d6d028815dcde8fac70721e12652cdaa61f778c68e79a99"
+    },
+    {
+      "suite": "libero_spatial",
+      "task_id": 8,
+      "task": "pick_up_the_black_bowl_next_to_the_plate_and_place_it_on_the_plate",
+      "init_index": 0,
+      "seed": 1800,
+      "init_states_file": "pick_up_the_black_bowl_next_to_the_plate_and_place_it_on_the_plate.pruned_init",
+      "bddl_file": "pick_up_the_black_bowl_next_to_the_plate_and_place_it_on_the_plate.bddl",
+      "preset_sha256": "aef30979e2ee8c9893c9161c881264362f750a34df952f381e3969a567688451",
+      "settled_state_sha256": "710c90d2e55bdaeb56c3ca910c668cb526b8220bcf98908048e68b81f4f01534"
+    },
+    {
+      "suite": "libero_spatial",
+      "task_id": 8,
+      "task": "pick_up_the_black_bowl_next_to_the_plate_and_place_it_on_the_plate",
+      "init_index": 1,
+      "seed": 1801,
+      "init_states_file": "pick_up_the_black_bowl_next_to_the_plate_and_place_it_on_the_plate.pruned_init",
+      "bddl_file": "pick_up_the_black_bowl_next_to_the_plate_and_place_it_on_the_plate.bddl",
+      "preset_sha256": "50873b51eb943c92ce71438551a26675e253fe37622918167c060a16477577f7",
+      "settled_state_sha256": "fff9e378dfabb0b08271e1606c5064eb36ded9a596cadf34967158da045dac4c"
+    },
+    {
+      "suite": "libero_spatial",
+      "task_id": 9,
+      "task": "pick_up_the_black_bowl_on_the_wooden_cabinet_and_place_it_on_the_plate",
+      "init_index": 0,
+      "seed": 1900,
+      "init_states_file": "pick_up_the_black_bowl_on_the_wooden_cabinet_and_place_it_on_the_plate.pruned_init",
+      "bddl_file": "pick_up_the_black_bowl_on_the_wooden_cabinet_and_place_it_on_the_plate.bddl",
+      "preset_sha256": "885cdd89e3d71824f79e4f0ae4711f9ca04367c0011147cb657ecc32be3f375b",
+      "settled_state_sha256": "00439b69d56af257c2e5fd0aa37c691ae78e32d66a224308a94869e608637be8"
+    },
+    {
+      "suite": "libero_spatial",
+      "task_id": 9,
+      "task": "pick_up_the_black_bowl_on_the_wooden_cabinet_and_place_it_on_the_plate",
+      "init_index": 1,
+      "seed": 1901,
+      "init_states_file": "pick_up_the_black_bowl_on_the_wooden_cabinet_and_place_it_on_the_plate.pruned_init",
+      "bddl_file": "pick_up_the_black_bowl_on_the_wooden_cabinet_and_place_it_on_the_plate.bddl",
+      "preset_sha256": "9f7e0be6c15a36f64dae1f64c4e89799ab70078be2b9977ab38bce16aee041cf",
+      "settled_state_sha256": "a4c10fc729eec91d0e0d118e62e929ce21f177c027356e68674e0e546e9127db"
+    }
+  ]
+}

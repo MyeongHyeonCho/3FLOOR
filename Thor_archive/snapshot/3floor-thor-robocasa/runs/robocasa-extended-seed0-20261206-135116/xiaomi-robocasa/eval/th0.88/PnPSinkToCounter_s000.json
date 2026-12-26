@@ -1,0 +1,35 @@
+{
+  "success": true,
+  "steps_env": 242,
+  "calls": 25,
+  "initial_state": "3aac2e8ffec6a84408159ee4cbc91db7050c39ef8f713f26cd3ef3d3ab3f4316",
+  "initial_observation": "746cd4bd14d3b0508b916cce5e8862085775f3410ccbac454d1dd0aa6f8c35ab",
+  "instruction": "pick the apple from the sink and place it on the plate located on the counter",
+  "first_action_sha256": "43f05d548290eaba9d9bac728e700ba5e2a8f2b3f2014600e982ef36e0d9b375",
+  "job": {
+    "id": "PnPSinkToCounter_s000",
+    "task": "PnPSinkToCounter",
+    "seed": 0,
+    "cap": 500
+  },
+  "condition": "th0.88",
+  "map_sha256": "edf0decf3fb5cbf420401475acc597c05240b43ea2db21b428047ad7582c57a1",
+  "steps": 5,
+  "device": {
+    "pair": "xiaomi-robocasa",
+    "hostname": "coco-jetson-thor",
+    "arch": "aarch64",
+    "gpu": "NVIDIA Thor",
+    "gpu_uuid": "a7c66ad2-6dbb-0ab8-c1a2-37ba6dba3600",
+    "capability": [
+      11,
+      0
+    ],
+    "memory_bytes": 131856928768,
+    "torch_version": "2.10.0",
+    "cuda_version": "13.0",
+    "transformers_version": "4.57.1",
+    "flash_attn_version": "2.8.4"
+  },
+  "noise_seed": 42
+}

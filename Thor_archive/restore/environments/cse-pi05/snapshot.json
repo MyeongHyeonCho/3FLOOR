@@ -1,0 +1,340 @@
+{
+  "creation": {
+    "home": "${WORKSPACE}/.local/share/uv/python/cpython-3.10-linux-aarch64-gnu/bin",
+    "implementation": "CPython",
+    "include-system-site-packages": "false",
+    "uv": "0.12.5",
+    "version_info": "3.10"
+  },
+  "external_links": {},
+  "packages": [
+    {
+      "name": "absl-py",
+      "record_sha256": "69fb18c2c16358b5c34259a46a891000fcd175ddde9938fc8202c86be2a3963f",
+      "version": "2.5.1"
+    },
+    {
+      "name": "annotated-types",
+      "record_sha256": "8191d3aa1ac93480688819b4db2385606219a3f7a453b85e086646134ded4f96",
+      "version": "0.8.0"
+    },
+    {
+      "name": "augmax",
+      "record_sha256": "30877db82d96b0c5dad6a807b3e482426234b66d955b814d56e15125b12c86a8",
+      "version": "0.4.1"
+    },
+    {
+      "name": "beartype",
+      "record_sha256": "8ddddd6a51bd75e39c7f98ed8e8cc1f7e1b033d0e35c9204ac662e3e6c8ab721",
+      "version": "0.19.0"
+    },
+    {
+      "name": "certifi",
+      "record_sha256": "581dda50610347979dc0cd08ce2c41aecbf5ad02caa7048407d35f968d107b53",
+      "version": "2026.10.23"
+    },
+    {
+      "name": "charset-normalizer",
+      "record_sha256": "04d81c952f220f9f15e92e572c1687962a2666983dbbe3aa0f2fd83278b61842",
+      "version": "3.5.2"
+    },
+    {
+      "name": "chex",
+      "record_sha256": "ea5cc40eb8e27fbbaf1b766ea12b2f3cec9bfe2a0e9fe2611c1f18544e30af6f",
+      "version": "0.1.90"
+    },
+    {
+      "name": "einops",
+      "record_sha256": "f5ab2503eead94b7dbb3c722415260439feee273c0b91019e1f0788f041400bc",
+      "version": "0.8.2"
+    },
+    {
+      "name": "equinox",
+      "record_sha256": "5daa8d1ae5b7b87572d4e3f3527d68bd0bfbae5f185e3e5fcc6a5f25590370f1",
+      "version": "0.11.12"
+    },
+    {
+      "name": "etils",
+      "record_sha256": "544d67f241c95b06617f848c981d64506190c042c35f66fd965e1385dc25dcc3",
+      "version": "1.13.0"
+    },
+    {
+      "name": "filelock",
+      "record_sha256": "acb5ce807620c96c1e2e05bf5494f48aae0e75f66fe5722ba57b235b4bf1a951",
+      "version": "4.1.0"
+    },
+    {
+      "name": "flax",
+      "record_sha256": "612f14fdb00f65a7b0ed80c973bf6794019c10752fe3bef703467190e2b398b5",
+      "version": "0.10.2"
+    },
+    {
+      "name": "fsspec",
+      "record_sha256": "f7b3713c1750221155b0601147f3b68a24f11e342dca818b5fd551f5ef88a74b",
+      "version": "2026.9.0"
+    },
+    {
+      "name": "google-crc32c",
+      "record_sha256": "fb1a55c26748040a257f59058f8bed4a10f83f6598d10a930e55e7f7aab39258",
+      "version": "1.9.0"
+    },
+    {
+      "name": "hf-xet",
+      "record_sha256": "daa5aa7461bef4cfd0fcb1b22697fedfb6d0f9cb1a9edfa98c65ea3b7fb81bf6",
+      "version": "1.7.0"
+    },
+    {
+      "name": "huggingface_hub",
+      "record_sha256": "2cc46ec8e75b878ba454a701d6ebe525f6c41c6a5b9105735ad1f608da83534f",
+      "version": "0.36.2"
+    },
+    {
+      "name": "humanize",
+      "record_sha256": "afcf4731b753fb66ad785c7c5e0dca18c9eae39a804fee4e1b7794f7556efdf7",
+      "version": "4.16.0"
+    },
+    {
+      "name": "idna",
+      "record_sha256": "d56039b00daa2010d3c454e1d6e34d43b61e6b41d00dbc9356eb73d11c7c3970",
+      "version": "3.20"
+    },
+    {
+      "name": "importlib_resources",
+      "record_sha256": "ab0783febcbebbe9b4899c816f4b9e334cd49189c15b2f5e6968deda62b14c82",
+      "version": "7.1.0"
+    },
+    {
+      "name": "jax",
+      "record_sha256": "c636cdc097d2f56be0660f3de389db800f07f3631b6aaefb0f2d1039303371f2",
+      "version": "0.5.3"
+    },
+    {
+      "name": "jaxlib",
+      "record_sha256": "18bef1e0a8e07ecd7fbf614b985a573a457207a55b27decec70877eb4a7663c8",
+      "version": "0.5.3"
+    },
+    {
+      "name": "jaxtyping",
+      "record_sha256": "a85e3137fdcb4a6d00d12d0ca8c53f7d7083e9ab04a9fdb92835117e9a4b1895",
+      "version": "0.2.36"
+    },
+    {
+      "name": "markdown-it-py",
+      "record_sha256": "6f2b7a239071c0480bf15c74343830683cb6bc2bec8a26bcc8ad5b4330f4067b",
+      "version": "4.2.0"
+    },
+    {
+      "name": "mdurl",
+      "record_sha256": "9a1b05128e711beabd7684e116fcf408ce8cff7ef10e7e8b359b248924fe529c",
+      "version": "0.1.2"
+    },
+    {
+      "name": "ml-dtypes",
+      "record_sha256": "5e3b2590e390978f9de2bc0aa8a181a3ede58adb5829a9dd678f390559d02314",
+      "version": "0.4.1"
+    },
+    {
+      "name": "msgpack",
+      "record_sha256": "badb7907b154a43a556832bb5c3acab021444078b934df439f6ff74a6237de83",
+      "version": "1.2.3"
+    },
+    {
+      "name": "nest-asyncio",
+      "record_sha256": "97b48ddb4cbc4cb0f2add67e0cca4425900357d4e2576a9fc0914709e0a9aa83",
+      "version": "1.6.0"
+    },
+    {
+      "name": "numpy",
+      "record_sha256": "4704b91c7b17bc368a21b69bffba36c09d135703270f8c4c258ab6a6f8e36b63",
+      "version": "1.26.4"
+    },
+    {
+      "name": "numpydantic",
+      "record_sha256": "4f170bfad5dbaf1a6e12eaacbc6146665998844e907db9d06deca35595a3d4c3",
+      "version": "1.8.1"
+    },
+    {
+      "name": "opt_einsum",
+      "record_sha256": "c431fe9ffaab9d65aa05b655877de9c19bb485e1f02b0a1950c6626fd2523ac0",
+      "version": "3.4.0"
+    },
+    {
+      "name": "optax",
+      "record_sha256": "d197040cffbd94463548d3bfc79640c2e95e62be5ee2ec989478d76abe8b1de1",
+      "version": "0.2.8"
+    },
+    {
+      "name": "orbax-checkpoint",
+      "record_sha256": "63f7230335c1ad5acf38a9180273d3768c23909f65852a860a3c61aa498886b3",
+      "version": "0.11.13"
+    },
+    {
+      "name": "packaging",
+      "record_sha256": "1b8655965b0d83e9a067fd7f84b977bd1e117e0fb9f2874b2572781bdc9e2147",
+      "version": "26.3"
+    },
+    {
+      "name": "pillow",
+      "record_sha256": "0c4b2a7b24ede26be8973ae35b2c8933b03c07a3864221ee290becf1cb5280e0",
+      "version": "12.3.0"
+    },
+    {
+      "name": "protobuf",
+      "record_sha256": "06f13a6a0e87d4fd7e4c2234ac53a8f4e77ccbba08b1fa548b3aae8a7d223b10",
+      "version": "7.36.2"
+    },
+    {
+      "name": "pydantic",
+      "record_sha256": "d16db24e7db99e1383a3ad68457d9b3f2a3badaa891a60f2730f06c6f8064277",
+      "version": "2.14.1"
+    },
+    {
+      "name": "pydantic_core",
+      "record_sha256": "00438697a5accbc47d70199912df1fffc9da33ac19300cbda044ba5ff24433a1",
+      "version": "2.50.1"
+    },
+    {
+      "name": "Pygments",
+      "record_sha256": "b3c2d1af521dd4a7d40d889626ab7713c6220e9b88047265e6edfb4aca62aacb",
+      "version": "2.21.0"
+    },
+    {
+      "name": "PyYAML",
+      "record_sha256": "c14dc8b3b5e8c82c6579d2b36727b95a1b2aa402b94301da7b737e4f63eb64cb",
+      "version": "6.0.3"
+    },
+    {
+      "name": "regex",
+      "record_sha256": "22cf03636608c7dac800a82b0c97fef895bbcff5c1732d3f0d49171c7c92a8b4",
+      "version": "2026.9.29"
+    },
+    {
+      "name": "requests",
+      "record_sha256": "fc8c5216d0e865d815bd04cc240b5adc5d56f6c3dbe9aef3b4ea3b83d735bdfe",
+      "version": "2.34.2"
+    },
+    {
+      "name": "rich",
+      "record_sha256": "1b725253b1bd316b53169a3a0b35d03d6c81bad9009ddae73d8645fb3cd3f292",
+      "version": "15.0.0"
+    },
+    {
+      "name": "safetensors",
+      "record_sha256": "9592d8bfcc4a9097caddcf2c5d94aeaf974ad063ad52ab82c900c846c7e42857",
+      "version": "0.8.0"
+    },
+    {
+      "name": "scipy",
+      "record_sha256": "1b9bbc5bcbee8e209f1483b3ebfbd6937bb994adb5fa69209f21d2a34583ce00",
+      "version": "1.15.3"
+    },
+    {
+      "name": "sentencepiece",
+      "record_sha256": "c567d26bfae2e3173c3333119b0405889ddfa1a4705869f86b15c8ddb5316e1f",
+      "version": "0.2.2"
+    },
+    {
+      "name": "simplejson",
+      "record_sha256": "42d14b3c6ce425f019a45f41993f1f0f795d9dd326ce03432a736a878c4ac4bb",
+      "version": "4.2.0"
+    },
+    {
+      "name": "tensorstore",
+      "record_sha256": "66543c43a4ac101a984e1e1eac89af966758890c57c582a32716fa170eebd4e9",
+      "version": "0.1.74"
+    },
+    {
+      "name": "tokenizers",
+      "record_sha256": "47bac39bf349c9a6962c96b42d8c4751ae43689e34803d58da3916296be9e957",
+      "version": "0.21.4"
+    },
+    {
+      "name": "toolz",
+      "record_sha256": "dfc571823a934e91b876f32cc474e345cb3d528c7842fe06a2d38cd0c73d9706",
+      "version": "1.2.0"
+    },
+    {
+      "name": "tqdm",
+      "record_sha256": "dd936dbccacd5c80dc1e783d08a8481ff27781bda8032feb39f9b855391c7162",
+      "version": "4.70.1"
+    },
+    {
+      "name": "tqdm-loggable",
+      "record_sha256": "20f450f98d0e4bf4167b5fe96d1cf99b65df06216afdc2a49fc0261dfd70574e",
+      "version": "0.4.1"
+    },
+    {
+      "name": "transformers",
+      "record_sha256": "99e6c450eb000a7c845cf36e20d46a53564fc9a4ae86c0d59a909a90a00bac07",
+      "version": "4.53.2"
+    },
+    {
+      "name": "typing_extensions",
+      "record_sha256": "9e07fea845cac76293d927afa7157a14ecba39b318bc8af236b8de530b7656c1",
+      "version": "4.16.0"
+    },
+    {
+      "name": "typing-inspection",
+      "record_sha256": "83fc23669db31500d06056b13ecebe4f088f56a81c1ea86e3b68f1de3b8c7d95",
+      "version": "0.4.4"
+    },
+    {
+      "name": "urllib3",
+      "record_sha256": "1753d325c8936a612ecdc947e686ade56b21f591fbb7518330cb0f2f7619c330",
+      "version": "2.8.0"
+    },
+    {
+      "name": "wadler_lindig",
+      "record_sha256": "34a3fabd5064fec98c7b22b577efc531439f6cef01f265bb6b2c4afab8c1c3c7",
+      "version": "0.1.7"
+    },
+    {
+      "name": "zipp",
+      "record_sha256": "a20f0343c48c6776c03fdb6394f826a6a97f8aff95858cf553a88d3e320572a7",
+      "version": "4.1.2"
+    }
+  ],
+  "pth_files": {
+    "_virtualenv.pth": "import _virtualenv",
+    "readonly_base.pth": "${WORKSPACE}/codex_prompt/flexpi_robotwin_profiling_20260908_102930/bulk/env/runtime_torch210/lib/python3.10/site-packages\n${WORKSPACE}/deeplearning_cse/final_project/vendor/openpi/src\n${WORKSPACE}/deeplearning_cse/final_project/vendor/openpi/packages/openpi-client/src\n${WORKSPACE}/deeplearning_cse/final_project/src\n"
+  },
+  "python": {
+    "implementation": "cpython",
+    "machine": "aarch64",
+    "platform": "linux",
+    "version": "3.10.21"
+  },
+  "python_executable": "${WORKSPACE}/.local/share/uv/python/cpython-3.10.21-linux-aarch64-gnu/bin/python3.10",
+  "record_audit": {
+    "additional_unrecorded_file": "transformers/models/siglip/check.py",
+    "checked_hashed_files": 7897
+  },
+  "site_packages": "lib/python3.10/site-packages",
+  "site_packages_overrides": {
+    "numpydantic/ndarray.pyi": {
+      "sha256": "c29a5306eab507f9b96bb0b9b5d76bb398c216605d95ded85853802873c6876e",
+      "source": "overlay/numpydantic/ndarray.pyi"
+    },
+    "transformers/models/gemma/configuration_gemma.py": {
+      "sha256": "26fd0d0f52730ab32b6f337eb73ae9a26cb71ae0915bc49eced1d0e2ed8d0ec6",
+      "source": "${WORKSPACE}/deeplearning_cse/final_project/vendor/openpi/src/openpi/models_pytorch/transformers_replace/models/gemma/configuration_gemma.py"
+    },
+    "transformers/models/gemma/modeling_gemma.py": {
+      "sha256": "17eeb54e277939e58cd6f8a92719a275e36baf0c9f463b2754227d42f87aedde",
+      "source": "${WORKSPACE}/deeplearning_cse/final_project/vendor/openpi/src/openpi/models_pytorch/transformers_replace/models/gemma/modeling_gemma.py"
+    },
+    "transformers/models/paligemma/modeling_paligemma.py": {
+      "sha256": "c945d330b829264f927f3ee5339f977238631772de07a28e855e265bb85fd53c",
+      "source": "${WORKSPACE}/deeplearning_cse/final_project/vendor/openpi/src/openpi/models_pytorch/transformers_replace/models/paligemma/modeling_paligemma.py"
+    },
+    "transformers/models/siglip/check.py": {
+      "sha256": "466e8eb7887ac5ccc98118a3169298d6ab65a284d834bae74751e3854dbc4245",
+      "source": "${WORKSPACE}/deeplearning_cse/final_project/vendor/openpi/src/openpi/models_pytorch/transformers_replace/models/siglip/check.py"
+    },
+    "transformers/models/siglip/modeling_siglip.py": {
+      "sha256": "ef2e99500f263fdd78db9d4d9a255e29d844eb92f53c25ad640f8056700ef84b",
+      "source": "${WORKSPACE}/deeplearning_cse/final_project/vendor/openpi/src/openpi/models_pytorch/transformers_replace/models/siglip/modeling_siglip.py"
+    }
+  },
+  "workspace_path": "deeplearning_cse/final_project/environment/pi05"
+}

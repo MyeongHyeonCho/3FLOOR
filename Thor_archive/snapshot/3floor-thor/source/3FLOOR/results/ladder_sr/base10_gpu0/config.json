@@ -1,0 +1,36 @@
+{
+ "name": "base10_gpu0",
+ "family": "S",
+ "steps": 10,
+ "why": "10-step baseline re-run on GPU0 (GPU check for stage-7 SR runs on GPU0)",
+ "mode": "eager",
+ "gpu_state_at_start": {
+  "gpu": 0,
+  "util": 100,
+  "own_sm": 0,
+  "util_excl_self": 100,
+  "used_mb": 69067,
+  "total_mb": 97887,
+  "free_mb": 28184,
+  "free_incl_self_mb": 36344,
+  "other_procs": [
+   {
+    "pid": 4006431,
+    "mem_mb": 30554,
+    "user": "sbkim"
+   },
+   {
+    "pid": 4029918,
+    "mem_mb": 11812,
+    "user": "sbkim"
+   },
+   {
+    "pid": 4147694,
+    "mem_mb": 18472,
+    "user": "sbkim"
+   }
+  ],
+  "time": "2026-12-04T22:28:33"
+ },
+ "saved_nominal": 0.0
+}

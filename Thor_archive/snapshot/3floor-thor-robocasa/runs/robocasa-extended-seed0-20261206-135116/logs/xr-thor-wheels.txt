@@ -1,0 +1,6 @@
+flash-attn @ https://pypi.jetson-ai-lab.io/sbsa/cu130/+f/621/0324cfd00b9e4/flash_attn-2.8.4-cp312-cp312-linux_aarch64.whl#sha256=6210324cfd00b9e4b92f852f8f97a4c5a96705447125b71f4aa423ee18f39315
+nvidia-cudnn-cu13 @ https://files.pythonhosted.org/packages/11/79/df64c9d12d68df4372e2e45f77611e290dc87a6df973a4ef600d8c77f566/nvidia_cudnn_cu13-9.19.1.2-py3-none-manylinux_2_27_aarch64.whl#sha256=d2901fcdc526f661c1973cd302888f129b5b3c9eb5b99f7238947fb5758564c0
+nvidia-cudss-cu13 @ https://files.pythonhosted.org/packages/cb/9d/720e6f8f71de8f421e5ce030691d00d4373fc0ccd96fa57c18b072e01009/nvidia_cudss_cu13-0.7.1.6-py3-none-manylinux_2_17_aarch64.whl#sha256=6fbc8cf61f0ec66d2d7bffad63605f914cae032412b8881ccdc7e89f29088f6d
+torch @ https://pypi.jetson-ai-lab.io/sbsa/cu130/+f/c59/7ddc0c1f8de6c/torch-2.10.0-cp312-cp312-linux_aarch64.whl#sha256=c597ddc0c1f8de6c54fc7c7c09bfe5f70e04a5024383740e99a02eb13498ced5
+torchvision @ https://pypi.jetson-ai-lab.io/sbsa/cu130/+f/62e/2fd4aaade43f3/torchvision-0.25.0-cp312-cp312-linux_aarch64.whl#sha256=62e2fd4aaade43f398d7ab31515b4a05c4cc8428d54ab248caa526c155ffc88e
+triton @ https://pypi.jetson-ai-lab.io/sbsa/cu130/+f/968/29c4f038c9bbd/triton-3.5.0-cp312-cp312-linux_aarch64.whl#sha256=96829c4f038c9bbd90e240c877c124477625775236b796ba508b8bec9dde2902

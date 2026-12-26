@@ -1,0 +1,138 @@
+{
+ "conditions": {
+  "gpu": "NVIDIA RTX PRO 5000 Blackwell",
+  "gpu_state_at_start": {
+   "gpu": 1,
+   "util": 0,
+   "own_sm": 0,
+   "util_excl_self": 0,
+   "used_mb": 30378,
+   "total_mb": 48935,
+   "free_mb": 18026,
+   "free_incl_self_mb": 18026,
+   "other_procs": [
+    {
+     "pid": 3647625,
+     "mem_mb": 30348,
+     "user": "sbkim"
+    }
+   ],
+   "time": "2026-12-04T16:15:45"
+  },
+  "batch": 1,
+  "mode": "eager",
+  "calls": [
+   "libero_spatial_t2_i1_c6",
+   "libero_spatial_t0_i0_c2",
+   "libero_spatial_t0_i1_c5",
+   "libero_spatial_t3_i0_c5",
+   "libero_spatial_t8_i0_c6",
+   "libero_spatial_t4_i0_c11",
+   "libero_spatial_t1_i0_c2",
+   "libero_spatial_t3_i0_c2",
+   "libero_spatial_t9_i0_c5",
+   "libero_spatial_t8_i0_c2",
+   "libero_10_t8_i2_c22",
+   "libero_10_t8_i2_c12",
+   "libero_10_t8_i3_c1",
+   "libero_10_t8_i3_c4",
+   "libero_10_t9_i4_c20",
+   "libero_10_t0_i1_c19",
+   "libero_10_t8_i2_c7",
+   "libero_10_t8_i2_c46",
+   "libero_10_t8_i2_c14",
+   "libero_10_t9_i1_c24"
+  ],
+  "reference_noise": {
+   "bf16_batch_shape": 2.6e-05,
+   "compile_vs_eager": 7.9e-05
+  },
+  "max_memory_reserved_gib": 7.3
+ },
+ "map": "/home/tykim/pi05_attn_reuse_project/exp2_module_reuse/results/final_map.json",
+ "no_map": {
+  "const_time": {
+   "n": 20,
+   "bit_equal_all": true,
+   "bit_equal_count": 20,
+   "mse_mean": 0.0,
+   "mse_median": 0.0,
+   "mse_max": 0.0,
+   "max_abs_max": 0.0
+  },
+  "drop_empty_cams": {
+   "n": 20,
+   "bit_equal_all": false,
+   "bit_equal_count": 0,
+   "mse_mean": 0.0005925799824467503,
+   "mse_median": 9.44088060350623e-06,
+   "mse_max": 0.011607974767684937,
+   "max_abs_max": 1.9029810428619385
+  },
+  "trim_lang": {
+   "n": 20,
+   "bit_equal_all": false,
+   "bit_equal_count": 0,
+   "mse_mean": 1.4624382430383775e-05,
+   "mse_median": 7.289738960025716e-06,
+   "mse_max": 0.00014598335837945342,
+   "max_abs_max": 0.19728565216064453
+  },
+  "all": {
+   "n": 20,
+   "bit_equal_all": false,
+   "bit_equal_count": 0,
+   "mse_mean": 1.7776665026758563e-05,
+   "mse_median": 9.951913398253964e-06,
+   "mse_max": 0.0001673227670835331,
+   "max_abs_max": 0.12201130390167236
+  }
+ },
+ "final_map": {
+  "all_opts_vs_no_opts": {
+   "n": 20,
+   "bit_equal_all": false,
+   "bit_equal_count": 0,
+   "mse_mean": 0.0005024437534018489,
+   "mse_median": 1.0584426945570158e-05,
+   "mse_max": 0.009863772429525852,
+   "max_abs_max": 1.817216157913208
+  },
+  "map_vs_10step": {
+   "n": 20,
+   "bit_equal_all": false,
+   "bit_equal_count": 0,
+   "mse_mean": 0.0005687236591256806,
+   "mse_median": 3.7614656321238726e-05,
+   "mse_max": 0.009900813922286034,
+   "max_abs_max": 1.8471404314041138
+  },
+  "map_all_opts_vs_10step": {
+   "n": 20,
+   "bit_equal_all": false,
+   "bit_equal_count": 0,
+   "mse_mean": 9.122974404363049e-05,
+   "mse_median": 4.42495547758881e-05,
+   "mse_max": 0.00034920425969175994,
+   "max_abs_max": 0.13417553901672363
+  }
+ },
+ "prefix_tokens": {
+  "plain": [
+   968
+  ],
+  "all": [
+   656,
+   672
+  ]
+ },
+ "compile_max_autotune_map_all_opts": {
+  "ok": true,
+  "compile_and_4_calls_s": 212.52761268615723,
+  "repeat_identical": true,
+  "mse_vs_eager": [
+   0.010586891323328018,
+   1.3881845916330349e-05
+  ]
+ }
+}

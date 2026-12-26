@@ -1,0 +1,42 @@
+{
+ "rule": "G2 (pre-registered: mean MSE, paired 95% CI) FAILED, but M/D beats S on most paired calls (median / win rate) -> heavy-tailed errors; the G2-pass set is evaluated so SR decides",
+ "configs": [
+  {
+   "name": "base10",
+   "file": "configs_stage3/base10.json",
+   "why": "10-step baseline",
+   "online": false
+  },
+  {
+   "name": "S6",
+   "file": "configs_stage3/S6.json",
+   "why": "step reduction 40 %",
+   "online": false
+  },
+  {
+   "name": "S4",
+   "file": "configs_stage3/S4.json",
+   "why": "step reduction 60 %",
+   "online": false
+  },
+  {
+   "name": "M_40",
+   "file": "configs_stage3/M_40.json",
+   "why": "better of M/D at 40 %",
+   "online": false
+  },
+  {
+   "name": "U_r4",
+   "file": "configs_stage3/U_r4.json",
+   "why": "better of U/A at 40 % (A cannot reach 40 %: max 24.7 %)",
+   "online": false
+  },
+  {
+   "name": "M_60",
+   "file": "configs_stage3/M_60.json",
+   "why": "better of M/D at 60 %",
+   "online": false
+  }
+ ],
+ "has_online": false
+}

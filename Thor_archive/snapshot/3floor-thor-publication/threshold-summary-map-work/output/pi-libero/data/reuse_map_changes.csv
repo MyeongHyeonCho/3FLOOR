@@ -1,0 +1,11 @@
+pair,higher_threshold,lower_threshold,previous_reuse_cells,current_reuse_cells,newly_reused_cells,recomputed_cells,net_change
+pi-libero,0.98,0.96,157,212,98,43,55
+pi-libero,0.96,0.94,212,231,63,44,19
+pi-libero,0.94,0.92,231,247,47,31,16
+pi-libero,0.92,0.90,247,256,31,22,9
+pi-libero,0.90,0.88,256,264,31,23,8
+pi-libero,0.88,0.86,264,265,21,20,1
+pi-libero,0.86,0.84,265,277,22,10,12
+pi-libero,0.84,0.82,277,278,13,12,1
+pi-libero,0.82,0.80,278,283,13,8,5
+pi-libero,0.80,0.78,283,288,17,12,5

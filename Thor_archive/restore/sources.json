@@ -1,0 +1,113 @@
+[
+  {
+    "path": "3FLOOR/gr00t-n17-thor-20261205/vendor/robocasa_panda_sim",
+    "repository": "https://github.com/squarefk/robocasa",
+    "revision": "d89d481ce9c76da7f179466981676e268aa842e5"
+  },
+  {
+    "path": "3FLOOR/thor-e2e-20261205/assets/source/lerobot",
+    "repository": "https://github.com/huggingface/lerobot",
+    "revision": "cbc8bfb2e618a16b7d1cb46bdc0f8ac6073c1b29"
+  },
+  {
+    "path": "3FLOOR/thor-e2e-20261205/assets/source/transformers",
+    "repository": "https://github.com/huggingface/transformers",
+    "revision": "dcddb970176382c0fcf4521b0c0e6fc15894dfe0"
+  },
+  {
+    "path": "3floor-thor-publication/repository",
+    "repository": "https://github.com/MyeongHyeonCho/3FLOOR.git",
+    "revision": "09587cd17415623507a98c9e6cd182706b3137da",
+    "sparse_patterns": [
+      "/Threshold_based/5090/thor_latency_libero/",
+      "/Threshold_based/5090/thor_latency_robocasa24/",
+      "/Threshold_based/Thor_latency/results/",
+      "/Threshold_based/summary/",
+      "/Threshold_based/ditpa_eval/"
+    ]
+  },
+  {
+    "path": "3floor-thor-robocasa/groot/n16/upstream",
+    "repository": "https://github.com/NVIDIA/Isaac-GR00T.git",
+    "revision": "ead52833afbbf4243f8cd5e7664f48a94de03b19",
+    "patch": "3floor-thor-robocasa/patches/gr00t-n16-paired-noise.patch",
+    "patched_file": "gr00t/model/gr00t_n1d6/gr00t_n1d6.py",
+    "patched_sha256": "fd672f2fe6a863aaafb526a69d4a7028eb109b832a06cfbd95642b044bbea8a9"
+  },
+  {
+    "path": "3floor-thor-robocasa/groot16-robocasa/upstream",
+    "repository": "https://github.com/NVIDIA/Isaac-GR00T.git",
+    "revision": "9b37aa1ce69c73c6d165233fa88128283bba4508"
+  },
+  {
+    "path": "3floor-thor-robocasa/groot16-robocasa/upstream/external_dependencies/robocasa",
+    "repository": "https://github.com/squarefk/robocasa",
+    "revision": "d89d481ce9c76da7f179466981676e268aa842e5"
+  },
+  {
+    "path": "3floor-thor-robocasa/references/pinned-3FLOOR",
+    "repository": "https://github.com/MyeongHyeonCho/3FLOOR.git",
+    "revision": "f1ddc401a98c5bc8b90855e26cd4b1218d836bce",
+    "sparse_patterns": [
+      "Threshold_based/H100/bootstrap",
+      "Threshold_based/H100/success_rate"
+    ]
+  },
+  {
+    "path": "3floor-thor-robocasa/xiaomi/robosuite-src",
+    "repository": "https://github.com/ARISE-Initiative/robosuite",
+    "revision": "5ce6643f3092639d08f7b0f90ed1c6a84f50552c"
+  },
+  {
+    "path": "3floor-thor-robocasa/xiaomi/sim-source",
+    "repository": "https://github.com/robocasa/robocasa",
+    "revision": "756598a5be52e052339bb2d957426e39015c2afb"
+  },
+  {
+    "path": "3floor-thor-robocasa/xiaomi/upstream",
+    "repository": "https://github.com/XiaomiRobotics/Xiaomi-Robotics-1",
+    "revision": "0dd7aef8dc87296246aae812a1f59ccb708e5546"
+  },
+  {
+    "path": "3floor-thor/groot/n16/upstream",
+    "repository": "https://github.com/NVIDIA/Isaac-GR00T.git",
+    "revision": "ead52833afbbf4243f8cd5e7664f48a94de03b19",
+    "patch": "3floor-thor-robocasa/patches/gr00t-n16-paired-noise.patch",
+    "patched_file": "gr00t/model/gr00t_n1d6/gr00t_n1d6.py",
+    "patched_sha256": "fd672f2fe6a863aaafb526a69d4a7028eb109b832a06cfbd95642b044bbea8a9"
+  },
+  {
+    "path": "3floor-thor/source/3FLOOR-thor-src",
+    "repository": "https://github.com/MyeongHyeonCho/3FLOOR.git",
+    "revision": "f1ddc401a98c5bc8b90855e26cd4b1218d836bce",
+    "sparse_patterns": [
+      "/3FLOOR.tar.gz",
+      "/Threshold_based/5090/artifact_manifest.json",
+      "/Threshold_based/5090/*/artifact_manifest.json",
+      "/Threshold_based/5090/**/maps/th0.*.json",
+      "/Threshold_based/5090/additional_th084_th078/plan.json",
+      "/Threshold_based/5090/additional_th084_th078/reproduction/th-cosine-5090-084-078/",
+      "/Threshold_based/5090/reproduction/cosine_pilot.py",
+      "/Threshold_based/5090/reproduction/robocasa24.json",
+      "/Threshold_based/5090/reproduction/groot/n16/",
+      "/Threshold_based/5090/reproduction/cosine-pilot/pi05-libero/",
+      "/Threshold_based/5090/reproduction/coco_style.py",
+      "/H100_transfer/groot/n16/protocol.json"
+    ]
+  },
+  {
+    "path": "3floor-thor/source/LIBERO",
+    "repository": "https://github.com/Lifelong-Robot-Learning/LIBERO.git",
+    "revision": "8f1084e3132a39270c3a13ebe37270a43ece2a01"
+  },
+  {
+    "path": "deeplearning_cse/final_project/vendor/Isaac-GR00T",
+    "repository": "https://github.com/NVIDIA/Isaac-GR00T",
+    "revision": "944fe70c4fd54e3fcb80a7d7258a328f9c061176"
+  },
+  {
+    "path": "deeplearning_cse/final_project/vendor/openpi",
+    "repository": "https://github.com/Physical-Intelligence/openpi.git",
+    "revision": "215abfb217dbac7d5f1273282331b9b1866c0479"
+  }
+]

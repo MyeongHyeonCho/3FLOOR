@@ -1,0 +1,9 @@
+Loading real checkpoint groot_n17
+/home/myeonghyeon_cho/deeplearning_cse/final_project/vendor/Isaac-GR00T/gr00t/model/modules/dit.py:255: FutureWarning: Accessing config attribute `compute_dtype` directly via 'AlternateVLDiT' object attribute is deprecated. Please access 'compute_dtype' over 'AlternateVLDiT's config object instead, e.g. 'unet.config.compute_dtype'.
+  embedding_dim=self.inner_dim, compute_dtype=self.compute_dtype
+/home/myeonghyeon_cho/deeplearning_cse/final_project/vendor/Isaac-GR00T/gr00t/model/modules/dit.py:286: FutureWarning: Accessing config attribute `output_dim` directly via 'AlternateVLDiT' object attribute is deprecated. Please access 'output_dim' over 'AlternateVLDiT's config object instead, e.g. 'unet.config.output_dim'.
+  self.proj_out_2 = nn.Linear(self.inner_dim, self.output_dim)
+Total number of DiT parameters:  1091722240
+Total number of SelfAttentionTransformer parameters:  201433088
+Warmup 2
+Baseline {'n': 3, 'mean_ms': 136.13723140830794, 'median_ms': 136.03301998227835, 'std_ms': 9.520347764342715, 'min_ms': 126.66941713541746, 'max_ms': 145.70925710722804, 'p90_ms': 143.7740096822381, 'p95_ms': 144.74163339473307, 'mean_bootstrap_ci95_ms': [126.66941713541746, 145.70925710722804], 'ci_note': 'Within-run IID bootstrap; does not cover run-to-run/thermal variation.'}

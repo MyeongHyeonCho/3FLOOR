@@ -1,0 +1,29 @@
+{
+ "name": "S6",
+ "family": "S",
+ "saved_nominal": 0.4,
+ "q4_test_mse": 0.0002822769587510265,
+ "q4_test_ci95": 8.35122550258433e-05,
+ "saved_measured_q4": 0.3999999999999999,
+ "steps": 6,
+ "why": "step reduction 40 %",
+ "mode": "eager",
+ "gpu_state_at_start": {
+  "gpu": 1,
+  "util": 2,
+  "own_sm": 0,
+  "util_excl_self": 2,
+  "used_mb": 38018,
+  "total_mb": 48935,
+  "free_mb": 10386,
+  "free_incl_self_mb": 18280,
+  "other_procs": [
+   {
+    "pid": 3460275,
+    "mem_mb": 30108,
+    "user": "sbkim"
+   }
+  ],
+  "time": "2026-12-04T12:11:05"
+ }
+}

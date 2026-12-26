@@ -1,0 +1,295 @@
+{
+  "schema_version": 1,
+  "status": "smoke_passed",
+  "model": {
+    "id": "pi05",
+    "label": "π0.5",
+    "checkpoint": "gs://openpi-assets/checkpoints/pi05_base",
+    "revision": "96154ede7a573c72363c652ecfb7724289c3bfd6ab36c87d697c155449c693f0"
+  },
+  "metadata": {
+    "started_utc": "2026-10-24T21:20:25.078020+00:00",
+    "hardware": {
+      "time": "2026-10-24T21:20:24.105378+00:00",
+      "driver": "595.78",
+      "devices": [
+        {
+          "name": "NVIDIA Thor",
+          "uuid": "GPU-a7c66ad2-6dbb-0ab8-c1a2-37ba6dba3600",
+          "temperature": "44 C",
+          "power": "3.16 W",
+          "utilization": "0 %",
+          "sm_clock": "N/A",
+          "graphics_clock": "315 MHz",
+          "memory_clock": "N/A",
+          "processes": [
+            {
+              "gpu_instance_id": "N/A",
+              "compute_instance_id": "N/A",
+              "pid": 2653,
+              "type": "G",
+              "process_name": "/usr/lib/xorg/Xorg",
+              "used_memory": "48 MiB",
+              "starttime": "1591"
+            },
+            {
+              "gpu_instance_id": "N/A",
+              "compute_instance_id": "N/A",
+              "pid": 2715,
+              "type": "G",
+              "process_name": "/usr/bin/gnome-shell",
+              "used_memory": "28 MiB",
+              "starttime": "1759"
+            }
+          ]
+        }
+      ]
+    },
+    "software": {
+      "python": "3.10.21 (main, Aug 14 2026, 15:33:58) [Clang 22.1.3 ]",
+      "torch": "2.10.0+cu130",
+      "cuda": "13.0",
+      "platform": "Linux-6.8.12-1021-tegra-aarch64-with-glibc2.39"
+    },
+    "threads": 4,
+    "seed": 20261024,
+    "warmup": 10,
+    "iterations": 50,
+    "process_nice": 10,
+    "cpu_affinity": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13
+    ],
+    "load_seconds": 8.928074464667588,
+    "gpu_properties": "_CudaDeviceProperties(name='NVIDIA Thor', major=11, minor=0, total_memory=125748MB, multi_processor_count=20, uuid=a7c66ad2-6dbb-0ab8-c1a2-37ba6dba3600, pci_bus_id=1, pci_device_id=0, pci_domain_id=0, L2_cache_size=32MB)",
+    "model": "pi0.5",
+    "checkpoint_variant": "official pi05_base",
+    "checkpoint": "/home/myeonghyeon_cho/deeplearning_cse/final_project/checkpoints/pi05_base",
+    "checkpoint_url": "gs://openpi-assets/checkpoints/pi05_base",
+    "checkpoint_manifest_sha256": "96154ede7a573c72363c652ecfb7724289c3bfd6ab36c87d697c155449c693f0",
+    "source_repository": "https://github.com/Physical-Intelligence/openpi",
+    "source_sha": "215abfb217dbac7d5f1273282331b9b1866c0479",
+    "torch": "2.10.0+cu130",
+    "transformers": "4.53.2",
+    "device": "cuda",
+    "parameter_count": 3353433872,
+    "parameter_elements_by_dtype": {
+      "torch.float32": 119720608,
+      "torch.bfloat16": 3233713264
+    },
+    "compile": false,
+    "attention": {
+      "vlm": "eager",
+      "action_expert": "eager",
+      "vision": "eager"
+    },
+    "weight_loading": "Official Orbax -> unmodified upstream conversion functions in RAM -> strict=True; no random forward parameters",
+    "removed_unused_modules": [
+      "paligemma.lm_head",
+      "gemma_expert.lm_head"
+    ],
+    "normalization": "official pi05_base/assets/droid quantiles; action first 8 dims",
+    "measurement_scope": "CPU input transforms + H2D + native sample_actions + D2H + output transforms; excludes loading, environment, camera capture, RPC",
+    "important_limits": [
+      "Base checkpoint measured on synthetic inputs; no robot task success evaluated.",
+      "Openpi release implements flow-matching head only, not high-level semantic subtask generation.",
+      "Native GPU scalar while-loop control can synchronize each denoising step.",
+      "Masked cameras still run the complete vision encoder in official PyTorch source.",
+      "Unused token-output heads removed to avoid random non-forward parameters and extra memory.",
+      "Python 3.10 datetime.UTC alias supplied for upstream download metadata; model math unchanged."
+    ],
+    "case": {
+      "num_cameras": 2,
+      "active_cameras": 2,
+      "computed_image_slots": 3,
+      "padded_image_slots": 1,
+      "image_masks": [
+        true,
+        true,
+        false
+      ],
+      "batch_size": 1,
+      "steps": 10,
+      "seed": 20261024,
+      "image_shape_each": [
+        1,
+        3,
+        224,
+        224
+      ],
+      "vision_tokens_each": 256,
+      "vision_tokens_total": 768,
+      "prompt_padded_length": 200,
+      "prefix_padded_length": 968,
+      "action_horizon": 50,
+      "model_action_dim": 32,
+      "robot_action_dim": 8,
+      "input_kind": "seeded synthetic RGB, fixed DROID state, real text tokenization",
+      "camera_sweep_semantics": "attention-mask ablation only: official preprocessing always encodes all three image slots",
+      "noise": "fresh native torch normal each call, seeded once per case",
+      "prompt_valid_lengths": [
+        52
+      ]
+    },
+    "numeric_runtime": {
+      "float32_matmul_precision": "high",
+      "cuda_matmul_allow_tf32": true,
+      "cudnn_allow_tf32": true,
+      "cudnn_benchmark": false,
+      "deterministic_algorithms": false
+    },
+    "provenance": [
+      {
+        "label": "Official openpi source",
+        "url": "https://github.com/Physical-Intelligence/openpi/tree/215abfb217dbac7d5f1273282331b9b1866c0479"
+      },
+      {
+        "label": "Official GR00T source",
+        "url": "https://github.com/NVIDIA/Isaac-GR00T/tree/944fe70c4fd54e3fcb80a7d7258a328f9c061176"
+      },
+      {
+        "label": "GR00T exact checkpoint",
+        "url": "https://huggingface.co/nvidia/GR00T-N1.7-3B/tree/2fc962b973bccdd5d8ce4f67cc63b264d6886495"
+      }
+    ],
+    "batch_size": 1,
+    "denoise_steps": 10,
+    "parameter_summary": {
+      "by_dtype": {
+        "torch.float32": {
+          "parameters": 119720608,
+          "bytes": 478882432,
+          "tensors": 122
+        },
+        "torch.bfloat16": {
+          "parameters": 3233713264,
+          "bytes": 6467426528,
+          "tensors": 689
+        }
+      },
+      "total_parameters": 3353433872,
+      "total_bytes": 6946308960
+    },
+    "finished_utc": "2026-10-24T21:20:36.152508+00:00"
+  },
+  "limitations": [
+    "Synthetic observations with pretrained weights: latency experiment, not task-success evaluation.",
+    "Native model workloads differ; cross-model ratio is not controlled architecture speedup.",
+    "CUDA event intervals include host launch gaps; they are not GPU busy kernel duration.",
+    "Desktop compositor remains active; no clock or power mode was modified.",
+    "This is PyTorch eager execution, not TensorRT or CUDA graph optimized deployment."
+  ],
+  "warmup": {
+    "wall_ms": [
+      970.2680609188974,
+      266.8070523068309
+    ],
+    "device_ms": [
+      969.9251708984375,
+      266.7544250488281
+    ]
+  },
+  "end_to_end": {
+    "wall_ms": [
+      286.5401469171047,
+      242.12469812482595,
+      238.99566801264882
+    ],
+    "device_ms": [
+      286.42376708984375,
+      242.0731201171875,
+      238.94723510742188
+    ]
+  },
+  "statistics": {
+    "n": 3,
+    "mean_ms": 255.88683768485984,
+    "median_ms": 242.12469812482595,
+    "std_ms": 26.59260672680379,
+    "min_ms": 238.99566801264882,
+    "max_ms": 286.5401469171047,
+    "p90_ms": 277.65705715864897,
+    "p95_ms": 282.09860203787684,
+    "mean_bootstrap_ci95_ms": [
+      238.99566801264882,
+      286.5401469171047
+    ],
+    "ci_note": "Within-run IID bootstrap; does not cover run-to-run/thermal variation."
+  },
+  "output_sanity": [
+    {
+      "shape": [
+        1,
+        50,
+        8
+      ],
+      "min": -0.46233283676533865,
+      "max": 0.5018230419240268,
+      "mean": 0.024080763895943186,
+      "std": 0.24892124226088783,
+      "finite": true
+    }
+  ],
+  "memory": {
+    "peak_allocated_bytes": 7119394816,
+    "peak_reserved_bytes": 7241465856,
+    "allocated_bytes": 6967930880
+  },
+  "hardware_after": {
+    "time": "2026-10-24T21:20:36.211587+00:00",
+    "driver": "595.78",
+    "devices": [
+      {
+        "name": "NVIDIA Thor",
+        "uuid": "GPU-a7c66ad2-6dbb-0ab8-c1a2-37ba6dba3600",
+        "temperature": "46 C",
+        "power": "24.84 W",
+        "utilization": "71 %",
+        "sm_clock": "N/A",
+        "graphics_clock": "1386 MHz",
+        "memory_clock": "N/A",
+        "processes": [
+          {
+            "gpu_instance_id": "N/A",
+            "compute_instance_id": "N/A",
+            "pid": 2653,
+            "type": "G",
+            "process_name": "/usr/lib/xorg/Xorg",
+            "used_memory": "48 MiB",
+            "starttime": "1591"
+          },
+          {
+            "gpu_instance_id": "N/A",
+            "compute_instance_id": "N/A",
+            "pid": 2715,
+            "type": "G",
+            "process_name": "/usr/bin/gnome-shell",
+            "used_memory": "28 MiB",
+            "starttime": "1759"
+          },
+          {
+            "gpu_instance_id": "N/A",
+            "compute_instance_id": "N/A",
+            "pid": 703239,
+            "type": "C",
+            "process_name": "/home/myeonghyeon_cho/deeplearning_cse/final_project/environment/pi05/bin/python",
+            "used_memory": "7098 MiB",
+            "starttime": "368534067"
+          }
+        ]
+      }
+    ]
+  }
+}

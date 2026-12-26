@@ -1,0 +1,1198 @@
+WARNING: ptxas not found. torch.compile may fail.
+  Install CUDA toolkit or set TRITON_PTXAS_PATH manually.
+Thor environment configured.
+  TRITON_PTXAS_PATH=<not set>
+  CUDA_HOME=<not set>
+  LD_LIBRARY_PATH=/home/myeonghyeon_cho/3floor-thor/groot/n16/upstream/.venv/lib/python3.12/site-packages/nvidia/cu13/lib:/home/myeonghyeon_cho/3floor-thor/groot/n16/upstream/.venv/lib/python3.12/site-packages/nvidia/cudnn/lib::/home/myeonghyeon_cho/3floor-thor/groot/n16/upstream/.venv/lib/python3.12/site-packages/torch/lib:
+Tune backbone llm: False
+Tune backbone visual: False
+Backbone trainable parameter: model.language_model.model.layers.12.self_attn.q_proj.weight
+Backbone trainable parameter: model.language_model.model.layers.12.self_attn.k_proj.weight
+Backbone trainable parameter: model.language_model.model.layers.12.self_attn.v_proj.weight
+Backbone trainable parameter: model.language_model.model.layers.12.self_attn.o_proj.weight
+Backbone trainable parameter: model.language_model.model.layers.12.self_attn.q_norm.weight
+Backbone trainable parameter: model.language_model.model.layers.12.self_attn.k_norm.weight
+Backbone trainable parameter: model.language_model.model.layers.12.mlp.gate_proj.weight
+Backbone trainable parameter: model.language_model.model.layers.12.mlp.up_proj.weight
+Backbone trainable parameter: model.language_model.model.layers.12.mlp.down_proj.weight
+Backbone trainable parameter: model.language_model.model.layers.12.input_layernorm.weight
+Backbone trainable parameter: model.language_model.model.layers.12.post_attention_layernorm.weight
+Backbone trainable parameter: model.language_model.model.layers.13.self_attn.q_proj.weight
+Backbone trainable parameter: model.language_model.model.layers.13.self_attn.k_proj.weight
+Backbone trainable parameter: model.language_model.model.layers.13.self_attn.v_proj.weight
+Backbone trainable parameter: model.language_model.model.layers.13.self_attn.o_proj.weight
+Backbone trainable parameter: model.language_model.model.layers.13.self_attn.q_norm.weight
+Backbone trainable parameter: model.language_model.model.layers.13.self_attn.k_norm.weight
+Backbone trainable parameter: model.language_model.model.layers.13.mlp.gate_proj.weight
+Backbone trainable parameter: model.language_model.model.layers.13.mlp.up_proj.weight
+Backbone trainable parameter: model.language_model.model.layers.13.mlp.down_proj.weight
+Backbone trainable parameter: model.language_model.model.layers.13.input_layernorm.weight
+Backbone trainable parameter: model.language_model.model.layers.13.post_attention_layernorm.weight
+Backbone trainable parameter: model.language_model.model.layers.14.self_attn.q_proj.weight
+Backbone trainable parameter: model.language_model.model.layers.14.self_attn.k_proj.weight
+Backbone trainable parameter: model.language_model.model.layers.14.self_attn.v_proj.weight
+Backbone trainable parameter: model.language_model.model.layers.14.self_attn.o_proj.weight
+Backbone trainable parameter: model.language_model.model.layers.14.self_attn.q_norm.weight
+Backbone trainable parameter: model.language_model.model.layers.14.self_attn.k_norm.weight
+Backbone trainable parameter: model.language_model.model.layers.14.mlp.gate_proj.weight
+Backbone trainable parameter: model.language_model.model.layers.14.mlp.up_proj.weight
+Backbone trainable parameter: model.language_model.model.layers.14.mlp.down_proj.weight
+Backbone trainable parameter: model.language_model.model.layers.14.input_layernorm.weight
+Backbone trainable parameter: model.language_model.model.layers.14.post_attention_layernorm.weight
+Backbone trainable parameter: model.language_model.model.layers.15.self_attn.q_proj.weight
+Backbone trainable parameter: model.language_model.model.layers.15.self_attn.k_proj.weight
+Backbone trainable parameter: model.language_model.model.layers.15.self_attn.v_proj.weight
+Backbone trainable parameter: model.language_model.model.layers.15.self_attn.o_proj.weight
+Backbone trainable parameter: model.language_model.model.layers.15.self_attn.q_norm.weight
+Backbone trainable parameter: model.language_model.model.layers.15.self_attn.k_norm.weight
+Backbone trainable parameter: model.language_model.model.layers.15.mlp.gate_proj.weight
+Backbone trainable parameter: model.language_model.model.layers.15.mlp.up_proj.weight
+Backbone trainable parameter: model.language_model.model.layers.15.mlp.down_proj.weight
+Backbone trainable parameter: model.language_model.model.layers.15.input_layernorm.weight
+Backbone trainable parameter: model.language_model.model.layers.15.post_attention_layernorm.weight
+Casting trainable parameter model.language_model.model.layers.12.self_attn.q_proj.weight to fp32
+Casting trainable parameter model.language_model.model.layers.12.self_attn.k_proj.weight to fp32
+Casting trainable parameter model.language_model.model.layers.12.self_attn.v_proj.weight to fp32
+Casting trainable parameter model.language_model.model.layers.12.self_attn.o_proj.weight to fp32
+Casting trainable parameter model.language_model.model.layers.12.self_attn.q_norm.weight to fp32
+Casting trainable parameter model.language_model.model.layers.12.self_attn.k_norm.weight to fp32
+Casting trainable parameter model.language_model.model.layers.12.mlp.gate_proj.weight to fp32
+Casting trainable parameter model.language_model.model.layers.12.mlp.up_proj.weight to fp32
+Casting trainable parameter model.language_model.model.layers.12.mlp.down_proj.weight to fp32
+Casting trainable parameter model.language_model.model.layers.12.input_layernorm.weight to fp32
+Casting trainable parameter model.language_model.model.layers.12.post_attention_layernorm.weight to fp32
+Casting trainable parameter model.language_model.model.layers.13.self_attn.q_proj.weight to fp32
+Casting trainable parameter model.language_model.model.layers.13.self_attn.k_proj.weight to fp32
+Casting trainable parameter model.language_model.model.layers.13.self_attn.v_proj.weight to fp32
+Casting trainable parameter model.language_model.model.layers.13.self_attn.o_proj.weight to fp32
+Casting trainable parameter model.language_model.model.layers.13.self_attn.q_norm.weight to fp32
+Casting trainable parameter model.language_model.model.layers.13.self_attn.k_norm.weight to fp32
+Casting trainable parameter model.language_model.model.layers.13.mlp.gate_proj.weight to fp32
+Casting trainable parameter model.language_model.model.layers.13.mlp.up_proj.weight to fp32
+Casting trainable parameter model.language_model.model.layers.13.mlp.down_proj.weight to fp32
+Casting trainable parameter model.language_model.model.layers.13.input_layernorm.weight to fp32
+Casting trainable parameter model.language_model.model.layers.13.post_attention_layernorm.weight to fp32
+Casting trainable parameter model.language_model.model.layers.14.self_attn.q_proj.weight to fp32
+Casting trainable parameter model.language_model.model.layers.14.self_attn.k_proj.weight to fp32
+Casting trainable parameter model.language_model.model.layers.14.self_attn.v_proj.weight to fp32
+Casting trainable parameter model.language_model.model.layers.14.self_attn.o_proj.weight to fp32
+Casting trainable parameter model.language_model.model.layers.14.self_attn.q_norm.weight to fp32
+Casting trainable parameter model.language_model.model.layers.14.self_attn.k_norm.weight to fp32
+Casting trainable parameter model.language_model.model.layers.14.mlp.gate_proj.weight to fp32
+Casting trainable parameter model.language_model.model.layers.14.mlp.up_proj.weight to fp32
+Casting trainable parameter model.language_model.model.layers.14.mlp.down_proj.weight to fp32
+Casting trainable parameter model.language_model.model.layers.14.input_layernorm.weight to fp32
+Casting trainable parameter model.language_model.model.layers.14.post_attention_layernorm.weight to fp32
+Casting trainable parameter model.language_model.model.layers.15.self_attn.q_proj.weight to fp32
+Casting trainable parameter model.language_model.model.layers.15.self_attn.k_proj.weight to fp32
+Casting trainable parameter model.language_model.model.layers.15.self_attn.v_proj.weight to fp32
+Casting trainable parameter model.language_model.model.layers.15.self_attn.o_proj.weight to fp32
+Casting trainable parameter model.language_model.model.layers.15.self_attn.q_norm.weight to fp32
+Casting trainable parameter model.language_model.model.layers.15.self_attn.k_norm.weight to fp32
+Casting trainable parameter model.language_model.model.layers.15.mlp.gate_proj.weight to fp32
+Casting trainable parameter model.language_model.model.layers.15.mlp.up_proj.weight to fp32
+Casting trainable parameter model.language_model.model.layers.15.mlp.down_proj.weight to fp32
+Casting trainable parameter model.language_model.model.layers.15.input_layernorm.weight to fp32
+Casting trainable parameter model.language_model.model.layers.15.post_attention_layernorm.weight to fp32
+/home/myeonghyeon_cho/3floor-thor-robocasa/groot/n16/upstream/gr00t/model/modules/dit.py:240: FutureWarning: Accessing config attribute `compute_dtype` directly via 'AlternateVLDiT' object attribute is deprecated. Please access 'compute_dtype' over 'AlternateVLDiT's config object instead, e.g. 'unet.config.compute_dtype'.
+  embedding_dim=self.inner_dim, compute_dtype=self.compute_dtype
+/home/myeonghyeon_cho/3floor-thor-robocasa/groot/n16/upstream/gr00t/model/modules/dit.py:271: FutureWarning: Accessing config attribute `output_dim` directly via 'AlternateVLDiT' object attribute is deprecated. Please access 'output_dim' over 'AlternateVLDiT's config object instead, e.g. 'unet.config.output_dim'.
+  self.proj_out_2 = nn.Linear(self.inner_dim, self.output_dim)
+Total number of DiT parameters:  1091722240
+Using AlternateVLDiT for diffusion model
+Tune action head projector: True
+Tune action head diffusion model: True
+Tune action head vlln: True
+`use_fast` is set to `True` but the image processor class does not have a fast version.  Falling back to the slow version.
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]Loading checkpoint shards:  50%|█████     | 1/2 [00:00<00:00,  2.56it/s]Loading checkpoint shards: 100%|██████████| 2/2 [00:02<00:00,  1.44s/it]Loading checkpoint shards: 100%|██████████| 2/2 [00:02<00:00,  1.28s/it]
+[robosuite WARNING] No private macro file found! (macros.py:57)
+[robosuite WARNING] It is recommended to use a private macro file (macros.py:58)
+[robosuite WARNING] To setup, run: python /home/myeonghyeon_cho/3floor-thor-robocasa/xiaomi/robosuite-src/robosuite/scripts/setup_macros.py (macros.py:59)
+[robosuite WARNING] Could not import robosuite_models. Some robots may not be available. If you want to use these robots, please install robosuite_models from source (https://github.com/ARISE-Initiative/robosuite_models) or through pip install. (__init__.py:30)
+[robosuite WARNING] Could not load the mink-based whole-body IK. Make sure you install related import properly (e.g. pip install mink==0.0.5), otherwise you will not be able to use the default IK controller setting for GR1 robot. (__init__.py:40)
+[robosuite WARNING] No private macro file found! (macros.py:28)
+[robosuite WARNING] It is recommended to use a private macro file (macros.py:29)
+[robosuite WARNING] To setup, run: python /home/myeonghyeon_cho/3floor-thor-robocasa/groot16-robocasa/upstream/external_dependencies/robocasa/robocasa/scripts/setup_macros.py (macros.py:30)
+[robosuite INFO] Loading controller configuration from: /home/myeonghyeon_cho/3floor-thor-robocasa/xiaomi/robosuite-src/robosuite/controllers/config/robots/default_pandaomron.json (composite_controller_factory.py:121)
+gr00t-robocasa dense PnPCounterToCab_s000 True 492 62
+WARNING: mimicgen environments not imported since mimicgen is not installed!
+WARNING: ptxas not found. torch.compile may fail.
+  Install CUDA toolkit or set TRITON_PTXAS_PATH manually.
+Thor environment configured.
+  TRITON_PTXAS_PATH=<not set>
+  CUDA_HOME=<not set>
+  LD_LIBRARY_PATH=/home/myeonghyeon_cho/3floor-thor/groot/n16/upstream/.venv/lib/python3.12/site-packages/nvidia/cu13/lib:/home/myeonghyeon_cho/3floor-thor/groot/n16/upstream/.venv/lib/python3.12/site-packages/nvidia/cudnn/lib::/home/myeonghyeon_cho/3floor-thor/groot/n16/upstream/.venv/lib/python3.12/site-packages/torch/lib:
+Tune backbone llm: False
+Tune backbone visual: False
+Backbone trainable parameter: model.language_model.model.layers.12.self_attn.q_proj.weight
+Backbone trainable parameter: model.language_model.model.layers.12.self_attn.k_proj.weight
+Backbone trainable parameter: model.language_model.model.layers.12.self_attn.v_proj.weight
+Backbone trainable parameter: model.language_model.model.layers.12.self_attn.o_proj.weight
+Backbone trainable parameter: model.language_model.model.layers.12.self_attn.q_norm.weight
+Backbone trainable parameter: model.language_model.model.layers.12.self_attn.k_norm.weight
+Backbone trainable parameter: model.language_model.model.layers.12.mlp.gate_proj.weight
+Backbone trainable parameter: model.language_model.model.layers.12.mlp.up_proj.weight
+Backbone trainable parameter: model.language_model.model.layers.12.mlp.down_proj.weight
+Backbone trainable parameter: model.language_model.model.layers.12.input_layernorm.weight
+Backbone trainable parameter: model.language_model.model.layers.12.post_attention_layernorm.weight
+Backbone trainable parameter: model.language_model.model.layers.13.self_attn.q_proj.weight
+Backbone trainable parameter: model.language_model.model.layers.13.self_attn.k_proj.weight
+Backbone trainable parameter: model.language_model.model.layers.13.self_attn.v_proj.weight
+Backbone trainable parameter: model.language_model.model.layers.13.self_attn.o_proj.weight
+Backbone trainable parameter: model.language_model.model.layers.13.self_attn.q_norm.weight
+Backbone trainable parameter: model.language_model.model.layers.13.self_attn.k_norm.weight
+Backbone trainable parameter: model.language_model.model.layers.13.mlp.gate_proj.weight
+Backbone trainable parameter: model.language_model.model.layers.13.mlp.up_proj.weight
+Backbone trainable parameter: model.language_model.model.layers.13.mlp.down_proj.weight
+Backbone trainable parameter: model.language_model.model.layers.13.input_layernorm.weight
+Backbone trainable parameter: model.language_model.model.layers.13.post_attention_layernorm.weight
+Backbone trainable parameter: model.language_model.model.layers.14.self_attn.q_proj.weight
+Backbone trainable parameter: model.language_model.model.layers.14.self_attn.k_proj.weight
+Backbone trainable parameter: model.language_model.model.layers.14.self_attn.v_proj.weight
+Backbone trainable parameter: model.language_model.model.layers.14.self_attn.o_proj.weight
+Backbone trainable parameter: model.language_model.model.layers.14.self_attn.q_norm.weight
+Backbone trainable parameter: model.language_model.model.layers.14.self_attn.k_norm.weight
+Backbone trainable parameter: model.language_model.model.layers.14.mlp.gate_proj.weight
+Backbone trainable parameter: model.language_model.model.layers.14.mlp.up_proj.weight
+Backbone trainable parameter: model.language_model.model.layers.14.mlp.down_proj.weight
+Backbone trainable parameter: model.language_model.model.layers.14.input_layernorm.weight
+Backbone trainable parameter: model.language_model.model.layers.14.post_attention_layernorm.weight
+Backbone trainable parameter: model.language_model.model.layers.15.self_attn.q_proj.weight
+Backbone trainable parameter: model.language_model.model.layers.15.self_attn.k_proj.weight
+Backbone trainable parameter: model.language_model.model.layers.15.self_attn.v_proj.weight
+Backbone trainable parameter: model.language_model.model.layers.15.self_attn.o_proj.weight
+Backbone trainable parameter: model.language_model.model.layers.15.self_attn.q_norm.weight
+Backbone trainable parameter: model.language_model.model.layers.15.self_attn.k_norm.weight
+Backbone trainable parameter: model.language_model.model.layers.15.mlp.gate_proj.weight
+Backbone trainable parameter: model.language_model.model.layers.15.mlp.up_proj.weight
+Backbone trainable parameter: model.language_model.model.layers.15.mlp.down_proj.weight
+Backbone trainable parameter: model.language_model.model.layers.15.input_layernorm.weight
+Backbone trainable parameter: model.language_model.model.layers.15.post_attention_layernorm.weight
+Casting trainable parameter model.language_model.model.layers.12.self_attn.q_proj.weight to fp32
+Casting trainable parameter model.language_model.model.layers.12.self_attn.k_proj.weight to fp32
+Casting trainable parameter model.language_model.model.layers.12.self_attn.v_proj.weight to fp32
+Casting trainable parameter model.language_model.model.layers.12.self_attn.o_proj.weight to fp32
+Casting trainable parameter model.language_model.model.layers.12.self_attn.q_norm.weight to fp32
+Casting trainable parameter model.language_model.model.layers.12.self_attn.k_norm.weight to fp32
+Casting trainable parameter model.language_model.model.layers.12.mlp.gate_proj.weight to fp32
+Casting trainable parameter model.language_model.model.layers.12.mlp.up_proj.weight to fp32
+Casting trainable parameter model.language_model.model.layers.12.mlp.down_proj.weight to fp32
+Casting trainable parameter model.language_model.model.layers.12.input_layernorm.weight to fp32
+Casting trainable parameter model.language_model.model.layers.12.post_attention_layernorm.weight to fp32
+Casting trainable parameter model.language_model.model.layers.13.self_attn.q_proj.weight to fp32
+Casting trainable parameter model.language_model.model.layers.13.self_attn.k_proj.weight to fp32
+Casting trainable parameter model.language_model.model.layers.13.self_attn.v_proj.weight to fp32
+Casting trainable parameter model.language_model.model.layers.13.self_attn.o_proj.weight to fp32
+Casting trainable parameter model.language_model.model.layers.13.self_attn.q_norm.weight to fp32
+Casting trainable parameter model.language_model.model.layers.13.self_attn.k_norm.weight to fp32
+Casting trainable parameter model.language_model.model.layers.13.mlp.gate_proj.weight to fp32
+Casting trainable parameter model.language_model.model.layers.13.mlp.up_proj.weight to fp32
+Casting trainable parameter model.language_model.model.layers.13.mlp.down_proj.weight to fp32
+Casting trainable parameter model.language_model.model.layers.13.input_layernorm.weight to fp32
+Casting trainable parameter model.language_model.model.layers.13.post_attention_layernorm.weight to fp32
+Casting trainable parameter model.language_model.model.layers.14.self_attn.q_proj.weight to fp32
+Casting trainable parameter model.language_model.model.layers.14.self_attn.k_proj.weight to fp32
+Casting trainable parameter model.language_model.model.layers.14.self_attn.v_proj.weight to fp32
+Casting trainable parameter model.language_model.model.layers.14.self_attn.o_proj.weight to fp32
+Casting trainable parameter model.language_model.model.layers.14.self_attn.q_norm.weight to fp32
+Casting trainable parameter model.language_model.model.layers.14.self_attn.k_norm.weight to fp32
+Casting trainable parameter model.language_model.model.layers.14.mlp.gate_proj.weight to fp32
+Casting trainable parameter model.language_model.model.layers.14.mlp.up_proj.weight to fp32
+Casting trainable parameter model.language_model.model.layers.14.mlp.down_proj.weight to fp32
+Casting trainable parameter model.language_model.model.layers.14.input_layernorm.weight to fp32
+Casting trainable parameter model.language_model.model.layers.14.post_attention_layernorm.weight to fp32
+Casting trainable parameter model.language_model.model.layers.15.self_attn.q_proj.weight to fp32
+Casting trainable parameter model.language_model.model.layers.15.self_attn.k_proj.weight to fp32
+Casting trainable parameter model.language_model.model.layers.15.self_attn.v_proj.weight to fp32
+Casting trainable parameter model.language_model.model.layers.15.self_attn.o_proj.weight to fp32
+Casting trainable parameter model.language_model.model.layers.15.self_attn.q_norm.weight to fp32
+Casting trainable parameter model.language_model.model.layers.15.self_attn.k_norm.weight to fp32
+Casting trainable parameter model.language_model.model.layers.15.mlp.gate_proj.weight to fp32
+Casting trainable parameter model.language_model.model.layers.15.mlp.up_proj.weight to fp32
+Casting trainable parameter model.language_model.model.layers.15.mlp.down_proj.weight to fp32
+Casting trainable parameter model.language_model.model.layers.15.input_layernorm.weight to fp32
+Casting trainable parameter model.language_model.model.layers.15.post_attention_layernorm.weight to fp32
+/home/myeonghyeon_cho/3floor-thor-robocasa/groot/n16/upstream/gr00t/model/modules/dit.py:240: FutureWarning: Accessing config attribute `compute_dtype` directly via 'AlternateVLDiT' object attribute is deprecated. Please access 'compute_dtype' over 'AlternateVLDiT's config object instead, e.g. 'unet.config.compute_dtype'.
+  embedding_dim=self.inner_dim, compute_dtype=self.compute_dtype
+/home/myeonghyeon_cho/3floor-thor-robocasa/groot/n16/upstream/gr00t/model/modules/dit.py:271: FutureWarning: Accessing config attribute `output_dim` directly via 'AlternateVLDiT' object attribute is deprecated. Please access 'output_dim' over 'AlternateVLDiT's config object instead, e.g. 'unet.config.output_dim'.
+  self.proj_out_2 = nn.Linear(self.inner_dim, self.output_dim)
+Total number of DiT parameters:  1091722240
+Using AlternateVLDiT for diffusion model
+Tune action head projector: True
+Tune action head diffusion model: True
+Tune action head vlln: True
+`use_fast` is set to `True` but the image processor class does not have a fast version.  Falling back to the slow version.
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]Loading checkpoint shards:  50%|█████     | 1/2 [00:00<00:00,  2.55it/s]Loading checkpoint shards: 100%|██████████| 2/2 [00:00<00:00,  2.96it/s]Loading checkpoint shards: 100%|██████████| 2/2 [00:00<00:00,  2.89it/s]
+[robosuite WARNING] No private macro file found! (macros.py:57)
+[robosuite WARNING] It is recommended to use a private macro file (macros.py:58)
+[robosuite WARNING] To setup, run: python /home/myeonghyeon_cho/3floor-thor-robocasa/xiaomi/robosuite-src/robosuite/scripts/setup_macros.py (macros.py:59)
+[robosuite WARNING] Could not import robosuite_models. Some robots may not be available. If you want to use these robots, please install robosuite_models from source (https://github.com/ARISE-Initiative/robosuite_models) or through pip install. (__init__.py:30)
+[robosuite WARNING] Could not load the mink-based whole-body IK. Make sure you install related import properly (e.g. pip install mink==0.0.5), otherwise you will not be able to use the default IK controller setting for GR1 robot. (__init__.py:40)
+[robosuite WARNING] No private macro file found! (macros.py:28)
+[robosuite WARNING] It is recommended to use a private macro file (macros.py:29)
+[robosuite WARNING] To setup, run: python /home/myeonghyeon_cho/3floor-thor-robocasa/groot16-robocasa/upstream/external_dependencies/robocasa/robocasa/scripts/setup_macros.py (macros.py:30)
+[robosuite INFO] Loading controller configuration from: /home/myeonghyeon_cho/3floor-thor-robocasa/xiaomi/robosuite-src/robosuite/controllers/config/robots/default_pandaomron.json (composite_controller_factory.py:121)
+gr00t-robocasa dense PnPCabToCounter_s000 False 500 63
+[robosuite INFO] Loading controller configuration from: /home/myeonghyeon_cho/3floor-thor-robocasa/xiaomi/robosuite-src/robosuite/controllers/config/robots/default_pandaomron.json (composite_controller_factory.py:121)
+gr00t-robocasa dense PnPCounterToSink_s000 False 700 88
+[robosuite INFO] Loading controller configuration from: /home/myeonghyeon_cho/3floor-thor-robocasa/xiaomi/robosuite-src/robosuite/controllers/config/robots/default_pandaomron.json (composite_controller_factory.py:121)
+gr00t-robocasa dense PnPSinkToCounter_s000 False 500 63
+[robosuite INFO] Loading controller configuration from: /home/myeonghyeon_cho/3floor-thor-robocasa/xiaomi/robosuite-src/robosuite/controllers/config/robots/default_pandaomron.json (composite_controller_factory.py:121)
+gr00t-robocasa dense PnPCounterToMicrowave_s000 False 600 75
+[robosuite INFO] Loading controller configuration from: /home/myeonghyeon_cho/3floor-thor-robocasa/xiaomi/robosuite-src/robosuite/controllers/config/robots/default_pandaomron.json (composite_controller_factory.py:121)
+gr00t-robocasa dense PnPMicrowaveToCounter_s000 False 500 63
+[robosuite INFO] Loading controller configuration from: /home/myeonghyeon_cho/3floor-thor-robocasa/xiaomi/robosuite-src/robosuite/controllers/config/robots/default_pandaomron.json (composite_controller_factory.py:121)
+gr00t-robocasa dense PnPCounterToStove_s000 False 500 63
+[robosuite INFO] Loading controller configuration from: /home/myeonghyeon_cho/3floor-thor-robocasa/xiaomi/robosuite-src/robosuite/controllers/config/robots/default_pandaomron.json (composite_controller_factory.py:121)
+gr00t-robocasa dense PnPStoveToCounter_s000 True 221 28
+[robosuite INFO] Loading controller configuration from: /home/myeonghyeon_cho/3floor-thor-robocasa/xiaomi/robosuite-src/robosuite/controllers/config/robots/default_pandaomron.json (composite_controller_factory.py:121)
+gr00t-robocasa dense OpenSingleDoor_s000 True 244 31
+[robosuite INFO] Loading controller configuration from: /home/myeonghyeon_cho/3floor-thor-robocasa/xiaomi/robosuite-src/robosuite/controllers/config/robots/default_pandaomron.json (composite_controller_factory.py:121)
+gr00t-robocasa dense CloseSingleDoor_s000 True 254 32
+[robosuite INFO] Loading controller configuration from: /home/myeonghyeon_cho/3floor-thor-robocasa/xiaomi/robosuite-src/robosuite/controllers/config/robots/default_pandaomron.json (composite_controller_factory.py:121)
+gr00t-robocasa dense OpenDoubleDoor_s000 True 767 96
+[robosuite INFO] Loading controller configuration from: /home/myeonghyeon_cho/3floor-thor-robocasa/xiaomi/robosuite-src/robosuite/controllers/config/robots/default_pandaomron.json (composite_controller_factory.py:121)
+gr00t-robocasa dense CloseDoubleDoor_s000 True 383 48
+[robosuite INFO] Loading controller configuration from: /home/myeonghyeon_cho/3floor-thor-robocasa/xiaomi/robosuite-src/robosuite/controllers/config/robots/default_pandaomron.json (composite_controller_factory.py:121)
+gr00t-robocasa dense OpenDrawer_s000 True 196 25
+[robosuite INFO] Loading controller configuration from: /home/myeonghyeon_cho/3floor-thor-robocasa/xiaomi/robosuite-src/robosuite/controllers/config/robots/default_pandaomron.json (composite_controller_factory.py:121)
+gr00t-robocasa dense CloseDrawer_s000 True 172 22
+[robosuite INFO] Loading controller configuration from: /home/myeonghyeon_cho/3floor-thor-robocasa/xiaomi/robosuite-src/robosuite/controllers/config/robots/default_pandaomron.json (composite_controller_factory.py:121)
+gr00t-robocasa dense TurnOnStove_s000 False 500 63
+[robosuite INFO] Loading controller configuration from: /home/myeonghyeon_cho/3floor-thor-robocasa/xiaomi/robosuite-src/robosuite/controllers/config/robots/default_pandaomron.json (composite_controller_factory.py:121)
+gr00t-robocasa dense TurnOffStove_s000 False 500 63
+[robosuite INFO] Loading controller configuration from: /home/myeonghyeon_cho/3floor-thor-robocasa/xiaomi/robosuite-src/robosuite/controllers/config/robots/default_pandaomron.json (composite_controller_factory.py:121)
+gr00t-robocasa dense TurnOnSinkFaucet_s000 True 301 38
+[robosuite INFO] Loading controller configuration from: /home/myeonghyeon_cho/3floor-thor-robocasa/xiaomi/robosuite-src/robosuite/controllers/config/robots/default_pandaomron.json (composite_controller_factory.py:121)
+gr00t-robocasa dense TurnOffSinkFaucet_s000 True 228 29
+[robosuite INFO] Loading controller configuration from: /home/myeonghyeon_cho/3floor-thor-robocasa/xiaomi/robosuite-src/robosuite/controllers/config/robots/default_pandaomron.json (composite_controller_factory.py:121)
+gr00t-robocasa dense TurnSinkSpout_s000 True 129 17
+[robosuite INFO] Loading controller configuration from: /home/myeonghyeon_cho/3floor-thor-robocasa/xiaomi/robosuite-src/robosuite/controllers/config/robots/default_pandaomron.json (composite_controller_factory.py:121)
+gr00t-robocasa dense CoffeeSetupMug_s000 False 600 75
+[robosuite INFO] Loading controller configuration from: /home/myeonghyeon_cho/3floor-thor-robocasa/xiaomi/robosuite-src/robosuite/controllers/config/robots/default_pandaomron.json (composite_controller_factory.py:121)
+gr00t-robocasa dense CoffeeServeMug_s000 True 357 45
+[robosuite INFO] Loading controller configuration from: /home/myeonghyeon_cho/3floor-thor-robocasa/xiaomi/robosuite-src/robosuite/controllers/config/robots/default_pandaomron.json (composite_controller_factory.py:121)
+gr00t-robocasa dense CoffeePressButton_s000 True 137 18
+[robosuite INFO] Loading controller configuration from: /home/myeonghyeon_cho/3floor-thor-robocasa/xiaomi/robosuite-src/robosuite/controllers/config/robots/default_pandaomron.json (composite_controller_factory.py:121)
+gr00t-robocasa dense TurnOnMicrowave_s000 True 336 42
+[robosuite INFO] Loading controller configuration from: /home/myeonghyeon_cho/3floor-thor-robocasa/xiaomi/robosuite-src/robosuite/controllers/config/robots/default_pandaomron.json (composite_controller_factory.py:121)
+gr00t-robocasa dense TurnOffMicrowave_s000 True 215 27
+[robosuite INFO] Loading controller configuration from: /home/myeonghyeon_cho/3floor-thor-robocasa/xiaomi/robosuite-src/robosuite/controllers/config/robots/default_pandaomron.json (composite_controller_factory.py:121)
+gr00t-robocasa th0.98 PnPCounterToCab_s000 True 205 26
+[robosuite INFO] Loading controller configuration from: /home/myeonghyeon_cho/3floor-thor-robocasa/xiaomi/robosuite-src/robosuite/controllers/config/robots/default_pandaomron.json (composite_controller_factory.py:121)
+gr00t-robocasa th0.98 PnPCabToCounter_s000 True 395 50
+[robosuite INFO] Loading controller configuration from: /home/myeonghyeon_cho/3floor-thor-robocasa/xiaomi/robosuite-src/robosuite/controllers/config/robots/default_pandaomron.json (composite_controller_factory.py:121)
+gr00t-robocasa th0.98 PnPCounterToSink_s000 False 700 88
+[robosuite INFO] Loading controller configuration from: /home/myeonghyeon_cho/3floor-thor-robocasa/xiaomi/robosuite-src/robosuite/controllers/config/robots/default_pandaomron.json (composite_controller_factory.py:121)
+gr00t-robocasa th0.98 PnPSinkToCounter_s000 False 500 63
+[robosuite INFO] Loading controller configuration from: /home/myeonghyeon_cho/3floor-thor-robocasa/xiaomi/robosuite-src/robosuite/controllers/config/robots/default_pandaomron.json (composite_controller_factory.py:121)
+gr00t-robocasa th0.98 PnPCounterToMicrowave_s000 True 536 67
+[robosuite INFO] Loading controller configuration from: /home/myeonghyeon_cho/3floor-thor-robocasa/xiaomi/robosuite-src/robosuite/controllers/config/robots/default_pandaomron.json (composite_controller_factory.py:121)
+gr00t-robocasa th0.98 PnPMicrowaveToCounter_s000 False 500 63
+[robosuite INFO] Loading controller configuration from: /home/myeonghyeon_cho/3floor-thor-robocasa/xiaomi/robosuite-src/robosuite/controllers/config/robots/default_pandaomron.json (composite_controller_factory.py:121)
+gr00t-robocasa th0.98 PnPCounterToStove_s000 False 500 63
+[robosuite INFO] Loading controller configuration from: /home/myeonghyeon_cho/3floor-thor-robocasa/xiaomi/robosuite-src/robosuite/controllers/config/robots/default_pandaomron.json (composite_controller_factory.py:121)
+gr00t-robocasa th0.98 PnPStoveToCounter_s000 True 222 28
+[robosuite INFO] Loading controller configuration from: /home/myeonghyeon_cho/3floor-thor-robocasa/xiaomi/robosuite-src/robosuite/controllers/config/robots/default_pandaomron.json (composite_controller_factory.py:121)
+gr00t-robocasa th0.98 OpenSingleDoor_s000 True 262 33
+[robosuite INFO] Loading controller configuration from: /home/myeonghyeon_cho/3floor-thor-robocasa/xiaomi/robosuite-src/robosuite/controllers/config/robots/default_pandaomron.json (composite_controller_factory.py:121)
+gr00t-robocasa th0.98 CloseSingleDoor_s000 True 262 33
+[robosuite INFO] Loading controller configuration from: /home/myeonghyeon_cho/3floor-thor-robocasa/xiaomi/robosuite-src/robosuite/controllers/config/robots/default_pandaomron.json (composite_controller_factory.py:121)
+WARNING: ptxas not found. torch.compile may fail.
+  Install CUDA toolkit or set TRITON_PTXAS_PATH manually.
+Thor environment configured.
+  TRITON_PTXAS_PATH=<not set>
+  CUDA_HOME=<not set>
+  LD_LIBRARY_PATH=/home/myeonghyeon_cho/3floor-thor/groot/n16/upstream/.venv/lib/python3.12/site-packages/nvidia/cu13/lib:/home/myeonghyeon_cho/3floor-thor/groot/n16/upstream/.venv/lib/python3.12/site-packages/nvidia/cudnn/lib::/home/myeonghyeon_cho/3floor-thor/groot/n16/upstream/.venv/lib/python3.12/site-packages/torch/lib:
+Tune backbone llm: False
+Tune backbone visual: False
+Backbone trainable parameter: model.language_model.model.layers.12.self_attn.q_proj.weight
+Backbone trainable parameter: model.language_model.model.layers.12.self_attn.k_proj.weight
+Backbone trainable parameter: model.language_model.model.layers.12.self_attn.v_proj.weight
+Backbone trainable parameter: model.language_model.model.layers.12.self_attn.o_proj.weight
+Backbone trainable parameter: model.language_model.model.layers.12.self_attn.q_norm.weight
+Backbone trainable parameter: model.language_model.model.layers.12.self_attn.k_norm.weight
+Backbone trainable parameter: model.language_model.model.layers.12.mlp.gate_proj.weight
+Backbone trainable parameter: model.language_model.model.layers.12.mlp.up_proj.weight
+Backbone trainable parameter: model.language_model.model.layers.12.mlp.down_proj.weight
+Backbone trainable parameter: model.language_model.model.layers.12.input_layernorm.weight
+Backbone trainable parameter: model.language_model.model.layers.12.post_attention_layernorm.weight
+Backbone trainable parameter: model.language_model.model.layers.13.self_attn.q_proj.weight
+Backbone trainable parameter: model.language_model.model.layers.13.self_attn.k_proj.weight
+Backbone trainable parameter: model.language_model.model.layers.13.self_attn.v_proj.weight
+Backbone trainable parameter: model.language_model.model.layers.13.self_attn.o_proj.weight
+Backbone trainable parameter: model.language_model.model.layers.13.self_attn.q_norm.weight
+Backbone trainable parameter: model.language_model.model.layers.13.self_attn.k_norm.weight
+Backbone trainable parameter: model.language_model.model.layers.13.mlp.gate_proj.weight
+Backbone trainable parameter: model.language_model.model.layers.13.mlp.up_proj.weight
+Backbone trainable parameter: model.language_model.model.layers.13.mlp.down_proj.weight
+Backbone trainable parameter: model.language_model.model.layers.13.input_layernorm.weight
+Backbone trainable parameter: model.language_model.model.layers.13.post_attention_layernorm.weight
+Backbone trainable parameter: model.language_model.model.layers.14.self_attn.q_proj.weight
+Backbone trainable parameter: model.language_model.model.layers.14.self_attn.k_proj.weight
+Backbone trainable parameter: model.language_model.model.layers.14.self_attn.v_proj.weight
+Backbone trainable parameter: model.language_model.model.layers.14.self_attn.o_proj.weight
+Backbone trainable parameter: model.language_model.model.layers.14.self_attn.q_norm.weight
+Backbone trainable parameter: model.language_model.model.layers.14.self_attn.k_norm.weight
+Backbone trainable parameter: model.language_model.model.layers.14.mlp.gate_proj.weight
+Backbone trainable parameter: model.language_model.model.layers.14.mlp.up_proj.weight
+Backbone trainable parameter: model.language_model.model.layers.14.mlp.down_proj.weight
+Backbone trainable parameter: model.language_model.model.layers.14.input_layernorm.weight
+Backbone trainable parameter: model.language_model.model.layers.14.post_attention_layernorm.weight
+Backbone trainable parameter: model.language_model.model.layers.15.self_attn.q_proj.weight
+Backbone trainable parameter: model.language_model.model.layers.15.self_attn.k_proj.weight
+Backbone trainable parameter: model.language_model.model.layers.15.self_attn.v_proj.weight
+Backbone trainable parameter: model.language_model.model.layers.15.self_attn.o_proj.weight
+Backbone trainable parameter: model.language_model.model.layers.15.self_attn.q_norm.weight
+Backbone trainable parameter: model.language_model.model.layers.15.self_attn.k_norm.weight
+Backbone trainable parameter: model.language_model.model.layers.15.mlp.gate_proj.weight
+Backbone trainable parameter: model.language_model.model.layers.15.mlp.up_proj.weight
+Backbone trainable parameter: model.language_model.model.layers.15.mlp.down_proj.weight
+Backbone trainable parameter: model.language_model.model.layers.15.input_layernorm.weight
+Backbone trainable parameter: model.language_model.model.layers.15.post_attention_layernorm.weight
+Casting trainable parameter model.language_model.model.layers.12.self_attn.q_proj.weight to fp32
+Casting trainable parameter model.language_model.model.layers.12.self_attn.k_proj.weight to fp32
+Casting trainable parameter model.language_model.model.layers.12.self_attn.v_proj.weight to fp32
+Casting trainable parameter model.language_model.model.layers.12.self_attn.o_proj.weight to fp32
+Casting trainable parameter model.language_model.model.layers.12.self_attn.q_norm.weight to fp32
+Casting trainable parameter model.language_model.model.layers.12.self_attn.k_norm.weight to fp32
+Casting trainable parameter model.language_model.model.layers.12.mlp.gate_proj.weight to fp32
+Casting trainable parameter model.language_model.model.layers.12.mlp.up_proj.weight to fp32
+Casting trainable parameter model.language_model.model.layers.12.mlp.down_proj.weight to fp32
+Casting trainable parameter model.language_model.model.layers.12.input_layernorm.weight to fp32
+Casting trainable parameter model.language_model.model.layers.12.post_attention_layernorm.weight to fp32
+Casting trainable parameter model.language_model.model.layers.13.self_attn.q_proj.weight to fp32
+Casting trainable parameter model.language_model.model.layers.13.self_attn.k_proj.weight to fp32
+Casting trainable parameter model.language_model.model.layers.13.self_attn.v_proj.weight to fp32
+Casting trainable parameter model.language_model.model.layers.13.self_attn.o_proj.weight to fp32
+Casting trainable parameter model.language_model.model.layers.13.self_attn.q_norm.weight to fp32
+Casting trainable parameter model.language_model.model.layers.13.self_attn.k_norm.weight to fp32
+Casting trainable parameter model.language_model.model.layers.13.mlp.gate_proj.weight to fp32
+Casting trainable parameter model.language_model.model.layers.13.mlp.up_proj.weight to fp32
+Casting trainable parameter model.language_model.model.layers.13.mlp.down_proj.weight to fp32
+Casting trainable parameter model.language_model.model.layers.13.input_layernorm.weight to fp32
+Casting trainable parameter model.language_model.model.layers.13.post_attention_layernorm.weight to fp32
+Casting trainable parameter model.language_model.model.layers.14.self_attn.q_proj.weight to fp32
+Casting trainable parameter model.language_model.model.layers.14.self_attn.k_proj.weight to fp32
+Casting trainable parameter model.language_model.model.layers.14.self_attn.v_proj.weight to fp32
+Casting trainable parameter model.language_model.model.layers.14.self_attn.o_proj.weight to fp32
+Casting trainable parameter model.language_model.model.layers.14.self_attn.q_norm.weight to fp32
+Casting trainable parameter model.language_model.model.layers.14.self_attn.k_norm.weight to fp32
+Casting trainable parameter model.language_model.model.layers.14.mlp.gate_proj.weight to fp32
+Casting trainable parameter model.language_model.model.layers.14.mlp.up_proj.weight to fp32
+Casting trainable parameter model.language_model.model.layers.14.mlp.down_proj.weight to fp32
+Casting trainable parameter model.language_model.model.layers.14.input_layernorm.weight to fp32
+Casting trainable parameter model.language_model.model.layers.14.post_attention_layernorm.weight to fp32
+Casting trainable parameter model.language_model.model.layers.15.self_attn.q_proj.weight to fp32
+Casting trainable parameter model.language_model.model.layers.15.self_attn.k_proj.weight to fp32
+Casting trainable parameter model.language_model.model.layers.15.self_attn.v_proj.weight to fp32
+Casting trainable parameter model.language_model.model.layers.15.self_attn.o_proj.weight to fp32
+Casting trainable parameter model.language_model.model.layers.15.self_attn.q_norm.weight to fp32
+Casting trainable parameter model.language_model.model.layers.15.self_attn.k_norm.weight to fp32
+Casting trainable parameter model.language_model.model.layers.15.mlp.gate_proj.weight to fp32
+Casting trainable parameter model.language_model.model.layers.15.mlp.up_proj.weight to fp32
+Casting trainable parameter model.language_model.model.layers.15.mlp.down_proj.weight to fp32
+Casting trainable parameter model.language_model.model.layers.15.input_layernorm.weight to fp32
+Casting trainable parameter model.language_model.model.layers.15.post_attention_layernorm.weight to fp32
+/home/myeonghyeon_cho/3floor-thor-robocasa/groot/n16/upstream/gr00t/model/modules/dit.py:240: FutureWarning: Accessing config attribute `compute_dtype` directly via 'AlternateVLDiT' object attribute is deprecated. Please access 'compute_dtype' over 'AlternateVLDiT's config object instead, e.g. 'unet.config.compute_dtype'.
+  embedding_dim=self.inner_dim, compute_dtype=self.compute_dtype
+/home/myeonghyeon_cho/3floor-thor-robocasa/groot/n16/upstream/gr00t/model/modules/dit.py:271: FutureWarning: Accessing config attribute `output_dim` directly via 'AlternateVLDiT' object attribute is deprecated. Please access 'output_dim' over 'AlternateVLDiT's config object instead, e.g. 'unet.config.output_dim'.
+  self.proj_out_2 = nn.Linear(self.inner_dim, self.output_dim)
+Total number of DiT parameters:  1091722240
+Using AlternateVLDiT for diffusion model
+Tune action head projector: True
+Tune action head diffusion model: True
+Tune action head vlln: True
+`use_fast` is set to `True` but the image processor class does not have a fast version.  Falling back to the slow version.
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]Loading checkpoint shards:  50%|█████     | 1/2 [00:00<00:00,  2.79it/s]Loading checkpoint shards: 100%|██████████| 2/2 [00:00<00:00,  3.11it/s]Loading checkpoint shards: 100%|██████████| 2/2 [00:00<00:00,  3.05it/s]
+[robosuite WARNING] No private macro file found! (macros.py:57)
+[robosuite WARNING] It is recommended to use a private macro file (macros.py:58)
+[robosuite WARNING] To setup, run: python /home/myeonghyeon_cho/3floor-thor-robocasa/xiaomi/robosuite-src/robosuite/scripts/setup_macros.py (macros.py:59)
+[robosuite WARNING] Could not import robosuite_models. Some robots may not be available. If you want to use these robots, please install robosuite_models from source (https://github.com/ARISE-Initiative/robosuite_models) or through pip install. (__init__.py:30)
+[robosuite WARNING] Could not load the mink-based whole-body IK. Make sure you install related import properly (e.g. pip install mink==0.0.5), otherwise you will not be able to use the default IK controller setting for GR1 robot. (__init__.py:40)
+[robosuite WARNING] No private macro file found! (macros.py:28)
+[robosuite WARNING] It is recommended to use a private macro file (macros.py:29)
+[robosuite WARNING] To setup, run: python /home/myeonghyeon_cho/3floor-thor-robocasa/groot16-robocasa/upstream/external_dependencies/robocasa/robocasa/scripts/setup_macros.py (macros.py:30)
+[robosuite INFO] Loading controller configuration from: /home/myeonghyeon_cho/3floor-thor-robocasa/xiaomi/robosuite-src/robosuite/controllers/config/robots/default_pandaomron.json (composite_controller_factory.py:121)
+gr00t-robocasa th0.98 OpenDoubleDoor_s000 False 1000 125
+[robosuite INFO] Loading controller configuration from: /home/myeonghyeon_cho/3floor-thor-robocasa/xiaomi/robosuite-src/robosuite/controllers/config/robots/default_pandaomron.json (composite_controller_factory.py:121)
+gr00t-robocasa th0.98 CloseDoubleDoor_s000 True 429 54
+[robosuite INFO] Loading controller configuration from: /home/myeonghyeon_cho/3floor-thor-robocasa/xiaomi/robosuite-src/robosuite/controllers/config/robots/default_pandaomron.json (composite_controller_factory.py:121)
+gr00t-robocasa th0.98 OpenDrawer_s000 True 197 25
+[robosuite INFO] Loading controller configuration from: /home/myeonghyeon_cho/3floor-thor-robocasa/xiaomi/robosuite-src/robosuite/controllers/config/robots/default_pandaomron.json (composite_controller_factory.py:121)
+gr00t-robocasa th0.98 CloseDrawer_s000 True 182 23
+[robosuite INFO] Loading controller configuration from: /home/myeonghyeon_cho/3floor-thor-robocasa/xiaomi/robosuite-src/robosuite/controllers/config/robots/default_pandaomron.json (composite_controller_factory.py:121)
+gr00t-robocasa th0.98 TurnOnStove_s000 False 500 63
+[robosuite INFO] Loading controller configuration from: /home/myeonghyeon_cho/3floor-thor-robocasa/xiaomi/robosuite-src/robosuite/controllers/config/robots/default_pandaomron.json (composite_controller_factory.py:121)
+gr00t-robocasa th0.98 TurnOffStove_s000 True 233 30
+[robosuite INFO] Loading controller configuration from: /home/myeonghyeon_cho/3floor-thor-robocasa/xiaomi/robosuite-src/robosuite/controllers/config/robots/default_pandaomron.json (composite_controller_factory.py:121)
+gr00t-robocasa th0.98 TurnOnSinkFaucet_s000 False 500 63
+[robosuite INFO] Loading controller configuration from: /home/myeonghyeon_cho/3floor-thor-robocasa/xiaomi/robosuite-src/robosuite/controllers/config/robots/default_pandaomron.json (composite_controller_factory.py:121)
+gr00t-robocasa th0.98 TurnOffSinkFaucet_s000 True 212 27
+[robosuite INFO] Loading controller configuration from: /home/myeonghyeon_cho/3floor-thor-robocasa/xiaomi/robosuite-src/robosuite/controllers/config/robots/default_pandaomron.json (composite_controller_factory.py:121)
+gr00t-robocasa th0.98 TurnSinkSpout_s000 True 133 17
+[robosuite INFO] Loading controller configuration from: /home/myeonghyeon_cho/3floor-thor-robocasa/xiaomi/robosuite-src/robosuite/controllers/config/robots/default_pandaomron.json (composite_controller_factory.py:121)
+gr00t-robocasa th0.98 CoffeeSetupMug_s000 False 600 75
+[robosuite INFO] Loading controller configuration from: /home/myeonghyeon_cho/3floor-thor-robocasa/xiaomi/robosuite-src/robosuite/controllers/config/robots/default_pandaomron.json (composite_controller_factory.py:121)
+gr00t-robocasa th0.98 CoffeeServeMug_s000 True 364 46
+[robosuite INFO] Loading controller configuration from: /home/myeonghyeon_cho/3floor-thor-robocasa/xiaomi/robosuite-src/robosuite/controllers/config/robots/default_pandaomron.json (composite_controller_factory.py:121)
+gr00t-robocasa th0.98 CoffeePressButton_s000 True 137 18
+[robosuite INFO] Loading controller configuration from: /home/myeonghyeon_cho/3floor-thor-robocasa/xiaomi/robosuite-src/robosuite/controllers/config/robots/default_pandaomron.json (composite_controller_factory.py:121)
+gr00t-robocasa th0.98 TurnOnMicrowave_s000 True 265 34
+[robosuite INFO] Loading controller configuration from: /home/myeonghyeon_cho/3floor-thor-robocasa/xiaomi/robosuite-src/robosuite/controllers/config/robots/default_pandaomron.json (composite_controller_factory.py:121)
+gr00t-robocasa th0.98 TurnOffMicrowave_s000 True 205 26
+[robosuite INFO] Loading controller configuration from: /home/myeonghyeon_cho/3floor-thor-robocasa/xiaomi/robosuite-src/robosuite/controllers/config/robots/default_pandaomron.json (composite_controller_factory.py:121)
+gr00t-robocasa th0.96 PnPCounterToCab_s000 False 500 63
+[robosuite INFO] Loading controller configuration from: /home/myeonghyeon_cho/3floor-thor-robocasa/xiaomi/robosuite-src/robosuite/controllers/config/robots/default_pandaomron.json (composite_controller_factory.py:121)
+gr00t-robocasa th0.96 PnPCabToCounter_s000 True 446 56
+[robosuite INFO] Loading controller configuration from: /home/myeonghyeon_cho/3floor-thor-robocasa/xiaomi/robosuite-src/robosuite/controllers/config/robots/default_pandaomron.json (composite_controller_factory.py:121)
+gr00t-robocasa th0.96 PnPCounterToSink_s000 False 700 88
+[robosuite INFO] Loading controller configuration from: /home/myeonghyeon_cho/3floor-thor-robocasa/xiaomi/robosuite-src/robosuite/controllers/config/robots/default_pandaomron.json (composite_controller_factory.py:121)
+gr00t-robocasa th0.96 PnPSinkToCounter_s000 False 500 63
+[robosuite INFO] Loading controller configuration from: /home/myeonghyeon_cho/3floor-thor-robocasa/xiaomi/robosuite-src/robosuite/controllers/config/robots/default_pandaomron.json (composite_controller_factory.py:121)
+gr00t-robocasa th0.96 PnPCounterToMicrowave_s000 True 527 66
+[robosuite INFO] Loading controller configuration from: /home/myeonghyeon_cho/3floor-thor-robocasa/xiaomi/robosuite-src/robosuite/controllers/config/robots/default_pandaomron.json (composite_controller_factory.py:121)
+gr00t-robocasa th0.96 PnPMicrowaveToCounter_s000 False 500 63
+[robosuite INFO] Loading controller configuration from: /home/myeonghyeon_cho/3floor-thor-robocasa/xiaomi/robosuite-src/robosuite/controllers/config/robots/default_pandaomron.json (composite_controller_factory.py:121)
+gr00t-robocasa th0.96 PnPCounterToStove_s000 False 500 63
+[robosuite INFO] Loading controller configuration from: /home/myeonghyeon_cho/3floor-thor-robocasa/xiaomi/robosuite-src/robosuite/controllers/config/robots/default_pandaomron.json (composite_controller_factory.py:121)
+gr00t-robocasa th0.96 PnPStoveToCounter_s000 True 218 28
+[robosuite INFO] Loading controller configuration from: /home/myeonghyeon_cho/3floor-thor-robocasa/xiaomi/robosuite-src/robosuite/controllers/config/robots/default_pandaomron.json (composite_controller_factory.py:121)
+gr00t-robocasa th0.96 OpenSingleDoor_s000 True 257 33
+[robosuite INFO] Loading controller configuration from: /home/myeonghyeon_cho/3floor-thor-robocasa/xiaomi/robosuite-src/robosuite/controllers/config/robots/default_pandaomron.json (composite_controller_factory.py:121)
+gr00t-robocasa th0.96 CloseSingleDoor_s000 True 264 33
+[robosuite INFO] Loading controller configuration from: /home/myeonghyeon_cho/3floor-thor-robocasa/xiaomi/robosuite-src/robosuite/controllers/config/robots/default_pandaomron.json (composite_controller_factory.py:121)
+gr00t-robocasa th0.96 OpenDoubleDoor_s000 True 880 110
+[robosuite INFO] Loading controller configuration from: /home/myeonghyeon_cho/3floor-thor-robocasa/xiaomi/robosuite-src/robosuite/controllers/config/robots/default_pandaomron.json (composite_controller_factory.py:121)
+gr00t-robocasa th0.96 CloseDoubleDoor_s000 True 385 49
+[robosuite INFO] Loading controller configuration from: /home/myeonghyeon_cho/3floor-thor-robocasa/xiaomi/robosuite-src/robosuite/controllers/config/robots/default_pandaomron.json (composite_controller_factory.py:121)
+gr00t-robocasa th0.96 OpenDrawer_s000 True 195 25
+[robosuite INFO] Loading controller configuration from: /home/myeonghyeon_cho/3floor-thor-robocasa/xiaomi/robosuite-src/robosuite/controllers/config/robots/default_pandaomron.json (composite_controller_factory.py:121)
+gr00t-robocasa th0.96 CloseDrawer_s000 True 188 24
+[robosuite INFO] Loading controller configuration from: /home/myeonghyeon_cho/3floor-thor-robocasa/xiaomi/robosuite-src/robosuite/controllers/config/robots/default_pandaomron.json (composite_controller_factory.py:121)
+gr00t-robocasa th0.96 TurnOnStove_s000 False 500 63
+[robosuite INFO] Loading controller configuration from: /home/myeonghyeon_cho/3floor-thor-robocasa/xiaomi/robosuite-src/robosuite/controllers/config/robots/default_pandaomron.json (composite_controller_factory.py:121)
+gr00t-robocasa th0.96 TurnOffStove_s000 False 500 63
+[robosuite INFO] Loading controller configuration from: /home/myeonghyeon_cho/3floor-thor-robocasa/xiaomi/robosuite-src/robosuite/controllers/config/robots/default_pandaomron.json (composite_controller_factory.py:121)
+gr00t-robocasa th0.96 TurnOnSinkFaucet_s000 False 500 63
+[robosuite INFO] Loading controller configuration from: /home/myeonghyeon_cho/3floor-thor-robocasa/xiaomi/robosuite-src/robosuite/controllers/config/robots/default_pandaomron.json (composite_controller_factory.py:121)
+gr00t-robocasa th0.96 TurnOffSinkFaucet_s000 True 415 52
+[robosuite INFO] Loading controller configuration from: /home/myeonghyeon_cho/3floor-thor-robocasa/xiaomi/robosuite-src/robosuite/controllers/config/robots/default_pandaomron.json (composite_controller_factory.py:121)
+gr00t-robocasa th0.96 TurnSinkSpout_s000 True 154 20
+[robosuite INFO] Loading controller configuration from: /home/myeonghyeon_cho/3floor-thor-robocasa/xiaomi/robosuite-src/robosuite/controllers/config/robots/default_pandaomron.json (composite_controller_factory.py:121)
+gr00t-robocasa th0.96 CoffeeSetupMug_s000 False 600 75
+[robosuite INFO] Loading controller configuration from: /home/myeonghyeon_cho/3floor-thor-robocasa/xiaomi/robosuite-src/robosuite/controllers/config/robots/default_pandaomron.json (composite_controller_factory.py:121)
+gr00t-robocasa th0.96 CoffeeServeMug_s000 True 332 42
+[robosuite INFO] Loading controller configuration from: /home/myeonghyeon_cho/3floor-thor-robocasa/xiaomi/robosuite-src/robosuite/controllers/config/robots/default_pandaomron.json (composite_controller_factory.py:121)
+gr00t-robocasa th0.96 CoffeePressButton_s000 True 131 17
+[robosuite INFO] Loading controller configuration from: /home/myeonghyeon_cho/3floor-thor-robocasa/xiaomi/robosuite-src/robosuite/controllers/config/robots/default_pandaomron.json (composite_controller_factory.py:121)
+gr00t-robocasa th0.96 TurnOnMicrowave_s000 True 261 33
+[robosuite INFO] Loading controller configuration from: /home/myeonghyeon_cho/3floor-thor-robocasa/xiaomi/robosuite-src/robosuite/controllers/config/robots/default_pandaomron.json (composite_controller_factory.py:121)
+gr00t-robocasa th0.96 TurnOffMicrowave_s000 True 204 26
+[robosuite INFO] Loading controller configuration from: /home/myeonghyeon_cho/3floor-thor-robocasa/xiaomi/robosuite-src/robosuite/controllers/config/robots/default_pandaomron.json (composite_controller_factory.py:121)
+gr00t-robocasa th0.94 PnPCounterToCab_s000 False 500 63
+[robosuite INFO] Loading controller configuration from: /home/myeonghyeon_cho/3floor-thor-robocasa/xiaomi/robosuite-src/robosuite/controllers/config/robots/default_pandaomron.json (composite_controller_factory.py:121)
+gr00t-robocasa th0.94 PnPCabToCounter_s000 True 444 56
+[robosuite INFO] Loading controller configuration from: /home/myeonghyeon_cho/3floor-thor-robocasa/xiaomi/robosuite-src/robosuite/controllers/config/robots/default_pandaomron.json (composite_controller_factory.py:121)
+gr00t-robocasa th0.94 PnPCounterToSink_s000 False 700 88
+[robosuite INFO] Loading controller configuration from: /home/myeonghyeon_cho/3floor-thor-robocasa/xiaomi/robosuite-src/robosuite/controllers/config/robots/default_pandaomron.json (composite_controller_factory.py:121)
+gr00t-robocasa th0.94 PnPSinkToCounter_s000 False 500 63
+[robosuite INFO] Loading controller configuration from: /home/myeonghyeon_cho/3floor-thor-robocasa/xiaomi/robosuite-src/robosuite/controllers/config/robots/default_pandaomron.json (composite_controller_factory.py:121)
+gr00t-robocasa th0.94 PnPCounterToMicrowave_s000 False 600 75
+[robosuite INFO] Loading controller configuration from: /home/myeonghyeon_cho/3floor-thor-robocasa/xiaomi/robosuite-src/robosuite/controllers/config/robots/default_pandaomron.json (composite_controller_factory.py:121)
+gr00t-robocasa th0.94 PnPMicrowaveToCounter_s000 False 500 63
+[robosuite INFO] Loading controller configuration from: /home/myeonghyeon_cho/3floor-thor-robocasa/xiaomi/robosuite-src/robosuite/controllers/config/robots/default_pandaomron.json (composite_controller_factory.py:121)
+gr00t-robocasa th0.94 PnPCounterToStove_s000 False 500 63
+[robosuite INFO] Loading controller configuration from: /home/myeonghyeon_cho/3floor-thor-robocasa/xiaomi/robosuite-src/robosuite/controllers/config/robots/default_pandaomron.json (composite_controller_factory.py:121)
+gr00t-robocasa th0.94 PnPStoveToCounter_s000 True 201 26
+[robosuite INFO] Loading controller configuration from: /home/myeonghyeon_cho/3floor-thor-robocasa/xiaomi/robosuite-src/robosuite/controllers/config/robots/default_pandaomron.json (composite_controller_factory.py:121)
+gr00t-robocasa th0.94 OpenSingleDoor_s000 True 245 31
+[robosuite INFO] Loading controller configuration from: /home/myeonghyeon_cho/3floor-thor-robocasa/xiaomi/robosuite-src/robosuite/controllers/config/robots/default_pandaomron.json (composite_controller_factory.py:121)
+gr00t-robocasa th0.94 CloseSingleDoor_s000 True 275 35
+[robosuite INFO] Loading controller configuration from: /home/myeonghyeon_cho/3floor-thor-robocasa/xiaomi/robosuite-src/robosuite/controllers/config/robots/default_pandaomron.json (composite_controller_factory.py:121)
+gr00t-robocasa th0.94 OpenDoubleDoor_s000 True 797 100
+[robosuite INFO] Loading controller configuration from: /home/myeonghyeon_cho/3floor-thor-robocasa/xiaomi/robosuite-src/robosuite/controllers/config/robots/default_pandaomron.json (composite_controller_factory.py:121)
+gr00t-robocasa th0.94 CloseDoubleDoor_s000 True 449 57
+[robosuite INFO] Loading controller configuration from: /home/myeonghyeon_cho/3floor-thor-robocasa/xiaomi/robosuite-src/robosuite/controllers/config/robots/default_pandaomron.json (composite_controller_factory.py:121)
+gr00t-robocasa th0.94 OpenDrawer_s000 True 196 25
+[robosuite INFO] Loading controller configuration from: /home/myeonghyeon_cho/3floor-thor-robocasa/xiaomi/robosuite-src/robosuite/controllers/config/robots/default_pandaomron.json (composite_controller_factory.py:121)
+gr00t-robocasa th0.94 CloseDrawer_s000 True 180 23
+[robosuite INFO] Loading controller configuration from: /home/myeonghyeon_cho/3floor-thor-robocasa/xiaomi/robosuite-src/robosuite/controllers/config/robots/default_pandaomron.json (composite_controller_factory.py:121)
+gr00t-robocasa th0.94 TurnOnStove_s000 False 500 63
+[robosuite INFO] Loading controller configuration from: /home/myeonghyeon_cho/3floor-thor-robocasa/xiaomi/robosuite-src/robosuite/controllers/config/robots/default_pandaomron.json (composite_controller_factory.py:121)
+gr00t-robocasa th0.94 TurnOffStove_s000 True 208 26
+[robosuite INFO] Loading controller configuration from: /home/myeonghyeon_cho/3floor-thor-robocasa/xiaomi/robosuite-src/robosuite/controllers/config/robots/default_pandaomron.json (composite_controller_factory.py:121)
+gr00t-robocasa th0.94 TurnOnSinkFaucet_s000 False 500 63
+[robosuite INFO] Loading controller configuration from: /home/myeonghyeon_cho/3floor-thor-robocasa/xiaomi/robosuite-src/robosuite/controllers/config/robots/default_pandaomron.json (composite_controller_factory.py:121)
+gr00t-robocasa th0.94 TurnOffSinkFaucet_s000 False 500 63
+[robosuite INFO] Loading controller configuration from: /home/myeonghyeon_cho/3floor-thor-robocasa/xiaomi/robosuite-src/robosuite/controllers/config/robots/default_pandaomron.json (composite_controller_factory.py:121)
+gr00t-robocasa th0.94 TurnSinkSpout_s000 True 144 18
+[robosuite INFO] Loading controller configuration from: /home/myeonghyeon_cho/3floor-thor-robocasa/xiaomi/robosuite-src/robosuite/controllers/config/robots/default_pandaomron.json (composite_controller_factory.py:121)
+gr00t-robocasa th0.94 CoffeeSetupMug_s000 True 241 31
+[robosuite INFO] Loading controller configuration from: /home/myeonghyeon_cho/3floor-thor-robocasa/xiaomi/robosuite-src/robosuite/controllers/config/robots/default_pandaomron.json (composite_controller_factory.py:121)
+gr00t-robocasa th0.94 CoffeeServeMug_s000 True 394 50
+[robosuite INFO] Loading controller configuration from: /home/myeonghyeon_cho/3floor-thor-robocasa/xiaomi/robosuite-src/robosuite/controllers/config/robots/default_pandaomron.json (composite_controller_factory.py:121)
+gr00t-robocasa th0.94 CoffeePressButton_s000 True 137 18
+[robosuite INFO] Loading controller configuration from: /home/myeonghyeon_cho/3floor-thor-robocasa/xiaomi/robosuite-src/robosuite/controllers/config/robots/default_pandaomron.json (composite_controller_factory.py:121)
+gr00t-robocasa th0.94 TurnOnMicrowave_s000 True 353 45
+[robosuite INFO] Loading controller configuration from: /home/myeonghyeon_cho/3floor-thor-robocasa/xiaomi/robosuite-src/robosuite/controllers/config/robots/default_pandaomron.json (composite_controller_factory.py:121)
+gr00t-robocasa th0.94 TurnOffMicrowave_s000 True 204 26
+WARNING: mimicgen environments not imported since mimicgen is not installed!
+WARNING: ptxas not found. torch.compile may fail.
+  Install CUDA toolkit or set TRITON_PTXAS_PATH manually.
+Thor environment configured.
+  TRITON_PTXAS_PATH=<not set>
+  CUDA_HOME=<not set>
+  LD_LIBRARY_PATH=/home/myeonghyeon_cho/3floor-thor/groot/n16/upstream/.venv/lib/python3.12/site-packages/nvidia/cu13/lib:/home/myeonghyeon_cho/3floor-thor/groot/n16/upstream/.venv/lib/python3.12/site-packages/nvidia/cudnn/lib::/home/myeonghyeon_cho/3floor-thor/groot/n16/upstream/.venv/lib/python3.12/site-packages/torch/lib:
+Tune backbone llm: False
+Tune backbone visual: False
+Backbone trainable parameter: model.language_model.model.layers.12.self_attn.q_proj.weight
+Backbone trainable parameter: model.language_model.model.layers.12.self_attn.k_proj.weight
+Backbone trainable parameter: model.language_model.model.layers.12.self_attn.v_proj.weight
+Backbone trainable parameter: model.language_model.model.layers.12.self_attn.o_proj.weight
+Backbone trainable parameter: model.language_model.model.layers.12.self_attn.q_norm.weight
+Backbone trainable parameter: model.language_model.model.layers.12.self_attn.k_norm.weight
+Backbone trainable parameter: model.language_model.model.layers.12.mlp.gate_proj.weight
+Backbone trainable parameter: model.language_model.model.layers.12.mlp.up_proj.weight
+Backbone trainable parameter: model.language_model.model.layers.12.mlp.down_proj.weight
+Backbone trainable parameter: model.language_model.model.layers.12.input_layernorm.weight
+Backbone trainable parameter: model.language_model.model.layers.12.post_attention_layernorm.weight
+Backbone trainable parameter: model.language_model.model.layers.13.self_attn.q_proj.weight
+Backbone trainable parameter: model.language_model.model.layers.13.self_attn.k_proj.weight
+Backbone trainable parameter: model.language_model.model.layers.13.self_attn.v_proj.weight
+Backbone trainable parameter: model.language_model.model.layers.13.self_attn.o_proj.weight
+Backbone trainable parameter: model.language_model.model.layers.13.self_attn.q_norm.weight
+Backbone trainable parameter: model.language_model.model.layers.13.self_attn.k_norm.weight
+Backbone trainable parameter: model.language_model.model.layers.13.mlp.gate_proj.weight
+Backbone trainable parameter: model.language_model.model.layers.13.mlp.up_proj.weight
+Backbone trainable parameter: model.language_model.model.layers.13.mlp.down_proj.weight
+Backbone trainable parameter: model.language_model.model.layers.13.input_layernorm.weight
+Backbone trainable parameter: model.language_model.model.layers.13.post_attention_layernorm.weight
+Backbone trainable parameter: model.language_model.model.layers.14.self_attn.q_proj.weight
+Backbone trainable parameter: model.language_model.model.layers.14.self_attn.k_proj.weight
+Backbone trainable parameter: model.language_model.model.layers.14.self_attn.v_proj.weight
+Backbone trainable parameter: model.language_model.model.layers.14.self_attn.o_proj.weight
+Backbone trainable parameter: model.language_model.model.layers.14.self_attn.q_norm.weight
+Backbone trainable parameter: model.language_model.model.layers.14.self_attn.k_norm.weight
+Backbone trainable parameter: model.language_model.model.layers.14.mlp.gate_proj.weight
+Backbone trainable parameter: model.language_model.model.layers.14.mlp.up_proj.weight
+Backbone trainable parameter: model.language_model.model.layers.14.mlp.down_proj.weight
+Backbone trainable parameter: model.language_model.model.layers.14.input_layernorm.weight
+Backbone trainable parameter: model.language_model.model.layers.14.post_attention_layernorm.weight
+Backbone trainable parameter: model.language_model.model.layers.15.self_attn.q_proj.weight
+Backbone trainable parameter: model.language_model.model.layers.15.self_attn.k_proj.weight
+Backbone trainable parameter: model.language_model.model.layers.15.self_attn.v_proj.weight
+Backbone trainable parameter: model.language_model.model.layers.15.self_attn.o_proj.weight
+Backbone trainable parameter: model.language_model.model.layers.15.self_attn.q_norm.weight
+Backbone trainable parameter: model.language_model.model.layers.15.self_attn.k_norm.weight
+Backbone trainable parameter: model.language_model.model.layers.15.mlp.gate_proj.weight
+Backbone trainable parameter: model.language_model.model.layers.15.mlp.up_proj.weight
+Backbone trainable parameter: model.language_model.model.layers.15.mlp.down_proj.weight
+Backbone trainable parameter: model.language_model.model.layers.15.input_layernorm.weight
+Backbone trainable parameter: model.language_model.model.layers.15.post_attention_layernorm.weight
+Casting trainable parameter model.language_model.model.layers.12.self_attn.q_proj.weight to fp32
+Casting trainable parameter model.language_model.model.layers.12.self_attn.k_proj.weight to fp32
+Casting trainable parameter model.language_model.model.layers.12.self_attn.v_proj.weight to fp32
+Casting trainable parameter model.language_model.model.layers.12.self_attn.o_proj.weight to fp32
+Casting trainable parameter model.language_model.model.layers.12.self_attn.q_norm.weight to fp32
+Casting trainable parameter model.language_model.model.layers.12.self_attn.k_norm.weight to fp32
+Casting trainable parameter model.language_model.model.layers.12.mlp.gate_proj.weight to fp32
+Casting trainable parameter model.language_model.model.layers.12.mlp.up_proj.weight to fp32
+Casting trainable parameter model.language_model.model.layers.12.mlp.down_proj.weight to fp32
+Casting trainable parameter model.language_model.model.layers.12.input_layernorm.weight to fp32
+Casting trainable parameter model.language_model.model.layers.12.post_attention_layernorm.weight to fp32
+Casting trainable parameter model.language_model.model.layers.13.self_attn.q_proj.weight to fp32
+Casting trainable parameter model.language_model.model.layers.13.self_attn.k_proj.weight to fp32
+Casting trainable parameter model.language_model.model.layers.13.self_attn.v_proj.weight to fp32
+Casting trainable parameter model.language_model.model.layers.13.self_attn.o_proj.weight to fp32
+Casting trainable parameter model.language_model.model.layers.13.self_attn.q_norm.weight to fp32
+Casting trainable parameter model.language_model.model.layers.13.self_attn.k_norm.weight to fp32
+Casting trainable parameter model.language_model.model.layers.13.mlp.gate_proj.weight to fp32
+Casting trainable parameter model.language_model.model.layers.13.mlp.up_proj.weight to fp32
+Casting trainable parameter model.language_model.model.layers.13.mlp.down_proj.weight to fp32
+Casting trainable parameter model.language_model.model.layers.13.input_layernorm.weight to fp32
+Casting trainable parameter model.language_model.model.layers.13.post_attention_layernorm.weight to fp32
+Casting trainable parameter model.language_model.model.layers.14.self_attn.q_proj.weight to fp32
+Casting trainable parameter model.language_model.model.layers.14.self_attn.k_proj.weight to fp32
+Casting trainable parameter model.language_model.model.layers.14.self_attn.v_proj.weight to fp32
+Casting trainable parameter model.language_model.model.layers.14.self_attn.o_proj.weight to fp32
+Casting trainable parameter model.language_model.model.layers.14.self_attn.q_norm.weight to fp32
+Casting trainable parameter model.language_model.model.layers.14.self_attn.k_norm.weight to fp32
+Casting trainable parameter model.language_model.model.layers.14.mlp.gate_proj.weight to fp32
+Casting trainable parameter model.language_model.model.layers.14.mlp.up_proj.weight to fp32
+Casting trainable parameter model.language_model.model.layers.14.mlp.down_proj.weight to fp32
+Casting trainable parameter model.language_model.model.layers.14.input_layernorm.weight to fp32
+Casting trainable parameter model.language_model.model.layers.14.post_attention_layernorm.weight to fp32
+Casting trainable parameter model.language_model.model.layers.15.self_attn.q_proj.weight to fp32
+Casting trainable parameter model.language_model.model.layers.15.self_attn.k_proj.weight to fp32
+Casting trainable parameter model.language_model.model.layers.15.self_attn.v_proj.weight to fp32
+Casting trainable parameter model.language_model.model.layers.15.self_attn.o_proj.weight to fp32
+Casting trainable parameter model.language_model.model.layers.15.self_attn.q_norm.weight to fp32
+Casting trainable parameter model.language_model.model.layers.15.self_attn.k_norm.weight to fp32
+Casting trainable parameter model.language_model.model.layers.15.mlp.gate_proj.weight to fp32
+Casting trainable parameter model.language_model.model.layers.15.mlp.up_proj.weight to fp32
+Casting trainable parameter model.language_model.model.layers.15.mlp.down_proj.weight to fp32
+Casting trainable parameter model.language_model.model.layers.15.input_layernorm.weight to fp32
+Casting trainable parameter model.language_model.model.layers.15.post_attention_layernorm.weight to fp32
+/home/myeonghyeon_cho/3floor-thor-robocasa/groot/n16/upstream/gr00t/model/modules/dit.py:240: FutureWarning: Accessing config attribute `compute_dtype` directly via 'AlternateVLDiT' object attribute is deprecated. Please access 'compute_dtype' over 'AlternateVLDiT's config object instead, e.g. 'unet.config.compute_dtype'.
+  embedding_dim=self.inner_dim, compute_dtype=self.compute_dtype
+/home/myeonghyeon_cho/3floor-thor-robocasa/groot/n16/upstream/gr00t/model/modules/dit.py:271: FutureWarning: Accessing config attribute `output_dim` directly via 'AlternateVLDiT' object attribute is deprecated. Please access 'output_dim' over 'AlternateVLDiT's config object instead, e.g. 'unet.config.output_dim'.
+  self.proj_out_2 = nn.Linear(self.inner_dim, self.output_dim)
+Total number of DiT parameters:  1091722240
+Using AlternateVLDiT for diffusion model
+Tune action head projector: True
+Tune action head diffusion model: True
+Tune action head vlln: True
+`use_fast` is set to `True` but the image processor class does not have a fast version.  Falling back to the slow version.
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]Loading checkpoint shards:  50%|█████     | 1/2 [00:00<00:00,  3.01it/s]Loading checkpoint shards: 100%|██████████| 2/2 [00:00<00:00,  2.75it/s]Loading checkpoint shards: 100%|██████████| 2/2 [00:00<00:00,  2.79it/s]
+[robosuite WARNING] No private macro file found! (macros.py:57)
+[robosuite WARNING] It is recommended to use a private macro file (macros.py:58)
+[robosuite WARNING] To setup, run: python /home/myeonghyeon_cho/3floor-thor-robocasa/xiaomi/robosuite-src/robosuite/scripts/setup_macros.py (macros.py:59)
+[robosuite WARNING] Could not import robosuite_models. Some robots may not be available. If you want to use these robots, please install robosuite_models from source (https://github.com/ARISE-Initiative/robosuite_models) or through pip install. (__init__.py:30)
+[robosuite WARNING] Could not load the mink-based whole-body IK. Make sure you install related import properly (e.g. pip install mink==0.0.5), otherwise you will not be able to use the default IK controller setting for GR1 robot. (__init__.py:40)
+[robosuite WARNING] No private macro file found! (macros.py:28)
+[robosuite WARNING] It is recommended to use a private macro file (macros.py:29)
+[robosuite WARNING] To setup, run: python /home/myeonghyeon_cho/3floor-thor-robocasa/groot16-robocasa/upstream/external_dependencies/robocasa/robocasa/scripts/setup_macros.py (macros.py:30)
+[robosuite INFO] Loading controller configuration from: /home/myeonghyeon_cho/3floor-thor-robocasa/xiaomi/robosuite-src/robosuite/controllers/config/robots/default_pandaomron.json (composite_controller_factory.py:121)
+gr00t-robocasa th0.92 PnPCounterToCab_s000 False 500 63
+[robosuite INFO] Loading controller configuration from: /home/myeonghyeon_cho/3floor-thor-robocasa/xiaomi/robosuite-src/robosuite/controllers/config/robots/default_pandaomron.json (composite_controller_factory.py:121)
+gr00t-robocasa th0.92 PnPCabToCounter_s000 True 414 52
+[robosuite INFO] Loading controller configuration from: /home/myeonghyeon_cho/3floor-thor-robocasa/xiaomi/robosuite-src/robosuite/controllers/config/robots/default_pandaomron.json (composite_controller_factory.py:121)
+gr00t-robocasa th0.92 PnPCounterToSink_s000 False 700 88
+[robosuite INFO] Loading controller configuration from: /home/myeonghyeon_cho/3floor-thor-robocasa/xiaomi/robosuite-src/robosuite/controllers/config/robots/default_pandaomron.json (composite_controller_factory.py:121)
+gr00t-robocasa th0.92 PnPSinkToCounter_s000 False 500 63
+[robosuite INFO] Loading controller configuration from: /home/myeonghyeon_cho/3floor-thor-robocasa/xiaomi/robosuite-src/robosuite/controllers/config/robots/default_pandaomron.json (composite_controller_factory.py:121)
+gr00t-robocasa th0.92 PnPCounterToMicrowave_s000 True 531 67
+[robosuite INFO] Loading controller configuration from: /home/myeonghyeon_cho/3floor-thor-robocasa/xiaomi/robosuite-src/robosuite/controllers/config/robots/default_pandaomron.json (composite_controller_factory.py:121)
+gr00t-robocasa th0.92 PnPMicrowaveToCounter_s000 False 500 63
+[robosuite INFO] Loading controller configuration from: /home/myeonghyeon_cho/3floor-thor-robocasa/xiaomi/robosuite-src/robosuite/controllers/config/robots/default_pandaomron.json (composite_controller_factory.py:121)
+gr00t-robocasa th0.92 PnPCounterToStove_s000 False 500 63
+[robosuite INFO] Loading controller configuration from: /home/myeonghyeon_cho/3floor-thor-robocasa/xiaomi/robosuite-src/robosuite/controllers/config/robots/default_pandaomron.json (composite_controller_factory.py:121)
+gr00t-robocasa th0.92 PnPStoveToCounter_s000 True 252 32
+[robosuite INFO] Loading controller configuration from: /home/myeonghyeon_cho/3floor-thor-robocasa/xiaomi/robosuite-src/robosuite/controllers/config/robots/default_pandaomron.json (composite_controller_factory.py:121)
+gr00t-robocasa th0.92 OpenSingleDoor_s000 True 234 30
+[robosuite INFO] Loading controller configuration from: /home/myeonghyeon_cho/3floor-thor-robocasa/xiaomi/robosuite-src/robosuite/controllers/config/robots/default_pandaomron.json (composite_controller_factory.py:121)
+gr00t-robocasa th0.92 CloseSingleDoor_s000 True 268 34
+[robosuite INFO] Loading controller configuration from: /home/myeonghyeon_cho/3floor-thor-robocasa/xiaomi/robosuite-src/robosuite/controllers/config/robots/default_pandaomron.json (composite_controller_factory.py:121)
+gr00t-robocasa th0.92 OpenDoubleDoor_s000 True 769 97
+[robosuite INFO] Loading controller configuration from: /home/myeonghyeon_cho/3floor-thor-robocasa/xiaomi/robosuite-src/robosuite/controllers/config/robots/default_pandaomron.json (composite_controller_factory.py:121)
+gr00t-robocasa th0.92 CloseDoubleDoor_s000 True 432 54
+[robosuite INFO] Loading controller configuration from: /home/myeonghyeon_cho/3floor-thor-robocasa/xiaomi/robosuite-src/robosuite/controllers/config/robots/default_pandaomron.json (composite_controller_factory.py:121)
+gr00t-robocasa th0.92 OpenDrawer_s000 True 193 25
+[robosuite INFO] Loading controller configuration from: /home/myeonghyeon_cho/3floor-thor-robocasa/xiaomi/robosuite-src/robosuite/controllers/config/robots/default_pandaomron.json (composite_controller_factory.py:121)
+gr00t-robocasa th0.92 CloseDrawer_s000 True 183 23
+[robosuite INFO] Loading controller configuration from: /home/myeonghyeon_cho/3floor-thor-robocasa/xiaomi/robosuite-src/robosuite/controllers/config/robots/default_pandaomron.json (composite_controller_factory.py:121)
+gr00t-robocasa th0.92 TurnOnStove_s000 False 500 63
+[robosuite INFO] Loading controller configuration from: /home/myeonghyeon_cho/3floor-thor-robocasa/xiaomi/robosuite-src/robosuite/controllers/config/robots/default_pandaomron.json (composite_controller_factory.py:121)
+gr00t-robocasa th0.92 TurnOffStove_s000 True 210 27
+[robosuite INFO] Loading controller configuration from: /home/myeonghyeon_cho/3floor-thor-robocasa/xiaomi/robosuite-src/robosuite/controllers/config/robots/default_pandaomron.json (composite_controller_factory.py:121)
+gr00t-robocasa th0.92 TurnOnSinkFaucet_s000 False 500 63
+[robosuite INFO] Loading controller configuration from: /home/myeonghyeon_cho/3floor-thor-robocasa/xiaomi/robosuite-src/robosuite/controllers/config/robots/default_pandaomron.json (composite_controller_factory.py:121)
+gr00t-robocasa th0.92 TurnOffSinkFaucet_s000 True 277 35
+[robosuite INFO] Loading controller configuration from: /home/myeonghyeon_cho/3floor-thor-robocasa/xiaomi/robosuite-src/robosuite/controllers/config/robots/default_pandaomron.json (composite_controller_factory.py:121)
+gr00t-robocasa th0.92 TurnSinkSpout_s000 True 150 19
+[robosuite INFO] Loading controller configuration from: /home/myeonghyeon_cho/3floor-thor-robocasa/xiaomi/robosuite-src/robosuite/controllers/config/robots/default_pandaomron.json (composite_controller_factory.py:121)
+gr00t-robocasa th0.92 CoffeeSetupMug_s000 False 600 75
+[robosuite INFO] Loading controller configuration from: /home/myeonghyeon_cho/3floor-thor-robocasa/xiaomi/robosuite-src/robosuite/controllers/config/robots/default_pandaomron.json (composite_controller_factory.py:121)
+gr00t-robocasa th0.92 CoffeeServeMug_s000 True 328 41
+[robosuite INFO] Loading controller configuration from: /home/myeonghyeon_cho/3floor-thor-robocasa/xiaomi/robosuite-src/robosuite/controllers/config/robots/default_pandaomron.json (composite_controller_factory.py:121)
+gr00t-robocasa th0.92 CoffeePressButton_s000 True 279 35
+[robosuite INFO] Loading controller configuration from: /home/myeonghyeon_cho/3floor-thor-robocasa/xiaomi/robosuite-src/robosuite/controllers/config/robots/default_pandaomron.json (composite_controller_factory.py:121)
+gr00t-robocasa th0.92 TurnOnMicrowave_s000 True 302 38
+[robosuite INFO] Loading controller configuration from: /home/myeonghyeon_cho/3floor-thor-robocasa/xiaomi/robosuite-src/robosuite/controllers/config/robots/default_pandaomron.json (composite_controller_factory.py:121)
+gr00t-robocasa th0.92 TurnOffMicrowave_s000 True 202 26
+WARNING: mimicgen environments not imported since mimicgen is not installed!
+WARNING: ptxas not found. torch.compile may fail.
+  Install CUDA toolkit or set TRITON_PTXAS_PATH manually.
+Thor environment configured.
+  TRITON_PTXAS_PATH=<not set>
+  CUDA_HOME=<not set>
+  LD_LIBRARY_PATH=/home/myeonghyeon_cho/3floor-thor/groot/n16/upstream/.venv/lib/python3.12/site-packages/nvidia/cu13/lib:/home/myeonghyeon_cho/3floor-thor/groot/n16/upstream/.venv/lib/python3.12/site-packages/nvidia/cudnn/lib::/home/myeonghyeon_cho/3floor-thor/groot/n16/upstream/.venv/lib/python3.12/site-packages/torch/lib:
+Tune backbone llm: False
+Tune backbone visual: False
+Backbone trainable parameter: model.language_model.model.layers.12.self_attn.q_proj.weight
+Backbone trainable parameter: model.language_model.model.layers.12.self_attn.k_proj.weight
+Backbone trainable parameter: model.language_model.model.layers.12.self_attn.v_proj.weight
+Backbone trainable parameter: model.language_model.model.layers.12.self_attn.o_proj.weight
+Backbone trainable parameter: model.language_model.model.layers.12.self_attn.q_norm.weight
+Backbone trainable parameter: model.language_model.model.layers.12.self_attn.k_norm.weight
+Backbone trainable parameter: model.language_model.model.layers.12.mlp.gate_proj.weight
+Backbone trainable parameter: model.language_model.model.layers.12.mlp.up_proj.weight
+Backbone trainable parameter: model.language_model.model.layers.12.mlp.down_proj.weight
+Backbone trainable parameter: model.language_model.model.layers.12.input_layernorm.weight
+Backbone trainable parameter: model.language_model.model.layers.12.post_attention_layernorm.weight
+Backbone trainable parameter: model.language_model.model.layers.13.self_attn.q_proj.weight
+Backbone trainable parameter: model.language_model.model.layers.13.self_attn.k_proj.weight
+Backbone trainable parameter: model.language_model.model.layers.13.self_attn.v_proj.weight
+Backbone trainable parameter: model.language_model.model.layers.13.self_attn.o_proj.weight
+Backbone trainable parameter: model.language_model.model.layers.13.self_attn.q_norm.weight
+Backbone trainable parameter: model.language_model.model.layers.13.self_attn.k_norm.weight
+Backbone trainable parameter: model.language_model.model.layers.13.mlp.gate_proj.weight
+Backbone trainable parameter: model.language_model.model.layers.13.mlp.up_proj.weight
+Backbone trainable parameter: model.language_model.model.layers.13.mlp.down_proj.weight
+Backbone trainable parameter: model.language_model.model.layers.13.input_layernorm.weight
+Backbone trainable parameter: model.language_model.model.layers.13.post_attention_layernorm.weight
+Backbone trainable parameter: model.language_model.model.layers.14.self_attn.q_proj.weight
+Backbone trainable parameter: model.language_model.model.layers.14.self_attn.k_proj.weight
+Backbone trainable parameter: model.language_model.model.layers.14.self_attn.v_proj.weight
+Backbone trainable parameter: model.language_model.model.layers.14.self_attn.o_proj.weight
+Backbone trainable parameter: model.language_model.model.layers.14.self_attn.q_norm.weight
+Backbone trainable parameter: model.language_model.model.layers.14.self_attn.k_norm.weight
+Backbone trainable parameter: model.language_model.model.layers.14.mlp.gate_proj.weight
+Backbone trainable parameter: model.language_model.model.layers.14.mlp.up_proj.weight
+Backbone trainable parameter: model.language_model.model.layers.14.mlp.down_proj.weight
+Backbone trainable parameter: model.language_model.model.layers.14.input_layernorm.weight
+Backbone trainable parameter: model.language_model.model.layers.14.post_attention_layernorm.weight
+Backbone trainable parameter: model.language_model.model.layers.15.self_attn.q_proj.weight
+Backbone trainable parameter: model.language_model.model.layers.15.self_attn.k_proj.weight
+Backbone trainable parameter: model.language_model.model.layers.15.self_attn.v_proj.weight
+Backbone trainable parameter: model.language_model.model.layers.15.self_attn.o_proj.weight
+Backbone trainable parameter: model.language_model.model.layers.15.self_attn.q_norm.weight
+Backbone trainable parameter: model.language_model.model.layers.15.self_attn.k_norm.weight
+Backbone trainable parameter: model.language_model.model.layers.15.mlp.gate_proj.weight
+Backbone trainable parameter: model.language_model.model.layers.15.mlp.up_proj.weight
+Backbone trainable parameter: model.language_model.model.layers.15.mlp.down_proj.weight
+Backbone trainable parameter: model.language_model.model.layers.15.input_layernorm.weight
+Backbone trainable parameter: model.language_model.model.layers.15.post_attention_layernorm.weight
+Casting trainable parameter model.language_model.model.layers.12.self_attn.q_proj.weight to fp32
+Casting trainable parameter model.language_model.model.layers.12.self_attn.k_proj.weight to fp32
+Casting trainable parameter model.language_model.model.layers.12.self_attn.v_proj.weight to fp32
+Casting trainable parameter model.language_model.model.layers.12.self_attn.o_proj.weight to fp32
+Casting trainable parameter model.language_model.model.layers.12.self_attn.q_norm.weight to fp32
+Casting trainable parameter model.language_model.model.layers.12.self_attn.k_norm.weight to fp32
+Casting trainable parameter model.language_model.model.layers.12.mlp.gate_proj.weight to fp32
+Casting trainable parameter model.language_model.model.layers.12.mlp.up_proj.weight to fp32
+Casting trainable parameter model.language_model.model.layers.12.mlp.down_proj.weight to fp32
+Casting trainable parameter model.language_model.model.layers.12.input_layernorm.weight to fp32
+Casting trainable parameter model.language_model.model.layers.12.post_attention_layernorm.weight to fp32
+Casting trainable parameter model.language_model.model.layers.13.self_attn.q_proj.weight to fp32
+Casting trainable parameter model.language_model.model.layers.13.self_attn.k_proj.weight to fp32
+Casting trainable parameter model.language_model.model.layers.13.self_attn.v_proj.weight to fp32
+Casting trainable parameter model.language_model.model.layers.13.self_attn.o_proj.weight to fp32
+Casting trainable parameter model.language_model.model.layers.13.self_attn.q_norm.weight to fp32
+Casting trainable parameter model.language_model.model.layers.13.self_attn.k_norm.weight to fp32
+Casting trainable parameter model.language_model.model.layers.13.mlp.gate_proj.weight to fp32
+Casting trainable parameter model.language_model.model.layers.13.mlp.up_proj.weight to fp32
+Casting trainable parameter model.language_model.model.layers.13.mlp.down_proj.weight to fp32
+Casting trainable parameter model.language_model.model.layers.13.input_layernorm.weight to fp32
+Casting trainable parameter model.language_model.model.layers.13.post_attention_layernorm.weight to fp32
+Casting trainable parameter model.language_model.model.layers.14.self_attn.q_proj.weight to fp32
+Casting trainable parameter model.language_model.model.layers.14.self_attn.k_proj.weight to fp32
+Casting trainable parameter model.language_model.model.layers.14.self_attn.v_proj.weight to fp32
+Casting trainable parameter model.language_model.model.layers.14.self_attn.o_proj.weight to fp32
+Casting trainable parameter model.language_model.model.layers.14.self_attn.q_norm.weight to fp32
+Casting trainable parameter model.language_model.model.layers.14.self_attn.k_norm.weight to fp32
+Casting trainable parameter model.language_model.model.layers.14.mlp.gate_proj.weight to fp32
+Casting trainable parameter model.language_model.model.layers.14.mlp.up_proj.weight to fp32
+Casting trainable parameter model.language_model.model.layers.14.mlp.down_proj.weight to fp32
+Casting trainable parameter model.language_model.model.layers.14.input_layernorm.weight to fp32
+Casting trainable parameter model.language_model.model.layers.14.post_attention_layernorm.weight to fp32
+Casting trainable parameter model.language_model.model.layers.15.self_attn.q_proj.weight to fp32
+Casting trainable parameter model.language_model.model.layers.15.self_attn.k_proj.weight to fp32
+Casting trainable parameter model.language_model.model.layers.15.self_attn.v_proj.weight to fp32
+Casting trainable parameter model.language_model.model.layers.15.self_attn.o_proj.weight to fp32
+Casting trainable parameter model.language_model.model.layers.15.self_attn.q_norm.weight to fp32
+Casting trainable parameter model.language_model.model.layers.15.self_attn.k_norm.weight to fp32
+Casting trainable parameter model.language_model.model.layers.15.mlp.gate_proj.weight to fp32
+Casting trainable parameter model.language_model.model.layers.15.mlp.up_proj.weight to fp32
+Casting trainable parameter model.language_model.model.layers.15.mlp.down_proj.weight to fp32
+Casting trainable parameter model.language_model.model.layers.15.input_layernorm.weight to fp32
+Casting trainable parameter model.language_model.model.layers.15.post_attention_layernorm.weight to fp32
+/home/myeonghyeon_cho/3floor-thor-robocasa/groot/n16/upstream/gr00t/model/modules/dit.py:240: FutureWarning: Accessing config attribute `compute_dtype` directly via 'AlternateVLDiT' object attribute is deprecated. Please access 'compute_dtype' over 'AlternateVLDiT's config object instead, e.g. 'unet.config.compute_dtype'.
+  embedding_dim=self.inner_dim, compute_dtype=self.compute_dtype
+/home/myeonghyeon_cho/3floor-thor-robocasa/groot/n16/upstream/gr00t/model/modules/dit.py:271: FutureWarning: Accessing config attribute `output_dim` directly via 'AlternateVLDiT' object attribute is deprecated. Please access 'output_dim' over 'AlternateVLDiT's config object instead, e.g. 'unet.config.output_dim'.
+  self.proj_out_2 = nn.Linear(self.inner_dim, self.output_dim)
+Total number of DiT parameters:  1091722240
+Using AlternateVLDiT for diffusion model
+Tune action head projector: True
+Tune action head diffusion model: True
+Tune action head vlln: True
+`use_fast` is set to `True` but the image processor class does not have a fast version.  Falling back to the slow version.
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]Loading checkpoint shards:  50%|█████     | 1/2 [00:00<00:00,  2.89it/s]Loading checkpoint shards: 100%|██████████| 2/2 [00:00<00:00,  3.17it/s]Loading checkpoint shards: 100%|██████████| 2/2 [00:00<00:00,  3.12it/s]
+[robosuite WARNING] No private macro file found! (macros.py:57)
+[robosuite WARNING] It is recommended to use a private macro file (macros.py:58)
+[robosuite WARNING] To setup, run: python /home/myeonghyeon_cho/3floor-thor-robocasa/xiaomi/robosuite-src/robosuite/scripts/setup_macros.py (macros.py:59)
+[robosuite WARNING] Could not import robosuite_models. Some robots may not be available. If you want to use these robots, please install robosuite_models from source (https://github.com/ARISE-Initiative/robosuite_models) or through pip install. (__init__.py:30)
+[robosuite WARNING] Could not load the mink-based whole-body IK. Make sure you install related import properly (e.g. pip install mink==0.0.5), otherwise you will not be able to use the default IK controller setting for GR1 robot. (__init__.py:40)
+[robosuite WARNING] No private macro file found! (macros.py:28)
+[robosuite WARNING] It is recommended to use a private macro file (macros.py:29)
+[robosuite WARNING] To setup, run: python /home/myeonghyeon_cho/3floor-thor-robocasa/groot16-robocasa/upstream/external_dependencies/robocasa/robocasa/scripts/setup_macros.py (macros.py:30)
+[robosuite INFO] Loading controller configuration from: /home/myeonghyeon_cho/3floor-thor-robocasa/xiaomi/robosuite-src/robosuite/controllers/config/robots/default_pandaomron.json (composite_controller_factory.py:121)
+gr00t-robocasa th0.90 PnPCounterToCab_s000 True 419 53
+[robosuite INFO] Loading controller configuration from: /home/myeonghyeon_cho/3floor-thor-robocasa/xiaomi/robosuite-src/robosuite/controllers/config/robots/default_pandaomron.json (composite_controller_factory.py:121)
+gr00t-robocasa th0.90 PnPCabToCounter_s000 True 425 54
+[robosuite INFO] Loading controller configuration from: /home/myeonghyeon_cho/3floor-thor-robocasa/xiaomi/robosuite-src/robosuite/controllers/config/robots/default_pandaomron.json (composite_controller_factory.py:121)
+gr00t-robocasa th0.90 PnPCounterToSink_s000 False 700 88
+[robosuite INFO] Loading controller configuration from: /home/myeonghyeon_cho/3floor-thor-robocasa/xiaomi/robosuite-src/robosuite/controllers/config/robots/default_pandaomron.json (composite_controller_factory.py:121)
+gr00t-robocasa th0.90 PnPSinkToCounter_s000 True 315 40
+[robosuite INFO] Loading controller configuration from: /home/myeonghyeon_cho/3floor-thor-robocasa/xiaomi/robosuite-src/robosuite/controllers/config/robots/default_pandaomron.json (composite_controller_factory.py:121)
+gr00t-robocasa th0.90 PnPCounterToMicrowave_s000 True 579 73
+[robosuite INFO] Loading controller configuration from: /home/myeonghyeon_cho/3floor-thor-robocasa/xiaomi/robosuite-src/robosuite/controllers/config/robots/default_pandaomron.json (composite_controller_factory.py:121)
+gr00t-robocasa th0.90 PnPMicrowaveToCounter_s000 False 500 63
+[robosuite INFO] Loading controller configuration from: /home/myeonghyeon_cho/3floor-thor-robocasa/xiaomi/robosuite-src/robosuite/controllers/config/robots/default_pandaomron.json (composite_controller_factory.py:121)
+gr00t-robocasa th0.90 PnPCounterToStove_s000 False 500 63
+[robosuite INFO] Loading controller configuration from: /home/myeonghyeon_cho/3floor-thor-robocasa/xiaomi/robosuite-src/robosuite/controllers/config/robots/default_pandaomron.json (composite_controller_factory.py:121)
+gr00t-robocasa th0.90 PnPStoveToCounter_s000 True 207 26
+[robosuite INFO] Loading controller configuration from: /home/myeonghyeon_cho/3floor-thor-robocasa/xiaomi/robosuite-src/robosuite/controllers/config/robots/default_pandaomron.json (composite_controller_factory.py:121)
+gr00t-robocasa th0.90 OpenSingleDoor_s000 True 228 29
+[robosuite INFO] Loading controller configuration from: /home/myeonghyeon_cho/3floor-thor-robocasa/xiaomi/robosuite-src/robosuite/controllers/config/robots/default_pandaomron.json (composite_controller_factory.py:121)
+gr00t-robocasa th0.90 CloseSingleDoor_s000 True 228 29
+[robosuite INFO] Loading controller configuration from: /home/myeonghyeon_cho/3floor-thor-robocasa/xiaomi/robosuite-src/robosuite/controllers/config/robots/default_pandaomron.json (composite_controller_factory.py:121)
+gr00t-robocasa th0.90 OpenDoubleDoor_s000 True 741 93
+[robosuite INFO] Loading controller configuration from: /home/myeonghyeon_cho/3floor-thor-robocasa/xiaomi/robosuite-src/robosuite/controllers/config/robots/default_pandaomron.json (composite_controller_factory.py:121)
+gr00t-robocasa th0.90 CloseDoubleDoor_s000 True 386 49
+[robosuite INFO] Loading controller configuration from: /home/myeonghyeon_cho/3floor-thor-robocasa/xiaomi/robosuite-src/robosuite/controllers/config/robots/default_pandaomron.json (composite_controller_factory.py:121)
+gr00t-robocasa th0.90 OpenDrawer_s000 True 212 27
+[robosuite INFO] Loading controller configuration from: /home/myeonghyeon_cho/3floor-thor-robocasa/xiaomi/robosuite-src/robosuite/controllers/config/robots/default_pandaomron.json (composite_controller_factory.py:121)
+gr00t-robocasa th0.90 CloseDrawer_s000 True 181 23
+[robosuite INFO] Loading controller configuration from: /home/myeonghyeon_cho/3floor-thor-robocasa/xiaomi/robosuite-src/robosuite/controllers/config/robots/default_pandaomron.json (composite_controller_factory.py:121)
+gr00t-robocasa th0.90 TurnOnStove_s000 False 500 63
+[robosuite INFO] Loading controller configuration from: /home/myeonghyeon_cho/3floor-thor-robocasa/xiaomi/robosuite-src/robosuite/controllers/config/robots/default_pandaomron.json (composite_controller_factory.py:121)
+gr00t-robocasa th0.90 TurnOffStove_s000 False 500 63
+[robosuite INFO] Loading controller configuration from: /home/myeonghyeon_cho/3floor-thor-robocasa/xiaomi/robosuite-src/robosuite/controllers/config/robots/default_pandaomron.json (composite_controller_factory.py:121)
+gr00t-robocasa th0.90 TurnOnSinkFaucet_s000 False 500 63
+[robosuite INFO] Loading controller configuration from: /home/myeonghyeon_cho/3floor-thor-robocasa/xiaomi/robosuite-src/robosuite/controllers/config/robots/default_pandaomron.json (composite_controller_factory.py:121)
+gr00t-robocasa th0.90 TurnOffSinkFaucet_s000 True 237 30
+[robosuite INFO] Loading controller configuration from: /home/myeonghyeon_cho/3floor-thor-robocasa/xiaomi/robosuite-src/robosuite/controllers/config/robots/default_pandaomron.json (composite_controller_factory.py:121)
+gr00t-robocasa th0.90 TurnSinkSpout_s000 True 151 19
+[robosuite INFO] Loading controller configuration from: /home/myeonghyeon_cho/3floor-thor-robocasa/xiaomi/robosuite-src/robosuite/controllers/config/robots/default_pandaomron.json (composite_controller_factory.py:121)
+gr00t-robocasa th0.90 CoffeeSetupMug_s000 False 600 75
+[robosuite INFO] Loading controller configuration from: /home/myeonghyeon_cho/3floor-thor-robocasa/xiaomi/robosuite-src/robosuite/controllers/config/robots/default_pandaomron.json (composite_controller_factory.py:121)
+gr00t-robocasa th0.90 CoffeeServeMug_s000 True 316 40
+[robosuite INFO] Loading controller configuration from: /home/myeonghyeon_cho/3floor-thor-robocasa/xiaomi/robosuite-src/robosuite/controllers/config/robots/default_pandaomron.json (composite_controller_factory.py:121)
+gr00t-robocasa th0.90 CoffeePressButton_s000 True 137 18
+[robosuite INFO] Loading controller configuration from: /home/myeonghyeon_cho/3floor-thor-robocasa/xiaomi/robosuite-src/robosuite/controllers/config/robots/default_pandaomron.json (composite_controller_factory.py:121)
+gr00t-robocasa th0.90 TurnOnMicrowave_s000 True 307 39
+[robosuite INFO] Loading controller configuration from: /home/myeonghyeon_cho/3floor-thor-robocasa/xiaomi/robosuite-src/robosuite/controllers/config/robots/default_pandaomron.json (composite_controller_factory.py:121)
+gr00t-robocasa th0.90 TurnOffMicrowave_s000 True 198 25
+WARNING: mimicgen environments not imported since mimicgen is not installed!
+WARNING: ptxas not found. torch.compile may fail.
+  Install CUDA toolkit or set TRITON_PTXAS_PATH manually.
+Thor environment configured.
+  TRITON_PTXAS_PATH=<not set>
+  CUDA_HOME=<not set>
+  LD_LIBRARY_PATH=/home/myeonghyeon_cho/3floor-thor/groot/n16/upstream/.venv/lib/python3.12/site-packages/nvidia/cu13/lib:/home/myeonghyeon_cho/3floor-thor/groot/n16/upstream/.venv/lib/python3.12/site-packages/nvidia/cudnn/lib::/home/myeonghyeon_cho/3floor-thor/groot/n16/upstream/.venv/lib/python3.12/site-packages/torch/lib:
+Tune backbone llm: False
+Tune backbone visual: False
+Backbone trainable parameter: model.language_model.model.layers.12.self_attn.q_proj.weight
+Backbone trainable parameter: model.language_model.model.layers.12.self_attn.k_proj.weight
+Backbone trainable parameter: model.language_model.model.layers.12.self_attn.v_proj.weight
+Backbone trainable parameter: model.language_model.model.layers.12.self_attn.o_proj.weight
+Backbone trainable parameter: model.language_model.model.layers.12.self_attn.q_norm.weight
+Backbone trainable parameter: model.language_model.model.layers.12.self_attn.k_norm.weight
+Backbone trainable parameter: model.language_model.model.layers.12.mlp.gate_proj.weight
+Backbone trainable parameter: model.language_model.model.layers.12.mlp.up_proj.weight
+Backbone trainable parameter: model.language_model.model.layers.12.mlp.down_proj.weight
+Backbone trainable parameter: model.language_model.model.layers.12.input_layernorm.weight
+Backbone trainable parameter: model.language_model.model.layers.12.post_attention_layernorm.weight
+Backbone trainable parameter: model.language_model.model.layers.13.self_attn.q_proj.weight
+Backbone trainable parameter: model.language_model.model.layers.13.self_attn.k_proj.weight
+Backbone trainable parameter: model.language_model.model.layers.13.self_attn.v_proj.weight
+Backbone trainable parameter: model.language_model.model.layers.13.self_attn.o_proj.weight
+Backbone trainable parameter: model.language_model.model.layers.13.self_attn.q_norm.weight
+Backbone trainable parameter: model.language_model.model.layers.13.self_attn.k_norm.weight
+Backbone trainable parameter: model.language_model.model.layers.13.mlp.gate_proj.weight
+Backbone trainable parameter: model.language_model.model.layers.13.mlp.up_proj.weight
+Backbone trainable parameter: model.language_model.model.layers.13.mlp.down_proj.weight
+Backbone trainable parameter: model.language_model.model.layers.13.input_layernorm.weight
+Backbone trainable parameter: model.language_model.model.layers.13.post_attention_layernorm.weight
+Backbone trainable parameter: model.language_model.model.layers.14.self_attn.q_proj.weight
+Backbone trainable parameter: model.language_model.model.layers.14.self_attn.k_proj.weight
+Backbone trainable parameter: model.language_model.model.layers.14.self_attn.v_proj.weight
+Backbone trainable parameter: model.language_model.model.layers.14.self_attn.o_proj.weight
+Backbone trainable parameter: model.language_model.model.layers.14.self_attn.q_norm.weight
+Backbone trainable parameter: model.language_model.model.layers.14.self_attn.k_norm.weight
+Backbone trainable parameter: model.language_model.model.layers.14.mlp.gate_proj.weight
+Backbone trainable parameter: model.language_model.model.layers.14.mlp.up_proj.weight
+Backbone trainable parameter: model.language_model.model.layers.14.mlp.down_proj.weight
+Backbone trainable parameter: model.language_model.model.layers.14.input_layernorm.weight
+Backbone trainable parameter: model.language_model.model.layers.14.post_attention_layernorm.weight
+Backbone trainable parameter: model.language_model.model.layers.15.self_attn.q_proj.weight
+Backbone trainable parameter: model.language_model.model.layers.15.self_attn.k_proj.weight
+Backbone trainable parameter: model.language_model.model.layers.15.self_attn.v_proj.weight
+Backbone trainable parameter: model.language_model.model.layers.15.self_attn.o_proj.weight
+Backbone trainable parameter: model.language_model.model.layers.15.self_attn.q_norm.weight
+Backbone trainable parameter: model.language_model.model.layers.15.self_attn.k_norm.weight
+Backbone trainable parameter: model.language_model.model.layers.15.mlp.gate_proj.weight
+Backbone trainable parameter: model.language_model.model.layers.15.mlp.up_proj.weight
+Backbone trainable parameter: model.language_model.model.layers.15.mlp.down_proj.weight
+Backbone trainable parameter: model.language_model.model.layers.15.input_layernorm.weight
+Backbone trainable parameter: model.language_model.model.layers.15.post_attention_layernorm.weight
+Casting trainable parameter model.language_model.model.layers.12.self_attn.q_proj.weight to fp32
+Casting trainable parameter model.language_model.model.layers.12.self_attn.k_proj.weight to fp32
+Casting trainable parameter model.language_model.model.layers.12.self_attn.v_proj.weight to fp32
+Casting trainable parameter model.language_model.model.layers.12.self_attn.o_proj.weight to fp32
+Casting trainable parameter model.language_model.model.layers.12.self_attn.q_norm.weight to fp32
+Casting trainable parameter model.language_model.model.layers.12.self_attn.k_norm.weight to fp32
+Casting trainable parameter model.language_model.model.layers.12.mlp.gate_proj.weight to fp32
+Casting trainable parameter model.language_model.model.layers.12.mlp.up_proj.weight to fp32
+Casting trainable parameter model.language_model.model.layers.12.mlp.down_proj.weight to fp32
+Casting trainable parameter model.language_model.model.layers.12.input_layernorm.weight to fp32
+Casting trainable parameter model.language_model.model.layers.12.post_attention_layernorm.weight to fp32
+Casting trainable parameter model.language_model.model.layers.13.self_attn.q_proj.weight to fp32
+Casting trainable parameter model.language_model.model.layers.13.self_attn.k_proj.weight to fp32
+Casting trainable parameter model.language_model.model.layers.13.self_attn.v_proj.weight to fp32
+Casting trainable parameter model.language_model.model.layers.13.self_attn.o_proj.weight to fp32
+Casting trainable parameter model.language_model.model.layers.13.self_attn.q_norm.weight to fp32
+Casting trainable parameter model.language_model.model.layers.13.self_attn.k_norm.weight to fp32
+Casting trainable parameter model.language_model.model.layers.13.mlp.gate_proj.weight to fp32
+Casting trainable parameter model.language_model.model.layers.13.mlp.up_proj.weight to fp32
+Casting trainable parameter model.language_model.model.layers.13.mlp.down_proj.weight to fp32
+Casting trainable parameter model.language_model.model.layers.13.input_layernorm.weight to fp32
+Casting trainable parameter model.language_model.model.layers.13.post_attention_layernorm.weight to fp32
+Casting trainable parameter model.language_model.model.layers.14.self_attn.q_proj.weight to fp32
+Casting trainable parameter model.language_model.model.layers.14.self_attn.k_proj.weight to fp32
+Casting trainable parameter model.language_model.model.layers.14.self_attn.v_proj.weight to fp32
+Casting trainable parameter model.language_model.model.layers.14.self_attn.o_proj.weight to fp32
+Casting trainable parameter model.language_model.model.layers.14.self_attn.q_norm.weight to fp32
+Casting trainable parameter model.language_model.model.layers.14.self_attn.k_norm.weight to fp32
+Casting trainable parameter model.language_model.model.layers.14.mlp.gate_proj.weight to fp32
+Casting trainable parameter model.language_model.model.layers.14.mlp.up_proj.weight to fp32
+Casting trainable parameter model.language_model.model.layers.14.mlp.down_proj.weight to fp32
+Casting trainable parameter model.language_model.model.layers.14.input_layernorm.weight to fp32
+Casting trainable parameter model.language_model.model.layers.14.post_attention_layernorm.weight to fp32
+Casting trainable parameter model.language_model.model.layers.15.self_attn.q_proj.weight to fp32
+Casting trainable parameter model.language_model.model.layers.15.self_attn.k_proj.weight to fp32
+Casting trainable parameter model.language_model.model.layers.15.self_attn.v_proj.weight to fp32
+Casting trainable parameter model.language_model.model.layers.15.self_attn.o_proj.weight to fp32
+Casting trainable parameter model.language_model.model.layers.15.self_attn.q_norm.weight to fp32
+Casting trainable parameter model.language_model.model.layers.15.self_attn.k_norm.weight to fp32
+Casting trainable parameter model.language_model.model.layers.15.mlp.gate_proj.weight to fp32
+Casting trainable parameter model.language_model.model.layers.15.mlp.up_proj.weight to fp32
+Casting trainable parameter model.language_model.model.layers.15.mlp.down_proj.weight to fp32
+Casting trainable parameter model.language_model.model.layers.15.input_layernorm.weight to fp32
+Casting trainable parameter model.language_model.model.layers.15.post_attention_layernorm.weight to fp32
+/home/myeonghyeon_cho/3floor-thor-robocasa/groot/n16/upstream/gr00t/model/modules/dit.py:240: FutureWarning: Accessing config attribute `compute_dtype` directly via 'AlternateVLDiT' object attribute is deprecated. Please access 'compute_dtype' over 'AlternateVLDiT's config object instead, e.g. 'unet.config.compute_dtype'.
+  embedding_dim=self.inner_dim, compute_dtype=self.compute_dtype
+/home/myeonghyeon_cho/3floor-thor-robocasa/groot/n16/upstream/gr00t/model/modules/dit.py:271: FutureWarning: Accessing config attribute `output_dim` directly via 'AlternateVLDiT' object attribute is deprecated. Please access 'output_dim' over 'AlternateVLDiT's config object instead, e.g. 'unet.config.output_dim'.
+  self.proj_out_2 = nn.Linear(self.inner_dim, self.output_dim)
+Total number of DiT parameters:  1091722240
+Using AlternateVLDiT for diffusion model
+Tune action head projector: True
+Tune action head diffusion model: True
+Tune action head vlln: True
+`use_fast` is set to `True` but the image processor class does not have a fast version.  Falling back to the slow version.
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]Loading checkpoint shards:  50%|█████     | 1/2 [00:00<00:00,  3.15it/s]Loading checkpoint shards: 100%|██████████| 2/2 [00:00<00:00,  3.29it/s]Loading checkpoint shards: 100%|██████████| 2/2 [00:00<00:00,  3.26it/s]
+[robosuite WARNING] No private macro file found! (macros.py:57)
+[robosuite WARNING] It is recommended to use a private macro file (macros.py:58)
+[robosuite WARNING] To setup, run: python /home/myeonghyeon_cho/3floor-thor-robocasa/xiaomi/robosuite-src/robosuite/scripts/setup_macros.py (macros.py:59)
+[robosuite WARNING] Could not import robosuite_models. Some robots may not be available. If you want to use these robots, please install robosuite_models from source (https://github.com/ARISE-Initiative/robosuite_models) or through pip install. (__init__.py:30)
+[robosuite WARNING] Could not load the mink-based whole-body IK. Make sure you install related import properly (e.g. pip install mink==0.0.5), otherwise you will not be able to use the default IK controller setting for GR1 robot. (__init__.py:40)
+[robosuite WARNING] No private macro file found! (macros.py:28)
+[robosuite WARNING] It is recommended to use a private macro file (macros.py:29)
+[robosuite WARNING] To setup, run: python /home/myeonghyeon_cho/3floor-thor-robocasa/groot16-robocasa/upstream/external_dependencies/robocasa/robocasa/scripts/setup_macros.py (macros.py:30)
+[robosuite INFO] Loading controller configuration from: /home/myeonghyeon_cho/3floor-thor-robocasa/xiaomi/robosuite-src/robosuite/controllers/config/robots/default_pandaomron.json (composite_controller_factory.py:121)
+gr00t-robocasa th0.88 PnPCounterToCab_s000 False 500 63
+[robosuite INFO] Loading controller configuration from: /home/myeonghyeon_cho/3floor-thor-robocasa/xiaomi/robosuite-src/robosuite/controllers/config/robots/default_pandaomron.json (composite_controller_factory.py:121)
+gr00t-robocasa th0.88 PnPCabToCounter_s000 False 500 63
+[robosuite INFO] Loading controller configuration from: /home/myeonghyeon_cho/3floor-thor-robocasa/xiaomi/robosuite-src/robosuite/controllers/config/robots/default_pandaomron.json (composite_controller_factory.py:121)
+gr00t-robocasa th0.88 PnPCounterToSink_s000 False 700 88
+[robosuite INFO] Loading controller configuration from: /home/myeonghyeon_cho/3floor-thor-robocasa/xiaomi/robosuite-src/robosuite/controllers/config/robots/default_pandaomron.json (composite_controller_factory.py:121)
+gr00t-robocasa th0.88 PnPSinkToCounter_s000 True 242 31
+[robosuite INFO] Loading controller configuration from: /home/myeonghyeon_cho/3floor-thor-robocasa/xiaomi/robosuite-src/robosuite/controllers/config/robots/default_pandaomron.json (composite_controller_factory.py:121)
+gr00t-robocasa th0.88 PnPCounterToMicrowave_s000 False 600 75
+[robosuite INFO] Loading controller configuration from: /home/myeonghyeon_cho/3floor-thor-robocasa/xiaomi/robosuite-src/robosuite/controllers/config/robots/default_pandaomron.json (composite_controller_factory.py:121)
+gr00t-robocasa th0.88 PnPMicrowaveToCounter_s000 False 500 63
+[robosuite INFO] Loading controller configuration from: /home/myeonghyeon_cho/3floor-thor-robocasa/xiaomi/robosuite-src/robosuite/controllers/config/robots/default_pandaomron.json (composite_controller_factory.py:121)
+gr00t-robocasa th0.88 PnPCounterToStove_s000 False 500 63
+[robosuite INFO] Loading controller configuration from: /home/myeonghyeon_cho/3floor-thor-robocasa/xiaomi/robosuite-src/robosuite/controllers/config/robots/default_pandaomron.json (composite_controller_factory.py:121)
+gr00t-robocasa th0.88 PnPStoveToCounter_s000 True 260 33
+[robosuite INFO] Loading controller configuration from: /home/myeonghyeon_cho/3floor-thor-robocasa/xiaomi/robosuite-src/robosuite/controllers/config/robots/default_pandaomron.json (composite_controller_factory.py:121)
+gr00t-robocasa th0.88 OpenSingleDoor_s000 True 222 28
+[robosuite INFO] Loading controller configuration from: /home/myeonghyeon_cho/3floor-thor-robocasa/xiaomi/robosuite-src/robosuite/controllers/config/robots/default_pandaomron.json (composite_controller_factory.py:121)
+gr00t-robocasa th0.88 CloseSingleDoor_s000 True 241 31
+[robosuite INFO] Loading controller configuration from: /home/myeonghyeon_cho/3floor-thor-robocasa/xiaomi/robosuite-src/robosuite/controllers/config/robots/default_pandaomron.json (composite_controller_factory.py:121)
+gr00t-robocasa th0.88 OpenDoubleDoor_s000 True 733 92
+[robosuite INFO] Loading controller configuration from: /home/myeonghyeon_cho/3floor-thor-robocasa/xiaomi/robosuite-src/robosuite/controllers/config/robots/default_pandaomron.json (composite_controller_factory.py:121)
+gr00t-robocasa th0.88 CloseDoubleDoor_s000 True 396 50
+[robosuite INFO] Loading controller configuration from: /home/myeonghyeon_cho/3floor-thor-robocasa/xiaomi/robosuite-src/robosuite/controllers/config/robots/default_pandaomron.json (composite_controller_factory.py:121)
+gr00t-robocasa th0.88 OpenDrawer_s000 True 196 25
+[robosuite INFO] Loading controller configuration from: /home/myeonghyeon_cho/3floor-thor-robocasa/xiaomi/robosuite-src/robosuite/controllers/config/robots/default_pandaomron.json (composite_controller_factory.py:121)
+gr00t-robocasa th0.88 CloseDrawer_s000 True 182 23
+[robosuite INFO] Loading controller configuration from: /home/myeonghyeon_cho/3floor-thor-robocasa/xiaomi/robosuite-src/robosuite/controllers/config/robots/default_pandaomron.json (composite_controller_factory.py:121)
+gr00t-robocasa th0.88 TurnOnStove_s000 False 500 63
+[robosuite INFO] Loading controller configuration from: /home/myeonghyeon_cho/3floor-thor-robocasa/xiaomi/robosuite-src/robosuite/controllers/config/robots/default_pandaomron.json (composite_controller_factory.py:121)
+gr00t-robocasa th0.88 TurnOffStove_s000 False 500 63
+[robosuite INFO] Loading controller configuration from: /home/myeonghyeon_cho/3floor-thor-robocasa/xiaomi/robosuite-src/robosuite/controllers/config/robots/default_pandaomron.json (composite_controller_factory.py:121)
+gr00t-robocasa th0.88 TurnOnSinkFaucet_s000 True 311 39
+[robosuite INFO] Loading controller configuration from: /home/myeonghyeon_cho/3floor-thor-robocasa/xiaomi/robosuite-src/robosuite/controllers/config/robots/default_pandaomron.json (composite_controller_factory.py:121)
+gr00t-robocasa th0.88 TurnOffSinkFaucet_s000 True 272 34
+[robosuite INFO] Loading controller configuration from: /home/myeonghyeon_cho/3floor-thor-robocasa/xiaomi/robosuite-src/robosuite/controllers/config/robots/default_pandaomron.json (composite_controller_factory.py:121)
+gr00t-robocasa th0.88 TurnSinkSpout_s000 True 155 20
+[robosuite INFO] Loading controller configuration from: /home/myeonghyeon_cho/3floor-thor-robocasa/xiaomi/robosuite-src/robosuite/controllers/config/robots/default_pandaomron.json (composite_controller_factory.py:121)
+gr00t-robocasa th0.88 CoffeeSetupMug_s000 False 600 75
+[robosuite INFO] Loading controller configuration from: /home/myeonghyeon_cho/3floor-thor-robocasa/xiaomi/robosuite-src/robosuite/controllers/config/robots/default_pandaomron.json (composite_controller_factory.py:121)
+gr00t-robocasa th0.88 CoffeeServeMug_s000 True 308 39
+[robosuite INFO] Loading controller configuration from: /home/myeonghyeon_cho/3floor-thor-robocasa/xiaomi/robosuite-src/robosuite/controllers/config/robots/default_pandaomron.json (composite_controller_factory.py:121)
+gr00t-robocasa th0.88 CoffeePressButton_s000 True 237 30
+[robosuite INFO] Loading controller configuration from: /home/myeonghyeon_cho/3floor-thor-robocasa/xiaomi/robosuite-src/robosuite/controllers/config/robots/default_pandaomron.json (composite_controller_factory.py:121)
+gr00t-robocasa th0.88 TurnOnMicrowave_s000 True 320 40
+[robosuite INFO] Loading controller configuration from: /home/myeonghyeon_cho/3floor-thor-robocasa/xiaomi/robosuite-src/robosuite/controllers/config/robots/default_pandaomron.json (composite_controller_factory.py:121)
+gr00t-robocasa th0.88 TurnOffMicrowave_s000 True 215 27
+WARNING: mimicgen environments not imported since mimicgen is not installed!
+WARNING: ptxas not found. torch.compile may fail.
+  Install CUDA toolkit or set TRITON_PTXAS_PATH manually.
+Thor environment configured.
+  TRITON_PTXAS_PATH=<not set>
+  CUDA_HOME=<not set>
+  LD_LIBRARY_PATH=/home/myeonghyeon_cho/3floor-thor/groot/n16/upstream/.venv/lib/python3.12/site-packages/nvidia/cu13/lib:/home/myeonghyeon_cho/3floor-thor/groot/n16/upstream/.venv/lib/python3.12/site-packages/nvidia/cudnn/lib::/home/myeonghyeon_cho/3floor-thor/groot/n16/upstream/.venv/lib/python3.12/site-packages/torch/lib:
+Tune backbone llm: False
+Tune backbone visual: False
+Backbone trainable parameter: model.language_model.model.layers.12.self_attn.q_proj.weight
+Backbone trainable parameter: model.language_model.model.layers.12.self_attn.k_proj.weight
+Backbone trainable parameter: model.language_model.model.layers.12.self_attn.v_proj.weight
+Backbone trainable parameter: model.language_model.model.layers.12.self_attn.o_proj.weight
+Backbone trainable parameter: model.language_model.model.layers.12.self_attn.q_norm.weight
+Backbone trainable parameter: model.language_model.model.layers.12.self_attn.k_norm.weight
+Backbone trainable parameter: model.language_model.model.layers.12.mlp.gate_proj.weight
+Backbone trainable parameter: model.language_model.model.layers.12.mlp.up_proj.weight
+Backbone trainable parameter: model.language_model.model.layers.12.mlp.down_proj.weight
+Backbone trainable parameter: model.language_model.model.layers.12.input_layernorm.weight
+Backbone trainable parameter: model.language_model.model.layers.12.post_attention_layernorm.weight
+Backbone trainable parameter: model.language_model.model.layers.13.self_attn.q_proj.weight
+Backbone trainable parameter: model.language_model.model.layers.13.self_attn.k_proj.weight
+Backbone trainable parameter: model.language_model.model.layers.13.self_attn.v_proj.weight
+Backbone trainable parameter: model.language_model.model.layers.13.self_attn.o_proj.weight
+Backbone trainable parameter: model.language_model.model.layers.13.self_attn.q_norm.weight
+Backbone trainable parameter: model.language_model.model.layers.13.self_attn.k_norm.weight
+Backbone trainable parameter: model.language_model.model.layers.13.mlp.gate_proj.weight
+Backbone trainable parameter: model.language_model.model.layers.13.mlp.up_proj.weight
+Backbone trainable parameter: model.language_model.model.layers.13.mlp.down_proj.weight
+Backbone trainable parameter: model.language_model.model.layers.13.input_layernorm.weight
+Backbone trainable parameter: model.language_model.model.layers.13.post_attention_layernorm.weight
+Backbone trainable parameter: model.language_model.model.layers.14.self_attn.q_proj.weight
+Backbone trainable parameter: model.language_model.model.layers.14.self_attn.k_proj.weight
+Backbone trainable parameter: model.language_model.model.layers.14.self_attn.v_proj.weight
+Backbone trainable parameter: model.language_model.model.layers.14.self_attn.o_proj.weight
+Backbone trainable parameter: model.language_model.model.layers.14.self_attn.q_norm.weight
+Backbone trainable parameter: model.language_model.model.layers.14.self_attn.k_norm.weight
+Backbone trainable parameter: model.language_model.model.layers.14.mlp.gate_proj.weight
+Backbone trainable parameter: model.language_model.model.layers.14.mlp.up_proj.weight
+Backbone trainable parameter: model.language_model.model.layers.14.mlp.down_proj.weight
+Backbone trainable parameter: model.language_model.model.layers.14.input_layernorm.weight
+Backbone trainable parameter: model.language_model.model.layers.14.post_attention_layernorm.weight
+Backbone trainable parameter: model.language_model.model.layers.15.self_attn.q_proj.weight
+Backbone trainable parameter: model.language_model.model.layers.15.self_attn.k_proj.weight
+Backbone trainable parameter: model.language_model.model.layers.15.self_attn.v_proj.weight
+Backbone trainable parameter: model.language_model.model.layers.15.self_attn.o_proj.weight
+Backbone trainable parameter: model.language_model.model.layers.15.self_attn.q_norm.weight
+Backbone trainable parameter: model.language_model.model.layers.15.self_attn.k_norm.weight
+Backbone trainable parameter: model.language_model.model.layers.15.mlp.gate_proj.weight
+Backbone trainable parameter: model.language_model.model.layers.15.mlp.up_proj.weight
+Backbone trainable parameter: model.language_model.model.layers.15.mlp.down_proj.weight
+Backbone trainable parameter: model.language_model.model.layers.15.input_layernorm.weight
+Backbone trainable parameter: model.language_model.model.layers.15.post_attention_layernorm.weight
+Casting trainable parameter model.language_model.model.layers.12.self_attn.q_proj.weight to fp32
+Casting trainable parameter model.language_model.model.layers.12.self_attn.k_proj.weight to fp32
+Casting trainable parameter model.language_model.model.layers.12.self_attn.v_proj.weight to fp32
+Casting trainable parameter model.language_model.model.layers.12.self_attn.o_proj.weight to fp32
+Casting trainable parameter model.language_model.model.layers.12.self_attn.q_norm.weight to fp32
+Casting trainable parameter model.language_model.model.layers.12.self_attn.k_norm.weight to fp32
+Casting trainable parameter model.language_model.model.layers.12.mlp.gate_proj.weight to fp32
+Casting trainable parameter model.language_model.model.layers.12.mlp.up_proj.weight to fp32
+Casting trainable parameter model.language_model.model.layers.12.mlp.down_proj.weight to fp32
+Casting trainable parameter model.language_model.model.layers.12.input_layernorm.weight to fp32
+Casting trainable parameter model.language_model.model.layers.12.post_attention_layernorm.weight to fp32
+Casting trainable parameter model.language_model.model.layers.13.self_attn.q_proj.weight to fp32
+Casting trainable parameter model.language_model.model.layers.13.self_attn.k_proj.weight to fp32
+Casting trainable parameter model.language_model.model.layers.13.self_attn.v_proj.weight to fp32
+Casting trainable parameter model.language_model.model.layers.13.self_attn.o_proj.weight to fp32
+Casting trainable parameter model.language_model.model.layers.13.self_attn.q_norm.weight to fp32
+Casting trainable parameter model.language_model.model.layers.13.self_attn.k_norm.weight to fp32
+Casting trainable parameter model.language_model.model.layers.13.mlp.gate_proj.weight to fp32
+Casting trainable parameter model.language_model.model.layers.13.mlp.up_proj.weight to fp32
+Casting trainable parameter model.language_model.model.layers.13.mlp.down_proj.weight to fp32
+Casting trainable parameter model.language_model.model.layers.13.input_layernorm.weight to fp32
+Casting trainable parameter model.language_model.model.layers.13.post_attention_layernorm.weight to fp32
+Casting trainable parameter model.language_model.model.layers.14.self_attn.q_proj.weight to fp32
+Casting trainable parameter model.language_model.model.layers.14.self_attn.k_proj.weight to fp32
+Casting trainable parameter model.language_model.model.layers.14.self_attn.v_proj.weight to fp32
+Casting trainable parameter model.language_model.model.layers.14.self_attn.o_proj.weight to fp32
+Casting trainable parameter model.language_model.model.layers.14.self_attn.q_norm.weight to fp32
+Casting trainable parameter model.language_model.model.layers.14.self_attn.k_norm.weight to fp32
+Casting trainable parameter model.language_model.model.layers.14.mlp.gate_proj.weight to fp32
+Casting trainable parameter model.language_model.model.layers.14.mlp.up_proj.weight to fp32
+Casting trainable parameter model.language_model.model.layers.14.mlp.down_proj.weight to fp32
+Casting trainable parameter model.language_model.model.layers.14.input_layernorm.weight to fp32
+Casting trainable parameter model.language_model.model.layers.14.post_attention_layernorm.weight to fp32
+Casting trainable parameter model.language_model.model.layers.15.self_attn.q_proj.weight to fp32
+Casting trainable parameter model.language_model.model.layers.15.self_attn.k_proj.weight to fp32
+Casting trainable parameter model.language_model.model.layers.15.self_attn.v_proj.weight to fp32
+Casting trainable parameter model.language_model.model.layers.15.self_attn.o_proj.weight to fp32
+Casting trainable parameter model.language_model.model.layers.15.self_attn.q_norm.weight to fp32
+Casting trainable parameter model.language_model.model.layers.15.self_attn.k_norm.weight to fp32
+Casting trainable parameter model.language_model.model.layers.15.mlp.gate_proj.weight to fp32
+Casting trainable parameter model.language_model.model.layers.15.mlp.up_proj.weight to fp32
+Casting trainable parameter model.language_model.model.layers.15.mlp.down_proj.weight to fp32
+Casting trainable parameter model.language_model.model.layers.15.input_layernorm.weight to fp32
+Casting trainable parameter model.language_model.model.layers.15.post_attention_layernorm.weight to fp32
+/home/myeonghyeon_cho/3floor-thor-robocasa/groot/n16/upstream/gr00t/model/modules/dit.py:240: FutureWarning: Accessing config attribute `compute_dtype` directly via 'AlternateVLDiT' object attribute is deprecated. Please access 'compute_dtype' over 'AlternateVLDiT's config object instead, e.g. 'unet.config.compute_dtype'.
+  embedding_dim=self.inner_dim, compute_dtype=self.compute_dtype
+/home/myeonghyeon_cho/3floor-thor-robocasa/groot/n16/upstream/gr00t/model/modules/dit.py:271: FutureWarning: Accessing config attribute `output_dim` directly via 'AlternateVLDiT' object attribute is deprecated. Please access 'output_dim' over 'AlternateVLDiT's config object instead, e.g. 'unet.config.output_dim'.
+  self.proj_out_2 = nn.Linear(self.inner_dim, self.output_dim)
+Total number of DiT parameters:  1091722240
+Using AlternateVLDiT for diffusion model
+Tune action head projector: True
+Tune action head diffusion model: True
+Tune action head vlln: True
+`use_fast` is set to `True` but the image processor class does not have a fast version.  Falling back to the slow version.
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]Loading checkpoint shards:  50%|█████     | 1/2 [00:00<00:00,  2.63it/s]Loading checkpoint shards: 100%|██████████| 2/2 [00:00<00:00,  3.06it/s]Loading checkpoint shards: 100%|██████████| 2/2 [00:00<00:00,  2.99it/s]
+[robosuite WARNING] No private macro file found! (macros.py:57)
+[robosuite WARNING] It is recommended to use a private macro file (macros.py:58)
+[robosuite WARNING] To setup, run: python /home/myeonghyeon_cho/3floor-thor-robocasa/xiaomi/robosuite-src/robosuite/scripts/setup_macros.py (macros.py:59)
+[robosuite WARNING] Could not import robosuite_models. Some robots may not be available. If you want to use these robots, please install robosuite_models from source (https://github.com/ARISE-Initiative/robosuite_models) or through pip install. (__init__.py:30)
+[robosuite WARNING] Could not load the mink-based whole-body IK. Make sure you install related import properly (e.g. pip install mink==0.0.5), otherwise you will not be able to use the default IK controller setting for GR1 robot. (__init__.py:40)
+[robosuite WARNING] No private macro file found! (macros.py:28)
+[robosuite WARNING] It is recommended to use a private macro file (macros.py:29)
+[robosuite WARNING] To setup, run: python /home/myeonghyeon_cho/3floor-thor-robocasa/groot16-robocasa/upstream/external_dependencies/robocasa/robocasa/scripts/setup_macros.py (macros.py:30)
+[robosuite INFO] Loading controller configuration from: /home/myeonghyeon_cho/3floor-thor-robocasa/xiaomi/robosuite-src/robosuite/controllers/config/robots/default_pandaomron.json (composite_controller_factory.py:121)
+gr00t-robocasa th0.86 PnPCounterToCab_s000 True 221 28
+[robosuite INFO] Loading controller configuration from: /home/myeonghyeon_cho/3floor-thor-robocasa/xiaomi/robosuite-src/robosuite/controllers/config/robots/default_pandaomron.json (composite_controller_factory.py:121)
+gr00t-robocasa th0.86 PnPCabToCounter_s000 False 500 63
+[robosuite INFO] Loading controller configuration from: /home/myeonghyeon_cho/3floor-thor-robocasa/xiaomi/robosuite-src/robosuite/controllers/config/robots/default_pandaomron.json (composite_controller_factory.py:121)
+gr00t-robocasa th0.86 PnPCounterToSink_s000 False 700 88
+[robosuite INFO] Loading controller configuration from: /home/myeonghyeon_cho/3floor-thor-robocasa/xiaomi/robosuite-src/robosuite/controllers/config/robots/default_pandaomron.json (composite_controller_factory.py:121)
+gr00t-robocasa th0.86 PnPSinkToCounter_s000 True 273 35
+[robosuite INFO] Loading controller configuration from: /home/myeonghyeon_cho/3floor-thor-robocasa/xiaomi/robosuite-src/robosuite/controllers/config/robots/default_pandaomron.json (composite_controller_factory.py:121)
+gr00t-robocasa th0.86 PnPCounterToMicrowave_s000 False 600 75
+[robosuite INFO] Loading controller configuration from: /home/myeonghyeon_cho/3floor-thor-robocasa/xiaomi/robosuite-src/robosuite/controllers/config/robots/default_pandaomron.json (composite_controller_factory.py:121)
+gr00t-robocasa th0.86 PnPMicrowaveToCounter_s000 True 50 7
+[robosuite INFO] Loading controller configuration from: /home/myeonghyeon_cho/3floor-thor-robocasa/xiaomi/robosuite-src/robosuite/controllers/config/robots/default_pandaomron.json (composite_controller_factory.py:121)
+gr00t-robocasa th0.86 PnPCounterToStove_s000 False 500 63
+[robosuite INFO] Loading controller configuration from: /home/myeonghyeon_cho/3floor-thor-robocasa/xiaomi/robosuite-src/robosuite/controllers/config/robots/default_pandaomron.json (composite_controller_factory.py:121)
+gr00t-robocasa th0.86 PnPStoveToCounter_s000 True 206 26
+[robosuite INFO] Loading controller configuration from: /home/myeonghyeon_cho/3floor-thor-robocasa/xiaomi/robosuite-src/robosuite/controllers/config/robots/default_pandaomron.json (composite_controller_factory.py:121)
+gr00t-robocasa th0.86 OpenSingleDoor_s000 True 235 30
+[robosuite INFO] Loading controller configuration from: /home/myeonghyeon_cho/3floor-thor-robocasa/xiaomi/robosuite-src/robosuite/controllers/config/robots/default_pandaomron.json (composite_controller_factory.py:121)
+gr00t-robocasa th0.86 CloseSingleDoor_s000 True 244 31
+[robosuite INFO] Loading controller configuration from: /home/myeonghyeon_cho/3floor-thor-robocasa/xiaomi/robosuite-src/robosuite/controllers/config/robots/default_pandaomron.json (composite_controller_factory.py:121)
+gr00t-robocasa th0.86 OpenDoubleDoor_s000 True 743 93
+[robosuite INFO] Loading controller configuration from: /home/myeonghyeon_cho/3floor-thor-robocasa/xiaomi/robosuite-src/robosuite/controllers/config/robots/default_pandaomron.json (composite_controller_factory.py:121)
+gr00t-robocasa th0.86 CloseDoubleDoor_s000 True 374 47
+[robosuite INFO] Loading controller configuration from: /home/myeonghyeon_cho/3floor-thor-robocasa/xiaomi/robosuite-src/robosuite/controllers/config/robots/default_pandaomron.json (composite_controller_factory.py:121)
+gr00t-robocasa th0.86 OpenDrawer_s000 True 192 24
+[robosuite INFO] Loading controller configuration from: /home/myeonghyeon_cho/3floor-thor-robocasa/xiaomi/robosuite-src/robosuite/controllers/config/robots/default_pandaomron.json (composite_controller_factory.py:121)
+gr00t-robocasa th0.86 CloseDrawer_s000 True 188 24
+[robosuite INFO] Loading controller configuration from: /home/myeonghyeon_cho/3floor-thor-robocasa/xiaomi/robosuite-src/robosuite/controllers/config/robots/default_pandaomron.json (composite_controller_factory.py:121)
+gr00t-robocasa th0.86 TurnOnStove_s000 False 500 63
+[robosuite INFO] Loading controller configuration from: /home/myeonghyeon_cho/3floor-thor-robocasa/xiaomi/robosuite-src/robosuite/controllers/config/robots/default_pandaomron.json (composite_controller_factory.py:121)
+gr00t-robocasa th0.86 TurnOffStove_s000 False 500 63
+[robosuite INFO] Loading controller configuration from: /home/myeonghyeon_cho/3floor-thor-robocasa/xiaomi/robosuite-src/robosuite/controllers/config/robots/default_pandaomron.json (composite_controller_factory.py:121)
+gr00t-robocasa th0.86 TurnOnSinkFaucet_s000 False 500 63
+[robosuite INFO] Loading controller configuration from: /home/myeonghyeon_cho/3floor-thor-robocasa/xiaomi/robosuite-src/robosuite/controllers/config/robots/default_pandaomron.json (composite_controller_factory.py:121)
+gr00t-robocasa th0.86 TurnOffSinkFaucet_s000 True 496 62
+[robosuite INFO] Loading controller configuration from: /home/myeonghyeon_cho/3floor-thor-robocasa/xiaomi/robosuite-src/robosuite/controllers/config/robots/default_pandaomron.json (composite_controller_factory.py:121)
+gr00t-robocasa th0.86 TurnSinkSpout_s000 True 131 17
+[robosuite INFO] Loading controller configuration from: /home/myeonghyeon_cho/3floor-thor-robocasa/xiaomi/robosuite-src/robosuite/controllers/config/robots/default_pandaomron.json (composite_controller_factory.py:121)
+gr00t-robocasa th0.86 CoffeeSetupMug_s000 True 263 33
+[robosuite INFO] Loading controller configuration from: /home/myeonghyeon_cho/3floor-thor-robocasa/xiaomi/robosuite-src/robosuite/controllers/config/robots/default_pandaomron.json (composite_controller_factory.py:121)
+gr00t-robocasa th0.86 CoffeeServeMug_s000 True 357 45
+[robosuite INFO] Loading controller configuration from: /home/myeonghyeon_cho/3floor-thor-robocasa/xiaomi/robosuite-src/robosuite/controllers/config/robots/default_pandaomron.json (composite_controller_factory.py:121)
+gr00t-robocasa th0.86 CoffeePressButton_s000 True 134 17
+[robosuite INFO] Loading controller configuration from: /home/myeonghyeon_cho/3floor-thor-robocasa/xiaomi/robosuite-src/robosuite/controllers/config/robots/default_pandaomron.json (composite_controller_factory.py:121)
+gr00t-robocasa th0.86 TurnOnMicrowave_s000 True 385 49
+[robosuite INFO] Loading controller configuration from: /home/myeonghyeon_cho/3floor-thor-robocasa/xiaomi/robosuite-src/robosuite/controllers/config/robots/default_pandaomron.json (composite_controller_factory.py:121)
+gr00t-robocasa th0.86 TurnOffMicrowave_s000 True 230 29
+WARNING: mimicgen environments not imported since mimicgen is not installed!
+WARNING: Nan, Inf or huge value in QACC at DOF 54. The simulation is unstable. Time = 2.9720.
+

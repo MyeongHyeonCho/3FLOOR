@@ -1,0 +1,25 @@
+{
+ "name": "S1",
+ "family": "S",
+ "steps": 1,
+ "saved_nominal": 0.9,
+ "mode": "eager",
+ "gpu_state_at_start": {
+  "gpu": 1,
+  "util": 0,
+  "own_sm": 0,
+  "util_excl_self": 0,
+  "used_mb": 38058,
+  "total_mb": 48935,
+  "free_mb": 10346,
+  "free_incl_self_mb": 18240,
+  "other_procs": [
+   {
+    "pid": 3764909,
+    "mem_mb": 30148,
+    "user": "sbkim"
+   }
+  ],
+  "time": "2026-12-04T19:13:28"
+ }
+}

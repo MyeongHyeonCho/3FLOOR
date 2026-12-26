@@ -1,0 +1,196 @@
+WARNING: ptxas not found. torch.compile may fail.
+  Install CUDA toolkit or set TRITON_PTXAS_PATH manually.
+Thor environment configured.
+  TRITON_PTXAS_PATH=<not set>
+  CUDA_HOME=<not set>
+  LD_LIBRARY_PATH=/home/myeonghyeon_cho/3floor-thor-robocasa/env-xr/lib/python3.12/site-packages/nvidia/cu13/lib:/home/myeonghyeon_cho/3floor-thor-robocasa/env-xr/lib/python3.12/site-packages/nvidia/cudnn/lib::/home/myeonghyeon_cho/3floor-thor-robocasa/env-xr/lib/python3.12/site-packages/torch/lib:
+You are attempting to use Flash Attention 2 without specifying a torch dtype. This might lead to unexpected behaviour
+Loading checkpoint shards:   0%|          | 0/3 [00:00<?, ?it/s]Loading checkpoint shards:  67%|██████▋   | 2/3 [00:00<00:00, 10.76it/s]Loading checkpoint shards: 100%|██████████| 3/3 [00:00<00:00, 15.82it/s]
+[robosuite WARNING] No private macro file found! (macros.py:57)
+2026-12-06 18:19:09,802 WARNING No private macro file found!
+[robosuite WARNING] It is recommended to use a private macro file (macros.py:58)
+2026-12-06 18:19:09,802 WARNING It is recommended to use a private macro file
+[robosuite WARNING] To setup, run: python /home/myeonghyeon_cho/3floor-thor-robocasa/xiaomi/robosuite-src/robosuite/scripts/setup_macros.py (macros.py:59)
+2026-12-06 18:19:09,802 WARNING To setup, run: python /home/myeonghyeon_cho/3floor-thor-robocasa/xiaomi/robosuite-src/robosuite/scripts/setup_macros.py
+2026-12-06 18:19:09,842 INFO No OpenGL_accelerate module loaded: No module named 'OpenGL_accelerate'
+[robosuite WARNING] Could not import robosuite_models. Some robots may not be available. If you want to use these robots, please install robosuite_models from source (https://github.com/ARISE-Initiative/robosuite_models) or through pip install. (__init__.py:30)
+2026-12-06 18:19:10,143 WARNING Could not import robosuite_models. Some robots may not be available. If you want to use these robots, please install robosuite_models from source (https://github.com/ARISE-Initiative/robosuite_models) or through pip install.
+[robosuite WARNING] Could not load the mink-based whole-body IK. Make sure you install related import properly (e.g. pip install mink==0.0.5), otherwise you will not be able to use the default IK controller setting for GR1 robot. (__init__.py:40)
+2026-12-06 18:19:10,146 WARNING Could not load the mink-based whole-body IK. Make sure you install related import properly (e.g. pip install mink==0.0.5), otherwise you will not be able to use the default IK controller setting for GR1 robot.
+[robosuite WARNING] No private macro file found! (macros.py:28)
+2026-12-06 18:19:10,152 WARNING No private macro file found!
+[robosuite WARNING] It is recommended to use a private macro file (macros.py:29)
+2026-12-06 18:19:10,152 WARNING It is recommended to use a private macro file
+[robosuite WARNING] To setup, run: python /home/myeonghyeon_cho/3floor-thor-robocasa/xiaomi/sim-source/robocasa/scripts/setup_macros.py (macros.py:30)
+2026-12-06 18:19:10,152 WARNING To setup, run: python /home/myeonghyeon_cho/3floor-thor-robocasa/xiaomi/sim-source/robocasa/scripts/setup_macros.py
+[robosuite INFO] Loading controller configuration from: /home/myeonghyeon_cho/3floor-thor-robocasa/xiaomi/robosuite-src/robosuite/controllers/config/robots/default_pandaomron.json (composite_controller_factory.py:121)
+2026-12-06 18:19:11,035 INFO Loading controller configuration from: /home/myeonghyeon_cho/3floor-thor-robocasa/xiaomi/robosuite-src/robosuite/controllers/config/robots/default_pandaomron.json
+xiaomi-robocasa th0.76 PnPCounterToCab_s000 True 211 22
+[robosuite INFO] Loading controller configuration from: /home/myeonghyeon_cho/3floor-thor-robocasa/xiaomi/robosuite-src/robosuite/controllers/config/robots/default_pandaomron.json (composite_controller_factory.py:121)
+2026-12-06 18:19:36,349 INFO Loading controller configuration from: /home/myeonghyeon_cho/3floor-thor-robocasa/xiaomi/robosuite-src/robosuite/controllers/config/robots/default_pandaomron.json
+xiaomi-robocasa th0.76 PnPCabToCounter_s000 True 333 34
+[robosuite INFO] Loading controller configuration from: /home/myeonghyeon_cho/3floor-thor-robocasa/xiaomi/robosuite-src/robosuite/controllers/config/robots/default_pandaomron.json (composite_controller_factory.py:121)
+2026-12-06 18:20:05,292 INFO Loading controller configuration from: /home/myeonghyeon_cho/3floor-thor-robocasa/xiaomi/robosuite-src/robosuite/controllers/config/robots/default_pandaomron.json
+xiaomi-robocasa th0.76 PnPCounterToSink_s000 False 700 70
+[robosuite INFO] Loading controller configuration from: /home/myeonghyeon_cho/3floor-thor-robocasa/xiaomi/robosuite-src/robosuite/controllers/config/robots/default_pandaomron.json (composite_controller_factory.py:121)
+2026-12-06 18:20:55,794 INFO Loading controller configuration from: /home/myeonghyeon_cho/3floor-thor-robocasa/xiaomi/robosuite-src/robosuite/controllers/config/robots/default_pandaomron.json
+xiaomi-robocasa th0.76 PnPSinkToCounter_s000 True 241 25
+[robosuite INFO] Loading controller configuration from: /home/myeonghyeon_cho/3floor-thor-robocasa/xiaomi/robosuite-src/robosuite/controllers/config/robots/default_pandaomron.json (composite_controller_factory.py:121)
+2026-12-06 18:21:18,575 INFO Loading controller configuration from: /home/myeonghyeon_cho/3floor-thor-robocasa/xiaomi/robosuite-src/robosuite/controllers/config/robots/default_pandaomron.json
+xiaomi-robocasa th0.76 PnPCounterToMicrowave_s000 True 452 46
+[robosuite INFO] Loading controller configuration from: /home/myeonghyeon_cho/3floor-thor-robocasa/xiaomi/robosuite-src/robosuite/controllers/config/robots/default_pandaomron.json (composite_controller_factory.py:121)
+2026-12-06 18:21:54,081 INFO Loading controller configuration from: /home/myeonghyeon_cho/3floor-thor-robocasa/xiaomi/robosuite-src/robosuite/controllers/config/robots/default_pandaomron.json
+xiaomi-robocasa th0.76 PnPMicrowaveToCounter_s000 False 500 50
+[robosuite INFO] Loading controller configuration from: /home/myeonghyeon_cho/3floor-thor-robocasa/xiaomi/robosuite-src/robosuite/controllers/config/robots/default_pandaomron.json (composite_controller_factory.py:121)
+2026-12-06 18:22:33,085 INFO Loading controller configuration from: /home/myeonghyeon_cho/3floor-thor-robocasa/xiaomi/robosuite-src/robosuite/controllers/config/robots/default_pandaomron.json
+xiaomi-robocasa th0.76 PnPCounterToStove_s000 True 337 34
+[robosuite INFO] Loading controller configuration from: /home/myeonghyeon_cho/3floor-thor-robocasa/xiaomi/robosuite-src/robosuite/controllers/config/robots/default_pandaomron.json (composite_controller_factory.py:121)
+2026-12-06 18:23:01,449 INFO Loading controller configuration from: /home/myeonghyeon_cho/3floor-thor-robocasa/xiaomi/robosuite-src/robosuite/controllers/config/robots/default_pandaomron.json
+xiaomi-robocasa th0.76 PnPStoveToCounter_s000 True 252 26
+[robosuite INFO] Loading controller configuration from: /home/myeonghyeon_cho/3floor-thor-robocasa/xiaomi/robosuite-src/robosuite/controllers/config/robots/default_pandaomron.json (composite_controller_factory.py:121)
+2026-12-06 18:23:26,832 INFO Loading controller configuration from: /home/myeonghyeon_cho/3floor-thor-robocasa/xiaomi/robosuite-src/robosuite/controllers/config/robots/default_pandaomron.json
+xiaomi-robocasa th0.76 OpenSingleDoor_s000 True 216 22
+[robosuite INFO] Loading controller configuration from: /home/myeonghyeon_cho/3floor-thor-robocasa/xiaomi/robosuite-src/robosuite/controllers/config/robots/default_pandaomron.json (composite_controller_factory.py:121)
+2026-12-06 18:23:47,093 INFO Loading controller configuration from: /home/myeonghyeon_cho/3floor-thor-robocasa/xiaomi/robosuite-src/robosuite/controllers/config/robots/default_pandaomron.json
+xiaomi-robocasa th0.76 CloseSingleDoor_s000 True 239 24
+[robosuite INFO] Loading controller configuration from: /home/myeonghyeon_cho/3floor-thor-robocasa/xiaomi/robosuite-src/robosuite/controllers/config/robots/default_pandaomron.json (composite_controller_factory.py:121)
+2026-12-06 18:24:08,579 INFO Loading controller configuration from: /home/myeonghyeon_cho/3floor-thor-robocasa/xiaomi/robosuite-src/robosuite/controllers/config/robots/default_pandaomron.json
+xiaomi-robocasa th0.76 OpenDoubleDoor_s000 True 780 78
+[robosuite INFO] Loading controller configuration from: /home/myeonghyeon_cho/3floor-thor-robocasa/xiaomi/robosuite-src/robosuite/controllers/config/robots/default_pandaomron.json (composite_controller_factory.py:121)
+2026-12-06 18:24:55,307 INFO Loading controller configuration from: /home/myeonghyeon_cho/3floor-thor-robocasa/xiaomi/robosuite-src/robosuite/controllers/config/robots/default_pandaomron.json
+xiaomi-robocasa th0.76 CloseDoubleDoor_s000 False 700 70
+[robosuite INFO] Loading controller configuration from: /home/myeonghyeon_cho/3floor-thor-robocasa/xiaomi/robosuite-src/robosuite/controllers/config/robots/default_pandaomron.json (composite_controller_factory.py:121)
+2026-12-06 18:25:40,868 INFO Loading controller configuration from: /home/myeonghyeon_cho/3floor-thor-robocasa/xiaomi/robosuite-src/robosuite/controllers/config/robots/default_pandaomron.json
+xiaomi-robocasa th0.76 OpenDrawer_s000 True 205 21
+[robosuite INFO] Loading controller configuration from: /home/myeonghyeon_cho/3floor-thor-robocasa/xiaomi/robosuite-src/robosuite/controllers/config/robots/default_pandaomron.json (composite_controller_factory.py:121)
+2026-12-06 18:26:01,177 INFO Loading controller configuration from: /home/myeonghyeon_cho/3floor-thor-robocasa/xiaomi/robosuite-src/robosuite/controllers/config/robots/default_pandaomron.json
+xiaomi-robocasa th0.76 CloseDrawer_s000 True 196 20
+[robosuite INFO] Loading controller configuration from: /home/myeonghyeon_cho/3floor-thor-robocasa/xiaomi/robosuite-src/robosuite/controllers/config/robots/default_pandaomron.json (composite_controller_factory.py:121)
+2026-12-06 18:26:20,791 INFO Loading controller configuration from: /home/myeonghyeon_cho/3floor-thor-robocasa/xiaomi/robosuite-src/robosuite/controllers/config/robots/default_pandaomron.json
+xiaomi-robocasa th0.76 TurnOnStove_s000 False 500 50
+[robosuite INFO] Loading controller configuration from: /home/myeonghyeon_cho/3floor-thor-robocasa/xiaomi/robosuite-src/robosuite/controllers/config/robots/default_pandaomron.json (composite_controller_factory.py:121)
+2026-12-06 18:26:54,761 INFO Loading controller configuration from: /home/myeonghyeon_cho/3floor-thor-robocasa/xiaomi/robosuite-src/robosuite/controllers/config/robots/default_pandaomron.json
+xiaomi-robocasa th0.76 TurnOffStove_s000 False 500 50
+[robosuite INFO] Loading controller configuration from: /home/myeonghyeon_cho/3floor-thor-robocasa/xiaomi/robosuite-src/robosuite/controllers/config/robots/default_pandaomron.json (composite_controller_factory.py:121)
+2026-12-06 18:27:28,165 INFO Loading controller configuration from: /home/myeonghyeon_cho/3floor-thor-robocasa/xiaomi/robosuite-src/robosuite/controllers/config/robots/default_pandaomron.json
+xiaomi-robocasa th0.76 TurnOnSinkFaucet_s000 True 244 25
+[robosuite INFO] Loading controller configuration from: /home/myeonghyeon_cho/3floor-thor-robocasa/xiaomi/robosuite-src/robosuite/controllers/config/robots/default_pandaomron.json (composite_controller_factory.py:121)
+2026-12-06 18:27:50,298 INFO Loading controller configuration from: /home/myeonghyeon_cho/3floor-thor-robocasa/xiaomi/robosuite-src/robosuite/controllers/config/robots/default_pandaomron.json
+xiaomi-robocasa th0.76 TurnOffSinkFaucet_s000 True 177 18
+[robosuite INFO] Loading controller configuration from: /home/myeonghyeon_cho/3floor-thor-robocasa/xiaomi/robosuite-src/robosuite/controllers/config/robots/default_pandaomron.json (composite_controller_factory.py:121)
+2026-12-06 18:28:09,295 INFO Loading controller configuration from: /home/myeonghyeon_cho/3floor-thor-robocasa/xiaomi/robosuite-src/robosuite/controllers/config/robots/default_pandaomron.json
+xiaomi-robocasa th0.76 TurnSinkSpout_s000 True 127 13
+[robosuite INFO] Loading controller configuration from: /home/myeonghyeon_cho/3floor-thor-robocasa/xiaomi/robosuite-src/robosuite/controllers/config/robots/default_pandaomron.json (composite_controller_factory.py:121)
+2026-12-06 18:28:24,678 INFO Loading controller configuration from: /home/myeonghyeon_cho/3floor-thor-robocasa/xiaomi/robosuite-src/robosuite/controllers/config/robots/default_pandaomron.json
+xiaomi-robocasa th0.76 CoffeeSetupMug_s000 True 258 26
+[robosuite INFO] Loading controller configuration from: /home/myeonghyeon_cho/3floor-thor-robocasa/xiaomi/robosuite-src/robosuite/controllers/config/robots/default_pandaomron.json (composite_controller_factory.py:121)
+2026-12-06 18:28:46,663 INFO Loading controller configuration from: /home/myeonghyeon_cho/3floor-thor-robocasa/xiaomi/robosuite-src/robosuite/controllers/config/robots/default_pandaomron.json
+xiaomi-robocasa th0.76 CoffeeServeMug_s000 True 294 30
+[robosuite INFO] Loading controller configuration from: /home/myeonghyeon_cho/3floor-thor-robocasa/xiaomi/robosuite-src/robosuite/controllers/config/robots/default_pandaomron.json (composite_controller_factory.py:121)
+2026-12-06 18:29:18,341 INFO Loading controller configuration from: /home/myeonghyeon_cho/3floor-thor-robocasa/xiaomi/robosuite-src/robosuite/controllers/config/robots/default_pandaomron.json
+xiaomi-robocasa th0.76 CoffeePressButton_s000 True 131 14
+[robosuite INFO] Loading controller configuration from: /home/myeonghyeon_cho/3floor-thor-robocasa/xiaomi/robosuite-src/robosuite/controllers/config/robots/default_pandaomron.json (composite_controller_factory.py:121)
+2026-12-06 18:29:38,595 INFO Loading controller configuration from: /home/myeonghyeon_cho/3floor-thor-robocasa/xiaomi/robosuite-src/robosuite/controllers/config/robots/default_pandaomron.json
+xiaomi-robocasa th0.76 TurnOnMicrowave_s000 True 188 19
+[robosuite INFO] Loading controller configuration from: /home/myeonghyeon_cho/3floor-thor-robocasa/xiaomi/robosuite-src/robosuite/controllers/config/robots/default_pandaomron.json (composite_controller_factory.py:121)
+2026-12-06 18:29:55,533 INFO Loading controller configuration from: /home/myeonghyeon_cho/3floor-thor-robocasa/xiaomi/robosuite-src/robosuite/controllers/config/robots/default_pandaomron.json
+xiaomi-robocasa th0.76 TurnOffMicrowave_s000 True 241 25
+WARNING: mimicgen environments not imported since mimicgen is not installed!
+WARNING: ptxas not found. torch.compile may fail.
+  Install CUDA toolkit or set TRITON_PTXAS_PATH manually.
+Thor environment configured.
+  TRITON_PTXAS_PATH=<not set>
+  CUDA_HOME=<not set>
+  LD_LIBRARY_PATH=/home/myeonghyeon_cho/3floor-thor-robocasa/env-xr/lib/python3.12/site-packages/nvidia/cu13/lib:/home/myeonghyeon_cho/3floor-thor-robocasa/env-xr/lib/python3.12/site-packages/nvidia/cudnn/lib::/home/myeonghyeon_cho/3floor-thor-robocasa/env-xr/lib/python3.12/site-packages/torch/lib:
+You are attempting to use Flash Attention 2 without specifying a torch dtype. This might lead to unexpected behaviour
+Loading checkpoint shards:   0%|          | 0/3 [00:00<?, ?it/s]Loading checkpoint shards:  67%|██████▋   | 2/3 [00:00<00:00, 11.21it/s]Loading checkpoint shards: 100%|██████████| 3/3 [00:00<00:00, 16.50it/s]
+[robosuite WARNING] No private macro file found! (macros.py:57)
+2026-12-06 18:43:20,072 WARNING No private macro file found!
+[robosuite WARNING] It is recommended to use a private macro file (macros.py:58)
+2026-12-06 18:43:20,072 WARNING It is recommended to use a private macro file
+[robosuite WARNING] To setup, run: python /home/myeonghyeon_cho/3floor-thor-robocasa/xiaomi/robosuite-src/robosuite/scripts/setup_macros.py (macros.py:59)
+2026-12-06 18:43:20,072 WARNING To setup, run: python /home/myeonghyeon_cho/3floor-thor-robocasa/xiaomi/robosuite-src/robosuite/scripts/setup_macros.py
+2026-12-06 18:43:20,120 INFO No OpenGL_accelerate module loaded: No module named 'OpenGL_accelerate'
+[robosuite WARNING] Could not import robosuite_models. Some robots may not be available. If you want to use these robots, please install robosuite_models from source (https://github.com/ARISE-Initiative/robosuite_models) or through pip install. (__init__.py:30)
+2026-12-06 18:43:20,441 WARNING Could not import robosuite_models. Some robots may not be available. If you want to use these robots, please install robosuite_models from source (https://github.com/ARISE-Initiative/robosuite_models) or through pip install.
+[robosuite WARNING] Could not load the mink-based whole-body IK. Make sure you install related import properly (e.g. pip install mink==0.0.5), otherwise you will not be able to use the default IK controller setting for GR1 robot. (__init__.py:40)
+2026-12-06 18:43:20,444 WARNING Could not load the mink-based whole-body IK. Make sure you install related import properly (e.g. pip install mink==0.0.5), otherwise you will not be able to use the default IK controller setting for GR1 robot.
+[robosuite WARNING] No private macro file found! (macros.py:28)
+2026-12-06 18:43:20,450 WARNING No private macro file found!
+[robosuite WARNING] It is recommended to use a private macro file (macros.py:29)
+2026-12-06 18:43:20,450 WARNING It is recommended to use a private macro file
+[robosuite WARNING] To setup, run: python /home/myeonghyeon_cho/3floor-thor-robocasa/xiaomi/sim-source/robocasa/scripts/setup_macros.py (macros.py:30)
+2026-12-06 18:43:20,450 WARNING To setup, run: python /home/myeonghyeon_cho/3floor-thor-robocasa/xiaomi/sim-source/robocasa/scripts/setup_macros.py
+[robosuite INFO] Loading controller configuration from: /home/myeonghyeon_cho/3floor-thor-robocasa/xiaomi/robosuite-src/robosuite/controllers/config/robots/default_pandaomron.json (composite_controller_factory.py:121)
+2026-12-06 18:43:21,329 INFO Loading controller configuration from: /home/myeonghyeon_cho/3floor-thor-robocasa/xiaomi/robosuite-src/robosuite/controllers/config/robots/default_pandaomron.json
+xiaomi-robocasa th0.72 PnPCounterToCab_s000 True 228 23
+[robosuite INFO] Loading controller configuration from: /home/myeonghyeon_cho/3floor-thor-robocasa/xiaomi/robosuite-src/robosuite/controllers/config/robots/default_pandaomron.json (composite_controller_factory.py:121)
+2026-12-06 18:43:46,448 INFO Loading controller configuration from: /home/myeonghyeon_cho/3floor-thor-robocasa/xiaomi/robosuite-src/robosuite/controllers/config/robots/default_pandaomron.json
+xiaomi-robocasa th0.72 PnPCabToCounter_s000 True 360 36
+[robosuite INFO] Loading controller configuration from: /home/myeonghyeon_cho/3floor-thor-robocasa/xiaomi/robosuite-src/robosuite/controllers/config/robots/default_pandaomron.json (composite_controller_factory.py:121)
+2026-12-06 18:44:17,776 INFO Loading controller configuration from: /home/myeonghyeon_cho/3floor-thor-robocasa/xiaomi/robosuite-src/robosuite/controllers/config/robots/default_pandaomron.json
+xiaomi-robocasa th0.72 PnPCounterToSink_s000 True 643 65
+[robosuite INFO] Loading controller configuration from: /home/myeonghyeon_cho/3floor-thor-robocasa/xiaomi/robosuite-src/robosuite/controllers/config/robots/default_pandaomron.json (composite_controller_factory.py:121)
+2026-12-06 18:45:04,980 INFO Loading controller configuration from: /home/myeonghyeon_cho/3floor-thor-robocasa/xiaomi/robosuite-src/robosuite/controllers/config/robots/default_pandaomron.json
+xiaomi-robocasa th0.72 PnPSinkToCounter_s000 True 248 25
+[robosuite INFO] Loading controller configuration from: /home/myeonghyeon_cho/3floor-thor-robocasa/xiaomi/robosuite-src/robosuite/controllers/config/robots/default_pandaomron.json (composite_controller_factory.py:121)
+2026-12-06 18:45:26,148 INFO Loading controller configuration from: /home/myeonghyeon_cho/3floor-thor-robocasa/xiaomi/robosuite-src/robosuite/controllers/config/robots/default_pandaomron.json
+xiaomi-robocasa th0.72 PnPCounterToMicrowave_s000 False 600 60
+[robosuite INFO] Loading controller configuration from: /home/myeonghyeon_cho/3floor-thor-robocasa/xiaomi/robosuite-src/robosuite/controllers/config/robots/default_pandaomron.json (composite_controller_factory.py:121)
+2026-12-06 18:46:10,564 INFO Loading controller configuration from: /home/myeonghyeon_cho/3floor-thor-robocasa/xiaomi/robosuite-src/robosuite/controllers/config/robots/default_pandaomron.json
+xiaomi-robocasa th0.72 PnPMicrowaveToCounter_s000 False 500 50
+[robosuite INFO] Loading controller configuration from: /home/myeonghyeon_cho/3floor-thor-robocasa/xiaomi/robosuite-src/robosuite/controllers/config/robots/default_pandaomron.json (composite_controller_factory.py:121)
+2026-12-06 18:46:49,436 INFO Loading controller configuration from: /home/myeonghyeon_cho/3floor-thor-robocasa/xiaomi/robosuite-src/robosuite/controllers/config/robots/default_pandaomron.json
+xiaomi-robocasa th0.72 PnPCounterToStove_s000 True 322 33
+[robosuite INFO] Loading controller configuration from: /home/myeonghyeon_cho/3floor-thor-robocasa/xiaomi/robosuite-src/robosuite/controllers/config/robots/default_pandaomron.json (composite_controller_factory.py:121)
+2026-12-06 18:47:16,349 INFO Loading controller configuration from: /home/myeonghyeon_cho/3floor-thor-robocasa/xiaomi/robosuite-src/robosuite/controllers/config/robots/default_pandaomron.json
+xiaomi-robocasa th0.72 PnPStoveToCounter_s000 True 257 26
+[robosuite INFO] Loading controller configuration from: /home/myeonghyeon_cho/3floor-thor-robocasa/xiaomi/robosuite-src/robosuite/controllers/config/robots/default_pandaomron.json (composite_controller_factory.py:121)
+2026-12-06 18:47:42,542 INFO Loading controller configuration from: /home/myeonghyeon_cho/3floor-thor-robocasa/xiaomi/robosuite-src/robosuite/controllers/config/robots/default_pandaomron.json
+xiaomi-robocasa th0.72 OpenSingleDoor_s000 True 215 22
+[robosuite INFO] Loading controller configuration from: /home/myeonghyeon_cho/3floor-thor-robocasa/xiaomi/robosuite-src/robosuite/controllers/config/robots/default_pandaomron.json (composite_controller_factory.py:121)
+2026-12-06 18:48:03,003 INFO Loading controller configuration from: /home/myeonghyeon_cho/3floor-thor-robocasa/xiaomi/robosuite-src/robosuite/controllers/config/robots/default_pandaomron.json
+xiaomi-robocasa th0.72 CloseSingleDoor_s000 True 239 24
+[robosuite INFO] Loading controller configuration from: /home/myeonghyeon_cho/3floor-thor-robocasa/xiaomi/robosuite-src/robosuite/controllers/config/robots/default_pandaomron.json (composite_controller_factory.py:121)
+2026-12-06 18:48:23,434 INFO Loading controller configuration from: /home/myeonghyeon_cho/3floor-thor-robocasa/xiaomi/robosuite-src/robosuite/controllers/config/robots/default_pandaomron.json
+xiaomi-robocasa th0.72 OpenDoubleDoor_s000 False 1000 100
+[robosuite INFO] Loading controller configuration from: /home/myeonghyeon_cho/3floor-thor-robocasa/xiaomi/robosuite-src/robosuite/controllers/config/robots/default_pandaomron.json (composite_controller_factory.py:121)
+2026-12-06 18:49:24,082 INFO Loading controller configuration from: /home/myeonghyeon_cho/3floor-thor-robocasa/xiaomi/robosuite-src/robosuite/controllers/config/robots/default_pandaomron.json
+xiaomi-robocasa th0.72 CloseDoubleDoor_s000 True 385 39
+[robosuite INFO] Loading controller configuration from: /home/myeonghyeon_cho/3floor-thor-robocasa/xiaomi/robosuite-src/robosuite/controllers/config/robots/default_pandaomron.json (composite_controller_factory.py:121)
+2026-12-06 18:49:52,812 INFO Loading controller configuration from: /home/myeonghyeon_cho/3floor-thor-robocasa/xiaomi/robosuite-src/robosuite/controllers/config/robots/default_pandaomron.json
+xiaomi-robocasa th0.72 OpenDrawer_s000 True 208 21
+[robosuite INFO] Loading controller configuration from: /home/myeonghyeon_cho/3floor-thor-robocasa/xiaomi/robosuite-src/robosuite/controllers/config/robots/default_pandaomron.json (composite_controller_factory.py:121)
+2026-12-06 18:50:13,854 INFO Loading controller configuration from: /home/myeonghyeon_cho/3floor-thor-robocasa/xiaomi/robosuite-src/robosuite/controllers/config/robots/default_pandaomron.json
+xiaomi-robocasa th0.72 CloseDrawer_s000 True 193 20
+[robosuite INFO] Loading controller configuration from: /home/myeonghyeon_cho/3floor-thor-robocasa/xiaomi/robosuite-src/robosuite/controllers/config/robots/default_pandaomron.json (composite_controller_factory.py:121)
+2026-12-06 18:50:33,668 INFO Loading controller configuration from: /home/myeonghyeon_cho/3floor-thor-robocasa/xiaomi/robosuite-src/robosuite/controllers/config/robots/default_pandaomron.json
+xiaomi-robocasa th0.72 TurnOnStove_s000 False 500 50
+[robosuite INFO] Loading controller configuration from: /home/myeonghyeon_cho/3floor-thor-robocasa/xiaomi/robosuite-src/robosuite/controllers/config/robots/default_pandaomron.json (composite_controller_factory.py:121)
+2026-12-06 18:51:07,006 INFO Loading controller configuration from: /home/myeonghyeon_cho/3floor-thor-robocasa/xiaomi/robosuite-src/robosuite/controllers/config/robots/default_pandaomron.json
+xiaomi-robocasa th0.72 TurnOffStove_s000 False 500 50
+[robosuite INFO] Loading controller configuration from: /home/myeonghyeon_cho/3floor-thor-robocasa/xiaomi/robosuite-src/robosuite/controllers/config/robots/default_pandaomron.json (composite_controller_factory.py:121)
+2026-12-06 18:51:39,409 INFO Loading controller configuration from: /home/myeonghyeon_cho/3floor-thor-robocasa/xiaomi/robosuite-src/robosuite/controllers/config/robots/default_pandaomron.json
+xiaomi-robocasa th0.72 TurnOnSinkFaucet_s000 True 264 27
+[robosuite INFO] Loading controller configuration from: /home/myeonghyeon_cho/3floor-thor-robocasa/xiaomi/robosuite-src/robosuite/controllers/config/robots/default_pandaomron.json (composite_controller_factory.py:121)
+2026-12-06 18:52:02,538 INFO Loading controller configuration from: /home/myeonghyeon_cho/3floor-thor-robocasa/xiaomi/robosuite-src/robosuite/controllers/config/robots/default_pandaomron.json
+xiaomi-robocasa th0.72 TurnOffSinkFaucet_s000 True 175 18
+[robosuite INFO] Loading controller configuration from: /home/myeonghyeon_cho/3floor-thor-robocasa/xiaomi/robosuite-src/robosuite/controllers/config/robots/default_pandaomron.json (composite_controller_factory.py:121)
+2026-12-06 18:52:22,049 INFO Loading controller configuration from: /home/myeonghyeon_cho/3floor-thor-robocasa/xiaomi/robosuite-src/robosuite/controllers/config/robots/default_pandaomron.json
+xiaomi-robocasa th0.72 TurnSinkSpout_s000 True 131 14
+[robosuite INFO] Loading controller configuration from: /home/myeonghyeon_cho/3floor-thor-robocasa/xiaomi/robosuite-src/robosuite/controllers/config/robots/default_pandaomron.json (composite_controller_factory.py:121)
+2026-12-06 18:52:38,128 INFO Loading controller configuration from: /home/myeonghyeon_cho/3floor-thor-robocasa/xiaomi/robosuite-src/robosuite/controllers/config/robots/default_pandaomron.json
+xiaomi-robocasa th0.72 CoffeeSetupMug_s000 True 279 28
+[robosuite INFO] Loading controller configuration from: /home/myeonghyeon_cho/3floor-thor-robocasa/xiaomi/robosuite-src/robosuite/controllers/config/robots/default_pandaomron.json (composite_controller_factory.py:121)
+2026-12-06 18:53:01,263 INFO Loading controller configuration from: /home/myeonghyeon_cho/3floor-thor-robocasa/xiaomi/robosuite-src/robosuite/controllers/config/robots/default_pandaomron.json
+xiaomi-robocasa th0.72 CoffeeServeMug_s000 True 362 37
+[robosuite INFO] Loading controller configuration from: /home/myeonghyeon_cho/3floor-thor-robocasa/xiaomi/robosuite-src/robosuite/controllers/config/robots/default_pandaomron.json (composite_controller_factory.py:121)
+2026-12-06 18:53:37,221 INFO Loading controller configuration from: /home/myeonghyeon_cho/3floor-thor-robocasa/xiaomi/robosuite-src/robosuite/controllers/config/robots/default_pandaomron.json
+xiaomi-robocasa th0.72 CoffeePressButton_s000 True 133 14
+[robosuite INFO] Loading controller configuration from: /home/myeonghyeon_cho/3floor-thor-robocasa/xiaomi/robosuite-src/robosuite/controllers/config/robots/default_pandaomron.json (composite_controller_factory.py:121)
+2026-12-06 18:53:57,635 INFO Loading controller configuration from: /home/myeonghyeon_cho/3floor-thor-robocasa/xiaomi/robosuite-src/robosuite/controllers/config/robots/default_pandaomron.json
+xiaomi-robocasa th0.72 TurnOnMicrowave_s000 True 188 19
+[robosuite INFO] Loading controller configuration from: /home/myeonghyeon_cho/3floor-thor-robocasa/xiaomi/robosuite-src/robosuite/controllers/config/robots/default_pandaomron.json (composite_controller_factory.py:121)
+2026-12-06 18:54:14,026 INFO Loading controller configuration from: /home/myeonghyeon_cho/3floor-thor-robocasa/xiaomi/robosuite-src/robosuite/controllers/config/robots/default_pandaomron.json
+xiaomi-robocasa th0.72 TurnOffMicrowave_s000 True 253 26
+WARNING: mimicgen environments not imported since mimicgen is not installed!

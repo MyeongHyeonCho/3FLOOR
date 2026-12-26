@@ -1,0 +1,47 @@
+{
+ "map": "thor/maps/M_40.json",
+ "map_cells": 142,
+ "map_saved_fraction": 0.4005242307154376,
+ "conditions": {
+  "gpu": "GPU1 RTX PRO 5000",
+  "gpu_state_at_start": {
+   "gpu": 1,
+   "util": 0,
+   "own_sm": 0,
+   "util_excl_self": 0,
+   "used_mb": 25968,
+   "total_mb": 48935,
+   "free_mb": 22436,
+   "free_incl_self_mb": 22436,
+   "other_procs": [
+    {
+     "pid": 3106887,
+     "mem_mb": 25958,
+     "user": "sbkim"
+    }
+   ],
+   "time": "2026-12-04T06:17:09"
+  },
+  "batch": 1,
+  "calls": "libero_spatial_t0_i0 calls 0-2"
+ },
+ "call0": {
+  "empty_map_equal_lerobot": true,
+  "map_equal_x2core_hooks": true,
+  "map_vs_base_mse": 0.00013391088577918708
+ },
+ "call1": {
+  "empty_map_equal_lerobot": true,
+  "map_equal_x2core_hooks": true,
+  "map_vs_base_mse": 6.012494122842327e-05
+ },
+ "call2": {
+  "empty_map_equal_lerobot": true,
+  "map_equal_x2core_hooks": true,
+  "map_vs_base_mse": 3.0097950002527796e-05
+ },
+ "compile": {
+  "ok": false,
+  "error": "Error: accessing tensor output of CUDAGraphs that has been overwritten by a subsequent run. Stack trace: File \"/home/tykim/pi05_attn_reuse_project/exp2_module_reuse/thor/pi05_reuse_map.py\", line 91, in prefix\n    prefix_embs, prefix_pad_masks, prefix_att_masks = model.embed_prefix(images, img_masks, tokens, masks)\n  File \"/home/tykim/shchoi_env_261129/lerobot_pi05_legacy/src/lerobot/policies/pi05/modeling_pi05.py\", line 708, in embed_prefix\n    pad_masks = torch.cat(pad_masks, dim=1). To prevent overwriting, clone the tensor outside of torch.compile() or call torch.compiler.cudagraph_mark_step_begin() before each model invocation."
+ }
+}

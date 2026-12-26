@@ -1,0 +1,30 @@
+{
+  "fixed_run": "robocasa-fixed-recheck-20261206-195935",
+  "source_run": "robocasa-round2-seed0-20261206-180253",
+  "model": "gr00t-robocasa",
+  "original_source_sha256": {
+    "metadata.json": "3178cba7b68526427eb30117c9b3ceea042d903a3ec8d53aedf5130cc06620fc",
+    "plain/repeat-01.json": "8cd16b2a11a0aed2424a0762be31dc408dde54b30ff9272f18ab843385fccc00",
+    "plain/repeat-02.json": "1c2349a5a4478a19c1da3be09201f93efcca121da9de29b1f49888105603b7b2",
+    "plain/repeat-03.json": "987d3ce60427d0576a35b771b2e0dc49e6a39e8e0761456cc8ce92286d5d6e6d",
+    "profiled/repeat-01.json": "9c8042782b2dfab4e9e71f4051e41816715854461bbc3a539be1297b1dbe0661",
+    "profiled/repeat-02.json": "3ece1df2d965a2d77a371db60b1567eb2f557567b996b7b9a68a9fe59921e6b1",
+    "profiled/repeat-03.json": "591c22bb66bf64647910683ab359f2877db9818e1ed64f4db395c8f239e7da2c"
+  },
+  "original_source_manifest_sha256": "d709a3d809fadec9264902dbb614be30b9d4f884bfc1d98a43cae4047b11b9ff",
+  "published_archive_sha256": "af5ff64c6880c197502aea08c26856b7b02ac209c3c9b77322f12b92ccbbde14",
+  "published_member_sha256": {
+    "metadata.json": "231a8b631656e91586eab169a9add91e3fd2d2ddec819b2126acfa75cc10098a",
+    "plain/repeat-01.json": "7849454c0445e15d0550608d8ed36877d9f08075433da241879add10782ea5cd",
+    "plain/repeat-02.json": "8d23d2f7dfc86b20020900947430b6e2da9c5f5e4f9cb51ee6a00e9973942223",
+    "plain/repeat-03.json": "d687c7f2e4c4d06a20aa31156fe67aec25ef6de800e94b687ad3827d4b7b7d68",
+    "profiled/repeat-01.json": "e5a2fefb715e8b179c969d0de12d63d0efde8845f59f4d7e67de0d8a9805e567",
+    "profiled/repeat-02.json": "616631ccb873cf061cc9ee60cb5b9716dafd67114fd1f75ace4c19e167413968",
+    "profiled/repeat-03.json": "9182134c2d97418d2a77e723b8f4b2d0344839c5be58cd0c7f88ab86519cf175"
+  },
+  "validated_call_counts": {
+    "plain": 720,
+    "profiled": 720
+  },
+  "redaction": "Host name and GPU UUID in device metadata use publication placeholders. Home paths, where present, use $HOME. Timing and inference hashes retain their source values."
+}
